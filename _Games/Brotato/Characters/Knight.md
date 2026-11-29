@@ -25,6 +25,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all except Ranged damage
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - +2 Melee damage for every Armor 🧬
 - Armor +3 🧬
@@ -34,12 +36,13 @@ hidden_effect: false
 - -80% gains of Harvesting
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Sword]] · [[Hammer]] · [[Spear]] (tier 2) · [[Torch]] (tier 2) · [[Jousting Lance]] (tier 2) · [[Fighting Stick]] (tier 2) · [[Plank]] (tier 2) · [[Rock]] (tier 2) · [[Fist]] (tier 2) · [[Knife]] (tier 2) · [[Scissors]] (tier 2) · [[Cacti Club]] (tier 2) · [[Bloody Vorpal]] · [[Mace]] · [[Anchor]] · [[Crowbar]] (tier 2) · [[Shovel]] (tier 2) · [[Cestus]] · [[Meat Tenderizer]] (tier 2) · [[Whip]] (tier 2) · [[Flail]] (tier 2)
 
-## Banned items
+**Banned items**
 - [[Item Groups#Harvesting|Harvesting]]: [[Blood Donation]], [[Crown]], [[Fertilizer]], [[Tractor]], [[Wheelbarrow]], [[Lost Organ]]
 - [[Item Groups#Ranged damage|Ranged damage]]: [[Lens]]
 - Single items (1): [[Seashell]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

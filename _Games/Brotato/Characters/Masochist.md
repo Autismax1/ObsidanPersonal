@@ -25,6 +25,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - When you take damage: +5% Damage for the rest of the wave (`On hit (+5)`) 🧬
 - Max hp +10 🧬
@@ -33,7 +35,8 @@ hidden_effect: false
 - Percent damage -100
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Rock]] · [[Scissors]] · [[Cacti Club]] · [[Ghost Axe]] · [[Spiky Shield]] · [[Sharp Tooth]] · [[Torch]] · [[Double Barrel Shotgun]] · [[Medical Gun]] · [[Wand]] · [[Icicle]] · [[Brick]] · [[Lute]] · [[Sickle]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Blowgun]] · [[Sticky Grenade]] · [[Molotov]] · [[Pan Flute]] · [[Carbon Bow]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

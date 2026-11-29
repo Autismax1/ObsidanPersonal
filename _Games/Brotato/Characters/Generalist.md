@@ -24,6 +24,8 @@ hidden_effect: true
 > **Hidden effects** Max 3 ranged weapons
 > **Weapon limits** max 3 melee and max 3 ranged weapons
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - +2 Melee damage for every Ranged damage 🧬
 - +1 Ranged damage for every 2 Melee damage 🧬
@@ -31,10 +33,11 @@ hidden_effect: true
 - Max 3 ranged weapons (`Max ranged weapons +3`) ⟵ **hidden**, not shown in the tooltip ([[Hidden Effects]])
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Fist]] · [[Cacti Club]] · [[Ghost Axe]] · [[Ghost Flint]] · [[Lightning Shiv]] · [[Knife]] · [[Scissors]] · [[Spear]] · [[Shuriken]] · [[Double Barrel Shotgun]] · [[Smg]] · [[Shredder]] · [[Revolver]] · [[Laser Gun]] · [[Slingshot]] · [[Ghost Scepter]] · [[Javelin]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Whip]] · [[Blowgun]] · [[Sticky Grenade]] · [[Carbon Bow]] · [[Machinegun]]
 
-## Banned items
+**Banned items**
 - Single items (1): [[Mastery]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

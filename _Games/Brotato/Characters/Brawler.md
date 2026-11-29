@@ -23,6 +23,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Unarmed weapons: +50% Attack speed 🧬
 - Dodge +15 🧬
@@ -30,10 +32,11 @@ hidden_effect: false
 - Ranged damage -50
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Fist]] · [[Hand]] · [[Claw]]
 
-## Banned items
+**Banned items**
 - [[Item Groups#Ranged damage|Ranged damage]]: [[Lens]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

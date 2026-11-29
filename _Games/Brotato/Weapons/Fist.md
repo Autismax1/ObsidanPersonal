@@ -16,9 +16,13 @@ dlc: Base game
 
 [[Brotato]] › [[Weapons]] · **Melee** · Base game
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Unarmed|Unarmed]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Apprentice]], [[Baby]], [[Brawler]], [[Captain]], [[Chef]], [[Chunky]], [[Creature]], [[Cryptid]], [[Druid]], [[Entrepreneur]], [[Generalist]], [[Gladiator]], [[Glutton]], [[Golem]], [[Hiker]], [[King]] (tier 2), [[Knight]] (tier 2), [[Lucky]], [[Multitasker]], [[Ogre]], [[Poacher]], [[Romantic]], [[Saver]], [[Sick]], [[Speedy]], [[Streamer]], [[Survivor]], [[Time Shifter]], [[Vampire]], [[Well Rounded]], [[Wounded]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Unarmed|Unarmed]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Apprentice]], [[Baby]], [[Brawler]], [[Captain]], [[Chef]], [[Chunky]], [[Creature]], [[Cryptid]], [[Druid]], [[Entrepreneur]], [[Generalist]], [[Gladiator]], [[Glutton]], [[Golem]], [[Hiker]], [[King]] (tier 2), [[Knight]] (tier 2), [[Lucky]], [[Multitasker]], [[Ogre]], [[Poacher]], [[Romantic]], [[Saver]], [[Sick]], [[Speedy]], [[Streamer]], [[Survivor]], [[Time Shifter]], [[Vampire]], [[Well Rounded]], [[Wounded]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Scaling 100% Melee damage · Crit 1% ×1.5 · Range 150 · Knockback 15 · Accuracy 100% · Other Thrust

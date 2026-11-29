@@ -16,9 +16,13 @@ dlc: Primal Dread
 
 [[Brotato]] › [[Weapons]] · **Ranged** · Primal Dread
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Precise|Precise]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Apprentice]], [[Archaeologist]], [[Baby]], [[Buccaneer]], [[Captain]], [[Chunky]], [[Curious]], [[Cyborg]], [[Diver]], [[Droid]], [[Engineer]], [[Entrepreneur]], [[Explorer]], [[Fisherman]], [[Gangster]], [[Generalist]], [[Glutton]], [[Hiker]], [[Hunter]], [[Jack]], [[King]] (tier 2), [[Lich]], [[Loud]], [[Lucky]], [[Mad Scientist]], [[Masochist]], [[Multitasker]], [[Mutant]], [[Old]], [[One Armed]], [[Poacher]], [[Ranger]], [[Renegade]], [[Romantic]], [[Saver]], [[Sick]], [[Soldier]], [[Streamer]], [[Survivor]], [[Technomage]], [[Time Shifter]], [[Vampire]], [[Variant]], [[Veteran]], [[Well Rounded]], [[Wounded]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Precise|Precise]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Apprentice]], [[Archaeologist]], [[Baby]], [[Buccaneer]], [[Captain]], [[Chunky]], [[Curious]], [[Cyborg]], [[Diver]], [[Droid]], [[Engineer]], [[Entrepreneur]], [[Explorer]], [[Fisherman]], [[Gangster]], [[Generalist]], [[Glutton]], [[Hiker]], [[Hunter]], [[Jack]], [[King]] (tier 2), [[Lich]], [[Loud]], [[Lucky]], [[Mad Scientist]], [[Masochist]], [[Multitasker]], [[Mutant]], [[Old]], [[One Armed]], [[Poacher]], [[Ranger]], [[Renegade]], [[Romantic]], [[Saver]], [[Sick]], [[Soldier]], [[Streamer]], [[Survivor]], [[Technomage]], [[Time Shifter]], [[Vampire]], [[Variant]], [[Veteran]], [[Well Rounded]], [[Wounded]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Range 350 · Knockback 0 · Accuracy 100%

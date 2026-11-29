@@ -22,6 +22,8 @@ hidden_effect: true
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** Pet shop rolls doubled (5% → 10%)
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - No weapons
 - +2 Speed for every Pet 🧬
@@ -30,11 +32,12 @@ hidden_effect: true
 - Wanted-tag (Pet) shop rolls doubled: 5% → 10% of item rolls (`Boosted wanted tag`) ⟵ **hidden**, not shown in the tooltip ([[Hidden Effects]])
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting items** [[Lootworm]] · [[Ratzilla]]
 
-## Banned items
+**Banned items**
 - Single items (2): [[Jelly]], [[Glasses]]
 - Consumables: Meca consumable fruit
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

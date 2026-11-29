@@ -22,6 +22,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - 2 extra loot aliens spawn every wave (`Extra loot aliens (+2)`) 🧬
 - Loot aliens get +8% HP for each loot alien killed this run (`Stronger loot aliens on kill (+8)`)
@@ -30,9 +32,10 @@ hidden_effect: false
 - Enemy health +25
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Brick]] · [[Cacti Club]] · [[Ghost Axe]] · [[Hatchet]] · [[Knife]] · [[Plank]] · [[Rock]] · [[Torch]] · [[Lightning Shiv]] · [[Pistol]] · [[Double Barrel Shotgun]] · [[Icicle]] · [[Lute]] · [[Javelin]] · [[Slingshot]] · [[Boomerang]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Whip]] · [[Blowgun]] · [[Sticky Grenade]] · [[Machinegun]] · [[Molotov]] · [[Pan Flute]] · [[Flail]] · [[Carbon Bow]]
 
 **Starting items** [[Spyglass]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

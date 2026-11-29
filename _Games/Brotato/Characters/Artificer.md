@@ -22,6 +22,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Explosion damage +175 🧬
 - +4 Explosion size for every Elemental damage 🧬
@@ -30,7 +32,8 @@ hidden_effect: false
 - -50% gains of Armor
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Plank]] · [[Screwdriver]] · [[Wrench]] · [[Shredder]] · [[Sticky Grenade]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

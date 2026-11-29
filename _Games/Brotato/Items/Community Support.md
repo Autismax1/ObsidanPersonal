@@ -16,10 +16,14 @@ in_shop: true
 
 [[Brotato]] › [[Items]] · **Tier 3** · Base game
 
-> [!info] Shop
-> **Price** `75` base, grows with the wave ([[Prices and Rerolls#Item price|formula]]) · **Max** `1` ([[Item Caps]])
-> **Tags** [[Wanted Tags#Attack speed|Attack speed]]
-> **Never offered to** [[Bull]] (until endless)
+%% col-start %%
+%% col-break:40,b:blue-soft,sb:1,bc:blue %%
+**Shop**
+**Price** `75` base, grows with the wave ([[Prices and Rerolls#Item price|formula]]) · **Max** `1` ([[Item Caps]])
+**Tags** [[Wanted Tags#Attack speed|Attack speed]]
+%% col-break:60,b:red-soft,sb:1,bc:red %%
+**Never offered to** [[Bull]] (until endless)
+%% col-end %%
 
 ## Effects
 | Effect | [[Curse#Curse strength\|Cursed]] (worst → best) | [[Mutation#Step 3: remove or copy\|Mutation]] ([[Mutation#Copy strength\|copies scaled down]]) |

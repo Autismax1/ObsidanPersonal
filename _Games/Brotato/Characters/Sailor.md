@@ -27,6 +27,8 @@ hidden_effect: false
 > **Never offered as level-ups** Harvesting
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Naval weapons deal +200% damage to cursed enemies (`Bonus class damage against cursed enemies (+200)`) 🧬
 - Curse +25
@@ -36,12 +38,13 @@ hidden_effect: false
 - -100% gains of Harvesting
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Anchor]] · [[Trident]] · [[Blunderbuss]]
 
-## Banned items
+**Banned items**
 - [[Item Groups#Harvesting|Harvesting]]: [[Blood Donation]], [[Crown]], [[Fertilizer]], [[Tractor]], [[Wheelbarrow]], [[Lost Organ]]
 - [[Item Groups#Dodge|Dodge]]: [[Adrenaline]], [[Chameleon]], [[Gambling Token]], [[Ghost Outfit]]
 - Single items (2): [[Peaceful Bee]], [[Ghost Outfit]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

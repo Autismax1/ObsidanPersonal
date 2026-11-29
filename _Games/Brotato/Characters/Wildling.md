@@ -21,12 +21,15 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Primitive weapons: +30% Lifesteal 🧬
 - Weapons are at most Uncommon (tier II): no higher tier in shop, no combining past it (`Max tier`)
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Stick]] · [[Spear]] · [[Torch]] · [[Rock]] · [[Cacti Club]] · [[Hatchet]] · [[Fighting Stick]] · [[Sharp Tooth]] · [[Slingshot]] · [[Javelin]] · [[Whip]] · [[Blowgun]] · [[Boomerang]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

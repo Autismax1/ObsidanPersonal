@@ -30,6 +30,8 @@ hidden_effect: false
 > **Never offered as level-ups** Melee damage, Elemental damage
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - +200% gains of Ranged damage 🧬
 - Halfway through each wave, 100% of Ranged damage is converted to Engineering (1 → 2) for the rest of the wave (`Convert temp half wave`)
@@ -38,12 +40,13 @@ hidden_effect: false
 - -100% gains of Elemental damage
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Wrench]] · [[Screwdriver]] · [[Plank]] · [[Pistol]] · [[Smg]] · [[Revolver]] · [[Double Barrel Shotgun]] · [[Crossbow]] · [[Brick]] · [[Awl]] · [[Crowbar]] · [[Machinegun]] · [[Carbon Bow]] · [[Sticky Grenade]]
 
-## Banned items
+**Banned items**
 - [[Item Groups#Melee damage|Melee damage]]: [[Mastery]], [[Goat Skull]], [[Riposte]]
 - [[Item Groups#Elemental damage|Elemental damage]]: [[Strange Book]], [[Frozen Heart]], [[Boiling Water]], [[Snowball]], [[Toxic Sludge]], [[Fuel Tank]], [[Will O The Wisp]]
 - Single items (2): [[Charcoal]], [[Gnome]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

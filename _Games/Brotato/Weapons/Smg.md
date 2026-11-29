@@ -16,9 +16,13 @@ dlc: Base game
 
 [[Brotato]] › [[Weapons]] · **Ranged** · Base game
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Gun|Gun]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Apprentice]], [[Builder]], [[Captain]], [[Creature]], [[Cryptid]], [[Cyborg]], [[Droid]], [[Fisherman]], [[Gangster]], [[Generalist]], [[King]] (tier 2), [[Lich]], [[Loud]], [[Mad Scientist]], [[Mage]], [[Multitasker]], [[Mutant]], [[One Armed]], [[Poacher]], [[Ranger]], [[Renegade]], [[Romantic]], [[Sick]], [[Soldier]], [[Streamer]], [[Vampire]], [[Variant]], [[Veteran]], [[Well Rounded]], [[Wounded]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Gun|Gun]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Apprentice]], [[Builder]], [[Captain]], [[Creature]], [[Cryptid]], [[Cyborg]], [[Droid]], [[Fisherman]], [[Gangster]], [[Generalist]], [[King]] (tier 2), [[Lich]], [[Loud]], [[Mad Scientist]], [[Mage]], [[Multitasker]], [[Mutant]], [[One Armed]], [[Poacher]], [[Ranger]], [[Renegade]], [[Romantic]], [[Sick]], [[Soldier]], [[Streamer]], [[Vampire]], [[Variant]], [[Veteran]], [[Well Rounded]], [[Wounded]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Crit 1% ×1.5 · Range 400 · Knockback 0 · Other on-hit effect size ×0.2

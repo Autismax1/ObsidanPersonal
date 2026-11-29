@@ -17,9 +17,13 @@ dlc: Primal Dread
 
 [[Brotato]] › [[Weapons]] · **Ranged** · Primal Dread
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Gun|Gun]], [[Weapon Classes#Heavy|Heavy]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Baby]], [[Builder]], [[Captain]], [[Chunky]], [[Creature]], [[Cryptid]], [[Curious]], [[Cyborg]], [[Entrepreneur]], [[Fisherman]], [[Gangster]], [[Generalist]], [[Jack]], [[King]] (tier 2), [[Lich]], [[Loud]], [[Mad Scientist]], [[Poacher]], [[Ranger]], [[Renegade]], [[Romantic]], [[Soldier]], [[Streamer]], [[Time Shifter]], [[Vampire]], [[Variant]], [[Veteran]], [[Wounded]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Gun|Gun]], [[Weapon Classes#Heavy|Heavy]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Baby]], [[Builder]], [[Captain]], [[Chunky]], [[Creature]], [[Cryptid]], [[Curious]], [[Cyborg]], [[Entrepreneur]], [[Fisherman]], [[Gangster]], [[Generalist]], [[Jack]], [[King]] (tier 2), [[Lich]], [[Loud]], [[Mad Scientist]], [[Poacher]], [[Ranger]], [[Renegade]], [[Romantic]], [[Soldier]], [[Streamer]], [[Time Shifter]], [[Vampire]], [[Variant]], [[Veteran]], [[Wounded]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Crit 1% ×1.5 · Knockback 3

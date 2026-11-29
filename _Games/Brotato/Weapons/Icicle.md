@@ -17,9 +17,13 @@ dlc: Base game
 
 [[Brotato]] › [[Weapons]] · **Ranged** · Base game
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Elemental|Elemental]], [[Weapon Classes#Precise|Precise]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Apprentice]], [[Baby]], [[Buccaneer]], [[Crazy]], [[Creature]], [[Curious]], [[Demon]], [[Druid]], [[Entrepreneur]], [[Fisherman]], [[Hunter]], [[Jack]], [[Lich]], [[Loud]], [[Lucky]], [[Mad Scientist]], [[Mage]], [[Masochist]], [[Multitasker]], [[Mutant]], [[Old]], [[One Armed]], [[Renegade]], [[Saver]], [[Soldier]], [[Streamer]], [[Survivor]], [[Technomage]], [[Variant]], [[Well Rounded]], [[Wounded]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Elemental|Elemental]], [[Weapon Classes#Precise|Precise]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Apprentice]], [[Baby]], [[Buccaneer]], [[Crazy]], [[Creature]], [[Curious]], [[Demon]], [[Druid]], [[Entrepreneur]], [[Fisherman]], [[Hunter]], [[Jack]], [[Lich]], [[Loud]], [[Lucky]], [[Mad Scientist]], [[Mage]], [[Masochist]], [[Multitasker]], [[Mutant]], [[Old]], [[One Armed]], [[Renegade]], [[Saver]], [[Soldier]], [[Streamer]], [[Survivor]], [[Technomage]], [[Variant]], [[Well Rounded]], [[Wounded]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Scaling 100% Elemental damage · Range 400 · Extra Piercing 1 · Knockback 5 · Other −50% damage per pierce · projectile speed 2000

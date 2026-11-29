@@ -22,6 +22,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all except Melee damage
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Projectiles (+2) 🧬
 - +1 Piercing (`Piercing`) 🧬
@@ -32,7 +34,8 @@ hidden_effect: false
 - -80% gains of Percent damage, Explosion damage
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Pistol]] · [[Revolver]] · [[Shredder]] · [[Smg]] · [[Laser Gun]] · [[Medical Gun]] · [[Double Barrel Shotgun]] · [[Taser]] · [[Wand]] · [[Icicle]] · [[Ghost Scepter]] · [[Crossbow]] · [[Shuriken]] · [[Slingshot]] · [[Rail Gun]] · [[Flute]] · [[Javelin]] · [[Blowgun]] · [[Sticky Grenade]] · [[Molotov]] · [[Carbon Bow]] · [[Machinegun]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

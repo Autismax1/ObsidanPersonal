@@ -16,9 +16,13 @@ dlc: Base game
 
 [[Brotato]] › [[Weapons]] · **Melee** · Base game
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Tool|Tool]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Apprentice]], [[Artificer]], [[Baby]], [[Chef]], [[Cyborg]], [[Demon]], [[Droid]], [[Dwarf]] (tier 2), [[Engineer]], [[Entrepreneur]], [[Explorer]], [[Farmer]], [[Jack]], [[Loud]], [[Mad Scientist]], [[Multitasker]], [[Old]], [[Poacher]], [[Streamer]], [[Survivor]], [[Technomage]], [[Vampire]], [[Well Rounded]], [[Wounded]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Tool|Tool]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Apprentice]], [[Artificer]], [[Baby]], [[Chef]], [[Cyborg]], [[Demon]], [[Droid]], [[Dwarf]] (tier 2), [[Engineer]], [[Entrepreneur]], [[Explorer]], [[Farmer]], [[Jack]], [[Loud]], [[Mad Scientist]], [[Multitasker]], [[Old]], [[Poacher]], [[Streamer]], [[Survivor]], [[Technomage]], [[Vampire]], [[Well Rounded]], [[Wounded]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Scaling 100% Melee damage · Crit 3% ×2 · Range 175 · Knockback 20 · Accuracy 100% · Other Sweep

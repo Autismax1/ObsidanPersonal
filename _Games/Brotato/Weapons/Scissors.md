@@ -17,9 +17,13 @@ dlc: Base game
 
 [[Brotato]] › [[Weapons]] · **Melee** · Base game
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Medical|Medical]], [[Weapon Classes#Precise|Precise]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Baby]], [[Crazy]], [[Diver]], [[Doctor]], [[Fisherman]], [[Generalist]], [[Hunter]], [[Knight]] (tier 2), [[Lich]], [[Masochist]], [[Old]], [[One Armed]], [[Romantic]], [[Sick]], [[Streamer]], [[Vampire]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Medical|Medical]], [[Weapon Classes#Precise|Precise]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Baby]], [[Crazy]], [[Diver]], [[Doctor]], [[Fisherman]], [[Generalist]], [[Hunter]], [[Knight]] (tier 2), [[Lich]], [[Masochist]], [[Old]], [[One Armed]], [[Romantic]], [[Sick]], [[Streamer]], [[Vampire]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Scaling 80% Melee damage · Range 150 · Knockback 2 · Accuracy 100% · Other Thrust

@@ -21,6 +21,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Crates give a weapon instead of an item (`Crate give weapon`) 🧬
 - No weapons in the shop (`No in shop`)
@@ -32,7 +34,8 @@ hidden_effect: false
 - Consumables heal 2 HP less (`Consumable heal (-2)`)
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Knife]] · [[Stick]] · [[Fist]] · [[Chopper]] · [[Fighting Stick]] · [[Cacti Club]] · [[Hatchet]] · [[Spiky Shield]] · [[Ghost Flint]] · [[Wrench]] · [[Slingshot]] · [[Wand]] · [[Icicle]] · [[Lute]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Whip]] · [[Blowgun]] · [[Molotov]] · [[Pan Flute]] · [[Flail]] · [[Carbon Bow]] · [[Sharp Tooth]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

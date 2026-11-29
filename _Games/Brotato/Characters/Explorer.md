@@ -24,6 +24,8 @@ hidden_effect: true
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** Trees spawn at wave start
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Trees (+12) 🧬
 - Speed +10 🧬
@@ -36,9 +38,10 @@ hidden_effect: true
 - Trees spawn right at the start of the wave (`Trees start wave`) ⟵ **hidden**, not shown in the tooltip ([[Hidden Effects]])
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Hand]] · [[Cacti Club]] · [[Screwdriver]] · [[Dagger]] · [[Wrench]] · [[Stick]] · [[Torch]] · [[Chopper]] · [[Plank]] · [[Hatchet]] · [[Jousting Lance]] · [[Ghost Axe]] · [[Crossbow]] · [[Shredder]] · [[Taser]] · [[Wand]] · [[Hiking Stick]] · [[Spoon]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Whip]] · [[Blowgun]] · [[Sticky Grenade]] · [[Molotov]] · [[Carbon Bow]] · [[Pan Flute]] · [[Boomerang]]
 
 **Starting items** [[Lumberjack Shirt]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

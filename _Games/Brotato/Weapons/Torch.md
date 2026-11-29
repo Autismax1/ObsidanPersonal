@@ -17,9 +17,13 @@ dlc: Base game
 
 [[Brotato]] › [[Weapons]] · **Melee** · Base game
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Elemental|Elemental]], [[Weapon Classes#Primitive|Primitive]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Apprentice]], [[Arsonist]], [[Buccaneer]], [[Captain]], [[Caveman]], [[Chef]], [[Chunky]], [[Creature]], [[Curious]], [[Demon]], [[Druid]], [[Explorer]], [[Farmer]], [[Fisherman]], [[Gladiator]], [[Golem]], [[Jack]], [[King]] (tier 2), [[Knight]] (tier 2), [[Loud]], [[Lucky]], [[Mage]], [[Masochist]], [[One Armed]], [[Technomage]], [[Vagabond]], [[Vampire]], [[Wildling]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Elemental|Elemental]], [[Weapon Classes#Primitive|Primitive]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Apprentice]], [[Arsonist]], [[Buccaneer]], [[Captain]], [[Caveman]], [[Chef]], [[Chunky]], [[Creature]], [[Curious]], [[Demon]], [[Druid]], [[Explorer]], [[Farmer]], [[Fisherman]], [[Gladiator]], [[Golem]], [[Jack]], [[King]] (tier 2), [[Knight]] (tier 2), [[Loud]], [[Lucky]], [[Mage]], [[Masochist]], [[One Armed]], [[Technomage]], [[Vagabond]], [[Vampire]], [[Wildling]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Crit 0% ×1.5 · Range 175 · Knockback 20 · Accuracy 100% · Other Sweep

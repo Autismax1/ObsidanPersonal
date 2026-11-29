@@ -30,6 +30,8 @@ hidden_effect: false
 > **Never offered as level-ups** Armor, Max hp, Hp regeneration, Lifesteal
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Any hit that damages you kills you (`Die in one hit`)
 - Speed +5 🧬
@@ -37,12 +39,13 @@ hidden_effect: false
 - No mechanical effect, tooltip text only (`Wounded items explanation`)
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Knife]] · [[Stick]] · [[Fist]] · [[Chopper]] · [[Fighting Stick]] · [[Cacti Club]] · [[Hatchet]] · [[Spiky Shield]] · [[Ghost Flint]] · [[Wrench]] · [[Pistol]] · [[Smg]] · [[Double Barrel Shotgun]] · [[Slingshot]] · [[Boomerang]] · [[Taser]] · [[Wand]] · [[Icicle]] · [[Rail Gun]] · [[Lute]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Whip]] · [[Blowgun]] · [[Sticky Grenade]] · [[Machinegun]] · [[Molotov]] · [[Pan Flute]] · [[Flail]] · [[Carbon Bow]]
 
 **Starting items** [[Tardigrade]]
 
-## Banned items
+**Banned items**
 - Single items (52): [[Acid]], [[Alien Baby]], [[Alien Magic]], [[Alien Worm]], [[Baby Squid]], [[Bat]], [[Blood Donation]], [[Blood Leech]], [[Bloody Hand]], [[Broken Mouth]], [[Butterfly]], [[Cake]], [[Coral]], [[Cute Monkey]], [[Decomposing Flesh]], [[Estys Couch]], [[Extra Stomach]], [[Fairy]], [[Fresh Meat]], [[Fried Rice]], [[Goblet]], [[Grinds Magical Leaf]], [[Helmet]], [[Jelly]], [[Jerky]], [[Krakens Eye]], [[Lemonade]], [[Medikit]], [[Metal Plate]], [[Mushroom]], [[Octopus]], [[Padding]], [[Penguin]], [[Plant]], [[Potion]], [[Sad Tomato]], [[Shmoop]], [[Spicy Sauce]], [[Stone Skin]], [[Sunken Bell]], [[Torture]], [[Warrior Helmet]], [[Weird Food]], [[Weird Ghost]], [[Whetstone]], [[Alien Eyes]], [[Garden]], [[Doc Moth]], [[Fruit Basket]], [[Turret Healing]], [[Pocket Watch]], [[Magma Boots]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

@@ -17,9 +17,13 @@ dlc: Base game
 
 [[Brotato]] › [[Weapons]] · **Melee** · Base game
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Elemental|Elemental]], [[Weapon Classes#Explosive|Explosive]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Apprentice]], [[Arsonist]], [[Artificer]], [[Baby]], [[Builder]], [[Captain]], [[Chunky]], [[Creature]], [[Cryptid]], [[Curious]], [[Cyborg]], [[Engineer]], [[Entrepreneur]], [[Explorer]], [[Fisherman]], [[Gladiator]], [[Glutton]], [[Golem]], [[King]] (tier 2), [[Knight]] (tier 2), [[Loud]], [[Lucky]], [[Mage]], [[Multitasker]], [[Mutant]], [[Ogre]], [[Old]], [[One Armed]], [[Streamer]], [[Technomage]], [[Vagabond]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Elemental|Elemental]], [[Weapon Classes#Explosive|Explosive]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Apprentice]], [[Arsonist]], [[Artificer]], [[Baby]], [[Builder]], [[Captain]], [[Chunky]], [[Creature]], [[Cryptid]], [[Curious]], [[Cyborg]], [[Engineer]], [[Entrepreneur]], [[Explorer]], [[Fisherman]], [[Gladiator]], [[Glutton]], [[Golem]], [[King]] (tier 2), [[Knight]] (tier 2), [[Loud]], [[Lucky]], [[Mage]], [[Multitasker]], [[Mutant]], [[Ogre]], [[Old]], [[One Armed]], [[Streamer]], [[Technomage]], [[Vagabond]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Crit 3% ×2 · Range 150 · Knockback 5 · Accuracy 100% · Other Sweep

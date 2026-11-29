@@ -24,6 +24,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all except Ranged damage
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - +1 Engineering when a single attack kills 5 enemies (`Gain when attack killed enemies: +1 Engineering (5)`) 🧬
 - +1 Melee damage for every 2 Engineering 🧬
@@ -33,7 +35,8 @@ hidden_effect: false
 - -50% gains of Attack speed
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Hammer]] · [[Wrench]] (tier 2) · [[Brick]] (tier 2) · [[Mace]] · [[Awl]] (tier 2) · [[Crowbar]] (tier 2) · [[Shovel]] (tier 2) · [[Cestus]] · [[Meat Tenderizer]] (tier 2) · [[Flail]] (tier 2)
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

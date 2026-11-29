@@ -28,6 +28,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all except Hp regeneration, Lifesteal
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Max hp +5 🧬
 - Luck +15 🧬
@@ -39,13 +41,14 @@ hidden_effect: false
 - -50% gains of Engineering
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Fist]] · [[Claw]] · [[Ghost Flint]] · [[Cacti Club]] · [[Rock]] · [[Chopper]] · [[Fighting Stick]] · [[Pruner]] · [[Sickle]] · [[Lute]] · [[Stick]] · [[Spear]] · [[Torch]] · [[Flute]] · [[Slingshot]] · [[Ghost Scepter]] · [[Icicle]] · [[Wand]] · [[Javelin]] · [[Pan Flute]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Whip]] · [[Blowgun]] · [[Molotov]] · [[Flail]]
 
-## Banned items
+**Banned items**
 - [[Item Groups#Lifesteal|Lifesteal]]: [[Butterfly]], [[Bat]], [[Whetstone]], [[Decomposing Flesh]], [[Bloody Hand]], [[Fresh Meat]]
 - [[Item Groups#Lifesteal and hp regeneration|Lifesteal and hp regeneration]]: [[Blood Leech]]
 - [[Item Groups#Hp regeneration|Hp regeneration]]: [[Mushroom]], [[Plant]], [[Sad Tomato]], [[Medikit]], [[Fairy]], [[Potion]], [[Fried Rice]], [[Baby Squid]], [[Coral]], [[Penguin]]
 - Single items (1): [[Doc Moth]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

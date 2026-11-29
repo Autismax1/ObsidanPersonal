@@ -17,9 +17,13 @@ dlc: Base game
 
 [[Brotato]] › [[Weapons]] · **Melee** · Base game
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Precise|Precise]], [[Weapon Classes#Primitive|Primitive]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Archaeologist]], [[Baby]], [[Caveman]], [[Crazy]], [[Creature]], [[Demon]], [[Diver]], [[Fisherman]], [[Gladiator]], [[Lich]], [[Masochist]], [[Multitasker]], [[Poacher]], [[Romantic]], [[Sick]], [[Survivor]], [[Vagabond]], [[Vampire]], [[Wildling]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Precise|Precise]], [[Weapon Classes#Primitive|Primitive]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Archaeologist]], [[Baby]], [[Caveman]], [[Crazy]], [[Creature]], [[Demon]], [[Diver]], [[Fisherman]], [[Gladiator]], [[Lich]], [[Masochist]], [[Multitasker]], [[Poacher]], [[Romantic]], [[Sick]], [[Survivor]], [[Vagabond]], [[Vampire]], [[Wildling]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Knockback 2 · Accuracy 100% · Other Thrust

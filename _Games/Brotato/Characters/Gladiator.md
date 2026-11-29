@@ -24,6 +24,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all except Ranged damage
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - +20 Attack speed for every different weapon you hold (`Unique bonus (+20)`) 🧬
 - Melee damage +5 🧬
@@ -32,11 +34,12 @@ hidden_effect: false
 - Luck -30
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Spear]] · [[Jousting Lance]] · [[Cacti Club]] · [[Torch]] · [[Dagger]] · [[Knife]] · [[Plank]] · [[Ghost Axe]] · [[Ghost Flint]] · [[Sharp Tooth]] · [[Fist]] · [[Claw]] · [[Fighting Stick]] · [[Hatchet]] · [[Lightning Shiv]] · [[Flail]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Whip]]
 
-## Banned items
+**Banned items**
 - [[Item Groups#Ranged damage|Ranged damage]]: [[Lens]]
 - Single items (1): [[Seashell]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

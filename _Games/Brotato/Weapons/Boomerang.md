@@ -16,9 +16,13 @@ dlc: Primal Dread
 
 [[Brotato]] › [[Weapons]] · **Ranged** · Primal Dread
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Primitive|Primitive]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Builder]], [[Captain]], [[Creature]], [[Curious]], [[Explorer]], [[Fisherman]], [[Hiker]], [[Jack]], [[King]] (tier 2), [[Lich]], [[Old]], [[Romantic]], [[Soldier]], [[Speedy]], [[Vagabond]], [[Wildling]], [[Wounded]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Primitive|Primitive]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Builder]], [[Captain]], [[Creature]], [[Curious]], [[Explorer]], [[Fisherman]], [[Hiker]], [[Jack]], [[King]] (tier 2), [[Lich]], [[Old]], [[Romantic]], [[Soldier]], [[Speedy]], [[Vagabond]], [[Wildling]], [[Wounded]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Crit 5% ×2 · Knockback 0 · Accuracy 100%

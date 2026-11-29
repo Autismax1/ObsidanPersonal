@@ -16,9 +16,13 @@ dlc: Base game
 
 [[Brotato]] › [[Weapons]] · **Ranged** · Base game
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Gun|Gun]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Arms Dealer]], [[Baby]], [[Cryptid]], [[Curious]], [[Cyborg]], [[Droid]], [[Entrepreneur]], [[Fisherman]], [[Gangster]], [[Golem]], [[Hiker]], [[King]] (tier 2), [[Loud]], [[Mad Scientist]], [[Poacher]], [[Ranger]], [[Renegade]], [[Saver]], [[Soldier]], [[Streamer]], [[Vampire]], [[Variant]], [[Well Rounded]], [[Wounded]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Gun|Gun]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Arms Dealer]], [[Baby]], [[Cryptid]], [[Curious]], [[Cyborg]], [[Droid]], [[Entrepreneur]], [[Fisherman]], [[Gangster]], [[Golem]], [[Hiker]], [[King]] (tier 2), [[Loud]], [[Mad Scientist]], [[Poacher]], [[Ranger]], [[Renegade]], [[Saver]], [[Soldier]], [[Streamer]], [[Vampire]], [[Variant]], [[Well Rounded]], [[Wounded]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Scaling 100% Ranged damage · Range 400 · Extra Piercing 1 · Knockback 15 · Other −50% damage per pierce

@@ -16,9 +16,13 @@ dlc: Primal Dread
 
 [[Brotato]] › [[Weapons]] · **Melee** · Primal Dread
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Tool|Tool]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Baby]], [[Captain]], [[Chef]], [[Chunky]], [[Curious]], [[Cyborg]], [[Demon]], [[Druid]], [[Dwarf]] (tier 2), [[Engineer]], [[Entrepreneur]], [[Explorer]], [[Farmer]], [[Gangster]], [[Generalist]], [[Golem]], [[Hiker]], [[Jack]], [[King]] (tier 2), [[Lich]], [[Loud]], [[Lucky]], [[Multitasker]], [[Mutant]], [[Old]], [[Poacher]], [[Romantic]], [[Saver]], [[Sick]], [[Speedy]], [[Streamer]], [[Survivor]], [[Technomage]], [[Time Shifter]], [[Vampire]], [[Variant]], [[Well Rounded]], [[Wounded]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Tool|Tool]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Baby]], [[Captain]], [[Chef]], [[Chunky]], [[Curious]], [[Cyborg]], [[Demon]], [[Druid]], [[Dwarf]] (tier 2), [[Engineer]], [[Entrepreneur]], [[Explorer]], [[Farmer]], [[Gangster]], [[Generalist]], [[Golem]], [[Hiker]], [[Jack]], [[King]] (tier 2), [[Lich]], [[Loud]], [[Lucky]], [[Multitasker]], [[Mutant]], [[Old]], [[Poacher]], [[Romantic]], [[Saver]], [[Sick]], [[Speedy]], [[Streamer]], [[Survivor]], [[Technomage]], [[Time Shifter]], [[Vampire]], [[Variant]], [[Well Rounded]], [[Wounded]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Range 135 · Knockback 0 · Accuracy 100% · Other Thrust

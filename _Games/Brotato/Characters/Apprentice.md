@@ -22,6 +22,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - +2 Melee damage on every level up 🧬
 - +1 Ranged damage on every level up 🧬
@@ -30,7 +32,8 @@ hidden_effect: false
 - -2 Max hp on every level up
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Fist]] · [[Knife]] · [[Lightning Shiv]] · [[Cacti Club]] · [[Fighting Stick]] · [[Ghost Flint]] · [[Ghost Axe]] · [[Hatchet]] · [[Torch]] · [[Plank]] · [[Pruner]] · [[Screwdriver]] · [[Wrench]] · [[Medical Gun]] · [[Smg]] · [[Double Barrel Shotgun]] · [[Shredder]] · [[Slingshot]] · [[Taser]] · [[Icicle]] · [[Shuriken]] · [[Ghost Scepter]] · [[Rail Gun]] · [[Brick]] · [[Shovel]] · [[Whip]] · [[Flail]] · [[Carbon Bow]] · [[Molotov]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

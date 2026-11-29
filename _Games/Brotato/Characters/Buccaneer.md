@@ -22,6 +22,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Materials you pick up are worth +100% (`Increase material value (+100)`) 🧬
 - Weapons reload when pickup gold
@@ -29,7 +31,8 @@ hidden_effect: false
 - Enemy gold drops (-50)
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Brick]] · [[Cacti Club]] · [[Rock]] · [[Spear]] · [[Torch]] · [[Double Barrel Shotgun]] · [[Laser Gun]] · [[Shredder]] · [[Icicle]] · [[Flute]] · [[Slingshot]] · [[Crossbow]] · [[Rail Gun]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Whip]] · [[Blowgun]] · [[Sticky Grenade]] · [[Molotov]] · [[Pan Flute]] · [[Flail]] · [[Carbon Bow]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

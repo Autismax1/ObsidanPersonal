@@ -31,6 +31,8 @@ hidden_effect: false
 > **Never offered as level-ups** Speed
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - +25% gains of Max hp 🧬
 - +1 Percent damage for every 3 Max hp 🧬
@@ -41,13 +43,14 @@ hidden_effect: false
 - -100% gains of Speed
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Fist]] · [[Cacti Club]] · [[Rock]] · [[Stick]] · [[Torch]] · [[Plank]] · [[Chopper]] · [[Pruner]] · [[Spiky Shield]] · [[Double Barrel Shotgun]] · [[Taser]] · [[Ghost Scepter]] · [[Shredder]] · [[Revolver]] · [[Spoon]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Whip]] · [[Blowgun]] · [[Sticky Grenade]] · [[Molotov]] · [[Flail]] · [[Carbon Bow]] · [[Pan Flute]] · [[Machinegun]]
 
-## Banned items
+**Banned items**
 - [[Item Groups#Lifesteal|Lifesteal]]: [[Butterfly]], [[Bat]], [[Whetstone]], [[Decomposing Flesh]], [[Bloody Hand]], [[Fresh Meat]]
 - [[Item Groups#Lifesteal and hp regeneration|Lifesteal and hp regeneration]]: [[Blood Leech]]
 - [[Item Groups#Speed|Speed]]: [[Terrified Onion]], [[Beanie]], [[Power Generator]]
 - Single items (1): [[Fin]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

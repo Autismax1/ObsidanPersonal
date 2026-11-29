@@ -16,9 +16,13 @@ dlc: Base game
 
 [[Brotato]] › [[Weapons]] · **Melee** · Base game
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Primitive|Primitive]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Archaeologist]], [[Baby]], [[Caveman]], [[Chef]], [[Chunky]], [[Creature]], [[Cryptid]], [[Druid]], [[Explorer]], [[Farmer]], [[Fisherman]], [[Golem]], [[Hiker]], [[Jack]], [[Lich]], [[Lucky]], [[Multitasker]], [[Mutant]], [[Poacher]], [[Speedy]], [[Streamer]], [[Survivor]], [[Time Shifter]], [[Vampire]], [[Well Rounded]], [[Wildling]], [[Wounded]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Primitive|Primitive]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Archaeologist]], [[Baby]], [[Caveman]], [[Chef]], [[Chunky]], [[Creature]], [[Cryptid]], [[Druid]], [[Explorer]], [[Farmer]], [[Fisherman]], [[Golem]], [[Hiker]], [[Jack]], [[Lich]], [[Lucky]], [[Multitasker]], [[Mutant]], [[Poacher]], [[Speedy]], [[Streamer]], [[Survivor]], [[Time Shifter]], [[Vampire]], [[Well Rounded]], [[Wildling]], [[Wounded]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Scaling 100% Melee damage · Crit 3% ×1.5 · Range 175 · Knockback 0 · Accuracy 100% · Other Thrust

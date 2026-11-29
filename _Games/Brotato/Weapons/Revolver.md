@@ -16,9 +16,13 @@ dlc: Base game
 
 [[Brotato]] › [[Weapons]] · **Ranged** · Base game
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Gun|Gun]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Builder]], [[Captain]], [[Chunky]], [[Cyborg]], [[Fisherman]], [[Gangster]], [[Generalist]], [[Golem]], [[Jack]], [[Multitasker]], [[Mutant]], [[Old]], [[One Armed]], [[Ranger]], [[Renegade]], [[Saver]], [[Soldier]], [[Streamer]], [[Vagabond]], [[Vampire]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Gun|Gun]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Builder]], [[Captain]], [[Chunky]], [[Cyborg]], [[Fisherman]], [[Gangster]], [[Generalist]], [[Golem]], [[Jack]], [[Multitasker]], [[Mutant]], [[Old]], [[One Armed]], [[Ranger]], [[Renegade]], [[Saver]], [[Soldier]], [[Streamer]], [[Vagabond]], [[Vampire]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Crit 3% ×2 · Range 450 · Knockback 15 · Accuracy 90%

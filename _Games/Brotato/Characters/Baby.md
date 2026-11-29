@@ -22,6 +22,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Harvesting +12 🧬
 - Items price -20
@@ -31,10 +33,11 @@ hidden_effect: false
 - Next level xp needed +130
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Fist]] · [[Scissors]] · [[Screwdriver]] · [[Pruner]] · [[Sharp Tooth]] · [[Fighting Stick]] · [[Knife]] · [[Stick]] · [[Plank]] · [[Rock]] · [[Wrench]] · [[Shuriken]] · [[Taser]] · [[Wand]] · [[Icicle]] · [[Slingshot]] · [[Pistol]] · [[Rail Gun]] · [[Hiking Stick]] · [[Spoon]] · [[Flute]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Whip]] · [[Blowgun]] · [[Sticky Grenade]] · [[Machinegun]] · [[Molotov]] · [[Pan Flute]] · [[Flail]] · [[Carbon Bow]]
 
-## Banned items
+**Banned items**
 - Single items (1): [[Barnacle]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

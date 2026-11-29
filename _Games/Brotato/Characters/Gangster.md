@@ -21,6 +21,8 @@ hidden_effect: true
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** Fish Hook removed from the shop
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Can steal 1 shop item per shop visit (`Steals`)
 - Stealing can get you caught: an elite joins the next wave (chance rises with wave, price and tier, max 95%) (`Steals spawns elite`)
@@ -30,7 +32,8 @@ hidden_effect: true
 - Fish Hook removed from the shop (`Lock`) ⟵ **hidden**, not shown in the tooltip ([[Hidden Effects]])
 
 Nothing from this character is copied into the Tumor ([[Mutation#Copy strength]]).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Knife]] · [[Dagger]] · [[Lightning Shiv]] · [[Pistol]] · [[Revolver]] · [[Smg]] · [[Double Barrel Shotgun]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Blowgun]] · [[Sticky Grenade]] · [[Machinegun]] · [[Molotov]] · [[Flail]] · [[Carbon Bow]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

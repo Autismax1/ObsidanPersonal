@@ -16,9 +16,13 @@ dlc: Base game
 
 [[Brotato]] › [[Weapons]] · **Ranged** · Base game
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Precise|Precise]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Apprentice]], [[Baby]], [[Crazy]], [[Diver]], [[Entrepreneur]], [[Generalist]], [[Hunter]], [[Jack]], [[Loud]], [[Multitasker]], [[One Armed]], [[Renegade]], [[Romantic]], [[Speedy]], [[Time Shifter]], [[Vagabond]], [[Vampire]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Precise|Precise]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Apprentice]], [[Baby]], [[Crazy]], [[Diver]], [[Entrepreneur]], [[Generalist]], [[Hunter]], [[Jack]], [[Loud]], [[Multitasker]], [[One Armed]], [[Renegade]], [[Romantic]], [[Speedy]], [[Time Shifter]], [[Vagabond]], [[Vampire]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Range 350 · Knockback 0 · Accuracy 100% · Other projectile speed 1500

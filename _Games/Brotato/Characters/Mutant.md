@@ -22,12 +22,15 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Next level xp needed -66
 - Items price +50
 
 Nothing from this character is copied into the Tumor ([[Mutation#Copy strength]]).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Cacti Club]] · [[Ghost Axe]] · [[Stick]] · [[Fighting Stick]] · [[Rock]] · [[Plank]] · [[Lightning Shiv]] · [[Double Barrel Shotgun]] · [[Smg]] · [[Revolver]] · [[Shredder]] · [[Crossbow]] · [[Taser]] · [[Wand]] · [[Icicle]] · [[Brick]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Whip]] · [[Blowgun]] · [[Sticky Grenade]] · [[Molotov]] · [[Carbon Bow]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

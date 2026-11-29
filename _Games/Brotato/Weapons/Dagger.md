@@ -16,9 +16,13 @@ dlc: Base game
 
 [[Brotato]] › [[Weapons]] · **Melee** · Base game
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Precise|Precise]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Crazy]], [[Cryptid]], [[Demon]], [[Diver]], [[Entrepreneur]], [[Explorer]], [[Farmer]], [[Gangster]], [[Gladiator]], [[Glutton]], [[Hiker]], [[Hunter]], [[Lich]], [[Loud]], [[One Armed]], [[Saver]], [[Speedy]], [[Time Shifter]], [[Vagabond]], [[Vampire]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Precise|Precise]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Crazy]], [[Cryptid]], [[Demon]], [[Diver]], [[Entrepreneur]], [[Explorer]], [[Farmer]], [[Gangster]], [[Gladiator]], [[Glutton]], [[Hiker]], [[Hunter]], [[Lich]], [[Loud]], [[One Armed]], [[Saver]], [[Speedy]], [[Time Shifter]], [[Vagabond]], [[Vampire]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Scaling 50% Melee damage · Range 150 · Knockback 2 · Accuracy 100% · Other Thrust

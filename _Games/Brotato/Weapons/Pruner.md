@@ -16,9 +16,13 @@ dlc: Base game
 
 [[Brotato]] › [[Weapons]] · **Melee** · Base game
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Support|Support]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Apprentice]], [[Baby]], [[Chef]], [[Chunky]], [[Cryptid]], [[Druid]], [[Entrepreneur]], [[Farmer]], [[Fisherman]], [[Glutton]], [[Lich]], [[Loud]], [[Lucky]], [[Multitasker]], [[Old]], [[One Armed]], [[Pacifist]], [[Saver]], [[Sick]], [[Speedy]], [[Streamer]], [[Technomage]], [[Time Shifter]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Support|Support]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Apprentice]], [[Baby]], [[Chef]], [[Chunky]], [[Cryptid]], [[Druid]], [[Entrepreneur]], [[Farmer]], [[Fisherman]], [[Glutton]], [[Lich]], [[Loud]], [[Lucky]], [[Multitasker]], [[Old]], [[One Armed]], [[Pacifist]], [[Saver]], [[Sick]], [[Speedy]], [[Streamer]], [[Technomage]], [[Time Shifter]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Range 150 · Knockback 2 · Accuracy 100% · Other Thrust

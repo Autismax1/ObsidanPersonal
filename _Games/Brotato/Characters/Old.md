@@ -23,6 +23,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Enemy speed -25 🧬
 - Harvesting +10 🧬
@@ -31,7 +33,8 @@ hidden_effect: false
 - Speed -10
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Scissors]] · [[Screwdriver]] · [[Wrench]] · [[Rock]] · [[Plank]] · [[Chopper]] · [[Pruner]] · [[Double Barrel Shotgun]] · [[Revolver]] · [[Taser]] · [[Wand]] · [[Icicle]] · [[Lute]] · [[Sickle]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Whip]] · [[Blowgun]] · [[Sticky Grenade]] · [[Molotov]] · [[Carbon Bow]] · [[Boomerang]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

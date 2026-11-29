@@ -30,6 +30,8 @@ hidden_effect: false
 > **Never offered as level-ups** Melee damage, Ranged damage
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - +25% gains of Elemental damage 🧬
 - -100% gains of Melee damage
@@ -37,14 +39,15 @@ hidden_effect: false
 - -50% gains of Engineering
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Wand]] · [[Torch]] · [[Plank]] · [[Taser]] · [[Lightning Shiv]] · [[Icicle]] · [[Smg]] · [[Double Barrel Shotgun]] · [[Molotov]] · [[Blowgun]] · [[Sticky Grenade]] · [[Pan Flute]]
 
 **Starting items** [[Snake]] · [[Scared Sausage]]
 
-## Banned items
+**Banned items**
 - [[Item Groups#Melee damage|Melee damage]]: [[Mastery]], [[Goat Skull]], [[Riposte]]
 - [[Item Groups#Ranged damage|Ranged damage]]: [[Lens]]
 - [[Item Groups#Melee and ranged damage|Melee and ranged damage]]: [[Big Arms]], [[Hedgehog]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

@@ -25,6 +25,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all except Melee damage
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Range +50 🧬
 - +50% gains of Ranged damage 🧬
@@ -32,10 +34,11 @@ hidden_effect: false
 - -25% gains of Max hp
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Pistol]] · [[Smg]] · [[Revolver]] · [[Double Barrel Shotgun]] · [[Laser Gun]] · [[Shredder]] · [[Crossbow]] · [[Slingshot]] · [[Rail Gun]] · [[Blowgun]] · [[Sticky Grenade]] · [[Machinegun]] · [[Carbon Bow]]
 
-## Banned items
+**Banned items**
 - [[Item Groups#Melee damage|Melee damage]]: [[Mastery]], [[Goat Skull]], [[Riposte]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

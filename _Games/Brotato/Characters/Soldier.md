@@ -22,6 +22,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Percent damage +50 🧬
 - Attack speed +50 🧬
@@ -31,7 +33,8 @@ hidden_effect: false
 - Weapons only attack while you stand still (`Cant attack while moving`)
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Knife]] · [[Lightning Shiv]] · [[Crossbow]] · [[Double Barrel Shotgun]] · [[Laser Gun]] · [[Pistol]] · [[Shredder]] · [[Revolver]] · [[Smg]] · [[Taser]] · [[Wand]] · [[Icicle]] · [[Rail Gun]] · [[Flute]] · [[Javelin]] · [[Whip]] · [[Boomerang]] · [[Sticky Grenade]] · [[Molotov]] · [[Pan Flute]] · [[Machinegun]] · [[Flail]] · [[Carbon Bow]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

@@ -16,9 +16,13 @@ dlc: Primal Dread
 
 [[Brotato]] › [[Weapons]] · **Ranged** · Primal Dread
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Explosive|Explosive]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Archaeologist]], [[Arsonist]], [[Artificer]], [[Baby]], [[Buccaneer]], [[Builder]], [[Captain]], [[Chunky]], [[Creature]], [[Cryptid]], [[Curious]], [[Cyborg]], [[Entrepreneur]], [[Explorer]], [[Fisherman]], [[Gangster]], [[Generalist]], [[Glutton]], [[Hiker]], [[Hunter]], [[Jack]], [[King]] (tier 2), [[Loud]], [[Lucky]], [[Mad Scientist]], [[Mage]], [[Masochist]], [[Multitasker]], [[Mutant]], [[Old]], [[One Armed]], [[Poacher]], [[Ranger]], [[Renegade]], [[Romantic]], [[Saver]], [[Sick]], [[Soldier]], [[Time Shifter]], [[Vagabond]], [[Vampire]], [[Variant]], [[Veteran]], [[Well Rounded]], [[Wounded]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Explosive|Explosive]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Archaeologist]], [[Arsonist]], [[Artificer]], [[Baby]], [[Buccaneer]], [[Builder]], [[Captain]], [[Chunky]], [[Creature]], [[Cryptid]], [[Curious]], [[Cyborg]], [[Entrepreneur]], [[Explorer]], [[Fisherman]], [[Gangster]], [[Generalist]], [[Glutton]], [[Hiker]], [[Hunter]], [[Jack]], [[King]] (tier 2), [[Loud]], [[Lucky]], [[Mad Scientist]], [[Mage]], [[Masochist]], [[Multitasker]], [[Mutant]], [[Old]], [[One Armed]], [[Poacher]], [[Ranger]], [[Renegade]], [[Romantic]], [[Saver]], [[Sick]], [[Soldier]], [[Time Shifter]], [[Vagabond]], [[Vampire]], [[Variant]], [[Veteran]], [[Well Rounded]], [[Wounded]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Crit 3% ×2 · Knockback 0 · Accuracy 90% · Other projectile speed 900 · can't gain bounces

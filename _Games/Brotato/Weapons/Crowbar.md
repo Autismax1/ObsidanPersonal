@@ -16,9 +16,13 @@ dlc: Primal Dread
 
 [[Brotato]] › [[Weapons]] · **Melee** · Primal Dread
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Tool|Tool]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Archaeologist]], [[Baby]], [[Buccaneer]], [[Captain]], [[Chunky]], [[Curious]], [[Cyborg]], [[Demon]], [[Druid]], [[Dwarf]] (tier 2), [[Engineer]], [[Entrepreneur]], [[Explorer]], [[Farmer]], [[Gangster]], [[Generalist]], [[Gladiator]], [[Golem]], [[Hiker]], [[King]] (tier 2), [[Knight]] (tier 2), [[Lich]], [[Loud]], [[Lucky]], [[Mad Scientist]], [[Masochist]], [[Multitasker]], [[Mutant]], [[Old]], [[One Armed]], [[Poacher]], [[Saver]], [[Sick]], [[Speedy]], [[Streamer]], [[Survivor]], [[Time Shifter]], [[Vagabond]], [[Variant]], [[Wounded]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Tool|Tool]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Archaeologist]], [[Baby]], [[Buccaneer]], [[Captain]], [[Chunky]], [[Curious]], [[Cyborg]], [[Demon]], [[Druid]], [[Dwarf]] (tier 2), [[Engineer]], [[Entrepreneur]], [[Explorer]], [[Farmer]], [[Gangster]], [[Generalist]], [[Gladiator]], [[Golem]], [[Hiker]], [[King]] (tier 2), [[Knight]] (tier 2), [[Lich]], [[Loud]], [[Lucky]], [[Mad Scientist]], [[Masochist]], [[Multitasker]], [[Mutant]], [[Old]], [[One Armed]], [[Poacher]], [[Saver]], [[Sick]], [[Speedy]], [[Streamer]], [[Survivor]], [[Time Shifter]], [[Vagabond]], [[Variant]], [[Wounded]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Scaling 100% Engineering · Crit 3% ×2 · Range 190 · Knockback 0 · Accuracy 100% · Other Sweep

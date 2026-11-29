@@ -24,6 +24,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Hp regeneration +10 🧬
 - Lifesteal +10 🧬
@@ -32,7 +34,8 @@ hidden_effect: false
 - -50% gains of Percent damage, Ranged damage, Melee damage, Elemental damage, Piercing damage, Explosion damage, Bounce damage, Damage against bosses
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Scissors]] · [[Chopper]] · [[Dagger]] · [[Stick]] · [[Knife]] · [[Ghost Flint]] · [[Sharp Tooth]] · [[Pruner]] · [[Hatchet]] · [[Rock]] · [[Spiky Shield]] · [[Lightning Shiv]] · [[Ghost Scepter]] · [[Medical Gun]] · [[Smg]] · [[Wand]] · [[Icicle]] · [[Slingshot]] · [[Crossbow]] · [[Spoon]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Machinegun]] · [[Pan Flute]] · [[Carbon Bow]] · [[Boomerang]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

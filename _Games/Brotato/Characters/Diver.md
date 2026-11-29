@@ -25,6 +25,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all except Ranged damage
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Harpoon Gun is free in the shop (−100% price) (`Specific price (-100)`)
 - Precise weapons: +200% Crit damage (`Effect class bonus +200`) 🧬
@@ -36,10 +38,11 @@ hidden_effect: false
 - Enemy health +200
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Claw]] · [[Dagger]] · [[Knife]] · [[Scissors]] · [[Sharp Tooth]] · [[Shuriken]] · [[Meat Tenderizer]] · [[Blowgun]] · [[Carbon Bow]]
 
-## Banned items
+**Banned items**
 - [[Item Groups#Ranged damage|Ranged damage]]: [[Lens]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

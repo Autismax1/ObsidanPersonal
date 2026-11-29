@@ -16,9 +16,13 @@ dlc: Base game
 
 [[Brotato]] › [[Weapons]] · **Melee** · Base game
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Blade|Blade]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Archaeologist]], [[Captain]], [[Chef]], [[Chunky]], [[Creature]], [[Cryptid]], [[Demon]], [[Druid]], [[Explorer]], [[Glutton]], [[Golem]], [[Lich]], [[Lucky]], [[Multitasker]], [[Ogre]], [[Old]], [[Poacher]], [[Romantic]], [[Saver]], [[Survivor]], [[Vagabond]], [[Well Rounded]], [[Wounded]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Blade|Blade]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Archaeologist]], [[Captain]], [[Chef]], [[Chunky]], [[Creature]], [[Cryptid]], [[Demon]], [[Druid]], [[Explorer]], [[Glutton]], [[Golem]], [[Lich]], [[Lucky]], [[Multitasker]], [[Ogre]], [[Old]], [[Poacher]], [[Romantic]], [[Saver]], [[Survivor]], [[Vagabond]], [[Well Rounded]], [[Wounded]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Knockback 2 · Accuracy 100% · Other Sweep

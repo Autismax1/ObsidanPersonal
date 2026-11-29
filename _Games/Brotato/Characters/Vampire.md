@@ -25,6 +25,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all except Hp regeneration
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - +2 Percent damage for every Percent player missing health 🧬
 - +1 Lifesteal for every 3 Percent player missing health 🧬
@@ -35,11 +37,12 @@ hidden_effect: false
 - Consumables don't heal (−100 HP per consumable) (`Consumable heal (-100)`)
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Fist]] · [[Claw]] · [[Sharp Tooth]] · [[Ghost Flint]] · [[Hatchet]] · [[Knife]] · [[Dagger]] · [[Lightning Shiv]] · [[Scissors]] · [[Spiky Shield]] · [[Stick]] · [[Torch]] · [[Screwdriver]] · [[Wrench]] · [[Shuriken]] · [[Pistol]] · [[Smg]] · [[Double Barrel Shotgun]] · [[Medical Gun]] · [[Revolver]] · [[Shredder]] · [[Crossbow]] · [[Sickle]] · [[Awl]] · [[Shovel]] · [[Whip]] · [[Blowgun]] · [[Sticky Grenade]] · [[Machinegun]] · [[Flail]] · [[Carbon Bow]]
 
-## Banned items
+**Banned items**
 - [[Item Groups#Hp regeneration|Hp regeneration]]: [[Mushroom]], [[Plant]], [[Sad Tomato]], [[Medikit]], [[Fairy]], [[Potion]], [[Fried Rice]], [[Baby Squid]], [[Coral]], [[Penguin]]
 - [[Item Groups#Consumable heal|Consumable heal]]: [[Jerky]], [[Weird Food]], [[Lemonade]], [[Fruit Basket]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

@@ -17,9 +17,13 @@ dlc: Base game
 
 [[Brotato]] › [[Weapons]] · **Ranged** · Base game
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Gun|Gun]], [[Weapon Classes#Medical|Medical]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Apprentice]], [[Builder]], [[Doctor]], [[Droid]], [[Lich]], [[Masochist]], [[Renegade]], [[Romantic]], [[Sick]], [[Streamer]], [[Vampire]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Gun|Gun]], [[Weapon Classes#Medical|Medical]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Apprentice]], [[Builder]], [[Doctor]], [[Droid]], [[Lich]], [[Masochist]], [[Renegade]], [[Romantic]], [[Sick]], [[Streamer]], [[Vampire]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Scaling 100% Ranged damage · Crit 3% ×2 · Range 400 · Knockback 0 · Other projectile speed 2000

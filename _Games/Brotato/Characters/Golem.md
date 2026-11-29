@@ -32,6 +32,8 @@ hidden_effect: false
 > **Never offered as level-ups** Hp regeneration, Lifesteal
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Max hp +20 🧬
 - +33% gains of Max hp 🧬
@@ -41,14 +43,15 @@ hidden_effect: false
 - No heal
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Cacti Club]] · [[Chopper]] · [[Fist]] · [[Ghost Axe]] · [[Hatchet]] · [[Knife]] · [[Plank]] · [[Rock]] · [[Spiky Shield]] · [[Stick]] · [[Torch]] · [[Pistol]] · [[Revolver]] · [[Slingshot]] · [[Crossbow]] · [[Ghost Scepter]] · [[Brick]] · [[Spoon]] · [[Flute]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Whip]] · [[Molotov]]
 
-## Banned items
+**Banned items**
 - [[Item Groups#Hp regeneration|Hp regeneration]]: [[Mushroom]], [[Plant]], [[Sad Tomato]], [[Medikit]], [[Fairy]], [[Potion]], [[Fried Rice]], [[Baby Squid]], [[Coral]], [[Penguin]]
 - [[Item Groups#Lifesteal|Lifesteal]]: [[Butterfly]], [[Bat]], [[Whetstone]], [[Decomposing Flesh]], [[Bloody Hand]], [[Fresh Meat]]
 - [[Item Groups#Lifesteal and hp regeneration|Lifesteal and hp regeneration]]: [[Blood Leech]]
 - [[Item Groups#Consumable heal|Consumable heal]]: [[Jerky]], [[Weird Food]], [[Lemonade]], [[Fruit Basket]]
 - Single items (9): [[Tentacle]], [[Goblet]], [[Cute Monkey]], [[Turret Healing]], [[Garden]], [[Extra Stomach]], [[Adrenaline]], [[Weird Ghost]], [[Doc Moth]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

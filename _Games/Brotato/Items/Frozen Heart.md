@@ -17,12 +17,17 @@ in_shop: true
 
 [[Brotato]] › [[Items]] · **Tier 3** · Base game
 
-> [!info] Shop
-> **Price** `90` base, grows with the wave ([[Prices and Rerolls#Item price|formula]]) · **Max** `1` ([[Item Caps]])
-> **Tags** [[Wanted Tags#Elemental damage|Elemental damage]], [[Wanted Tags#Crit chance|Crit chance]]
-> **Shows up more often for** [[Arsonist]], [[Crazy]], [[Diver]], [[Hunter]], [[Mage]], [[Technomage]]
-> **Item group** [[Item Groups#Elemental damage|Elemental damage]]
-> **Never offered to** [[Chef]], [[Cyborg]] (until endless)
+%% col-start %%
+%% col-break:40,b:blue-soft,sb:1,bc:blue %%
+**Shop**
+**Price** `90` base, grows with the wave ([[Prices and Rerolls#Item price|formula]]) · **Max** `1` ([[Item Caps]])
+**Tags** [[Wanted Tags#Elemental damage|Elemental damage]], [[Wanted Tags#Crit chance|Crit chance]]
+**Item group** [[Item Groups#Elemental damage|Elemental damage]]
+%% col-break:30,b:green-soft,sb:1,bc:green %%
+**Shows up more often for** [[Arsonist]], [[Crazy]], [[Diver]], [[Hunter]], [[Mage]], [[Technomage]]
+%% col-break:30,b:red-soft,sb:1,bc:red %%
+**Never offered to** [[Chef]], [[Cyborg]] (until endless)
+%% col-end %%
 
 ## Effects
 | Effect | [[Curse#Curse strength\|Cursed]] (worst → best) | [[Mutation#Step 3: remove or copy\|Mutation]] ([[Mutation#Copy strength\|copies scaled down]]) |

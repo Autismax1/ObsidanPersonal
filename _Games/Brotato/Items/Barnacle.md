@@ -17,11 +17,16 @@ in_shop: true
 
 [[Brotato]] › [[Items]] · **Tier 3** · Abyssal Terrors
 
-> [!info] Shop
-> **Price** `80` base, grows with the wave ([[Prices and Rerolls#Item price|formula]]) · **Max** `1` ([[Item Caps]])
-> **Tags** [[Wanted Tags#Curse|Curse]], [[Wanted Tags#Xp gain|Xp gain]]
-> **Shows up more often for** [[Apprentice]], [[Baby]], [[Captain]], [[Creature]], [[Mutant]], [[Sailor]]
-> **Never offered to** [[Baby]], [[Droid]] (until endless)
+%% col-start %%
+%% col-break:40,b:blue-soft,sb:1,bc:blue %%
+**Shop**
+**Price** `80` base, grows with the wave ([[Prices and Rerolls#Item price|formula]]) · **Max** `1` ([[Item Caps]])
+**Tags** [[Wanted Tags#Curse|Curse]], [[Wanted Tags#Xp gain|Xp gain]]
+%% col-break:30,b:green-soft,sb:1,bc:green %%
+**Shows up more often for** [[Apprentice]], [[Baby]], [[Captain]], [[Creature]], [[Mutant]], [[Sailor]]
+%% col-break:30,b:red-soft,sb:1,bc:red %%
+**Never offered to** [[Baby]], [[Droid]] (until endless)
+%% col-end %%
 
 ## Effects
 | Effect | [[Curse#Curse strength\|Cursed]] (worst → best) | [[Mutation#Step 3: remove or copy\|Mutation]] ([[Mutation#Copy strength\|copies scaled down]]) |

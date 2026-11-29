@@ -16,9 +16,13 @@ dlc: Primal Dread
 
 [[Brotato]] › [[Weapons]] · **Melee** · Primal Dread
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Primitive|Primitive]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Apprentice]], [[Archaeologist]], [[Baby]], [[Buccaneer]], [[Chef]], [[Chunky]], [[Creature]], [[Cryptid]], [[Curious]], [[Druid]], [[Entrepreneur]], [[Explorer]], [[Farmer]], [[Generalist]], [[Gladiator]], [[Glutton]], [[Golem]], [[Hiker]], [[Hunter]], [[Jack]], [[King]] (tier 2), [[Knight]] (tier 2), [[Loud]], [[Lucky]], [[Multitasker]], [[Mutant]], [[Ogre]], [[Old]], [[One Armed]], [[Poacher]], [[Romantic]], [[Saver]], [[Sick]], [[Soldier]], [[Speedy]], [[Streamer]], [[Survivor]], [[Time Shifter]], [[Vagabond]], [[Vampire]], [[Variant]], [[Well Rounded]], [[Wildling]], [[Wounded]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Primitive|Primitive]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Apprentice]], [[Archaeologist]], [[Baby]], [[Buccaneer]], [[Chef]], [[Chunky]], [[Creature]], [[Cryptid]], [[Curious]], [[Druid]], [[Entrepreneur]], [[Explorer]], [[Farmer]], [[Generalist]], [[Gladiator]], [[Glutton]], [[Golem]], [[Hiker]], [[Hunter]], [[Jack]], [[King]] (tier 2), [[Knight]] (tier 2), [[Loud]], [[Lucky]], [[Multitasker]], [[Mutant]], [[Ogre]], [[Old]], [[One Armed]], [[Poacher]], [[Romantic]], [[Saver]], [[Sick]], [[Soldier]], [[Speedy]], [[Streamer]], [[Survivor]], [[Time Shifter]], [[Vagabond]], [[Vampire]], [[Variant]], [[Well Rounded]], [[Wildling]], [[Wounded]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Scaling 100% Melee damage · Knockback 0 · Accuracy 100% · Other Thrust

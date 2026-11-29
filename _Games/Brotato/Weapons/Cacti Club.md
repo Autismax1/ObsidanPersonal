@@ -17,9 +17,13 @@ dlc: Base game
 
 [[Brotato]] › [[Weapons]] · **Melee** · Base game
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Heavy|Heavy]], [[Weapon Classes#Primitive|Primitive]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Apprentice]], [[Archaeologist]], [[Buccaneer]], [[Caveman]], [[Chef]], [[Chunky]], [[Creature]], [[Cryptid]], [[Curious]], [[Druid]], [[Explorer]], [[Generalist]], [[Gladiator]], [[Golem]], [[Hunter]], [[Knight]] (tier 2), [[Loud]], [[Masochist]], [[Multitasker]], [[Mutant]], [[Ogre]], [[One Armed]], [[Poacher]], [[Romantic]], [[Saver]], [[Sick]], [[Streamer]], [[Survivor]], [[Vagabond]], [[Well Rounded]], [[Wildling]], [[Wounded]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Heavy|Heavy]], [[Weapon Classes#Primitive|Primitive]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Apprentice]], [[Archaeologist]], [[Buccaneer]], [[Caveman]], [[Chef]], [[Chunky]], [[Creature]], [[Cryptid]], [[Curious]], [[Druid]], [[Explorer]], [[Generalist]], [[Gladiator]], [[Golem]], [[Hunter]], [[Knight]] (tier 2), [[Loud]], [[Masochist]], [[Multitasker]], [[Mutant]], [[Ogre]], [[One Armed]], [[Poacher]], [[Romantic]], [[Saver]], [[Sick]], [[Streamer]], [[Survivor]], [[Vagabond]], [[Well Rounded]], [[Wildling]], [[Wounded]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Crit 3% ×2 · Range 200 · Knockback 8 · Accuracy 100% · Other Sweep

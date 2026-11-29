@@ -21,6 +21,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Max hp +5 🧬
 - Harvesting +20 🧬
@@ -31,7 +33,8 @@ hidden_effect: false
 - Enemy gold drops (-40)
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Knife]] · [[Rock]] · [[Spear]] · [[Fighting Stick]] · [[Spiky Shield]] · [[Torch]] · [[Stick]] · [[Sharp Tooth]] · [[Plank]] · [[Pruner]] · [[Scissors]] · [[Pistol]] · [[Smg]] · [[Crossbow]] · [[Double Barrel Shotgun]] · [[Laser Gun]] · [[Revolver]] · [[Shredder]] · [[Slingshot]] · [[Boomerang]] · [[Icicle]] · [[Javelin]] · [[Meat Tenderizer]] · [[Blowgun]] · [[Sticky Grenade]] · [[Machinegun]] · [[Molotov]] · [[Pan Flute]] · [[Carbon Bow]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

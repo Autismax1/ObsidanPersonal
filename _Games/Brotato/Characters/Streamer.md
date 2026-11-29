@@ -22,6 +22,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - While standing still: every second gain 3% of your materials (at least 1, at most 25) (`Gold while not moving: +3 Percent materials (25)`) 🧬
 - While moving: +40% Damage (`While moving (+40)`) 🧬
@@ -32,7 +34,8 @@ hidden_effect: false
 - -1 Speed for every 30 Materials
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Fist]] · [[Stick]] · [[Cacti Club]] · [[Ghost Flint]] · [[Ghost Axe]] · [[Scissors]] · [[Screwdriver]] · [[Wrench]] · [[Spear]] · [[Plank]] · [[Pruner]] · [[Spiky Shield]] · [[Crossbow]] · [[Double Barrel Shotgun]] · [[Laser Gun]] · [[Medical Gun]] · [[Pistol]] · [[Shredder]] · [[Smg]] · [[Revolver]] · [[Slingshot]] · [[Ghost Scepter]] · [[Taser]] · [[Wand]] · [[Icicle]] · [[Javelin]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Whip]] · [[Blowgun]] · [[Machinegun]] · [[Pan Flute]] · [[Carbon Bow]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

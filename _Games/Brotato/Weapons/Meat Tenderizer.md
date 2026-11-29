@@ -17,9 +17,13 @@ dlc: Primal Dread
 
 [[Brotato]] › [[Weapons]] · **Melee** · Primal Dread
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Blunt|Blunt]], [[Weapon Classes#Medical|Medical]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Archaeologist]], [[Baby]], [[Buccaneer]], [[Captain]], [[Chef]], [[Chunky]], [[Creature]], [[Curious]], [[Demon]], [[Diver]], [[Doctor]], [[Dwarf]] (tier 2), [[Entrepreneur]], [[Explorer]], [[Fisherman]], [[Gangster]], [[Generalist]], [[Gladiator]], [[Glutton]], [[Jack]], [[King]] (tier 2), [[Knight]] (tier 2), [[Lich]], [[Loud]], [[Lucky]], [[Mad Scientist]], [[Masochist]], [[Multitasker]], [[Mutant]], [[Ogre]], [[Old]], [[One Armed]], [[Poacher]], [[Romantic]], [[Saver]], [[Sick]], [[Speedy]], [[Streamer]], [[Survivor]], [[Time Shifter]], [[Vagabond]], [[Variant]], [[Wounded]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Blunt|Blunt]], [[Weapon Classes#Medical|Medical]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Archaeologist]], [[Baby]], [[Buccaneer]], [[Captain]], [[Chef]], [[Chunky]], [[Creature]], [[Curious]], [[Demon]], [[Diver]], [[Doctor]], [[Dwarf]] (tier 2), [[Entrepreneur]], [[Explorer]], [[Fisherman]], [[Gangster]], [[Generalist]], [[Gladiator]], [[Glutton]], [[Jack]], [[King]] (tier 2), [[Knight]] (tier 2), [[Lich]], [[Loud]], [[Lucky]], [[Mad Scientist]], [[Masochist]], [[Multitasker]], [[Mutant]], [[Ogre]], [[Old]], [[One Armed]], [[Poacher]], [[Romantic]], [[Saver]], [[Sick]], [[Speedy]], [[Streamer]], [[Survivor]], [[Time Shifter]], [[Vagabond]], [[Variant]], [[Wounded]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Crit 3% ×1.75 · Range 175 · Accuracy 100%

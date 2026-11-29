@@ -15,13 +15,16 @@ The table below is a [[Characters.base|Base]] you can sort and filter.
 
 ![[Characters.base]]
 
+%% col-start %%
+%% col-break:50 %%
 ## Base game
 [[Apprentice]] · [[Arms Dealer]] · [[Artificer]] · [[Baby]] · [[Beast Master]] · [[Brawler]] · [[Bull]] · [[Chunky]] · [[Crazy]] · [[Cryptid]] · [[Cyborg]] · [[Demon]] · [[Doctor]] · [[Engineer]] · [[Entrepreneur]] · [[Explorer]] · [[Farmer]] · [[Fisherman]] · [[Generalist]] · [[Ghost]] · [[Gladiator]] · [[Glutton]] · [[Golem]] · [[Hunter]] · [[Jack]] · [[King]] · [[Knight]] · [[Lich]] · [[Loud]] · [[Lucky]] · [[Mage]] · [[Masochist]] · [[Multitasker]] · [[Mutant]] · [[Old]] · [[One Armed]] · [[Pacifist]] · [[Ranger]] · [[Renegade]] · [[Saver]] · [[Sick]] · [[Soldier]] · [[Speedy]] · [[Streamer]] · [[Technomage]] · [[Vagabond]] · [[Vampire]] · [[Well Rounded]] · [[Wildling]] · [[Wounded]]
-
+%% col-break:25 %%
 ## Abyssal Terrors
 [[Buccaneer]] · [[Builder]] · [[Captain]] · [[Chef]] · [[Creature]] · [[Curious]] · [[Diver]] · [[Druid]] · [[Dwarf]] · [[Gangster]] · [[Hiker]] · [[Ogre]] · [[Romantic]] · [[Sailor]]
-
+%% col-break:25 %%
 ## Primal Dread
 [[Archaeologist]] · [[Arsonist]] · [[Caveman]] · [[Droid]] · [[Mad Scientist]] · [[Poacher]] · [[Survivor]] · [[Time Shifter]] · [[Variant]] · [[Veteran]]
+%% col-end %%
 
 Who wants which tag: [[Wanted Tags]] (each tag lists its characters).

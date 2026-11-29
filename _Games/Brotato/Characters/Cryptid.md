@@ -25,6 +25,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all except Lifesteal
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Trees (+6) 🧬
 - +12 materials and XP per living tree at the end of each wave (`Cryptid (+12)`) 🧬
@@ -36,10 +38,11 @@ hidden_effect: false
 - Enemy gold drops (-50)
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Fist]] · [[Hand]] · [[Claw]] · [[Knife]] · [[Cacti Club]] · [[Pruner]] · [[Chopper]] · [[Ghost Axe]] · [[Dagger]] · [[Lightning Shiv]] · [[Ghost Flint]] · [[Rock]] · [[Stick]] · [[Hatchet]] · [[Jousting Lance]] · [[Screwdriver]] · [[Plank]] · [[Ghost Scepter]] · [[Shredder]] · [[Pistol]] · [[Smg]] · [[Lute]] · [[Sickle]] · [[Whip]] · [[Sticky Grenade]] · [[Machinegun]] · [[Molotov]] · [[Pan Flute]]
 
-## Banned items
+**Banned items**
 - [[Item Groups#Lifesteal|Lifesteal]]: [[Butterfly]], [[Bat]], [[Whetstone]], [[Decomposing Flesh]], [[Bloody Hand]], [[Fresh Meat]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

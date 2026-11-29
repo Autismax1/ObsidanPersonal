@@ -16,9 +16,13 @@ dlc: Base game
 
 [[Brotato]] › [[Weapons]] · **Melee** · Base game
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Primitive|Primitive]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Buccaneer]], [[Captain]], [[Caveman]], [[Druid]], [[Farmer]], [[Fisherman]], [[Generalist]], [[Gladiator]], [[Hunter]], [[Jack]], [[King]] (tier 2), [[Knight]] (tier 2), [[Loud]], [[Multitasker]], [[Saver]], [[Speedy]], [[Streamer]], [[Time Shifter]], [[Vagabond]], [[Wildling]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Primitive|Primitive]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Buccaneer]], [[Captain]], [[Caveman]], [[Druid]], [[Farmer]], [[Fisherman]], [[Generalist]], [[Gladiator]], [[Hunter]], [[Jack]], [[King]] (tier 2), [[Knight]] (tier 2), [[Loud]], [[Multitasker]], [[Saver]], [[Speedy]], [[Streamer]], [[Time Shifter]], [[Vagabond]], [[Wildling]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Scaling 100% Melee damage · Crit 3% ×2 · Knockback 0 · Accuracy 100% · Other Thrust

@@ -33,6 +33,8 @@ hidden_effect: false
 > **Never offered as level-ups** Melee damage, Ranged damage, Engineering
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Your explosions leave a fire puddle (`Fire explosion`)
 - **Fire puddle on burning death** (50% chance) 🧬
@@ -43,12 +45,13 @@ hidden_effect: false
 - -100% gains of Engineering
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Torch]] · [[Molotov]] · [[Shredder]] · [[Sticky Grenade]] · [[Plank]] · [[Lightning Shiv]] · [[Wand]] · [[Screwdriver]]
 
-## Banned items
+**Banned items**
 - [[Item Groups#Melee damage|Melee damage]]: [[Mastery]], [[Goat Skull]], [[Riposte]]
 - [[Item Groups#Ranged damage|Ranged damage]]: [[Lens]]
 - [[Item Groups#Melee and ranged damage|Melee and ranged damage]]: [[Big Arms]], [[Hedgehog]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

@@ -25,6 +25,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all except Ranged damage
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - **Overkill explosion: an enemy killed by a hit of at least 200% of its max HP explodes** (`Explode on overkill (+200)`) (100% chance) 🧬
   - 100% chance
@@ -34,10 +36,11 @@ hidden_effect: false
 - Speed -10
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Fist]] · [[Brick]] · [[Rock]] · [[Plank]] · [[Cacti Club]] · [[Chopper]] · [[Spoon]] · [[Meat Tenderizer]] · [[Whip]] · [[Flail]]
 
-## Banned items
+**Banned items**
 - Single items (1): [[Seashell]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

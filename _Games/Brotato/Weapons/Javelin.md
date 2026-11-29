@@ -16,9 +16,13 @@ dlc: Abyssal Terrors
 
 [[Brotato]] › [[Weapons]] · **Ranged** · Abyssal Terrors
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Primitive|Primitive]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Builder]], [[Captain]], [[Creature]], [[Curious]], [[Druid]], [[Fisherman]], [[Generalist]], [[Hunter]], [[King]] (tier 2), [[Loud]], [[One Armed]], [[Renegade]], [[Soldier]], [[Speedy]], [[Streamer]], [[Time Shifter]], [[Wildling]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Primitive|Primitive]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Builder]], [[Captain]], [[Creature]], [[Curious]], [[Druid]], [[Fisherman]], [[Generalist]], [[Hunter]], [[King]] (tier 2), [[Loud]], [[One Armed]], [[Renegade]], [[Soldier]], [[Speedy]], [[Streamer]], [[Time Shifter]], [[Wildling]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Scaling 100% Melee damage · Knockback 0 · Accuracy 100% · Other −25% damage per pierce · projectile speed 2000

@@ -24,6 +24,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Luck +50 🧬
 - Picking up a consumable at full HP: +1 Explosion damage (`Consumable while max`) *(only from scale 0.7, about −58 evolution)* 🧬
@@ -33,7 +35,8 @@ hidden_effect: false
 - Xp gain -25
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Pruner]] · [[Chopper]] · [[Dagger]] · [[Fist]] · [[Jousting Lance]] · [[Screwdriver]] · [[Plank]] · [[Shredder]] · [[Lute]] · [[Spoon]] · [[Flute]] · [[Meat Tenderizer]] · [[Shovel]] · [[Whip]] · [[Sticky Grenade]] · [[Carbon Bow]] · [[Pan Flute]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

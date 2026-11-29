@@ -17,9 +17,13 @@ dlc: Abyssal Terrors
 
 [[Brotato]] › [[Weapons]] · **Ranged** · Abyssal Terrors
 
-> [!info] Weapon
-> **Classes** [[Weapon Classes#Gun|Gun]], [[Weapon Classes#Naval|Naval]] · **Tiers** 2–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
-> **Starting weapon choice for** [[Sailor]]
+%% col-start %%
+%% col-break:60,b:blue-soft,sb:1,bc:blue %%
+**Weapon**
+**Classes** [[Weapon Classes#Gun|Gun]], [[Weapon Classes#Naval|Naval]] · **Tiers** 2–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant
+%% col-break:40,b:green-soft,sb:1,bc:green %%
+**Starting weapon choice for** [[Sailor]]
+%% col-end %%
 
 ## Stats per tier
 **All tiers** Extra Piercing 2 · Accuracy 90% · Other −25% damage per pierce

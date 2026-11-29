@@ -16,11 +16,16 @@ in_shop: true
 
 [[Brotato]] › [[Items]] · **Tier 4** · Primal Dread
 
-> [!info] Shop
-> **Price** `100` base, grows with the wave ([[Prices and Rerolls#Item price|formula]]) · **Max** `1` ([[Item Caps]])
-> **Tags** [[Wanted Tags#Elemental damage|Elemental damage]]
-> **Shows up more often for** [[Arsonist]], [[Mage]], [[Technomage]]
-> **Never offered to** [[Wounded]] (until endless)
+%% col-start %%
+%% col-break:40,b:blue-soft,sb:1,bc:blue %%
+**Shop**
+**Price** `100` base, grows with the wave ([[Prices and Rerolls#Item price|formula]]) · **Max** `1` ([[Item Caps]])
+**Tags** [[Wanted Tags#Elemental damage|Elemental damage]]
+%% col-break:30,b:green-soft,sb:1,bc:green %%
+**Shows up more often for** [[Arsonist]], [[Mage]], [[Technomage]]
+%% col-break:30,b:red-soft,sb:1,bc:red %%
+**Never offered to** [[Wounded]] (until endless)
+%% col-end %%
 
 ## Effects
 | Effect | [[Curse#Curse strength\|Cursed]] (worst → best) | [[Mutation#Step 3: remove or copy\|Mutation]] ([[Mutation#Copy strength\|copies scaled down]]) |

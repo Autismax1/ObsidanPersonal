@@ -23,6 +23,8 @@ hidden_effect: false
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** none
 
+%% col-start %%
+%% col-break:60 %%
 ## Starting effects
 - Precise weapons: +100 Range (`Effect class bonus +100`) 🧬
 - Attack speed +25 🧬
@@ -31,7 +33,8 @@ hidden_effect: false
 - Ranged damage -10
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
-
+%% col-break:40,b:secondary,sb:1,bc:accent %%
 **Starting weapon choices** [[Knife]] · [[Dagger]] · [[Scissors]] · [[Lightning Shiv]] · [[Claw]] · [[Sharp Tooth]] · [[Shuriken]] · [[Icicle]]
+%% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

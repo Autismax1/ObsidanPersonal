@@ -17,12 +17,17 @@ in_shop: true
 
 [[Brotato]] › [[Items]] · **Tier 2** · Base game
 
-> [!info] Shop
-> **Price** `40` base, grows with the wave ([[Prices and Rerolls#Item price|formula]]) · **Max** no limit
-> **Tags** [[Wanted Tags#Dodge|Dodge]], [[Wanted Tags#Melee damage|Melee damage]]
-> **Shows up more often for** [[Brawler]], [[Crazy]], [[Cryptid]], [[Diver]], [[Generalist]], [[Ghost]], [[Gladiator]], [[Glutton]], [[Ogre]]
-> **Item group** [[Item Groups#Melee damage|Melee damage]]
-> **Never offered to** [[Arsonist]], [[Cyborg]], [[Mage]], [[Ranger]], [[Technomage]] (until endless)
+%% col-start %%
+%% col-break:40,b:blue-soft,sb:1,bc:blue %%
+**Shop**
+**Price** `40` base, grows with the wave ([[Prices and Rerolls#Item price|formula]]) · **Max** no limit
+**Tags** [[Wanted Tags#Dodge|Dodge]], [[Wanted Tags#Melee damage|Melee damage]]
+**Item group** [[Item Groups#Melee damage|Melee damage]]
+%% col-break:30,b:green-soft,sb:1,bc:green %%
+**Shows up more often for** [[Brawler]], [[Crazy]], [[Cryptid]], [[Diver]], [[Generalist]], [[Ghost]], [[Gladiator]], [[Glutton]], [[Ogre]]
+%% col-break:30,b:red-soft,sb:1,bc:red %%
+**Never offered to** [[Arsonist]], [[Cyborg]], [[Mage]], [[Ranger]], [[Technomage]] (until endless)
+%% col-end %%
 
 ## Effects
 | Effect | [[Curse#Curse strength\|Cursed]] (worst → best) | [[Mutation#Step 3: remove or copy\|Mutation]] ([[Mutation#Copy strength\|copies scaled down]]) |
