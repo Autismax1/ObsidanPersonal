@@ -2,7 +2,7 @@ filters:
   and:
     - file.hasTag("zutat")
 formulas:
-  diaet: 'if(note.ernaehrung == "vegan", "🌱 vegan", if(note.ernaehrung == "vegetarisch", "🥚 vegetarisch", if(note.ernaehrung == "nicht vegetarisch", "⚠️ nicht vegetarisch", "—")))'
+  diaet: if(note.ernaehrung == "vegan", "🌱 vegan", if(note.ernaehrung == "vegetarisch", "🥚 vegetarisch", if(note.ernaehrung == "nicht vegetarisch", "⚠️ nicht vegetarisch", "—")))
 properties:
   file.name:
     displayName: Zutat
@@ -23,7 +23,6 @@ properties:
 views:
   - type: cards
     name: Karten
-    image: note.bild
     order:
       - file.name
       - marke
@@ -33,6 +32,7 @@ views:
     sort:
       - property: file.name
         direction: ASC
+    image: note.bild
   - type: table
     name: Tabelle
     order:
