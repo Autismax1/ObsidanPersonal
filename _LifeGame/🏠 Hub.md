@@ -4,23 +4,39 @@ tags:
 ---
 # 🏠 LifeGame Hub
 
-Spielmechaniken, die mich von selbst motivieren, auf echte Lebensbereiche übertragen.
-Regeln: [[Spielmodi]] · Wissen: [[Codex]] · Erfolge: [[Achievements]]
-
-## Bereiche
-- [[Ernährung]] · [[Shop]] · [[Item-Kompendium]]
-- [[Studium]]
+[[Ernährung]] · [[Studium]] · [[Shop]] · [[Item-Kompendium]] · [[Spielmodi]] · [[Codex]] · [[Achievements]]
 
 ## Tage
-Daily Note öffnen, `kcal`, `protein`, `studium_min` eintragen. Medaille und Streak rechnet die Tabelle.
+Daily Note öffnen, `kcal`, `protein`, `studium_min` eintragen, `prep` (Abend-Prep) und `einkauf` (Wocheneinkauf Grundvorrat) abhaken. Medaille und Streak rechnet die Tabelle. Auch an schlechten Tagen anlegen, sonst fehlt der Tag einfach.
 ```base
 filters:
   and:
     - file.inFolder("_Daily")
 formulas:
-  medaille: 'if(note.kcal >= 2500 && note.protein >= 120, "💎 Autor", if(note.kcal >= 2500, "🥇 Gold", if(note.kcal >= 2000, "🥈 Silber", if(note.kcal >= 1500, "🥉 Bronze", ""))))'
+  medaille: 'if(note.kcal >= 2500 && note.protein >= 120, "💎 Autor", if(note.kcal >= 2500, "🥇 Gold", if(note.kcal >= 2000, "🥈 Silber", if(note.kcal >= 1500, "🥉 Bronze", "—"))))'
   essen: 'if(note.kcal >= 1500, "🔥", if(note.freeze_essen, "🧊", "❌"))'
   lernen: 'if(note.studium_min >= 25, "🔥", if(note.freeze_studium, "🧊", "❌"))'
+  prep: 'if(note.prep, "🌙", "❌")'
+  einkauf: 'if(note.einkauf, "🛒", "—")'
+properties:
+  file.name:
+    displayName: Tag
+  note.kcal:
+    displayName: kcal
+  note.protein:
+    displayName: Protein (g)
+  note.studium_min:
+    displayName: Lernen (min)
+  formula.medaille:
+    displayName: Medaille
+  formula.essen:
+    displayName: Essen
+  formula.lernen:
+    displayName: Lernen
+  formula.prep:
+    displayName: Prep
+  formula.einkauf:
+    displayName: Einkauf
 views:
   - type: table
     name: Tage
@@ -32,10 +48,23 @@ views:
       - formula.essen
       - studium_min
       - formula.lernen
+      - formula.prep
+      - formula.einkauf
     sort:
       - property: file.name
         direction: DESC
     limit: 14
+  - type: table
+    name: Einkäufe
+    filters:
+      and:
+        - einkauf == true
+    order:
+      - file.name
+    sort:
+      - property: file.name
+        direction: DESC
+    limit: 8
 ```
 
 ## Letzte Runs
@@ -43,6 +72,19 @@ views:
 filters:
   and:
     - file.hasTag("lifegame/run")
+formulas:
+  bewertung: 'if(note.bewertung == 4, "🌟 Godrun", if(note.bewertung == 3, "👍 Gut", if(note.bewertung == 2, "😐 Ok", if(note.bewertung == 1, "💀 Bad", "—"))))'
+properties:
+  file.name:
+    displayName: Run
+  note.datum:
+    displayName: Datum
+  note.bereich:
+    displayName: Bereich
+  note.modifier:
+    displayName: Modifier
+  formula.bewertung:
+    displayName: Bewertung
 views:
   - type: table
     name: Letzte Runs
@@ -50,7 +92,7 @@ views:
       - file.name
       - datum
       - bereich
-      - rating
+      - formula.bewertung
       - modifier
     sort:
       - property: datum
@@ -63,6 +105,17 @@ views:
 filters:
   and:
     - file.hasTag("lifegame/track")
+properties:
+  file.name:
+    displayName: Track
+  note.bereich:
+    displayName: Bereich
+  note.pb:
+    displayName: Bestzeit
+  note.medaille:
+    displayName: Medaille
+  note.status:
+    displayName: Status
 views:
   - type: table
     name: Tracks
@@ -73,9 +126,3 @@ views:
       - medaille
       - status
 ```
-
-## Grundregeln
-- Loggen dauert **unter 30 Sekunden**, sonst wird das System selbst zum Grind.
-- Ein schlechter Run ist ein schlechter Seed, kein Urteil.
-- Nur gamifizieren, wo ich Zug brauche, nicht was schon Spaß macht.
-- Wenn die Zahl zum Ziel wird und ich anfange zu cheaten: Regel ändern, nicht mich.

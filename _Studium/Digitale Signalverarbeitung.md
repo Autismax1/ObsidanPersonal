@@ -1,7 +1,7 @@
 ---
 tags:
   - lifegame/track
-bereich: Studium
+bereich: "[[Studium]]"
 kuerzel: DSV
 cp: 6
 pruefung:
@@ -25,6 +25,17 @@ filters:
   and:
     - file.hasTag("lifegame/run")
     - file.hasLink(this.file)
+formulas:
+  bewertung: 'if(note.bewertung == 4, "🌟 Godrun", if(note.bewertung == 3, "👍 Gut", if(note.bewertung == 2, "😐 Ok", if(note.bewertung == 1, "💀 Bad", "—"))))'
+properties:
+  file.name:
+    displayName: Run
+  note.datum:
+    displayName: Datum
+  note.modifier:
+    displayName: Modifier
+  formula.bewertung:
+    displayName: Bewertung
 views:
   - type: table
     name: Runs
@@ -32,5 +43,5 @@ views:
       - file.name
       - datum
       - modifier
-      - rating
+      - formula.bewertung
 ```

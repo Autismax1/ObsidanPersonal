@@ -14,8 +14,18 @@ XP-Stand: [[Studium Roadmap.canvas|Studium Roadmap]]
 ```base
 filters:
   and:
-    - file.hasTag("lifegame/track")
-    - bereich == "Studium"
+    - file.inFolder("_Studium")
+properties:
+  file.name:
+    displayName: Modul
+  kuerzel:
+    displayName: Kürzel
+  cp:
+    displayName: CP
+  pruefung:
+    displayName: Prüfung
+  status:
+    displayName: Status
 views:
   - type: table
     name: Module
@@ -37,30 +47,36 @@ Minimum: **25 min** lernen (`studium_min` in der Daily Note). 2 Freezes pro Mona
 1. **Fach (d6):** 1–2 [[Software Engineering|SE]] · 3–4 [[Architektur von Rechnersystemen und Betriebssystemkonzepte und verteilte Systeme|ARBKVS]] · 5–6 [[Digitale Signalverarbeitung|DSV]]
    RNG beeinflussen: Fach mit der nächsten Prüfung bekommt mehr Seiten (z. B. 1–4).
 2. **Draft:** 3× d20, 1 aussuchen. 1 freier Reroll pro Woche.
-3. Danach mit Vorlage `LifeGame Run` loggen (`bereich: Studium`).
+3. Danach mit Vorlage `LifeGame Run` loggen (`bereich: "[[Studium]]"`).
 
-| d20 | Modifier |
-| --- | -------- |
-| ⚪ 1 | Bibliothek |
-| ⚪ 2 | Café |
-| ⚪ 3 | Lerngruppe / mit jemandem |
-| ⚪ 4 | Altklausur-Aufgabe |
-| ⚪ 5 | Übungsblatt |
-| ⚪ 6 | Karteikarten erstellen |
-| ⚪ 7 | Karteikarten wiederholen |
-| ⚪ 8 | Vorlesung nacharbeiten |
-| ⚪ 9 | Zusammenfassung schreiben (max. 1 Seite) |
-| ⚪ 10 | Pomodoro 25/5 |
-| ⚪ 11 | Pomodoro 50/10 |
-| ⚪ 12 | Handy in anderem Raum |
-| 🔵 13 | Feynman: Thema laut erklären |
-| 🔵 14 | Nur aus dem Kopf, kein Skript |
-| 🔵 15 | Mindmap eines Kapitels |
-| 🔵 16 | Eigene Klausurfrage ausdenken und lösen |
-| 🔵 17 | Fehlerjagd: alte Fehler nochmal lösen |
-| 🔵 18 | Thema jemandem beibringen |
-| ☠️ 19 | Altklausur ohne Lösung in Sicht. Bonus: +1 Freeze (max. 3) |
-| ✨ 20 | Freie Wahl + Lieblingssnack |
+%% col-start %%
+%% col-break:b:secondary,sb:1,bc:muted %%
+**⚪ Common · 1–12**
+1. Bibliothek
+2. Café
+3. Lerngruppe / mit jemandem
+4. Altklausur-Aufgabe
+5. Übungsblatt
+6. Karteikarten erstellen
+7. Karteikarten wiederholen
+8. Vorlesung nacharbeiten
+9. Zusammenfassung schreiben (max. 1 Seite)
+10. Pomodoro 25/5
+11. Pomodoro 50/10
+12. Handy in anderem Raum
+%% col-break:b:blue-soft,sb:1,bc:blue %%
+**🔵 Rare · 13–18**
+13. Feynman: Thema laut erklären
+14. Nur aus dem Kopf, kein Skript
+15. Mindmap eines Kapitels
+16. Eigene Klausurfrage ausdenken und lösen
+17. Fehlerjagd: alte Fehler nochmal lösen
+18. Thema jemandem beibringen
+%% col-break:b:yellow-soft,sb:1,bc:yellow %%
+**🟡 Legendary · 19–20**
+19. ☠️ Altklausur ohne Lösung in Sicht. Bonus: +1 Freeze (max. 3)
+20. ✨ Freie Wahl + Lieblingssnack
+%% col-end %%
 
 ### Wochen-Mutator (d6, sonntags)
 1. Ortswechsel-Woche: jeden Tag ein anderer Ort

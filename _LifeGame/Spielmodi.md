@@ -6,9 +6,15 @@ tags:
 
 [[🏠 Hub]] · Jeder Bereich nutzt nur die Modi, die zu ihm passen.
 
+## Grundregeln
+- Loggen dauert **unter 30 Sekunden**, sonst wird das System selbst zum Grind.
+- Ein schlechter Run ist ein schlechter Seed, kein Urteil.
+- Nur gamifizieren, wo ich Zug brauche, nicht was schon Spaß macht.
+- Wenn die Zahl zum Ziel wird und ich anfange zu cheaten: Regel ändern, nicht mich.
+
 ## 🎲 Runs (Roguelike)
 Jede Session ist ein Run. Vorher optional einen **Modifier** wählen oder würfeln, danach kurz bewerten.
-- Rating: `1` Bad · `2` Ok · `3` Gut · `4` Godrun
+- Bewertung: `1` Bad · `2` Ok · `3` Gut · `4` Godrun
 - Notieren, was den Run vermutlich beeinflusst hat → Muster wandern in den [[Codex]].
 - Vorlage: `LifeGame Run`
 

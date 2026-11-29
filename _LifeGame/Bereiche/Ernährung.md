@@ -22,30 +22,36 @@ Minimum: **Bronze (1500 kcal)**. 2 Freezes pro Monat (`freeze_essen` in der Dail
 
 ## 🎲 Runs: Koch- / Mealprep-Session
 **Draft:** 3× d20 würfeln, 1 aussuchen. 1 freier Reroll pro Woche.
-Danach mit Vorlage `LifeGame Run` loggen (`bereich: Ernährung`).
+Danach mit Vorlage `LifeGame Run` loggen (`bereich: "[[Ernährung]]"`).
 
-| d20 | Modifier |
-| --- | -------- |
-| ⚪ 1 | Neues Gemüse |
-| ⚪ 2 | Neues Gewürz / neue Gewürzmischung |
-| ⚪ 3 | Zufälliges Rezept aus `_Rezepte` |
-| ⚪ 4 | Protein-Swap (Tofu ↔ Tempeh / Seitan / Linsen / Bohnen) |
-| ⚪ 5 | Doppelte Portion → Mealprep |
-| ⚪ 6 | Kalorienbooster: +1 kcal-dichte Zutat (Nüsse, Öl, Erdnussbutter) |
-| ⚪ 7 | Neue Beilage |
-| ⚪ 8 | Saisonales Gemüse vom Markt |
-| ⚪ 9 | Sauce selbst machen |
-| ⚪ 10 | Frühstück neu erfinden |
-| ⚪ 11 | Mealprep-Snack (wie [[Kichererbsen NicNac's]]) |
-| ⚪ 12 | Bekanntes Rezept verbessern: eine Sache ändern |
-| 🔵 13 | Komplett neues Rezept (zählt als Farming-Versuch) |
-| 🔵 14 | Andere Küche (indisch, mexikanisch, japanisch, …) |
-| 🔵 15 | Nur Airfryer |
-| 🔵 16 | One-Pot |
-| 🔵 17 | Proteinbombe: ≥40 g Protein pro Portion |
-| 🔵 18 | Eine Zutat, drei Gerichte |
-| ☠️ 19 | Kühlschrank leeren: kein Einkauf, nur Vorrat. Bonus: Budget bleibt übrig |
-| ✨ 20 | Für Gäste kochen |
+%% col-start %%
+%% col-break:b:secondary,sb:1,bc:muted %%
+**⚪ Common · 1–12**
+1. Neues Gemüse
+2. Neues Gewürz / neue Gewürzmischung
+3. Zufälliges Rezept aus `_Rezepte`
+4. Protein-Swap (Tofu ↔ Tempeh / Seitan / Linsen / Bohnen)
+5. Doppelte Portion → Mealprep
+6. Kalorienbooster: +1 kcal-dichte Zutat (Nüsse, Öl, Erdnussbutter)
+7. Neue Beilage
+8. Saisonales Gemüse vom Markt
+9. Sauce selbst machen
+10. Frühstück neu erfinden
+11. Mealprep-Snack (wie [[Kichererbsen NicNac's]])
+12. Bekanntes Rezept verbessern: eine Sache ändern
+%% col-break:b:blue-soft,sb:1,bc:blue %%
+**🔵 Rare · 13–18**
+13. Komplett neues Rezept (zählt als Farming-Versuch)
+14. Andere Küche (indisch, mexikanisch, japanisch, …)
+15. Nur Airfryer
+16. One-Pot
+17. Proteinbombe: ≥40 g Protein pro Portion
+18. Eine Zutat, drei Gerichte
+%% col-break:b:yellow-soft,sb:1,bc:yellow %%
+**🟡 Legendary · 19–20**
+19. ☠️ Kühlschrank leeren: kein Einkauf, nur Vorrat. Bonus: Budget bleibt übrig
+20. ✨ Für Gäste kochen
+%% col-end %%
 
 ### Wochen-Mutator (d6, sonntags)
 1. Budget-Woche: max. ___ €
