@@ -66,6 +66,15 @@ function parseOff(json) {
   return { name: json.product.product_name || "", vals };
 }
 
+// Antwort von „Modell verwenden“: JSON, evtl. in ```-Blöcken oder mit Text drumherum.
+function parseJsonVals(text) {
+  const m = String(text ?? "").match(/\{[\s\S]*\}/);
+  if (!m) return null;
+  let o;
+  try { o = JSON.parse(m[0]); } catch (e) { return null; }
+  return Object.fromEntries(MACROS.map(k => [k, Number(fmt(num(o[k])))]));
+}
+
 function dateStr(offset = 0, now = new Date()) {
   const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() + offset);
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
@@ -139,6 +148,15 @@ async function askMacros(defaults = {}) {
   return Object.fromEntries(MACROS.map((k, i) => [k, Number(fmt(v[i]))]));
 }
 
+// Scriptable hat keinen Barcode-Scanner: Kurzbefehl per x-callback starten, sein Ergebnis kommt als Text zurück.
+async function runShortcut(name) {
+  const cb = new CallbackURL("shortcuts://x-callback-url/run-shortcut");
+  cb.addParameter("name", name);
+  let r;
+  try { r = await cb.open(); } catch (e) { throw new Cancel(); }
+  return (r && r.result) || "";
+}
+
 // ---------- Funktionen ----------
 async function mahlzeit() {
   const day = ensureToday();
@@ -196,8 +214,12 @@ async function zutat(input) {
   else if (input && typeof input === "object") for (const k of MACROS) if (input[k] != null) vals[k] = Number(fmt(num(input[k])));
 
   if (!code && !Object.keys(vals).length) {
-    if (await pick("Neue Werte", ["🔢 Barcode-Nummer eintippen", "✏️ Werte eintippen"]) === 0) code = (await ask("Barcode", [{ label: "Nummer" }]))[0];
+    const m = await pick("Neue Zutat", ["📷 Barcode scannen", "🧾 Nährwerttabelle fotografieren", "🔢 Barcode eintippen", "✏️ Werte eintippen"]);
+    if (m === 0) code = String(await runShortcut("LG Barcode")).trim();
+    else if (m === 1) vals = await askMacros(parseJsonVals(await runShortcut("LG Nährwerte")) || {});
+    else if (m === 2) code = (await ask("Barcode", [{ label: "Nummer" }]))[0];
     else vals = await askMacros();
+    if (m !== 1 && m !== 3 && !code) throw new Cancel();
   }
   if (code) {
     let r = null;
@@ -286,4 +308,4 @@ async function run(fn) {
   Script.complete();
 }
 
-module.exports = { run, mahlzeit, zutat, check, widget, getProp, setProp, insertMeal, medal, streak, essenOk, lernenOk, diff, parseOff, dateStr, cleanName };
+module.exports = { run, mahlzeit, zutat, check, widget, parseJsonVals, getProp, setProp, insertMeal, medal, streak, essenOk, lernenOk, diff, parseOff, dateStr, cleanName };

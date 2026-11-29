@@ -6,11 +6,14 @@ tags:
 
 [[00 Einrichtung]] zuerst. Scriptable-Aktion in Kurzbefehle: Suche **Run Script** (bzw. *Skript ausführen*, App Scriptable).
 
-## Zutat scannen (iPhone & iPad)
-1. **QR-/Barcode scannen** (Suche *Barcode*)
-2. **Run Script** · Skript `LG Zutat` · Parameter: *QR-/Barcode* · **Run In App: an**
+## Kamera-Helfer (werden von LG Zutat aufgerufen)
+Scriptable hat keinen Barcode-Scanner. **LG Zutat** startet darum diese zwei Kurzbefehle und bekommt das Ergebnis zurück. Namen genau so schreiben.
 
-## Nährwerttabelle (nur iPhone 16)
+**LG Barcode** (iPhone & iPad)
+1. **QR-/Barcode scannen** (Suche *Barcode*)
+2. **Ausgabe stoppen und ausgeben** (Suche *Ausgabe stoppen*) · Ausgabe: *QR-/Barcode*
+
+**LG Nährwerte** (nur iPhone 16)
 1. **Foto aufnehmen**
 2. **Text aus Bild extrahieren** (Suche *Text extrahieren*)
 3. **Modell verwenden** (Suche *Modell*) · *Private Cloud Compute* · Prompt:
@@ -20,8 +23,9 @@ tags:
    Werte pro 100 g, Dezimalpunkt, fehlende Werte 0, bei kJ und kcal nur kcal.
    Text: [Text aus Bild]
    ```
-4. **Wörterbuch abrufen** (Suche *Wörterbuch abrufen*) · Eingabe: Antwort
-5. **Run Script** · `LG Zutat` · Parameter: *Wörterbuch* · **Run In App: an**
+4. **Ausgabe stoppen und ausgeben** · Ausgabe: *Antwort*
+
+Danach in **LG Zutat** (oder in LG Mahlzeit → Zutaten → ➕ Neue Zutat) `📷 Barcode scannen` oder `🧾 Nährwerttabelle fotografieren` wählen. Die erkannten Werte der Tabelle kommen zum Prüfen in ein Formular.
 
 ## Mahlzeit loggen
 Kein Kurzbefehl nötig: direkt **LG Mahlzeit** in Scriptable, oder:
@@ -38,4 +42,4 @@ Jeweils **Run Script** `LG Check` mit Parameter, **Run In App: aus**, **Sofort a
 
 ## Widgets
 - **Status (Homescreen oder Sperrbildschirm):** Widget *Scriptable* (klein) → gedrückt halten → Bearbeiten → Script: `LG Widget`.
-- **Buttons:** Widget *Kurzbefehle* → Ordner mit „Zutat scannen“, „Nährwerttabelle“, Aktionstaste-Kurzbefehl.
+- **Buttons:** Widget *Kurzbefehle* mit je einem Kurzbefehl aus nur **Run Script** `LG Mahlzeit` bzw. `LG Zutat` (Run In App: an).
