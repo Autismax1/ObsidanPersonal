@@ -352,7 +352,23 @@ function widget() {
   return w;
 }
 
+// Interaktive Skripte als Homescreen-Widget: statt Dialogen (gehen im Widget nicht) ein Button, der das Skript in der App startet.
+const BUTTONS = { "LG Mahlzeit": ["🍽️", "Mahlzeit loggen"], "LG Zutat": ["🥕", "Zutat scannen"], "LG Check": ["✅", "kcal-Check"] };
+
+function buttonWidget(name) {
+  const [icon, label] = BUTTONS[name] || ["▶️", name];
+  const w = new ListWidget();
+  w.url = `scriptable:///run/${encodeURIComponent(name)}`;
+  w.addSpacer();
+  w.addText(icon).font = Font.systemFont(36);
+  w.addSpacer(4);
+  w.addText(label).font = Font.boldSystemFont(15);
+  w.addSpacer();
+  return w;
+}
+
 async function run(fn) {
+  if (config.runsInWidget) { Script.setWidget(buttonWidget(Script.name())); Script.complete(); return; }
   try { await fn(); }
   catch (e) {
     if (!(e instanceof Cancel)) {

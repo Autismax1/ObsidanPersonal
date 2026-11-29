@@ -42,4 +42,4 @@ Jeweils **Run Script** `LG Check` mit Parameter, **Run In App: aus**, **Sofort a
 
 ## Widgets
 - **Status (Homescreen oder Sperrbildschirm):** Widget *Scriptable* (klein) → gedrückt halten → Bearbeiten → Script: `LG Widget`.
-- **Buttons:** Widget *Kurzbefehle* mit je einem Kurzbefehl aus nur **Run Script** `LG Mahlzeit` bzw. `LG Zutat` (Run In App: an).
+- **Buttons:** Widget *Scriptable* (klein) → Script: `LG Mahlzeit`, `LG Zutat` oder `LG Check`. Zeigt einen Button, Tippen startet das Skript in der App.
