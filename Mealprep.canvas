@@ -1,12 +1,34 @@
 {
 	"nodes":[
-		{"id":"f2355439c1f8cb5d","type":"text","text":"# Samstag","x":-400,"y":-340,"width":250,"height":60},
-		{"id":"f267e0a543649aad","type":"text","text":"# Sonntag","x":20,"y":-340,"width":250,"height":60},
-		{"id":"a5cd1b7acc57b73d","type":"text","text":"# 2 x [[Kichererbsen NicNac's|Kichererbsen NicNac's]]","x":20,"y":-220,"width":300,"height":120},
-		{"id":"b434f9e73ec4703e","type":"text","text":"## Einkaufsliste\n\n#### Wochenmarkt:\n- 12 Eier\n\n#### Aldi:\n- 4 Dosen Kichererbsen\n- Tiefkühlheidelbeeren\n- Haferflocken\n- 4 x Naturtofu\n- Nudeln","x":-400,"y":-220,"width":280,"height":480},
-		{"id":"e14deab47a047f52","type":"text","text":"# 1 x [[Hart gekochte Eier]]","x":20,"y":-80,"width":250,"height":120}
+		{"type":"group","id":"f47281be30e13df9","x":0,"y":500,"width":1000,"height":520,"label":"🛒 Einkaufsliste"},
+		{"type":"group","id":"d0fa39730bd25a42","x":1040,"y":500,"width":320,"height":520,"label":"🧩 Bausteine (kopieren)"},
+		{"type":"group","id":"92317b40125fa445","x":0,"y":0,"width":280,"height":420,"label":"Montag"},
+		{"type":"group","id":"5699445bfdc9ffd8","x":320,"y":0,"width":280,"height":420,"label":"Dienstag"},
+		{"type":"group","id":"395d559403f3ed5f","x":640,"y":0,"width":280,"height":420,"label":"Mittwoch"},
+		{"type":"group","id":"16de1db293bdb85e","x":960,"y":0,"width":280,"height":420,"label":"Donnerstag"},
+		{"type":"group","id":"127b21c9142d706e","x":1280,"y":0,"width":280,"height":420,"label":"Freitag"},
+		{"type":"group","id":"d938319618c07a35","x":1600,"y":0,"width":280,"height":420,"label":"Samstag"},
+		{"type":"group","id":"c0987e4d3993359b","x":1920,"y":0,"width":280,"height":420,"label":"Sonntag"},
+		{"type":"text","text":"# 🍽️ Mealprep Woche\n🌙 grün = Abend-Prep für morgen · 📦 cyan = Batch-Prep · 🛒 gelb = Einkauf\nNeue Karte: aus **Bausteine** kopieren und in den Tag ziehen. Werte & Shops: [[Shop]] · [[Item-Kompendium]]","id":"f148cd6b0f042a5b","x":0,"y":-220,"width":2200,"height":160},
+		{"type":"text","text":"🌙 **Abend-Prep**\n[[Overnight Oats]] für morgen","id":"bc26ab7d0f217cfd","x":20,"y":300,"width":240,"height":100,"color":"4"},
+		{"type":"text","text":"🌙 **Abend-Prep**\n[[Overnight Oats]] für morgen","id":"01e4d783018ca5c2","x":340,"y":300,"width":240,"height":100,"color":"4"},
+		{"type":"text","text":"🌙 **Abend-Prep**\n[[Overnight Oats]] für morgen","id":"d0830986f0af4540","x":660,"y":300,"width":240,"height":100,"color":"4"},
+		{"type":"text","text":"### Wochenmarkt\n- [ ] 12 [[Eier]]","id":"ee101e2cb93d095b","x":20,"y":540,"width":280,"height":140,"color":"3"},
+		{"type":"text","text":"### Aldi\n- [ ] 4 Dosen [[Kichererbsen]]\n- [ ] [[Tiefkühl Heidelbeeren]] (~14 Hände)\n- [ ] 1 Packung [[Haferflocken]] (500 g)\n- [ ] 4× [[Naturtofu]]\n- [ ] Nudeln\n- [ ] 700 g [[Sojajoghurt]]\n- [ ] 1,4 L [[Hafermilch 3,5%]]","id":"c89cfbe2c264ae98","x":340,"y":540,"width":280,"height":460,"color":"3"},
+		{"type":"text","text":"### Vorrat prüfen\nWochenbedarf 7× [[Overnight Oats]]:\n- [ ] [[Chiasamen]] 140 g\n- [ ] [[Leinsamen]] 35 g\n- [ ] [[Erdnussbutter]] ~175 g\n- [ ] [[Agavendicksaft]]","id":"4eadadc8afa5b786","x":660,"y":540,"width":280,"height":300},
+		{"type":"text","text":"🌙 **Abend-Prep**\n[[Overnight Oats]] für morgen","id":"283e58c9c3291ff7","x":980,"y":300,"width":240,"height":100,"color":"4"},
+		{"type":"text","text":"🌙 **Abend-Prep**\n_Rezept-Link_ für morgen","id":"9897890d24b2929c","x":1060,"y":540,"width":280,"height":100,"color":"4"},
+		{"type":"text","text":"📦 **Batch-Prep**\n2× _Rezept-Link_ → reicht bis ___","id":"b301f9f0d5c25ff9","x":1060,"y":660,"width":280,"height":100,"color":"5"},
+		{"type":"text","text":"🛒 **Einkauf**\nShop: ___","id":"f8880dd8561010db","x":1060,"y":780,"width":280,"height":100,"color":"3"},
+		{"type":"text","text":"🍽️ **Auswärts / eingeladen**\nWo: ___","id":"458cee8d4e84c45e","x":1060,"y":900,"width":280,"height":100},
+		{"type":"text","text":"🌙 **Abend-Prep**\n[[Overnight Oats]] für morgen","id":"f38f484084eb2b4c","x":1300,"y":300,"width":240,"height":100,"color":"4"},
+		{"type":"text","text":"🛒 **Wocheneinkauf**\n→ Einkaufsliste unten","id":"45ccf81d0994654b","x":1620,"y":40,"width":240,"height":90,"color":"3"},
+		{"type":"text","text":"🌙 **Abend-Prep**\n[[Overnight Oats]] für morgen","id":"f7f7136814318299","x":1620,"y":300,"width":240,"height":100,"color":"4"},
+		{"type":"text","text":"🌙 **Abend-Prep**\n[[Overnight Oats]] für morgen","id":"42130ba6d459ba8e","x":1940,"y":300,"width":240,"height":100,"color":"4"}
 	],
-	"edges":[],
+	"edges":[
+		{"id":"ddee8d9cf442ed09","fromFloating":false,"fromNode":"45ccf81d0994654b","fromSide":"bottom","toNode":"f47281be30e13df9","toSide":"top"}
+	],
 	"metadata":{
 		"version":"1.0-1.0",
 		"frontmatter":{}
