@@ -31,7 +31,6 @@ tags:
 - Haferflocken
 - Tiefkühlheidelbeeren
 - Nudeln
-- Eier
 
 ## Shop-Log
 | Datum | Shop | Ausgegeben | Ausverkauft / Glück | Notiz |
