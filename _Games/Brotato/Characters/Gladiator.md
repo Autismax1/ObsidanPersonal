@@ -35,7 +35,7 @@ hidden_effect: false
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
 %% col-break:40,b:secondary,sb:1,bc:accent %%
-**Starting weapon choices** [[Spear]] · [[Jousting Lance]] · [[Cacti Club]] · [[Torch]] · [[Dagger]] · [[Knife]] · [[Plank]] · [[Ghost Axe]] · [[Ghost Flint]] · [[Sharp Tooth]] · [[Fist]] · [[Claw]] · [[Fighting Stick]] · [[Hatchet]] · [[Lightning Shiv]] · [[Flail]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Whip]]
+**Starting weapon choices** [[Spear]] · [[Jousting Lance]] · [[Cacti Club]] · [[Torch]] · [[Thief Dagger]] · [[Knife]] · [[Plank]] · [[Ghost Axe]] · [[Ghost Flint]] · [[Sharp Tooth]] · [[Fist]] · [[Claw]] · [[Fighting Stick]] · [[Hatchet]] · [[Lightning Shiv]] · [[Flail]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Whip]]
 
 **Banned items**
 - [[Item Groups#Ranged damage|Ranged damage]]: [[Lens]]

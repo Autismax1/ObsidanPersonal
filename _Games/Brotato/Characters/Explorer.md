@@ -39,7 +39,7 @@ hidden_effect: true
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
 %% col-break:40,b:secondary,sb:1,bc:accent %%
-**Starting weapon choices** [[Hand]] · [[Cacti Club]] · [[Screwdriver]] · [[Dagger]] · [[Wrench]] · [[Stick]] · [[Torch]] · [[Chopper]] · [[Plank]] · [[Hatchet]] · [[Jousting Lance]] · [[Ghost Axe]] · [[Crossbow]] · [[Shredder]] · [[Taser]] · [[Wand]] · [[Hiking Stick]] · [[Spoon]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Whip]] · [[Blowgun]] · [[Sticky Grenade]] · [[Molotov]] · [[Carbon Bow]] · [[Pan Flute]] · [[Boomerang]]
+**Starting weapon choices** [[Hand]] · [[Cacti Club]] · [[Screwdriver]] · [[Thief Dagger]] · [[Wrench]] · [[Stick]] · [[Torch]] · [[Chopper]] · [[Plank]] · [[Hatchet]] · [[Jousting Lance]] · [[Ghost Axe]] · [[Crossbow]] · [[Shredder]] · [[Taser]] · [[Wand]] · [[Hiking Stick]] · [[Spoon]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Whip]] · [[Blowgun]] · [[Sticky Grenade]] · [[Molotov]] · [[Carbon Bow]] · [[Pan Flute]] · [[Boomerang]]
 
 **Starting items** [[Lumberjack Shirt]]
 %% col-end %%

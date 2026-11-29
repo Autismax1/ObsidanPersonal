@@ -39,7 +39,7 @@ hidden_effect: false
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
 %% col-break:40,b:secondary,sb:1,bc:accent %%
-**Starting weapon choices** [[Claw]] · [[Dagger]] · [[Knife]] · [[Scissors]] · [[Sharp Tooth]] · [[Shuriken]] · [[Meat Tenderizer]] · [[Blowgun]] · [[Carbon Bow]]
+**Starting weapon choices** [[Claw]] · [[Thief Dagger]] · [[Knife]] · [[Scissors]] · [[Sharp Tooth]] · [[Shuriken]] · [[Meat Tenderizer]] · [[Blowgun]] · [[Carbon Bow]]
 
 **Banned items**
 - [[Item Groups#Ranged damage|Ranged damage]]: [[Lens]]

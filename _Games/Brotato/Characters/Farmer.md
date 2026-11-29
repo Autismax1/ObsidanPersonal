@@ -33,7 +33,7 @@ hidden_effect: false
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
 %% col-break:40,b:secondary,sb:1,bc:accent %%
-**Starting weapon choices** [[Hand]] · [[Spear]] · [[Stick]] · [[Torch]] · [[Fighting Stick]] · [[Screwdriver]] · [[Pruner]] · [[Dagger]] · [[Wrench]] · [[Taser]] · [[Wand]] · [[Double Barrel Shotgun]] · [[Slingshot]] · [[Potato Thrower]] · [[Lute]] · [[Sickle]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Whip]] · [[Pan Flute]]
+**Starting weapon choices** [[Hand]] · [[Spear]] · [[Stick]] · [[Torch]] · [[Fighting Stick]] · [[Screwdriver]] · [[Pruner]] · [[Thief Dagger]] · [[Wrench]] · [[Taser]] · [[Wand]] · [[Double Barrel Shotgun]] · [[Slingshot]] · [[Potato Thrower]] · [[Lute]] · [[Sickle]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Whip]] · [[Pan Flute]]
 
 **Starting items** [[Garden]]
 %% col-end %%

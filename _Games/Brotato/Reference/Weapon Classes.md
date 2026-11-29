@@ -154,7 +154,7 @@ tags:
 | `5` | Crit chance +12 |
 | `6` | Crit chance +15 |
 
-**Weapons** [[Blowgun]] · [[Carbon Bow]] · [[Claw]] · [[Crossbow]] · [[Dagger]] · [[Drill]] · [[Icicle]] · [[Knife]] · [[Light Saber]] · [[Lightning Shiv]] · [[Scissors]] · [[Sharp Tooth]] · [[Shuriken]] · [[Sniper Gun]] · [[Tranq Rifle]]
+**Weapons** [[Blowgun]] · [[Carbon Bow]] · [[Claw]] · [[Crossbow]] · [[Thief Dagger]] · [[Drill]] · [[Icicle]] · [[Knife]] · [[Light Saber]] · [[Lightning Shiv]] · [[Scissors]] · [[Sharp Tooth]] · [[Shuriken]] · [[Sniper Gun]] · [[Tranq Rifle]]
 
 ## Primitive
 | Weapons held | Bonus |

@@ -38,7 +38,7 @@ hidden_effect: false
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
 %% col-break:40,b:secondary,sb:1,bc:accent %%
-**Starting weapon choices** [[Fist]] · [[Claw]] · [[Sharp Tooth]] · [[Ghost Flint]] · [[Hatchet]] · [[Knife]] · [[Dagger]] · [[Lightning Shiv]] · [[Scissors]] · [[Spiky Shield]] · [[Stick]] · [[Torch]] · [[Screwdriver]] · [[Wrench]] · [[Shuriken]] · [[Pistol]] · [[Smg]] · [[Double Barrel Shotgun]] · [[Medical Gun]] · [[Revolver]] · [[Shredder]] · [[Crossbow]] · [[Sickle]] · [[Awl]] · [[Shovel]] · [[Whip]] · [[Blowgun]] · [[Sticky Grenade]] · [[Machinegun]] · [[Flail]] · [[Carbon Bow]]
+**Starting weapon choices** [[Fist]] · [[Claw]] · [[Sharp Tooth]] · [[Ghost Flint]] · [[Hatchet]] · [[Knife]] · [[Thief Dagger]] · [[Lightning Shiv]] · [[Scissors]] · [[Spiky Shield]] · [[Stick]] · [[Torch]] · [[Screwdriver]] · [[Wrench]] · [[Shuriken]] · [[Pistol]] · [[Smg]] · [[Double Barrel Shotgun]] · [[Medical Gun]] · [[Revolver]] · [[Shredder]] · [[Crossbow]] · [[Sickle]] · [[Awl]] · [[Shovel]] · [[Whip]] · [[Blowgun]] · [[Sticky Grenade]] · [[Machinegun]] · [[Flail]] · [[Carbon Bow]]
 
 **Banned items**
 - [[Item Groups#Hp regeneration|Hp regeneration]]: [[Mushroom]], [[Plant]], [[Sad Tomato]], [[Medikit]], [[Fairy]], [[Potion]], [[Fried Rice]], [[Baby Squid]], [[Coral]], [[Penguin]]

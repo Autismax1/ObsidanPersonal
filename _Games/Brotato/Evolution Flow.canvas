@@ -34,5 +34,9 @@
 		{"id":"n0063","fromNode":"n0055","fromSide":"bottom","toNode":"n0056","toSide":"right"},
 		{"id":"n0064","fromNode":"n0056","fromSide":"bottom","toNode":"n0057","toSide":"top"},
 		{"id":"n0065","fromNode":"n0057","fromSide":"left","toNode":"n0041","toSide":"right","label":"−1"}
-	]
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
 }

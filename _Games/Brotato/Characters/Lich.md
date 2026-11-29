@@ -35,7 +35,7 @@ hidden_effect: false
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
 %% col-break:40,b:secondary,sb:1,bc:accent %%
-**Starting weapon choices** [[Scissors]] · [[Chopper]] · [[Dagger]] · [[Stick]] · [[Knife]] · [[Ghost Flint]] · [[Sharp Tooth]] · [[Pruner]] · [[Hatchet]] · [[Rock]] · [[Spiky Shield]] · [[Lightning Shiv]] · [[Ghost Scepter]] · [[Medical Gun]] · [[Smg]] · [[Wand]] · [[Icicle]] · [[Slingshot]] · [[Crossbow]] · [[Spoon]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Machinegun]] · [[Pan Flute]] · [[Carbon Bow]] · [[Boomerang]]
+**Starting weapon choices** [[Scissors]] · [[Chopper]] · [[Thief Dagger]] · [[Stick]] · [[Knife]] · [[Ghost Flint]] · [[Sharp Tooth]] · [[Pruner]] · [[Hatchet]] · [[Rock]] · [[Spiky Shield]] · [[Lightning Shiv]] · [[Ghost Scepter]] · [[Medical Gun]] · [[Smg]] · [[Wand]] · [[Icicle]] · [[Slingshot]] · [[Crossbow]] · [[Spoon]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Machinegun]] · [[Pan Flute]] · [[Carbon Bow]] · [[Boomerang]]
 %% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

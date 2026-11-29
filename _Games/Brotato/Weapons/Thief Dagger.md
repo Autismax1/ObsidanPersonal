@@ -12,7 +12,7 @@ cooldown_lowest_tier: 1.01
 dlc: Base game
 ---
 
-# Dagger
+# Thief oDagger
 
 [[Brotato]] › [[Weapons]] · **Melee** · Base game
 

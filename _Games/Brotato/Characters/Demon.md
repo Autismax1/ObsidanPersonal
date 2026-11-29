@@ -29,7 +29,7 @@ hidden_effect: false
 
 Nothing from this character is copied into the Tumor ([[Mutation#Copy strength]]).
 %% col-break:40,b:secondary,sb:1,bc:accent %%
-**Starting weapon choices** [[Dagger]] · [[Lightning Shiv]] · [[Ghost Axe]] · [[Ghost Flint]] · [[Torch]] · [[Chopper]] · [[Sharp Tooth]] · [[Wrench]] · [[Ghost Scepter]] · [[Wand]] · [[Taser]] · [[Icicle]] · [[Spoon]] · [[Flute]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Molotov]] · [[Pan Flute]]
+**Starting weapon choices** [[Thief Dagger]] · [[Lightning Shiv]] · [[Ghost Axe]] · [[Ghost Flint]] · [[Torch]] · [[Chopper]] · [[Sharp Tooth]] · [[Wrench]] · [[Ghost Scepter]] · [[Wand]] · [[Taser]] · [[Icicle]] · [[Spoon]] · [[Flute]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Molotov]] · [[Pan Flute]]
 %% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

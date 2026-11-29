@@ -32,7 +32,7 @@ hidden_effect: false
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
 %% col-break:40,b:secondary,sb:1,bc:accent %%
-**Starting weapon choices** [[Claw]] · [[Dagger]] · [[Ghost Axe]] · [[Lightning Shiv]] · [[Scissors]] · [[Cacti Club]] · [[Torch]] · [[Plank]] · [[Hatchet]] · [[Pruner]] · [[Jousting Lance]] · [[Double Barrel Shotgun]] · [[Shredder]] · [[Smg]] · [[Taser]] · [[Revolver]] · [[Icicle]] · [[Shuriken]] · [[Javelin]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Whip]] · [[Blowgun]] · [[Sticky Grenade]] · [[Molotov]] · [[Pan Flute]] · [[Flail]] · [[Carbon Bow]] · [[Slingshot]]
+**Starting weapon choices** [[Claw]] · [[Thief Dagger]] · [[Ghost Axe]] · [[Lightning Shiv]] · [[Scissors]] · [[Cacti Club]] · [[Torch]] · [[Plank]] · [[Hatchet]] · [[Pruner]] · [[Jousting Lance]] · [[Double Barrel Shotgun]] · [[Shredder]] · [[Smg]] · [[Taser]] · [[Revolver]] · [[Icicle]] · [[Shuriken]] · [[Javelin]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Whip]] · [[Blowgun]] · [[Sticky Grenade]] · [[Molotov]] · [[Pan Flute]] · [[Flail]] · [[Carbon Bow]] · [[Slingshot]]
 
 **Banned items**
 - Single items (1): [[Jelly]]

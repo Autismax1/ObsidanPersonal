@@ -39,7 +39,7 @@ hidden_effect: false
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
 %% col-break:40,b:secondary,sb:1,bc:accent %%
-**Starting weapon choices** [[Fist]] · [[Hand]] · [[Claw]] · [[Knife]] · [[Cacti Club]] · [[Pruner]] · [[Chopper]] · [[Ghost Axe]] · [[Dagger]] · [[Lightning Shiv]] · [[Ghost Flint]] · [[Rock]] · [[Stick]] · [[Hatchet]] · [[Jousting Lance]] · [[Screwdriver]] · [[Plank]] · [[Ghost Scepter]] · [[Shredder]] · [[Pistol]] · [[Smg]] · [[Lute]] · [[Sickle]] · [[Whip]] · [[Sticky Grenade]] · [[Machinegun]] · [[Molotov]] · [[Pan Flute]]
+**Starting weapon choices** [[Fist]] · [[Hand]] · [[Claw]] · [[Knife]] · [[Cacti Club]] · [[Pruner]] · [[Chopper]] · [[Ghost Axe]] · [[Thief Dagger]] · [[Lightning Shiv]] · [[Ghost Flint]] · [[Rock]] · [[Stick]] · [[Hatchet]] · [[Jousting Lance]] · [[Screwdriver]] · [[Plank]] · [[Ghost Scepter]] · [[Shredder]] · [[Pistol]] · [[Smg]] · [[Lute]] · [[Sickle]] · [[Whip]] · [[Sticky Grenade]] · [[Machinegun]] · [[Molotov]] · [[Pan Flute]]
 
 **Banned items**
 - [[Item Groups#Lifesteal|Lifesteal]]: [[Butterfly]], [[Bat]], [[Whetstone]], [[Decomposing Flesh]], [[Bloody Hand]], [[Fresh Meat]]

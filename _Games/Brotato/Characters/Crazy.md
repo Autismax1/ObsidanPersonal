@@ -34,7 +34,7 @@ hidden_effect: false
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).
 %% col-break:40,b:secondary,sb:1,bc:accent %%
-**Starting weapon choices** [[Knife]] · [[Dagger]] · [[Scissors]] · [[Lightning Shiv]] · [[Claw]] · [[Sharp Tooth]] · [[Shuriken]] · [[Icicle]]
+**Starting weapon choices** [[Knife]] · [[Thief Dagger]] · [[Scissors]] · [[Lightning Shiv]] · [[Claw]] · [[Sharp Tooth]] · [[Shuriken]] · [[Icicle]]
 %% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

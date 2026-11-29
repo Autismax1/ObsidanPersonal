@@ -33,7 +33,7 @@ hidden_effect: false
 
 Nothing from this character is copied into the Tumor ([[Mutation#Copy strength]]).
 %% col-break:40,b:secondary,sb:1,bc:accent %%
-**Starting weapon choices** [[Cacti Club]] · [[Chopper]] · [[Dagger]] · [[Spear]] · [[Sharp Tooth]] · [[Hand]] · [[Claw]] · [[Fighting Stick]] · [[Hatchet]] · [[Plank]] · [[Ghost Flint]] · [[Spiky Shield]] · [[Lightning Shiv]] · [[Torch]] · [[Shuriken]] · [[Crossbow]] · [[Revolver]] · [[Laser Gun]] · [[Rail Gun]] · [[Lute]] · [[Crowbar]] · [[Shovel]] · [[Whip]] · [[Blowgun]] · [[Sticky Grenade]] · [[Molotov]] · [[Pan Flute]] · [[Flail]] · [[Meat Tenderizer]] · [[Boomerang]]
+**Starting weapon choices** [[Cacti Club]] · [[Chopper]] · [[Thief Dagger]] · [[Spear]] · [[Sharp Tooth]] · [[Hand]] · [[Claw]] · [[Fighting Stick]] · [[Hatchet]] · [[Plank]] · [[Ghost Flint]] · [[Spiky Shield]] · [[Lightning Shiv]] · [[Torch]] · [[Shuriken]] · [[Crossbow]] · [[Revolver]] · [[Laser Gun]] · [[Rail Gun]] · [[Lute]] · [[Crowbar]] · [[Shovel]] · [[Whip]] · [[Blowgun]] · [[Sticky Grenade]] · [[Molotov]] · [[Pan Flute]] · [[Flail]] · [[Meat Tenderizer]] · [[Boomerang]]
 %% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

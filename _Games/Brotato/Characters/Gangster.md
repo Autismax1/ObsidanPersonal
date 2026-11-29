@@ -33,7 +33,7 @@ hidden_effect: true
 
 Nothing from this character is copied into the Tumor ([[Mutation#Copy strength]]).
 %% col-break:40,b:secondary,sb:1,bc:accent %%
-**Starting weapon choices** [[Knife]] · [[Dagger]] · [[Lightning Shiv]] · [[Pistol]] · [[Revolver]] · [[Smg]] · [[Double Barrel Shotgun]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Blowgun]] · [[Sticky Grenade]] · [[Machinegun]] · [[Molotov]] · [[Flail]] · [[Carbon Bow]]
+**Starting weapon choices** [[Knife]] · [[Thief Dagger]] · [[Lightning Shiv]] · [[Pistol]] · [[Revolver]] · [[Smg]] · [[Double Barrel Shotgun]] · [[Awl]] · [[Crowbar]] · [[Shovel]] · [[Meat Tenderizer]] · [[Blowgun]] · [[Sticky Grenade]] · [[Machinegun]] · [[Molotov]] · [[Flail]] · [[Carbon Bow]]
 %% col-end %%
 
 Level-up rarity: [[Rarity Odds#Level-ups]] · curse: [[Curse]] · enemy variants: [[Evolved Enemies]], [[Cursed Enemies]]

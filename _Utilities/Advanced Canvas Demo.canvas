@@ -1,0 +1,335 @@
+{
+	"nodes": [
+		{
+			"id": "g1",
+			"type": "group",
+			"label": "Node shapes (text nodes)",
+			"x": -20,
+			"y": -60,
+			"width": 980,
+			"height": 340
+		},
+		{
+			"id": "s0",
+			"type": "text",
+			"text": "Round Rectangle",
+			"x": 0,
+			"y": 0,
+			"width": 200,
+			"height": 100,
+			"color": "1"
+		},
+		{
+			"id": "s1",
+			"type": "text",
+			"text": "Pill",
+			"x": 240,
+			"y": 0,
+			"width": 200,
+			"height": 100,
+			"color": "2",
+			"styleAttributes": {
+				"shape": "pill"
+			}
+		},
+		{
+			"id": "s2",
+			"type": "text",
+			"text": "Diamond",
+			"x": 480,
+			"y": 0,
+			"width": 200,
+			"height": 100,
+			"color": "3",
+			"styleAttributes": {
+				"shape": "diamond"
+			}
+		},
+		{
+			"id": "s3",
+			"type": "text",
+			"text": "Parallelogram",
+			"x": 720,
+			"y": 0,
+			"width": 200,
+			"height": 100,
+			"color": "4",
+			"styleAttributes": {
+				"shape": "parallelogram"
+			}
+		},
+		{
+			"id": "s4",
+			"type": "text",
+			"text": "Circle",
+			"x": 0,
+			"y": 140,
+			"width": 200,
+			"height": 100,
+			"color": "5",
+			"styleAttributes": {
+				"shape": "circle"
+			}
+		},
+		{
+			"id": "s5",
+			"type": "text",
+			"text": "Predefined Process",
+			"x": 240,
+			"y": 140,
+			"width": 200,
+			"height": 100,
+			"color": "6",
+			"styleAttributes": {
+				"shape": "predefined-process"
+			}
+		},
+		{
+			"id": "s6",
+			"type": "text",
+			"text": "Document",
+			"x": 480,
+			"y": 140,
+			"width": 200,
+			"height": 100,
+			"color": "1",
+			"styleAttributes": {
+				"shape": "document"
+			}
+		},
+		{
+			"id": "s7",
+			"type": "text",
+			"text": "Database",
+			"x": 720,
+			"y": 140,
+			"width": 200,
+			"height": 100,
+			"color": "2",
+			"styleAttributes": {
+				"shape": "database"
+			}
+		},
+		{
+			"id": "g2",
+			"type": "group",
+			"label": "Borders and text alignment",
+			"x": -20,
+			"y": 340,
+			"width": 980,
+			"height": 300
+		},
+		{
+			"id": "b0",
+			"type": "text",
+			"text": "Solid border",
+			"x": 0,
+			"y": 400,
+			"width": 200,
+			"height": 80,
+			"color": "4"
+		},
+		{
+			"id": "b1",
+			"type": "text",
+			"text": "Dashed",
+			"x": 240,
+			"y": 400,
+			"width": 200,
+			"height": 80,
+			"color": "4",
+			"styleAttributes": {
+				"border": "dashed"
+			}
+		},
+		{
+			"id": "b2",
+			"type": "text",
+			"text": "Dotted",
+			"x": 480,
+			"y": 400,
+			"width": 200,
+			"height": 80,
+			"color": "4",
+			"styleAttributes": {
+				"border": "dotted"
+			}
+		},
+		{
+			"id": "b3",
+			"type": "text",
+			"text": "Invisible",
+			"x": 720,
+			"y": 400,
+			"width": 200,
+			"height": 80,
+			"color": "4",
+			"styleAttributes": {
+				"border": "invisible"
+			}
+		},
+		{
+			"id": "a0",
+			"type": "text",
+			"text": "Left",
+			"x": 0,
+			"y": 520,
+			"width": 200,
+			"height": 80
+		},
+		{
+			"id": "a1",
+			"type": "text",
+			"text": "Center",
+			"x": 240,
+			"y": 520,
+			"width": 200,
+			"height": 80,
+			"styleAttributes": {
+				"textAlign": "center"
+			}
+		},
+		{
+			"id": "a2",
+			"type": "text",
+			"text": "Right",
+			"x": 480,
+			"y": 520,
+			"width": 200,
+			"height": 80,
+			"styleAttributes": {
+				"textAlign": "right"
+			}
+		},
+		{
+			"id": "g3",
+			"type": "group",
+			"label": "Edge styles (path \u00b7 arrow \u00b7 pathfinding)",
+			"x": -20,
+			"y": 680,
+			"width": 980,
+			"height": 500
+		},
+		{
+			"id": "ef0",
+			"type": "text",
+			"text": "From",
+			"x": 0,
+			"y": 740,
+			"width": 160,
+			"height": 60
+		},
+		{
+			"id": "et0",
+			"type": "text",
+			"text": "To",
+			"x": 760,
+			"y": 760,
+			"width": 160,
+			"height": 60
+		},
+		{
+			"id": "ef1",
+			"type": "text",
+			"text": "From",
+			"x": 0,
+			"y": 850,
+			"width": 160,
+			"height": 60
+		},
+		{
+			"id": "et1",
+			"type": "text",
+			"text": "To",
+			"x": 760,
+			"y": 870,
+			"width": 160,
+			"height": 60
+		},
+		{
+			"id": "ef2",
+			"type": "text",
+			"text": "From",
+			"x": 0,
+			"y": 960,
+			"width": 160,
+			"height": 60
+		},
+		{
+			"id": "et2",
+			"type": "text",
+			"text": "To",
+			"x": 760,
+			"y": 980,
+			"width": 160,
+			"height": 60
+		},
+		{
+			"id": "ef3",
+			"type": "text",
+			"text": "From",
+			"x": 0,
+			"y": 1070,
+			"width": 160,
+			"height": 60
+		},
+		{
+			"id": "et3",
+			"type": "text",
+			"text": "To",
+			"x": 760,
+			"y": 1090,
+			"width": 160,
+			"height": 60
+		}
+	],
+	"edges": [
+		{
+			"id": "e0",
+			"fromNode": "ef0",
+			"fromSide": "right",
+			"toNode": "et0",
+			"toSide": "left",
+			"label": "Solid \u00b7 Triangle \u00b7 Bezier"
+		},
+		{
+			"id": "e1",
+			"fromNode": "ef1",
+			"fromSide": "right",
+			"toNode": "et1",
+			"toSide": "left",
+			"label": "Dotted \u00b7 Circle \u00b7 Direct",
+			"styleAttributes": {
+				"path": "dotted",
+				"arrow": "circle",
+				"pathfindingMethod": "direct"
+			}
+		},
+		{
+			"id": "e2",
+			"fromNode": "ef2",
+			"fromSide": "right",
+			"toNode": "et2",
+			"toSide": "left",
+			"label": "Short dashed \u00b7 Diamond \u00b7 Square",
+			"styleAttributes": {
+				"path": "short-dashed",
+				"arrow": "diamond",
+				"pathfindingMethod": "square"
+			}
+		},
+		{
+			"id": "e3",
+			"fromNode": "ef3",
+			"fromSide": "right",
+			"toNode": "et3",
+			"toSide": "left",
+			"label": "Long dashed \u00b7 Blunt \u00b7 A*",
+			"styleAttributes": {
+				"path": "long-dashed",
+				"arrow": "blunt",
+				"pathfindingMethod": "a-star"
+			}
+		}
+	]
+}
