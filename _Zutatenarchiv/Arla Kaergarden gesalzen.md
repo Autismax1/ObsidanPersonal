@@ -9,7 +9,7 @@ ballaststoffe: 0
 packung:
 shop:
 grundvorrat: false
-barcode: http://qr.arla.com/trustmark-qr
+barcode: 
 ---
 %% Nährwerte pro 100 g in den Properties. shop: Discounter · Supermarkt · Wochenmarkt · Lieferdienst %%
 **Pro 100 g:** 🔥 `= this.kcal` kcal · 💪 `= this.protein` g Protein · KH `= this.kh` g · Fett `= this.fett` g · Ballaststoffe `= this.ballaststoffe` g

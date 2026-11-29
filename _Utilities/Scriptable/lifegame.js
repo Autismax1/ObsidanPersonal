@@ -4,6 +4,7 @@
 const BOOKMARK = "Vault";
 const SOURCES = ["🍳 selbst", "📦 Mealprep", "🍽️ auswärts", "🛵 Lieferung", "🎉 eingeladen", "🍫 Snack"];
 const MACROS = ["kcal", "protein", "kh", "fett", "ballaststoffe"];
+const META = ["marke", "packung", "ernaehrung", "nova", "nutriscore", "bild"];
 const GOAL_KCAL = 2500, GOAL_PROTEIN = 120;
 
 class Cancel extends Error {}
@@ -16,7 +17,10 @@ const fmt = n => String(Math.round(n * 10) / 10);
 function getProp(text, key) {
   const fm = (text.match(/^---\n([\s\S]*?)\n---/) || [, ""])[1];
   const m = fm.match(new RegExp("^" + esc(key) + ":[ \\t]*(.*)$", "m"));
-  return m ? m[1].trim() : null;
+  if (!m) return null;
+  const v = m[1].trim();
+  if (/^".*"$/.test(v)) { try { return JSON.parse(v); } catch (e) {} }
+  return v;
 }
 
 function setProp(text, key, value) {
@@ -53,9 +57,37 @@ function streak(notes, ok) {
   return n;
 }
 
-function diff(text, vals) {
-  return MACROS.filter(k => vals[k] !== undefined && num(getProp(text, k)) !== vals[k])
+// Unterschiede für die Anzeige (Bild-URL wird still mit aktualisiert).
+function diff(text, vals, meta = {}) {
+  const n = MACROS.filter(k => vals[k] !== undefined && num(getProp(text, k)) !== vals[k])
     .map(k => `${k}: ${getProp(text, k) || "—"} → ${fmt(vals[k])}`);
+  const m = Object.keys(meta).filter(k => k !== "bild" && (getProp(text, k) || "") !== String(meta[k]))
+    .map(k => `${k}: ${getProp(text, k) || "—"} → ${meta[k]}`);
+  return [...n, ...m];
+}
+
+const isBarcode = s => /^\d{8,14}$/.test(String(s ?? "").trim());
+
+function setImage(text, url) {
+  const line = `![Produkt|120](${url})`, re = /^!\[Produkt\|120\]\(.*\)$/m;
+  if (re.test(text)) return text.replace(re, () => line);
+  const i = text.indexOf("\n## Notizen");
+  return i < 0 ? text.replace(/\n*$/, "\n\n" + line + "\n") : text.slice(0, i) + "\n" + line + "\n" + text.slice(i);
+}
+
+function applyInfo(text, vals, meta = {}, code) {
+  for (const k of Object.keys(vals)) text = setProp(text, k, fmt(vals[k]));
+  for (const [k, v] of Object.entries(meta)) text = setProp(text, k, k === "nova" ? v : JSON.stringify(v));
+  if (code) text = setProp(text, "barcode", JSON.stringify(code));
+  if (meta.bild) text = setImage(text, meta.bild);
+  return text;
+}
+
+function diet(tags) {
+  if (tags.includes("en:vegan")) return "vegan";
+  if (tags.includes("en:vegetarian")) return "vegetarisch";
+  if (tags.includes("en:non-vegetarian")) return "nicht vegetarisch";
+  return "";
 }
 
 function parseOff(json) {
@@ -63,7 +95,17 @@ function parseOff(json) {
   const n = json.product.nutriments || {};
   const vals = { kcal: n["energy-kcal_100g"], protein: n.proteins_100g, kh: n.carbohydrates_100g, fett: n.fat_100g, ballaststoffe: n.fiber_100g };
   for (const k of MACROS) vals[k] = Number(fmt(num(vals[k])));
-  return { name: json.product.product_name || "", vals };
+  const p = json.product;
+  const meta = {
+    marke: (p.brands || "").split(",")[0].trim(),
+    packung: (p.quantity || "").trim(),
+    ernaehrung: diet([...(p.ingredients_analysis_tags || []), ...(p.labels_tags || [])]),
+    nova: p.nova_group ? String(p.nova_group) : "",
+    nutriscore: /^[a-e]$/.test(p.nutriscore_grade || "") ? p.nutriscore_grade.toUpperCase() : "",
+    bild: p.image_front_small_url || "",
+  };
+  for (const k of META) if (!meta[k]) delete meta[k];
+  return { name: p.product_name || "", vals, meta };
 }
 
 // Antwort von „Modell verwenden“: JSON, evtl. in ```-Blöcken oder mit Text drumherum.
@@ -208,59 +250,72 @@ async function mahlzeit() {
 }
 
 // input: Barcode-Text oder Wörterbuch {kcal, protein, kh, fett, ballaststoffe} aus Kurzbefehle. Gibt den Zutatennamen zurück.
+async function scanBarcode() {
+  for (;;) {
+    const c = String(await runShortcut("LG Barcode")).trim();
+    if (isBarcode(c)) return c;
+    const i = await pick("Kein Strichcode", ["📷 Nochmal scannen", "🔢 Nummer eintippen"], "Das war vermutlich ein QR-Code. Bitte den Strichcode (Zahlen unter den Strichen) scannen.");
+    if (i === 1) return await typeBarcode();
+  }
+}
+
+async function typeBarcode() {
+  for (;;) {
+    const t = (await ask("Barcode", [{ label: "Nummer" }], "8 bis 14 Ziffern"))[0];
+    if (isBarcode(t)) return t.trim();
+  }
+}
+
+// input: Barcode-Text oder Wörterbuch {kcal, protein, kh, fett, ballaststoffe} aus Kurzbefehle. Gibt den Zutatennamen zurück.
 async function zutat(input) {
-  let vals = {}, code = null, name = "";
-  if (typeof input === "string" && /^\d{6,14}$/.test(input.trim())) code = input.trim();
+  let vals = {}, meta = {}, code = null, name = "";
+  if (isBarcode(input)) code = String(input).trim();
   else if (input && typeof input === "object") for (const k of MACROS) if (input[k] != null) vals[k] = Number(fmt(num(input[k])));
 
   if (!code && !Object.keys(vals).length) {
     const m = await pick("Neue Zutat", ["📷 Barcode scannen", "🧾 Nährwerttabelle fotografieren", "🔢 Barcode eintippen", "✏️ Werte eintippen"]);
-    if (m === 0) code = String(await runShortcut("LG Barcode")).trim();
+    if (m === 0) code = await scanBarcode();
     else if (m === 1) vals = await askMacros(parseJsonVals(await runShortcut("LG Nährwerte")) || {});
-    else if (m === 2) code = (await ask("Barcode", [{ label: "Nummer" }]))[0];
+    else if (m === 2) code = await typeBarcode();
     else vals = await askMacros();
-    if (m !== 1 && m !== 3 && !code) throw new Cancel();
   }
   if (code) {
     let r = null;
     try {
-      const req = new Request(`https://world.openfoodfacts.org/api/v2/product/${encodeURIComponent(code)}.json?fields=product_name,nutriments`);
+      const fields = "product_name,brands,quantity,nutriments,ingredients_analysis_tags,labels_tags,nova_group,nutriscore_grade,image_front_small_url";
+      const req = new Request(`https://world.openfoodfacts.org/api/v2/product/${code}.json?fields=${fields}`);
       req.headers = { "User-Agent": "LifeGameScriptable/1.0" };
       r = parseOff(await req.loadJSON());
     } catch (e) { /* offline: unten manuell */ }
-    if (r) { name = r.name; vals = r.vals; }
+    if (r) ({ name, vals, meta } = r);
     else vals = await askMacros();
   }
+  const warn = meta.ernaehrung === "nicht vegetarisch" ? "⚠️ Nicht vegetarisch!\n" : "";
 
   const names = listNotes("_Zutatenarchiv");
   let target = code ? names.find(n => getProp(read(`_Zutatenarchiv/${n}.md`), "barcode") === code) : null;
   if (!target) {
-    const i = await pick("Welche Zutat ist das?", ["➕ Neue Zutat", ...names], name || undefined);
+    const label = [name, meta.marke].filter(Boolean).join(" · ");
+    const i = await pick("Welche Zutat ist das?", ["➕ Neue Zutat", ...names], (warn + label) || undefined);
     target = i === 0 ? null : names[i - 1];
   }
 
   if (target) {
-    const path = `_Zutatenarchiv/${target}.md`, t = read(path), d = diff(t, vals);
-    const newCode = code && getProp(t, "barcode") !== code;
-    if (!d.length && !newCode) { await notify("Keine Unterschiede", target); return target; }
-    if (await pick(target, ["Aktualisieren", "Behalten"], d.length ? d.join("\n") : "Werte gleich. Barcode speichern?") === 0) {
-      let nt = t;
-      for (const k of Object.keys(vals)) nt = setProp(nt, k, fmt(vals[k]));
-      if (code) nt = setProp(nt, "barcode", code);
-      write(path, nt);
-    }
+    const path = `_Zutatenarchiv/${target}.md`, t = read(path), d = diff(t, vals, meta);
+    const changed = d.length || (code && getProp(t, "barcode") !== code) || (meta.bild && getProp(t, "bild") !== meta.bild);
+    if (!changed) { await notify("Keine Unterschiede", target); return target; }
+    if (await pick(target, ["Aktualisieren", "Behalten"], warn + (d.length ? d.join("\n") : "Werte gleich. Barcode/Bild speichern?")) === 0)
+      write(path, applyInfo(t, vals, meta, code));
     return target;
   }
 
-  const n = cleanName((await ask("Name der Zutat", [{ label: "Name", value: name }]))[0]);
+  const n = cleanName((await ask("Name der Zutat", [{ label: "Name", value: name }], warn || undefined))[0]);
   if (!n) throw new Cancel();
   const path = `_Zutatenarchiv/${n}.md`;
   if (exists(path)) { await notify("Existiert schon", n); return n; }
-  let t = read("_Templates/Zutat Template.md");
-  for (const k of MACROS) t = setProp(t, k, fmt(vals[k] ?? 0));
-  if (code) t = setProp(t, "barcode", code);
-  write(path, t);
-  await notify("✅ Zutat angelegt", n);
+  const full = Object.fromEntries(MACROS.map(k => [k, vals[k] ?? 0]));
+  write(path, applyInfo(read("_Templates/Zutat Template.md"), full, meta, code));
+  await notify(warn ? "⚠️ Zutat angelegt, nicht vegetarisch" : "✅ Zutat angelegt", n);
   return n;
 }
 
@@ -308,4 +363,4 @@ async function run(fn) {
   Script.complete();
 }
 
-module.exports = { run, mahlzeit, zutat, check, widget, parseJsonVals, getProp, setProp, insertMeal, medal, streak, essenOk, lernenOk, diff, parseOff, dateStr, cleanName };
+module.exports = { run, mahlzeit, zutat, check, widget, parseJsonVals, isBarcode, applyInfo, setImage, getProp, setProp, insertMeal, medal, streak, essenOk, lernenOk, diff, parseOff, dateStr, cleanName };
