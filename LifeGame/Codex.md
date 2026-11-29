@@ -6,7 +6,7 @@ tags:
 
 [[🏠 Hub]] · Synergien und RNG-Wissen, ein Eintrag pro Erkenntnis. Würfel kann ich nicht kontrollieren, die Glückswerte schon.
 
-**Neuer Eintrag:** Notiz in `_LifeGame/Codex/` anlegen, Vorlage `Codex Eintrag`. Ein Satz reicht.
+**Neuer Eintrag:** Notiz in `LifeGame/Codex/` anlegen, Vorlage `LifeGame – Codex-Eintrag`. Ein Satz reicht.
 **Freischalten:** 🔍 Vermutung → nach 3 passenden Runs ✅ bestätigt, sonst ❌ widerlegt. Runs verlinken den Eintrag unter `codex`.
 
 ```base

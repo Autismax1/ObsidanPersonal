@@ -1,6 +1,6 @@
 filters:
   and:
-    - file.inFolder("_Games/Brotato/Items")
+    - file.inFolder("Games/Brotato/Items")
 properties:
   note.tier:
     displayName: Tier

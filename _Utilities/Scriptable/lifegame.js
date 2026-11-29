@@ -117,6 +117,9 @@ function parseJsonVals(text) {
   return Object.fromEntries(MACROS.map(k => [k, Number(fmt(num(o[k])))]));
 }
 
+// Daily Notes liegen in Jahresordnern: _Daily/2026/2026-11-30.md
+const dailyPath = date => `_Daily/${date.slice(0, 4)}/${date}.md`;
+
 function dateStr(offset = 0, now = new Date()) {
   const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() + offset);
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
@@ -143,8 +146,8 @@ const listNotes = dir => FileManager.local().listContents(abs(dir))
   .filter(n => n.endsWith(".md")).map(n => n.slice(0, -3)).sort((a, b) => a.localeCompare(b, "de"));
 
 function ensureToday() {
-  const path = `_Daily/${dateStr()}.md`;
-  if (!exists(path)) write(path, read("_Templates/Daily Note.md"));
+  const path = dailyPath(dateStr());
+  if (!exists(path)) write(path, read("_Templates/Daily – Tagesnotiz.md"));
   return { path, text: read(path) };
 }
 
@@ -207,7 +210,7 @@ async function mahlzeit() {
   let what, kcal = 0, protein = 0;
 
   if (mode === 0) {
-    const rs = listNotes("_Rezepte").map(n => ({ n, t: read(`_Rezepte/${n}.md`) }))
+    const rs = listNotes("Ernährung/Rezepte").map(n => ({ n, t: read(`Ernährung/Rezepte/${n}.md`) }))
       .sort((a, b) => (getProp(b.t, "status") === "aktiv") - (getProp(a.t, "status") === "aktiv"));
     const r = rs[await pick("Welches Rezept?", rs.map(r => (getProp(r.t, "status") === "aktiv" ? "⭐ " : "") + r.n))];
     const [p] = await ask("Portionen", [{ label: "Portionen", value: 1, number: true }]);
@@ -217,14 +220,14 @@ async function mahlzeit() {
   } else if (mode === 1) {
     const parts = [];
     for (;;) {
-      const names = listNotes("_Zutatenarchiv");
+      const names = listNotes("Ernährung/Zutaten");
       const i = await pick(parts.length ? `Bisher: ${parts.length} Zutat(en)` : "Welche Zutat?", ["✅ Fertig", "➕ Neue Zutat anlegen", ...names]);
       if (i === 0) break;
       let name = names[i - 2];
       if (i === 1) {
         try { name = await zutat(); } catch (e) { if (e instanceof Cancel) continue; throw e; }
       }
-      const t = read(`_Zutatenarchiv/${name}.md`);
+      const t = read(`Ernährung/Zutaten/${name}.md`);
       const [g] = await ask(name, [{ label: "Gramm", number: true }], `${getProp(t, "kcal")} kcal · ${getProp(t, "protein")} g Protein pro 100 g`);
       kcal += num(getProp(t, "kcal")) * g / 100;
       protein += num(getProp(t, "protein")) * g / 100;
@@ -292,8 +295,8 @@ async function zutat(input) {
   }
   const warn = meta.ernaehrung === "nicht vegetarisch" ? "⚠️ Nicht vegetarisch!\n" : "";
 
-  const names = listNotes("_Zutatenarchiv");
-  let target = code ? names.find(n => getProp(read(`_Zutatenarchiv/${n}.md`), "barcode") === code) : null;
+  const names = listNotes("Ernährung/Zutaten");
+  let target = code ? names.find(n => getProp(read(`Ernährung/Zutaten/${n}.md`), "barcode") === code) : null;
   if (!target) {
     const label = [name, meta.marke].filter(Boolean).join(" · ");
     const i = await pick("Welche Zutat ist das?", ["➕ Neue Zutat", ...names], (warn + label) || undefined);
@@ -301,7 +304,7 @@ async function zutat(input) {
   }
 
   if (target) {
-    const path = `_Zutatenarchiv/${target}.md`, t = read(path), d = diff(t, vals, meta);
+    const path = `Ernährung/Zutaten/${target}.md`, t = read(path), d = diff(t, vals, meta);
     const changed = d.length || (code && getProp(t, "barcode") !== code) || (meta.bild && getProp(t, "bild") !== meta.bild);
     if (!changed) { await notify("Keine Unterschiede", target); return target; }
     if (await pick(target, ["Aktualisieren", "Behalten"], warn + (d.length ? d.join("\n") : "Werte gleich. Barcode/Bild speichern?")) === 0)
@@ -311,10 +314,10 @@ async function zutat(input) {
 
   const n = cleanName((await ask("Name der Zutat", [{ label: "Name", value: name }], warn || undefined))[0]);
   if (!n) throw new Cancel();
-  const path = `_Zutatenarchiv/${n}.md`;
+  const path = `Ernährung/Zutaten/${n}.md`;
   if (exists(path)) { await notify("Existiert schon", n); return n; }
   const full = Object.fromEntries(MACROS.map(k => [k, vals[k] ?? 0]));
-  write(path, applyInfo(read("_Templates/Zutat Template.md"), full, meta, code));
+  write(path, applyInfo(read("_Templates/Ernährung – Zutat.md"), full, meta, code));
   await notify(warn ? "⚠️ Zutat angelegt, nicht vegetarisch" : "✅ Zutat angelegt", n);
   return n;
 }
@@ -336,7 +339,7 @@ async function check(kind) {
 
 function widget() {
   const days = [];
-  for (let i = 0; i < 60; i++) { const p = `_Daily/${dateStr(-i)}.md`; days.push(exists(p) ? read(p) : null); }
+  for (let i = 0; i < 60; i++) { const p = dailyPath(dateStr(-i)); days.push(exists(p) ? read(p) : null); }
   const t = days[0] || "";
   const k = Math.round(num(getProp(t, "kcal"))), p = Math.round(num(getProp(t, "protein")));
   const w = new ListWidget();
@@ -363,4 +366,4 @@ async function run(fn) {
   Script.complete();
 }
 
-module.exports = { run, mahlzeit, zutat, check, widget, parseJsonVals, isBarcode, applyInfo, setImage, getProp, setProp, insertMeal, medal, streak, essenOk, lernenOk, diff, parseOff, dateStr, cleanName };
+module.exports = { dailyPath, run, mahlzeit, zutat, check, widget, parseJsonVals, isBarcode, applyInfo, setImage, getProp, setProp, insertMeal, medal, streak, essenOk, lernenOk, diff, parseOff, dateStr, cleanName };

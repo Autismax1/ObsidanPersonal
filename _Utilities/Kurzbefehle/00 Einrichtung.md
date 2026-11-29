@@ -49,14 +49,17 @@ Script.complete();
 
 ## 3. Testen
 1. FIT-Sync, dann **LG Mahlzeit** in Scriptable starten → `📦 Mealprep` → `📖 Rezept` → Overnight Oats → 1.
-2. In Obsidian `_Daily/<heute>.md` öffnen: Zeile unter 🍽️ Essen, `kcal: 638`, `protein: 21`.
+2. In Obsidian `_Daily/<Jahr>/<heute>.md` öffnen: Zeile unter 🍽️ Essen, `kcal: 638`, `protein: 21`.
 3. Testeintrag wieder löschen (oder behalten, wenn du heute schon Oats hattest).
 
 ## Was die Skripte machen
 - **LG Mahlzeit:** legt die Daily Note an, falls sie fehlt · Quelle wählen · Rezept × Portionen, Zutaten × Gramm (fehlende direkt anlegen) oder schätzen · Zeile unter 🍽️ Essen · zählt `kcal`/`protein` hoch · Mitteilung mit Medaille.
-- **LG Zutat:** Barcode (Open Food Facts) oder Werte → Zutat im Archiv wählen → Unterschiede zeigen und aktualisieren, oder neu aus `Zutat Template` anlegen. Merkt sich den Barcode (`barcode`-Property), beim nächsten Scan findet es die Zutat selbst.
+- **LG Zutat:** Barcode (Open Food Facts) oder Werte → Zutat im Archiv wählen → Unterschiede zeigen und aktualisieren, oder neu aus `Ernährung – Zutat` anlegen. Merkt sich den Barcode (`barcode`-Property), beim nächsten Scan findet es die Zutat selbst.
 - **LG Check:** `prep` / `einkauf` abfragen und abhaken, oder `kcal`: „Noch X kcal bis 🥇“.
 - **LG Widget:** kcal + Medaille, Protein, Essens- und Lern-Streak, Prep-Status. Tippen startet LG Mahlzeit.
+
+## Jahreswechsel
+Daily Notes liegen in `_Daily/<Jahr>/`. Am 1. Januar auf **jedem Gerät** in Obsidian → Einstellungen → Tagesnotizen den Ordner auf das neue Jahr stellen (z. B. `_Daily/2027`). Die Skripte und der Hub finden die Jahresordner selbst.
 
 ## Wenn etwas hakt
 - **„Kein Datei-Lesezeichen Vault“:** Schritt 1, Name genau `Vault`.

@@ -8,10 +8,11 @@ tags:
 
 ## Tage
 Daily Note öffnen, `kcal`, `protein`, `studium_min` eintragen, `prep` (Abend-Prep) und `einkauf` (Wocheneinkauf Grundvorrat) abhaken. Medaille und Streak rechnet die Tabelle. Auch an schlechten Tagen anlegen, sonst fehlt der Tag einfach.
+Neues Jahr: Tagesnotizen-Ordner in den Einstellungen auf `_Daily/<Jahr>` umstellen (auf jedem Gerät).
 ```base
 filters:
   and:
-    - file.inFolder("_Daily")
+    - file.path.startsWith("_Daily/")
 formulas:
   medaille: 'if(note.kcal >= 2500 && note.protein >= 120, "💎 Autor", if(note.kcal >= 2500, "🥇 Gold", if(note.kcal >= 2000, "🥈 Silber", if(note.kcal >= 1500, "🥉 Bronze", "—"))))'
   essen: 'if(note.kcal >= 1500, "🔥", if(note.freeze_essen, "🧊", "❌"))'

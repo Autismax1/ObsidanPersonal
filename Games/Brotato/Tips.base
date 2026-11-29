@@ -1,6 +1,6 @@
 filters:
   and:
-    - file.inFolder("_Games/Brotato/Tips")
+    - file.inFolder("Games/Brotato/Tips")
 properties:
   note.topic:
     displayName: Topic

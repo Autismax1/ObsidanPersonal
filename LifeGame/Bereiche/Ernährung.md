@@ -22,14 +22,14 @@ Minimum: **Bronze (1500 kcal)**. 2 Freezes pro Monat (`freeze_essen` in der Dail
 
 ## 🎲 Runs: Koch- / Mealprep-Session
 **Draft:** 3× d20 würfeln, 1 aussuchen. 1 freier Reroll pro Woche.
-Danach mit Vorlage `LifeGame Run` loggen (`bereich: "[[Ernährung]]"`).
+Danach mit Vorlage `LifeGame – Run` loggen (`bereich: "[[Ernährung]]"`).
 
 %% col-start %%
 %% col-break:b:secondary,sb:1,bc:muted %%
 **⚪ Common · 1–12**
 1. Neues Gemüse
 2. Neues Gewürz / neue Gewürzmischung
-3. Zufälliges Rezept aus `_Rezepte`
+3. Zufälliges Rezept aus `Ernährung/Rezepte`
 4. Protein-Swap (Tofu ↔ Tempeh / Seitan / Linsen / Bohnen)
 5. Doppelte Portion → Mealprep
 6. Kalorienbooster: +1 kcal-dichte Zutat (Nüsse, Öl, Erdnussbutter)

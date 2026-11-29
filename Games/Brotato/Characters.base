@@ -1,6 +1,6 @@
 filters:
   and:
-    - file.inFolder("_Games/Brotato/Characters")
+    - file.inFolder("Games/Brotato/Characters")
 properties:
   note.dlc:
     displayName: DLC

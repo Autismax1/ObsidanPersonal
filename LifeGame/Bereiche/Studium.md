@@ -14,7 +14,8 @@ XP-Stand: [[Studium Roadmap.canvas|Studium Roadmap]]
 ```base
 filters:
   and:
-    - file.inFolder("_Studium")
+    - file.inFolder("Studium")
+    - file.hasTag("lifegame/track")
 properties:
   file.name:
     displayName: Modul
@@ -47,7 +48,7 @@ Minimum: **25 min** lernen (`studium_min` in der Daily Note). 2 Freezes pro Mona
 1. **Fach (d6):** 1–2 [[Software Engineering|SE]] · 3–4 [[Architektur von Rechnersystemen und Betriebssystemkonzepte und verteilte Systeme|ARBKVS]] · 5–6 [[Digitale Signalverarbeitung|DSV]]
    RNG beeinflussen: Fach mit der nächsten Prüfung bekommt mehr Seiten (z. B. 1–4).
 2. **Draft:** 3× d20, 1 aussuchen. 1 freier Reroll pro Woche.
-3. Danach mit Vorlage `LifeGame Run` loggen (`bereich: "[[Studium]]"`).
+3. Danach mit Vorlage `LifeGame – Run` loggen (`bereich: "[[Studium]]"`).
 
 %% col-start %%
 %% col-break:b:secondary,sb:1,bc:muted %%

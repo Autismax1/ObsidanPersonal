@@ -16,14 +16,14 @@ tags:
 Jede Session ist ein Run. Vorher optional einen **Modifier** wählen oder würfeln, danach kurz bewerten.
 - Bewertung: `1` Bad · `2` Ok · `3` Gut · `4` Godrun
 - Notieren, was den Run vermutlich beeinflusst hat → Muster wandern in den [[Codex]].
-- Vorlage: `LifeGame Run`
+- Vorlage: `LifeGame – Run`
 
 ## ⏱️ Tracks (Trackmania / Trials)
 Feste Benchmarks, zu denen ich zurückkehre.
 - Medaillen vorher festlegen: 🥉 Bronze · 🥈 Silber · 🥇 Gold · 💎 Autor
 - **Splits:** Track in Sektoren teilen, um zu sehen, *wo* ich Zeit/Punkte verliere.
 - **Ninja Tracks:** Ankommen ist die Medaille.
-- Vorlage: `LifeGame Track`
+- Vorlage: `LifeGame – Track`
 
 ## 🎯 Farming (Loot)
 Für Ziele, die eher Wahrscheinlichkeit als Können sind.
@@ -37,7 +37,7 @@ Eine winzige tägliche Mindestaktion pro Bereich.
 
 ## 🏙️ Stadtansicht (Cities / Transport Fever)
 Wöchentlicher Blick aufs System: Routinen = Straßen, Energie = Stromnetz, wiederkehrende Probleme = Stau.
-Ich repariere nicht Tage, sondern das Layout. Vorlage: `LifeGame Wochenreview`
+Ich repariere nicht Tage, sondern das Layout. Vorlage: `LifeGame – Wochenreview`
 
 ## 🏆 Achievements
 Nur für Bereiche, die mich schon gepackt haben. Auch versteckte und alberne. → [[Achievements]]

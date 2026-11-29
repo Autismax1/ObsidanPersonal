@@ -1,6 +1,6 @@
 filters:
   and:
-    - file.inFolder("_Games/Brotato/Weapons")
+    - file.inFolder("Games/Brotato/Weapons")
 properties:
   note.type:
     displayName: Type
