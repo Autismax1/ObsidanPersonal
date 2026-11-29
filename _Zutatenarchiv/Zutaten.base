@@ -1,0 +1,49 @@
+filters:
+  and:
+    - file.hasTag("zutat")
+formulas:
+  diaet: 'if(note.ernaehrung == "vegan", "🌱 vegan", if(note.ernaehrung == "vegetarisch", "🥚 vegetarisch", if(note.ernaehrung == "nicht vegetarisch", "⚠️ nicht vegetarisch", "—")))'
+properties:
+  file.name:
+    displayName: Zutat
+  note.marke:
+    displayName: Marke
+  note.kcal:
+    displayName: kcal / 100 g
+  note.protein:
+    displayName: Protein / 100 g
+  formula.diaet:
+    displayName: Ernährung
+  note.packung:
+    displayName: Packung
+  note.nutriscore:
+    displayName: Nutri-Score
+  note.nova:
+    displayName: NOVA
+views:
+  - type: cards
+    name: Karten
+    image: note.bild
+    order:
+      - file.name
+      - marke
+      - kcal
+      - protein
+      - formula.diaet
+    sort:
+      - property: file.name
+        direction: ASC
+  - type: table
+    name: Tabelle
+    order:
+      - file.name
+      - marke
+      - kcal
+      - protein
+      - formula.diaet
+      - packung
+      - nutriscore
+      - nova
+    sort:
+      - property: file.name
+        direction: ASC

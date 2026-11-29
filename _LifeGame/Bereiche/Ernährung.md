@@ -5,7 +5,7 @@ streak_minimum: 1500 kcal
 ---
 # 🍽️ Ernährung
 
-[[🏠 Hub]] · Modi: 🔥 Streak · ⏱️ Tagesmedaille · 🎲 Runs · 🎯 Farming · 🛒 [[Shop]] · 📖 [[Item-Kompendium]] · 📚 [[Rezeptbuch.base|Rezeptbuch]]
+[[🏠 Hub]] · Modi: 🔥 Streak · ⏱️ Tagesmedaille · 🎲 Runs · 🎯 Farming · 🛒 [[Shop]] · 📖 [[Item-Kompendium]] · 📚 [[Rezeptbuch.base|Rezeptbuch]] · 🥕 [[Zutaten.base|Zutaten]]
 
 **Ziel:** ~2500 kcal, ≥120 g Protein, nur vegetarisch/vegan. **kcal schlägt Protein.**
 Alles zählt: selbst gekocht, Mealprep, auswärts, Lieferung, eingeladen, Snacks.
