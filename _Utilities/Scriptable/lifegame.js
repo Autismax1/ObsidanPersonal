@@ -82,7 +82,12 @@ function root() {
 const abs = rel => FileManager.local().joinPath(root(), rel);
 const exists = rel => FileManager.local().fileExists(abs(rel));
 const read = rel => FileManager.local().readString(abs(rel));
-const write = (rel, text) => FileManager.local().writeString(abs(rel), text);
+// Git synct keine leeren Ordner (z. B. _Daily), darum fehlende Ordner vorher anlegen.
+function write(rel, text) {
+  const f = FileManager.local(), p = abs(rel), dir = p.slice(0, p.lastIndexOf("/"));
+  if (!f.fileExists(dir)) f.createDirectory(dir, true);
+  f.writeString(p, text);
+}
 const listNotes = dir => FileManager.local().listContents(abs(dir))
   .filter(n => n.endsWith(".md")).map(n => n.slice(0, -3)).sort((a, b) => a.localeCompare(b, "de"));
 
