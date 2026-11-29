@@ -2,39 +2,76 @@
 tags:
   - rezept
   - rezept/vegan
-  - "#frühstück"
+status: aktiv
+mahlzeit: frühstück
+portionen: 1
+zeit_min:
+kcal: 638
+protein: 20.8
+kh: 70.6
+fett: 27.3
+ballaststoffe: 13.8
+bewertung:
 ---
-## Kalorien: ==638kcal==
-## Kohlenhydrate(1g = 4kcal): ==70,6g==
-## Proteine (1g = 4kcal): ==20,8g==
-## Fette (1g = 9kcal): ==27,3g==
-## Ballaststoffe (1g = 2kcal): ==13,8==
----
+%% Zahlen nur in den Properties pflegen (pro Portion). Tag: rezept/vegan oder rezept/vegetarisch. status: aktiv · testen · archiv %%
+%% col-start %%
+%% col-break:b:orange-soft,sb:1,bc:orange %%
+🔥 **`= this.kcal` kcal**
+%% col-break:b:blue-soft,sb:1,bc:blue %%
+💪 **`= this.protein` g Protein**
+%% col-break:b:secondary,sb:1,bc:muted %%
+⏱️ **`= this.zeit_min` min** · `= this.portionen` Portion(en)
+%% col-break:b:secondary,sb:1,bc:muted %%
+**`= choice(this.protein / this.kcal * 100 >= 10, "🟡 Legendary", choice(this.protein / this.kcal * 100 >= 5, "🔵 Rare", "⚪ Common"))`** · `= round(this.protein / this.kcal * 100, 1)` g / 100 kcal
+%% col-end %%
 
-## Zutaten (1Portion)
+%% col-start %%
+%% col-break:40,sb:1 %%
+### Zutaten
 | Menge    | Zutat                     |
 | -------- | ------------------------- |
 | 71g      | [[Haferflocken]]          |
-| 20g      | [[Chaisamen]]             |
+| 20g      | [[Chiasamen]]             |
 | 5g       | [[Leinsamen]]             |
 | ~25g     | [[Erdnussbutter]]         |
 | 100g     | [[Sojajoghurt]]           |
 | 200ml    | [[Hafermilch 3,5%]]       |
 | 2Hände   | [[Tiefkühl Heidelbeeren]] |
 | Spritzer | [[Agavendicksaft]]        |
-
----
-## Zubereitung
+%% col-break:60,sb:1 %%
+### Zubereitung
 1. Haferflocken, Chiasamen, Leinsamen und Erdnussbutter in Container geben
 2. Sojajoghurt & Hafermilch drüber geben
 3. ordentlich verrühren
 4. Heidelbeeren drüber geben
 5. Agavendicksaft drüber verteilen
----
-## Meal Prep
-==Jeden Abend zubereiten==
-==Jeden Morgen genießen==
+%% col-end %%
 
----
-## Infos Einkaufsliste
+%% col-start %%
+%% col-break:b:green-soft,sb:1,bc:green %%
+**📦 Mealprep**
+Jeden Abend zubereiten
+Jeden Morgen genießen
+%% col-break:b:yellow-soft,sb:1,bc:yellow %%
+**🛒 Einkauf** → [[Shop]]
 1 Packung Haferflocken (500g) reicht für genau 1 Woche (7 Tage)
+%% col-end %%
+
+### 🎲 Varianten
+- 
+
+### Runs mit diesem Rezept
+```base
+filters:
+  and:
+    - file.hasTag("lifegame/run")
+    - file.hasLink(this.file)
+views:
+  - type: table
+    name: Runs
+    order:
+      - file.name
+      - datum
+      - modifier
+      - rating
+```

@@ -5,7 +5,7 @@ streak_minimum: 1500 kcal
 ---
 # 🍽️ Ernährung
 
-[[🏠 Hub]] · Modi: 🔥 Streak · ⏱️ Tagesmedaille · 🎲 Runs · 🎯 Farming · 🛒 [[Shop]] · 📖 [[Item-Kompendium]]
+[[🏠 Hub]] · Modi: 🔥 Streak · ⏱️ Tagesmedaille · 🎲 Runs · 🎯 Farming · 🛒 [[Shop]] · 📖 [[Item-Kompendium]] · 📚 [[Rezeptbuch.base|Rezeptbuch]]
 
 **Ziel:** ~2500 kcal, ≥120 g Protein, nur vegetarisch/vegan. **kcal schlägt Protein.**
 Alles zählt: selbst gekocht, Mealprep, auswärts, Lieferung, eingeladen, Snacks.
@@ -28,7 +28,7 @@ Danach mit Vorlage `LifeGame Run` loggen (`bereich: Ernährung`).
 | --- | -------- |
 | ⚪ 1 | Neues Gemüse |
 | ⚪ 2 | Neues Gewürz / neue Gewürzmischung |
-| ⚪ 3 | Zufälliges Rezept aus `_Utilities/Rezepte` |
+| ⚪ 3 | Zufälliges Rezept aus `_Rezepte` |
 | ⚪ 4 | Protein-Swap (Tofu ↔ Tempeh / Seitan / Linsen / Bohnen) |
 | ⚪ 5 | Doppelte Portion → Mealprep |
 | ⚪ 6 | Kalorienbooster: +1 kcal-dichte Zutat (Nüsse, Öl, Erdnussbutter) |

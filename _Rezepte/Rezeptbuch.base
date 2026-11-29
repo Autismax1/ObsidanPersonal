@@ -1,0 +1,32 @@
+filters:
+  and:
+    - file.hasTag("rezept")
+formulas:
+  pro_100kcal: (note.protein / note.kcal * 100).toFixed(1)
+  seltenheit: if(note.protein / note.kcal * 100 >= 10, "🟡 Legendary", if(note.protein / note.kcal * 100 >= 5, "🔵 Rare", "⚪ Common"))
+views:
+  - type: table
+    name: Aktiv
+    filters:
+      and:
+        - status == "aktiv"
+    order:
+      - file.name
+      - mahlzeit
+      - kcal
+      - protein
+      - formula.seltenheit
+      - formula.pro_100kcal
+  - type: table
+    name: Alle
+    order:
+      - file.name
+      - status
+      - mahlzeit
+      - kcal
+      - protein
+      - formula.seltenheit
+      - formula.pro_100kcal
+    sort:
+      - property: protein
+        direction: DESC

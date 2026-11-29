@@ -2,14 +2,32 @@
 tags:
   - rezept
   - rezept/vegan
+status: archiv
+mahlzeit: hauptgericht
+portionen: 1
+zeit_min:
+kcal: 923
+protein: 30.6
+kh: 103.8
+fett: 39.8
+ballaststoffe: 13.6
+bewertung:
 ---
-## Kalorien: ==923kcal==
-## Kohlenhydrate(1g = 4kcal): ==103,8g==
-## Proteine (1g = 4kcal): ==30,6g==
-## Fette (1g = 9kcal): ==39,8g==
-## Ballaststoffe (1g = 2kcal): ==13,6g==
----
-## Zutaten (1Portion)
+%% Zahlen nur in den Properties pflegen (pro Portion). Tag: rezept/vegan oder rezept/vegetarisch. status: aktiv · testen · archiv %%
+%% col-start %%
+%% col-break:b:orange-soft,sb:1,bc:orange %%
+🔥 **`= this.kcal` kcal**
+%% col-break:b:blue-soft,sb:1,bc:blue %%
+💪 **`= this.protein` g Protein**
+%% col-break:b:secondary,sb:1,bc:muted %%
+⏱️ **`= this.zeit_min` min** · `= this.portionen` Portion(en)
+%% col-break:b:secondary,sb:1,bc:muted %%
+**`= choice(this.protein / this.kcal * 100 >= 10, "🟡 Legendary", choice(this.protein / this.kcal * 100 >= 5, "🔵 Rare", "⚪ Common"))`** · `= round(this.protein / this.kcal * 100, 1)` g / 100 kcal
+%% col-end %%
+
+%% col-start %%
+%% col-break:40,sb:1 %%
+### Zutaten
 | Menge    | Zutat               |
 | -------- | ------------------- |
 | 100g     | [[Basmati Reis]]    |
@@ -25,9 +43,8 @@ tags:
 | 50 ml    | [[Gemüsebrühe]]     |
 | 1 Zehe   | [[Knoblauch]]       |
 | 1 EL     | [[Sesamöl]]         |
-
----
-## Zubereitung
+%% col-break:60,sb:1 %%
+### Zubereitung
 1. Reis waschen
 2. Reis in Reiskocher kochen
 3. Tofu trocknen und würfeln
@@ -48,11 +65,32 @@ tags:
 18. Kokosmilch & Brühe angießen. Kurz Aufkochen
 19. Bei Mittlerer Hitze köcheln
 20. Tofu dazugeben und unterheben
+%% col-end %%
 
----
-## Meal Prep
+%% col-start %%
+%% col-break:b:green-soft,sb:1,bc:green %%
+**📦 Mealprep**
 Idealerweise 4 Portionen vorkochen 
 1 direkt essen, die anderen 3 für die nächsten 3 Tage
+%% col-break:b:yellow-soft,sb:1,bc:yellow %%
+**🛒 Einkauf** → [[Shop]]
+%% col-end %%
 
----
-## Infos Einkaufsliste
+### 🎲 Varianten
+- 
+
+### Runs mit diesem Rezept
+```base
+filters:
+  and:
+    - file.hasTag("lifegame/run")
+    - file.hasLink(this.file)
+views:
+  - type: table
+    name: Runs
+    order:
+      - file.name
+      - datum
+      - modifier
+      - rating
+```

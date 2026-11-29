@@ -24,7 +24,7 @@ tags:
 - [ ] **Glücks-Roll** – geplantes Item im Angebot
 - [ ] **Auswärtssieg** – auswärts gegessen und trotzdem Gold
 - [ ] **Legendär** – 🟡 Item ins [[Item-Kompendium]] aufgenommen
-- [ ] **Archivar** – 10 Rezepte in `_Utilities/Rezepte`
+- [ ] **Archivar** – 10 Rezepte in `_Rezepte`
 
 ## Studium
 - [ ] **Erster Lernrun** – einen Studium-Run geloggt

@@ -28,8 +28,8 @@ tags:
 ## 🔒 Gesperrte Items (Grundvorrat)
 - [[Naturtofu]]
 - Kichererbsen (Dose)
-- Haferflocken
-- Tiefkühlheidelbeeren
+- [[Haferflocken]]
+- [[Tiefkühl Heidelbeeren]]
 - Nudeln
 
 ## Shop-Log

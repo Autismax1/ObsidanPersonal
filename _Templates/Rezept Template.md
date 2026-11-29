@@ -1,26 +1,65 @@
 ---
 tags:
   - rezept
-  - rezept/omnivor
   - rezept/vegan
-  - rezept/vegetarisch
+status: testen
+mahlzeit:
+portionen: 1
+zeit_min:
+kcal:
+protein:
+kh:
+fett:
+ballaststoffe:
+bewertung:
 ---
-## Kalorien: ==kcal==
-## Kohlenhydrate(1g = 4kcal): ==g==
-## Proteine (1g = 4kcal): ==g==
-## Fette (1g = 9kcal): ==g==
-## Ballaststoffe (1g = 2kcal): ==g==
----
-## Zutaten (1Portion)
+%% Zahlen nur in den Properties pflegen (pro Portion). Tag: rezept/vegan oder rezept/vegetarisch. status: aktiv · testen · archiv %%
+%% col-start %%
+%% col-break:b:orange-soft,sb:1,bc:orange %%
+🔥 **`= this.kcal` kcal**
+%% col-break:b:blue-soft,sb:1,bc:blue %%
+💪 **`= this.protein` g Protein**
+%% col-break:b:secondary,sb:1,bc:muted %%
+⏱️ **`= this.zeit_min` min** · `= this.portionen` Portion(en)
+%% col-break:b:secondary,sb:1,bc:muted %%
+**`= choice(this.protein / this.kcal * 100 >= 10, "🟡 Legendary", choice(this.protein / this.kcal * 100 >= 5, "🔵 Rare", "⚪ Common"))`** · `= round(this.protein / this.kcal * 100, 1)` g / 100 kcal
+%% col-end %%
+
+%% col-start %%
+%% col-break:40,sb:1 %%
+### Zutaten
 | Menge | Zutat |
 | ----- | ----- |
 |       |       |
+%% col-break:60,sb:1 %%
+### Zubereitung
+1. 
+%% col-end %%
 
----
-## Zubereitung
+%% col-start %%
+%% col-break:b:green-soft,sb:1,bc:green %%
+**📦 Mealprep**
 
----
-## Meal Prep
+%% col-break:b:yellow-soft,sb:1,bc:yellow %%
+**🛒 Einkauf** → [[Shop]]
 
----
-## Infos Einkaufsliste
+%% col-end %%
+
+### 🎲 Varianten
+- 
+
+### Runs mit diesem Rezept
+```base
+filters:
+  and:
+    - file.hasTag("lifegame/run")
+    - file.hasLink(this.file)
+views:
+  - type: table
+    name: Runs
+    order:
+      - file.name
+      - datum
+      - modifier
+      - rating
+```
