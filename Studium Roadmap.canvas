@@ -9,6 +9,25 @@
 		{"id":"1b757ee7646ae5c7","type":"text","text":"[[Digitalisierung & Innovation]] (DigiInno) - 6 CP","x":1280,"y":70,"width":340,"height":70,"color":"4"},
 		{"id":"3604d9f7e7a3453c","type":"text","text":"[[Datenbanken & Webtechnologien II]] (DBWT II) - 6 CP","x":1280,"y":160,"width":340,"height":70,"color":"4"},
 		{"id":"bec56d5f87fc1c11","type":"text","text":"[[Software Testing]] (SWT) - 6 CP","x":1280,"y":250,"width":340,"height":70,"color":"4"},
+		{"id":"1da1d84bfb99a3d1","type":"text","text":"[[Grundlagen in Programmiersprachen]] (GIP) - 10 CP","x":20,"y":70,"width":320,"height":70,"color":"4"},
+		{
+			"id":"legend0000000001",
+			"type":"text",
+			"text":"# Studium Roadmap\n**Erreicht:** 95 CP (I 31 · II 29 · III 17 · IV 18)\n🟩 grün = bestanden (zählt zu den CP) · 🟧 orange / 🟥 rot = noch offen · gestrichelt = freier Platz",
+			"styleAttributes":{"border":"invisible"},
+			"x":0,
+			"y":-170,
+			"width":2460,
+			"height":130
+		},
+		{"id":"c5990a3cc7148d0b","type":"text","text":"[[Theoretische Informatik]] (TI) - 8 CP","x":20,"y":160,"width":320,"height":70,"color":"4"},
+		{"id":"9ca574d13db40444","type":"text","text":"[[Softskill I]] - 2 CP","x":20,"y":250,"width":320,"height":70,"color":"4"},
+		{"id":"61d24a56b29f3121","type":"text","text":"[[Softskill II]] - 2 CP","x":20,"y":340,"width":320,"height":70,"color":"4"},
+		{"id":"0c0e9fdf68fdbc63","type":"text","text":"[[Höhere Mathematik I]] (HöMa I) - 9 CP","x":20,"y":430,"width":320,"height":70,"color":"4"},
+		{"id":"a0ab99f8114ed141","type":"text","text":"[[Algorithmen & Datenstrukturen]] (ADS) - 8 CP","x":440,"y":70,"width":320,"height":70,"color":"4"},
+		{"id":"ec52cd8cdadf0739","type":"text","text":"[[Datennetze & IT-Sicherheit]] (DNIS)- 8 CP","x":440,"y":160,"width":320,"height":70,"color":"4"},
+		{"id":"fc5834baa37acc72","type":"text","text":"[[Theoretische Informatik & Logik]] (TILO) - 7 CP","x":440,"y":250,"width":320,"height":70,"color":"4"},
+		{"id":"098c11fc8baef434","type":"text","text":"[[Objektorientiere Programmierung]] (OOP) - 5 CP","x":860,"y":70,"width":320,"height":70,"color":"4"},
 		{
 			"id":"f3abf3b52249f233",
 			"type":"text",
@@ -31,30 +50,22 @@
 			"height":70,
 			"color":"1"
 		},
-		{"id":"1da1d84bfb99a3d1","type":"text","text":"[[Grundlagen in Programmiersprachen]] (GIP) - 10 CP","x":20,"y":70,"width":320,"height":70,"color":"4"},
-		{"id":"c5990a3cc7148d0b","type":"text","text":"[[Theoretische Informatik]] (TI) - 8 CP","x":20,"y":160,"width":320,"height":70,"color":"4"},
-		{"id":"9ca574d13db40444","type":"text","text":"[[Softskill I]] - 2 CP","x":20,"y":250,"width":320,"height":70,"color":"4"},
-		{"id":"61d24a56b29f3121","type":"text","text":"[[Softskill II]] - 2 CP","x":20,"y":340,"width":320,"height":70,"color":"4"},
-		{"id":"0c0e9fdf68fdbc63","type":"text","text":"[[Höhere Mathematik I]] (HöMa I) - 9 CP","x":20,"y":430,"width":320,"height":70,"color":"4"},
-		{"id":"a0ab99f8114ed141","type":"text","text":"[[Algorithmen & Datenstrukturen]] (ADS) - 8 CP","x":440,"y":70,"width":320,"height":70,"color":"4"},
-		{"id":"ec52cd8cdadf0739","type":"text","text":"[[Datennetze & IT-Sicherheit]] (DNIS)- 8 CP","x":440,"y":160,"width":320,"height":70,"color":"4"},
-		{"id":"fc5834baa37acc72","type":"text","text":"[[Theoretische Informatik & Logik]] (TILO) - 7 CP","x":440,"y":250,"width":320,"height":70,"color":"4"},
 		{"id":"557d3c5c5ecb19af","type":"text","text":"[[Höhere Mathematik II]] (HöMa II) - 6 CP","x":440,"y":340,"width":320,"height":70,"color":"4"},
-		{"id":"098c11fc8baef434","type":"text","text":"[[Objektorientiere Programmierung]] (OOP) - 5 CP","x":860,"y":70,"width":320,"height":70,"color":"4"},
 		{"id":"db8bc4b8fb256622","type":"text","text":"[[Betriebswirtschaftslehre]] (BWL) - 4 CP","x":860,"y":160,"width":320,"height":70,"color":"4"},
+		{
+			"id":"27902ed37cfb80e6",
+			"type":"text",
+			"text":"*offen*",
+			"styleAttributes":{"border":"dashed","textAlign":"center"},
+			"x":1720,
+			"y":160,
+			"width":320,
+			"height":70,
+			"color":"1"
+		},
+		{"id":"5b82bfeb78c0ef73","type":"text","text":"Digitale Signalverarbeitung\n(DSV) - 6 CP","x":1720,"y":70,"width":320,"height":70,"color":"2"},
 		{"id":"e900b4a3184faec1","type":"text","text":"[[Datenbanken & Webtechnologien]] (DBWT) - 8 CP","x":860,"y":250,"width":320,"height":70,"color":"4"},
 		{"id":"0603f2db75390b28","type":"text","text":"[[Software Engineering]] (SE) - 5 CP","x":860,"y":340,"width":320,"height":70,"color":"2"},
-		{"id":"8bb3f99e91fc147a","type":"text","text":"[[Architektur von Rechnersystemen und Betriebssystemkonzepte und verteilte Systeme]]\n(ARBK) - 8 CP","x":860,"y":430,"width":320,"height":120,"color":"2"},
-		{
-			"id":"legend0000000001",
-			"type":"text",
-			"text":"# Studium Roadmap\n**Erreicht:** 95 CP (I 31 · II 29 · III 17 · IV 18)\n🟩 grün = bestanden (zählt zu den CP) · 🟧 orange / 🟥 rot = noch offen · gestrichelt = freier Platz",
-			"styleAttributes":{"border":"invisible"},
-			"x":0,
-			"y":-170,
-			"width":2460,
-			"height":130
-		},
 		{
 			"id":"c35d1ed44e6c1647",
 			"type":"text",
@@ -78,18 +89,6 @@
 			"color":"1"
 		},
 		{
-			"id":"27902ed37cfb80e6",
-			"type":"text",
-			"text":"*offen*",
-			"styleAttributes":{"border":"dashed","textAlign":"center"},
-			"x":1720,
-			"y":160,
-			"width":320,
-			"height":70,
-			"color":"1"
-		},
-		{"id":"5b82bfeb78c0ef73","type":"text","text":"Digitale Signalverarbeitung\n(DSV) - 6 CP","x":1720,"y":70,"width":320,"height":70,"color":"2"},
-		{
 			"id":"ba6fc7aeee34af07",
 			"type":"text",
 			"text":"*offen*",
@@ -100,7 +99,8 @@
 			"height":70,
 			"color":"1"
 		},
-		{"id":"a1bd1924cf645dbe","type":"text","text":"Interdisziplinar Projekt (IP) - 6 CP: ","x":1720,"y":430,"width":320,"height":70,"color":"1"}
+		{"id":"a1bd1924cf645dbe","type":"text","text":"Interdisziplinar Projekt (IP) - 6 CP: ","x":1720,"y":430,"width":320,"height":70,"color":"1"},
+		{"id":"8bb3f99e91fc147a","type":"text","text":"[[Architektur von Rechnersystemen und Betriebssystemkonzepte und verteilte Systeme]]\n(ARBKVS) - 8 CP","x":860,"y":430,"width":320,"height":120,"color":"2"}
 	],
 	"edges":[
 		{
