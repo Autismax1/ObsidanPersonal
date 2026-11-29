@@ -1,0 +1,284 @@
+// LifeGame für Scriptable. Die Einstiegs-Skripte laden diese Datei per importModule aus dem Vault,
+// so kommen Updates einfach per FIT-Sync aufs Gerät. Anleitung: _Utilities/Kurzbefehle/00 Einrichtung.md
+
+const BOOKMARK = "Vault";
+const SOURCES = ["🍳 selbst", "📦 Mealprep", "🍽️ auswärts", "🛵 Lieferung", "🎉 eingeladen", "🍫 Snack"];
+const MACROS = ["kcal", "protein", "kh", "fett", "ballaststoffe"];
+const GOAL_KCAL = 2500, GOAL_PROTEIN = 120;
+
+class Cancel extends Error {}
+
+// ---------- reine Helfer (ohne Scriptable, in Node testbar) ----------
+const esc = s => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const num = v => { const n = parseFloat(String(v ?? "").replace(",", ".")); return isNaN(n) ? 0 : n; };
+const fmt = n => String(Math.round(n * 10) / 10);
+
+function getProp(text, key) {
+  const fm = (text.match(/^---\n([\s\S]*?)\n---/) || [, ""])[1];
+  const m = fm.match(new RegExp("^" + esc(key) + ":[ \\t]*(.*)$", "m"));
+  return m ? m[1].trim() : null;
+}
+
+function setProp(text, key, value) {
+  const line = `${key}: ${value}`;
+  const m = text.match(/^---\n([\s\S]*?)\n---/);
+  if (!m) return `---\n${line}\n---\n` + text;
+  const re = new RegExp("^" + esc(key) + ":.*$", "m");
+  const fm = re.test(m[1]) ? m[1].replace(re, () => line) : m[1] + "\n" + line;
+  return text.replace(m[0], () => `---\n${fm}\n---`);
+}
+
+// Neue Essens-Zeile ans Ende des Abschnitts 🍽️ Essen (direkt vor 🌙 Prep).
+function insertMeal(text, line) {
+  const i = text.search(/\n+## 🌙/);
+  if (i < 0) return text.replace(/\n*$/, "\n" + line + "\n");
+  return text.slice(0, i) + "\n" + line + "\n" + text.slice(i).replace(/^\n+/, "\n");
+}
+
+function medal(kcal, protein) {
+  if (kcal >= GOAL_KCAL && protein >= GOAL_PROTEIN) return "💎";
+  if (kcal >= 2500) return "🥇";
+  if (kcal >= 2000) return "🥈";
+  if (kcal >= 1500) return "🥉";
+  return "";
+}
+
+const essenOk = t => num(getProp(t, "kcal")) >= 1500 || getProp(t, "freeze_essen") === "true";
+const lernenOk = t => num(getProp(t, "studium_min")) >= 25 || getProp(t, "freeze_studium") === "true";
+
+// notes[0] = heute, notes[1] = gestern, … (null = keine Note). Heute zählt erst, wenn erfüllt.
+function streak(notes, ok) {
+  let i = notes[0] && ok(notes[0]) ? 0 : 1, n = 0;
+  for (; i < notes.length && notes[i] && ok(notes[i]); i++) n++;
+  return n;
+}
+
+function diff(text, vals) {
+  return MACROS.filter(k => vals[k] !== undefined && num(getProp(text, k)) !== vals[k])
+    .map(k => `${k}: ${getProp(text, k) || "—"} → ${fmt(vals[k])}`);
+}
+
+function parseOff(json) {
+  if (!json || json.status !== 1 || !json.product) return null;
+  const n = json.product.nutriments || {};
+  const vals = { kcal: n["energy-kcal_100g"], protein: n.proteins_100g, kh: n.carbohydrates_100g, fett: n.fat_100g, ballaststoffe: n.fiber_100g };
+  for (const k of MACROS) vals[k] = Number(fmt(num(vals[k])));
+  return { name: json.product.product_name || "", vals };
+}
+
+function dateStr(offset = 0, now = new Date()) {
+  const d = new Date(now.getFullYear(), now.getMonth(), now.getDate() + offset);
+  return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+}
+
+const cleanName = s => s.replace(/[\\/:*?"<>|#^[\]]/g, "").trim();
+
+// ---------- Dateien (Scriptable) ----------
+function root() {
+  const f = FileManager.local();
+  if (!f.bookmarkExists(BOOKMARK)) throw new Error('Kein Datei-Lesezeichen "Vault". Scriptable → Einstellungen → Datei-Lesezeichen → Vault-Ordner wählen, Name: Vault');
+  return f.bookmarkedPath(BOOKMARK);
+}
+const abs = rel => FileManager.local().joinPath(root(), rel);
+const exists = rel => FileManager.local().fileExists(abs(rel));
+const read = rel => FileManager.local().readString(abs(rel));
+const write = (rel, text) => FileManager.local().writeString(abs(rel), text);
+const listNotes = dir => FileManager.local().listContents(abs(dir))
+  .filter(n => n.endsWith(".md")).map(n => n.slice(0, -3)).sort((a, b) => a.localeCompare(b, "de"));
+
+function ensureToday() {
+  const path = `_Daily/${dateStr()}.md`;
+  if (!exists(path)) write(path, read("_Templates/Daily Note.md"));
+  return { path, text: read(path) };
+}
+
+// ---------- Oberfläche ----------
+async function pick(title, options, message) {
+  const a = new Alert();
+  a.title = title;
+  if (message) a.message = message;
+  options.forEach(o => a.addAction(o));
+  a.addCancelAction("Abbrechen");
+  const i = await a.presentSheet();
+  if (i < 0) throw new Cancel();
+  return i;
+}
+
+async function ask(title, fields, message) {
+  const a = new Alert();
+  a.title = title;
+  if (message) a.message = message;
+  fields.forEach(f => {
+    const t = a.addTextField(f.label, f.value != null ? String(f.value) : "");
+    if (f.number) t.setDecimalPadKeyboard();
+  });
+  a.addAction("OK");
+  a.addCancelAction("Abbrechen");
+  if (await a.presentAlert() < 0) throw new Cancel();
+  return fields.map((f, i) => f.number ? num(a.textFieldValue(i)) : a.textFieldValue(i).trim());
+}
+
+async function notify(title, body, script, params) {
+  const n = new Notification();
+  n.title = title;
+  n.body = body;
+  if (script) {
+    const q = params ? "?" + Object.entries(params).map(([k, v]) => `${k}=${encodeURIComponent(v)}`).join("&") : "";
+    n.openURL = `scriptable:///run/${encodeURIComponent(script)}${q}`;
+  }
+  await n.schedule();
+}
+
+async function askMacros(defaults = {}) {
+  const v = await ask("Werte pro 100 g", MACROS.map(k => ({ label: k, value: defaults[k] ?? "", number: true })));
+  return Object.fromEntries(MACROS.map((k, i) => [k, Number(fmt(v[i]))]));
+}
+
+// ---------- Funktionen ----------
+async function mahlzeit() {
+  const day = ensureToday();
+  const src = SOURCES[await pick("Woher?", SOURCES)].split(" ")[0];
+  const mode = await pick("Was?", ["📖 Rezept", "🥕 Zutaten", "✏️ Schätzen"]);
+  let what, kcal = 0, protein = 0;
+
+  if (mode === 0) {
+    const rs = listNotes("_Rezepte").map(n => ({ n, t: read(`_Rezepte/${n}.md`) }))
+      .sort((a, b) => (getProp(b.t, "status") === "aktiv") - (getProp(a.t, "status") === "aktiv"));
+    const r = rs[await pick("Welches Rezept?", rs.map(r => (getProp(r.t, "status") === "aktiv" ? "⭐ " : "") + r.n))];
+    const [p] = await ask("Portionen", [{ label: "Portionen", value: 1, number: true }]);
+    kcal = num(getProp(r.t, "kcal")) * p;
+    protein = num(getProp(r.t, "protein")) * p;
+    what = `[[${r.n}]]` + (p !== 1 ? ` ×${fmt(p)}` : "");
+  } else if (mode === 1) {
+    const parts = [];
+    for (;;) {
+      const names = listNotes("_Zutatenarchiv");
+      const i = await pick(parts.length ? `Bisher: ${parts.length} Zutat(en)` : "Welche Zutat?", ["✅ Fertig", "➕ Neue Zutat anlegen", ...names]);
+      if (i === 0) break;
+      let name = names[i - 2];
+      if (i === 1) {
+        try { name = await zutat(); } catch (e) { if (e instanceof Cancel) continue; throw e; }
+      }
+      const t = read(`_Zutatenarchiv/${name}.md`);
+      const [g] = await ask(name, [{ label: "Gramm", number: true }], `${getProp(t, "kcal")} kcal · ${getProp(t, "protein")} g Protein pro 100 g`);
+      kcal += num(getProp(t, "kcal")) * g / 100;
+      protein += num(getProp(t, "protein")) * g / 100;
+      parts.push(`[[${name}]] ${fmt(g)} g`);
+    }
+    if (!parts.length) throw new Cancel();
+    what = parts.join(" + ");
+  } else {
+    const [n, k, p] = await ask("Schätzen", [{ label: "Was?" }, { label: "kcal", number: true }, { label: "Protein (g)", number: true }]);
+    what = n || "Essen";
+    kcal = k;
+    protein = p;
+  }
+
+  kcal = Math.round(kcal);
+  protein = Math.round(protein);
+  const tk = Math.round(num(getProp(day.text, "kcal"))) + kcal;
+  const tp = Math.round(num(getProp(day.text, "protein"))) + protein;
+  let text = setProp(setProp(day.text, "kcal", tk), "protein", tp);
+  text = insertMeal(text, `- ${src} ${what} ~${kcal} / ${protein}`);
+  write(day.path, text);
+  await notify(`+${kcal} kcal ${medal(tk, tp)}`.trim(), `Heute ${tk} kcal · ${tp} g Protein`);
+}
+
+// input: Barcode-Text oder Wörterbuch {kcal, protein, kh, fett, ballaststoffe} aus Kurzbefehle. Gibt den Zutatennamen zurück.
+async function zutat(input) {
+  let vals = {}, code = null, name = "";
+  if (typeof input === "string" && /^\d{6,14}$/.test(input.trim())) code = input.trim();
+  else if (input && typeof input === "object") for (const k of MACROS) if (input[k] != null) vals[k] = Number(fmt(num(input[k])));
+
+  if (!code && !Object.keys(vals).length) {
+    if (await pick("Neue Werte", ["🔢 Barcode-Nummer eintippen", "✏️ Werte eintippen"]) === 0) code = (await ask("Barcode", [{ label: "Nummer" }]))[0];
+    else vals = await askMacros();
+  }
+  if (code) {
+    let r = null;
+    try {
+      const req = new Request(`https://world.openfoodfacts.org/api/v2/product/${encodeURIComponent(code)}.json?fields=product_name,nutriments`);
+      req.headers = { "User-Agent": "LifeGameScriptable/1.0" };
+      r = parseOff(await req.loadJSON());
+    } catch (e) { /* offline: unten manuell */ }
+    if (r) { name = r.name; vals = r.vals; }
+    else vals = await askMacros();
+  }
+
+  const names = listNotes("_Zutatenarchiv");
+  let target = code ? names.find(n => getProp(read(`_Zutatenarchiv/${n}.md`), "barcode") === code) : null;
+  if (!target) {
+    const i = await pick("Welche Zutat ist das?", ["➕ Neue Zutat", ...names], name || undefined);
+    target = i === 0 ? null : names[i - 1];
+  }
+
+  if (target) {
+    const path = `_Zutatenarchiv/${target}.md`, t = read(path), d = diff(t, vals);
+    const newCode = code && getProp(t, "barcode") !== code;
+    if (!d.length && !newCode) { await notify("Keine Unterschiede", target); return target; }
+    if (await pick(target, ["Aktualisieren", "Behalten"], d.length ? d.join("\n") : "Werte gleich. Barcode speichern?") === 0) {
+      let nt = t;
+      for (const k of Object.keys(vals)) nt = setProp(nt, k, fmt(vals[k]));
+      if (code) nt = setProp(nt, "barcode", code);
+      write(path, nt);
+    }
+    return target;
+  }
+
+  const n = cleanName((await ask("Name der Zutat", [{ label: "Name", value: name }]))[0]);
+  if (!n) throw new Cancel();
+  const path = `_Zutatenarchiv/${n}.md`;
+  if (exists(path)) { await notify("Existiert schon", n); return n; }
+  let t = read("_Templates/Zutat Template.md");
+  for (const k of MACROS) t = setProp(t, k, fmt(vals[k] ?? 0));
+  if (code) t = setProp(t, "barcode", code);
+  write(path, t);
+  await notify("✅ Zutat angelegt", n);
+  return n;
+}
+
+// kind: "prep" | "einkauf" | "kcal". Im Hintergrund (Automation) nur Mitteilung, in der App direkt fragen.
+async function check(kind) {
+  const day = ensureToday();
+  if (kind === "kcal") {
+    const k = Math.round(num(getProp(day.text, "kcal")));
+    const p = Math.round(num(getProp(day.text, "protein")));
+    if (k < GOAL_KCAL) await notify(`Noch ${GOAL_KCAL - k} kcal bis 🥇`, `Heute ${k} kcal · ${p} g Protein ${medal(k, p)}`.trim(), "LG Mahlzeit");
+    return;
+  }
+  if (getProp(day.text, kind) === "true") return;
+  const q = kind === "prep" ? "Overnight Oats für morgen vorbereitet?" : "Wocheneinkauf erledigt?";
+  if (!config.runsInApp) { await notify(q, "Tippen zum Abhaken", "LG Check", { kind }); return; }
+  if (await pick(q, ["✅ Ja", "Noch nicht"]) === 0) write(day.path, setProp(day.text, kind, "true"));
+}
+
+function widget() {
+  const days = [];
+  for (let i = 0; i < 60; i++) { const p = `_Daily/${dateStr(-i)}.md`; days.push(exists(p) ? read(p) : null); }
+  const t = days[0] || "";
+  const k = Math.round(num(getProp(t, "kcal"))), p = Math.round(num(getProp(t, "protein")));
+  const w = new ListWidget();
+  w.url = "scriptable:///run/LG%20Mahlzeit";
+  const line = (s, size = 13, bold = false) => { const x = w.addText(s); x.font = bold ? Font.boldSystemFont(size) : Font.systemFont(size); };
+  line(`🍽️ ${k} / ${GOAL_KCAL} ${medal(k, p)}`, 15, true);
+  line(`💪 ${p} / ${GOAL_PROTEIN} g`);
+  line(`🔥 Essen ${streak(days, essenOk)} · 📚 ${streak(days, lernenOk)}`);
+  line(`🌙 Prep ${getProp(t, "prep") === "true" ? "✅" : "❌"}`);
+  return w;
+}
+
+async function run(fn) {
+  try { await fn(); }
+  catch (e) {
+    if (!(e instanceof Cancel)) {
+      const a = new Alert();
+      a.title = "LifeGame Fehler";
+      a.message = String(e.message || e);
+      a.addAction("OK");
+      await a.presentAlert();
+    }
+  }
+  Script.complete();
+}
+
+module.exports = { run, mahlzeit, zutat, check, widget, getProp, setProp, insertMeal, medal, streak, essenOk, lernenOk, diff, parseOff, dateStr, cleanName };

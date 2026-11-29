@@ -11,8 +11,7 @@ freeze_studium: false
 ---
 ## 🍽️ Essen
 %% 🍳 selbst · 📦 Mealprep · 🍽️ auswärts · 🛵 Lieferung · 🎉 eingeladen · 🍫 Snack
-Format: Quelle Was ~kcal / g Protein. Summe oben in kcal/protein eintragen. Werte: [[Item-Kompendium]] %%
-- 
+Format: Quelle Was ~kcal / g Protein. Summe oben in kcal/protein eintragen. Werte: [[Item-Kompendium]] · Scriptable „LG Mahlzeit“ fügt Zeilen hier ein %%
 
 ## 🌙 Prep für morgen
 %% Erledigt → Property `prep` abhaken. Wocheneinkauf (Grundvorrat) erledigt → `einkauf` abhaken. Plan: [[Mealprep.canvas|Mealprep]] %%
