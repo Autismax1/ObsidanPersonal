@@ -2,7 +2,7 @@
 tags:
   - rezept
   - rezept/vegan
-status: archiv
+status: aktiv
 mahlzeit: hauptgericht
 portionen: 1
 zeit_min:

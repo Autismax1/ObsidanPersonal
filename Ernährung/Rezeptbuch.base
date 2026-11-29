@@ -4,6 +4,9 @@ filters:
 formulas:
   pro_100kcal: (note.protein / note.kcal * 100).toFixed(1)
   seltenheit: if(note.protein / note.kcal * 100 >= 10, "🟡 Legendary", if(note.protein / note.kcal * 100 >= 5, "🔵 Rare", "⚪ Common"))
+properties:
+  note.geraete:
+    displayName: geräte
 views:
   - type: table
     name: Aktiv
@@ -18,6 +21,9 @@ views:
       - formula.seltenheit
       - formula.pro_100kcal
       - geraete
+    sort:
+      - property: geraete
+        direction: DESC
   - type: table
     name: Alle
     order:
