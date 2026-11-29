@@ -17,6 +17,7 @@ views:
       - protein
       - formula.seltenheit
       - formula.pro_100kcal
+      - geraete
   - type: table
     name: Alle
     order:
@@ -27,6 +28,7 @@ views:
       - protein
       - formula.seltenheit
       - formula.pro_100kcal
+      - geraete
     sort:
       - property: protein
         direction: DESC

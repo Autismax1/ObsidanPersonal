@@ -6,6 +6,8 @@ status: archiv
 mahlzeit: snack
 portionen: 6
 zeit_min:
+geraete:
+  - 1× Topf
 kcal: 155
 protein: 13
 kh: 1
@@ -24,6 +26,7 @@ bewertung:
 %% col-break:b:secondary,sb:1,bc:muted %%
 **`= choice(this.protein / this.kcal * 100 >= 10, "🟡 Legendary", choice(this.protein / this.kcal * 100 >= 5, "🔵 Rare", "⚪ Common"))`** · `= round(this.protein / this.kcal * 100, 1)` g / 100 kcal
 %% col-end %%
+🍳 **Geräte:** `= choice(this.geraete, join(this.geraete, " · "), "keine")`
 
 %% col-start %%
 %% col-break:40,sb:1 %%

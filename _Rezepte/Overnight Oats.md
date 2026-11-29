@@ -6,6 +6,7 @@ status: aktiv
 mahlzeit: frühstück
 portionen: 1
 zeit_min:
+geraete: []
 kcal: 638
 protein: 20.8
 kh: 70.6
@@ -24,6 +25,7 @@ bewertung:
 %% col-break:b:secondary,sb:1,bc:muted %%
 **`= choice(this.protein / this.kcal * 100 >= 10, "🟡 Legendary", choice(this.protein / this.kcal * 100 >= 5, "🔵 Rare", "⚪ Common"))`** · `= round(this.protein / this.kcal * 100, 1)` g / 100 kcal
 %% col-end %%
+🍳 **Geräte:** `= choice(this.geraete, join(this.geraete, " · "), "keine")`
 
 %% col-start %%
 %% col-break:40,sb:1 %%

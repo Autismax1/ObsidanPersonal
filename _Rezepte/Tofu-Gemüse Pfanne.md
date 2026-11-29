@@ -6,9 +6,12 @@ status: archiv
 mahlzeit: hauptgericht
 portionen: 1
 zeit_min:
-kcal: 923
-protein: 30.6
-kh: 103.8
+geraete:
+  - 1× Wok
+  - 1× Reiskocher
+kcal: 932
+protein: 31.8
+kh: 104.6
 fett: 39.8
 ballaststoffe: 13.6
 bewertung:
@@ -24,6 +27,7 @@ bewertung:
 %% col-break:b:secondary,sb:1,bc:muted %%
 **`= choice(this.protein / this.kcal * 100 >= 10, "🟡 Legendary", choice(this.protein / this.kcal * 100 >= 5, "🔵 Rare", "⚪ Common"))`** · `= round(this.protein / this.kcal * 100, 1)` g / 100 kcal
 %% col-end %%
+🍳 **Geräte:** `= choice(this.geraete, join(this.geraete, " · "), "keine")`
 
 %% col-start %%
 %% col-break:40,sb:1 %%
@@ -43,6 +47,7 @@ bewertung:
 | 50 ml    | [[Gemüsebrühe]]     |
 | 1 Zehe   | [[Knoblauch]]       |
 | 1 EL     | [[Sesamöl]]         |
+| 1 EL     | [[Sojasauce]]       |
 %% col-break:60,sb:1 %%
 ### Zubereitung
 1. Reis waschen

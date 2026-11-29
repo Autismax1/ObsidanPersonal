@@ -6,6 +6,7 @@ status: testen
 mahlzeit:
 portionen: 1
 zeit_min:
+geraete: []
 kcal:
 protein:
 kh:
@@ -13,7 +14,7 @@ fett:
 ballaststoffe:
 bewertung:
 ---
-%% Zahlen nur in den Properties pflegen (pro Portion). Tag: rezept/vegan oder rezept/vegetarisch. status: aktiv · testen · archiv %%
+%% Zahlen nur in den Properties pflegen (pro Portion). Tag: rezept/vegan oder rezept/vegetarisch. status: aktiv · testen · archiv. geraete: z. B. 1× Pfanne, 2× Topf, 1× Wok, 1× Airfryer, 1× Reiskocher %%
 %% col-start %%
 %% col-break:b:orange-soft,sb:1,bc:orange %%
 🔥 **`= this.kcal` kcal**
@@ -24,6 +25,7 @@ bewertung:
 %% col-break:b:secondary,sb:1,bc:muted %%
 **`= choice(this.protein / this.kcal * 100 >= 10, "🟡 Legendary", choice(this.protein / this.kcal * 100 >= 5, "🔵 Rare", "⚪ Common"))`** · `= round(this.protein / this.kcal * 100, 1)` g / 100 kcal
 %% col-end %%
+🍳 **Geräte:** `= choice(this.geraete, join(this.geraete, " · "), "keine")`
 
 %% col-start %%
 %% col-break:40,sb:1 %%
