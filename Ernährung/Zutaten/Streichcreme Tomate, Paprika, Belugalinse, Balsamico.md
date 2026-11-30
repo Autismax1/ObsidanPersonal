@@ -6,10 +6,10 @@ protein: 4
 kh: 13
 fett: 13
 ballaststoffe: 3.6
-packung:
+packung: 180g
 shop:
 grundvorrat: false
-marke: "REWE Bio"
+marke: REWE Bio
 ernaehrung:
 nova:
 nutriscore:
