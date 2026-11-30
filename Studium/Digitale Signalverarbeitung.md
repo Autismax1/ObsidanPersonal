@@ -4,7 +4,7 @@ tags:
 bereich: "[[Studium]]"
 kuerzel: DSV
 cp: 6
-pruefung:
+pruefung: 2027-01-02
 status: offen
 ---
 # Digitale Signalverarbeitung (DSV)
