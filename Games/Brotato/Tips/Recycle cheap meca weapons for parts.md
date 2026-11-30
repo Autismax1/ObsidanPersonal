@@ -7,6 +7,7 @@ applies_to:
   - meca
   - recycling
 verified: code
+impact: niche
 added: 2026-11-30
 ---
 

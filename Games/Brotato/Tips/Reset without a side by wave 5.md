@@ -7,6 +7,7 @@ applies_to:
   - meca
   - mutation
 verified: tested
+impact: core
 added: 2026-11-30
 ---
 # Reset without a side by wave 5

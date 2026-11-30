@@ -9,6 +9,7 @@ applies_to:
   - Lucky
   - luck
 verified: code
+impact: build
 added: 2026-11-30
 ---
 # Tumor copies of chance damage stack without a cap

@@ -7,6 +7,7 @@ applies_to:
   - endless
   - curse
 verified: code
+impact: build
 added: 2026-11-30
 ---
 

@@ -8,6 +8,7 @@ applies_to:
   - Doc Moth
   - lifesteal
 verified: code
+impact: build
 added: 2026-11-30
 ---
 # Overlap two Doc Moth zones for permanent double lifesteal

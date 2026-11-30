@@ -7,6 +7,7 @@ applies_to:
   - meca
   - combining
 verified: code
+impact: core
 added: 2026-11-30
 ---
 # Mechanize copies before combining

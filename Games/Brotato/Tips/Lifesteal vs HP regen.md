@@ -9,6 +9,7 @@ applies_to:
   - bounce
   - piercing
 verified: code
+impact: core
 added: 2026-11-25
 ---
 # Lifesteal vs HP regen

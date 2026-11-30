@@ -7,6 +7,7 @@ applies_to:
   - mutation
   - Tumor
 verified: code
+impact: build
 added: 2026-11-30
 ---
 # Small effects copy at full value

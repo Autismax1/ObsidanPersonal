@@ -8,6 +8,7 @@ applies_to:
   - mutation
   - curse
 verified: code
+impact: build
 added: 2026-11-30
 ---
 # Cursed items make stronger Tumor copies

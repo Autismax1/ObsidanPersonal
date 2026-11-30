@@ -9,6 +9,7 @@ applies_to:
   - Recycling Machine
   - Entrepreneur
 verified: tested
+impact: core
 added: 2026-11-25
 ---
 # Weapon price from recycle value

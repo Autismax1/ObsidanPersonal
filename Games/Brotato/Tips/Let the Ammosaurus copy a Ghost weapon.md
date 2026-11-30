@@ -7,6 +7,7 @@ applies_to:
   - Ammosaurus
   - Ghost weapons
 verified: code
+impact: niche
 added: 2026-11-30
 ---
 # Let the Ammosaurus copy a Ghost weapon

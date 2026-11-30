@@ -8,6 +8,7 @@ applies_to:
   - stealing
   - elites
 verified: code
+impact: build
 added: 2026-11-30
 ---
 # Getting caught stealing gives a legendary crate

@@ -8,6 +8,7 @@ applies_to:
   - Tumor
   - stat gains
 verified: code
+impact: build
 added: 2026-11-30
 ---
 # Copy your character's stat gains onto the Tumor

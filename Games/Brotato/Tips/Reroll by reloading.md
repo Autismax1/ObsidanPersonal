@@ -11,6 +11,7 @@ applies_to:
   - Gangster
   - rerolls
 verified: tested
+impact: core
 added: 2026-11-30
 ---
 # Reroll by reloading

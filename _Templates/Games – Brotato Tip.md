@@ -5,6 +5,7 @@ tags:
 topic: TOPIC
 applies_to: []
 verified: tested
+impact: core
 added: "{{date:YYYY-MM-DD}}"
 ---
 # {{title}}

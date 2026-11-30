@@ -7,6 +7,7 @@ applies_to:
   - Lich
   - heal items
 verified: code
+impact: build
 added: 2026-11-30
 ---
 # Lich deals damage per heal, not per HP healed

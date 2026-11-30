@@ -8,6 +8,7 @@ applies_to:
   - cursed items
   - limited items
 verified: tested
+impact: core
 added: 2026-11-30
 ---
 # Skip low-rolled cursed limited items

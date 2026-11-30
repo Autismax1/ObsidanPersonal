@@ -7,6 +7,7 @@ applies_to:
   - Cyberball
   - luck
 verified: code
+impact: build
 added: 2026-11-30
 ---
 # Cyberball kills chain

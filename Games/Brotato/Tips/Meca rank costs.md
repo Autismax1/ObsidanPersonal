@@ -6,6 +6,7 @@ topic: evolution
 applies_to:
   - meca
 verified: code
+impact: core
 added: 2026-11-30
 ---
 

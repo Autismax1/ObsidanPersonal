@@ -7,6 +7,7 @@ applies_to:
   - meca
   - curse
 verified: code
+impact: core
 added: 2026-11-30
 ---
 # Meca vs cursed damage

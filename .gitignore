@@ -2,3 +2,6 @@
 .obsidian/
 # FIT conflict copies, never synced
 _fit/
+
+# Python cache from the Brotato weapon generator
+__pycache__/

@@ -7,6 +7,7 @@ applies_to:
   - loot aliens
   - trees
 verified: tested
+impact: core
 added: 2026-11-30
 ---
 # Kill loot aliens after trees

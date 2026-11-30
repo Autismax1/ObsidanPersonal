@@ -7,6 +7,7 @@ topic: evolution
 applies_to:
   - mutation
 verified: tested
+impact: core
 added: 2026-11-30
 ---
 # Mutation runs - only buy useful items

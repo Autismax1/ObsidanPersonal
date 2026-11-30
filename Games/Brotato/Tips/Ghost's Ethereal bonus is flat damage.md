@@ -7,6 +7,7 @@ applies_to:
   - Ghost
   - Ethereal weapons
 verified: code
+impact: build
 added: 2026-11-30
 ---
 # Ghost's Ethereal bonus is flat damage

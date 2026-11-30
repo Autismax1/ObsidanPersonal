@@ -8,6 +8,7 @@ applies_to:
   - rerolls
   - endless
 verified: code
+impact: core
 added: 2026-11-30
 ---
 # Spend gold every wave, especially in endless

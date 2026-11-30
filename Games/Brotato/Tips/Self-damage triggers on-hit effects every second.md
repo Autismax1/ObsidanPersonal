@@ -7,6 +7,7 @@ applies_to:
   - self-damage
   - on-hit effects
 verified: code
+impact: build
 added: 2026-11-30
 ---
 # Self-damage triggers on-hit effects every second
