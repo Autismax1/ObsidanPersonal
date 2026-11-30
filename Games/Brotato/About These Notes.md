@@ -9,7 +9,7 @@ tags:
 - **Source:** the game's own data and scripts, unpacked from `Brotato.pck` with REA (reverse engineering tool) and decompiled. Game files from 24 Nov 2026.
 - **Checked in-game:** no. These are values from the code, and a patch can change them.
 - **Names:** characters and items use their internal IDs, cleaned up. A few in-game names differ slightly.
-- **Generated notes:** every note in `Characters/`, `Items/` and `Weapons/`, plus [[Items]], [[Weapons]], [[Weapon Classes]], [[Wanted Tags]], [[Item Groups]] and [[Item Caps]], was generated from the game data. On 26 Nov 2026 they were restructured so each fact appears once per note (the old layout is in the git history before that date). The generator is no longer on this machine, so regenerating would need a new script that writes this layout. Put your own notes in [[Tips]] and link the item instead.
+- **Generated notes:** every note in `Characters/`, `Items/` and `Weapons/`, plus [[Items]], [[Weapons]], [[Weapon Classes]], [[Wanted Tags]], [[Item Groups]] and [[Item Caps]], was generated from the game data. On 26 Nov 2026 they were restructured so each fact appears once per note (the old layout is in the git history before that date). The generator for character and item notes is no longer on this machine, so regenerating those would need a new script that writes this layout. Weapon notes have their own generator (see **Weapon notes** below). Put your own notes in [[Tips]] and link the item instead.
 - **Effect text** is built from the game's internal effect keys, so it is close to the tooltip but not word for word.
 - **Cursed values** are computed with the game's own curse rules at the worst (+10%) and best (+110%) roll. A few effects with special curse rules are described in words instead.
 - **Layout:** on 29 Nov 2026, hub, cheat sheet, character, item and weapon notes got side-by-side boxes using the Advanced Multi Column plugin (`%% col-start %%` … `%% col-end %%`). Colours: blue = shop/weapon facts, green = good for you (favoured by, starting choice), red = banned. Without the plugin, the markers stay hidden and the content reads top to bottom.
@@ -20,3 +20,4 @@ tags:
 ## Tags
 - `#brotato/character`, `#brotato/mechanic`, `#brotato/shop`, `#brotato/drops`, `#brotato/enemy`, `#brotato/reference`, `#brotato/index`
 - DLC: `#brotato/base-game`, `#brotato/dlc/abyssal-terrors`, `#brotato/dlc/primal-dread`
+- Tips: `#brotato/tip` plus one per topic (`#brotato/tip/curse`, `…/evolution`, `…/healing`, `…/shopping`, `…/stats`, `…/drops`), and `#brotato/tip/exploit` for tips that rely on reloading or bugs

@@ -1,6 +1,6 @@
 {
 	"nodes":[
-		{"id":"n0034","type":"text","text":"## Normal enemy dies\n2% chance: evolution fruit\n→ [[Evolution Drops#Meca and mutant fruit]]","x":-150,"y":-700,"width":360,"height":120},
+		{"id":"n0034","type":"text","text":"## Normal enemy dies\n2% chance: evolution fruit (from wave 1)\n→ [[Evolution Drops#Meca and mutant fruit]]","x":-150,"y":-700,"width":360,"height":120},
 		{"id":"n0035","type":"text","text":"**Which fruit?**\nbanned / meca-only / mutant-only / dual first\nthen evolution > +2 → meca, < −2 → mutant, else 50/50","x":-170,"y":-500,"width":400,"height":140},
 		{"id":"n0037","type":"text","text":"### Meca fruit\n+1 evolution","x":-560,"y":-280,"width":260,"height":90,"color":"5"},
 		{"id":"n0038","type":"text","text":"### Mutant fruit\n−1 evolution","x":460,"y":-280,"width":260,"height":90,"color":"4"},

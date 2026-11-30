@@ -70,7 +70,7 @@ chance = 81% × (1 − 1/(1 + evolution/70))     (evolution > 0)
 - With both DLCs, the higher of evolution and curse rolls first. An item can't be both. See [[Curse#Curse chance]].
 
 ## Max damage per weapon
-Top tier, base damage before your stats. Cursed best = +110% roll. Meca R8 = 36 parts, R12 = 78 parts; meca power has no cap. Per-tier detail in each weapon's **Cursed vs Meca** section.
+Top tier, base damage before your stats. Cursed best = +110% roll. Meca R8 = 36 parts, R12 = 78 parts; meca power has no cap. Per-tier detail in each weapon note's Cursed and Meca rows, with max damage per tier in its stats row.
 
 | Weapon | Top tier | Base | Cursed best | Meca R8 | Meca R12 |
 |---|---|---|---|---|---|

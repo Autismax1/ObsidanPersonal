@@ -20,6 +20,7 @@ tags:
 | [[Beast Master]] | boosted wanted tags: 10% instead of 5%. See [[Shop Item Rolls#Wanted tags]]. |
 | [[Builder]] | max 1 turret |
 | [[Gangster]] | a `lock` value of 0 (purpose unclear) |
+| [[Ghost]] | tooltip says "Ethereal weapons: +10% Damage", but it's `+10` base damage per hit. See [[Ghost's Ethereal bonus is flat damage]]. |
 
 ## Items
 - All 8 **fossils** have a hidden "counts as fossil" effect, used by fossil synergies.

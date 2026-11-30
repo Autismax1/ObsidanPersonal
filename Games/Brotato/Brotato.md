@@ -64,7 +64,12 @@ Hidden values and rules read from the game's own scripts. Start at **[[Run Cheat
 - [[Meca vs mutation]]: which evolution side to play
 - [[Reset without a side by wave 5]] · [[Mutation runs - only buy useful items]] · [[Early mutation for Nightmare]]
 - [[Kill loot aliens after trees]] · [[Skip low-rolled cursed limited items]]
-- Exploit: [[Reroll by reloading#Quit and resume|Reroll by reloading]]
+- Meca: [[Meca rank costs]] · [[Meca vs cursed damage]] · [[Mechanize copies before combining]] · [[Recycle cheap meca weapons for parts]]
+- Mutation: [[Tumor copies of chance damage stack without a cap]] · [[Small effects copy at full value]] · [[Cursed items make stronger Tumor copies]] · [[Copy your character's stat gains onto the Tumor]]
+- Curse and endless: [[Combine cursed weapons to raise their curse]] · [[Curse cost in endless]] · [[Banned level-ups return from wave 20]]
+- Shop: [[Spend gold every wave, especially in endless]] · [[Weapon price from recycle value]] · [[Getting caught stealing gives a legendary crate]]
+- Builds: [[Ghost's Ethereal bonus is flat damage]] · [[Self-damage triggers on-hit effects every second]] · [[Lich deals damage per heal, not per HP healed]] · [[Cyberball kills chain]] · [[Let the Ammosaurus copy a Ghost weapon]]
+- Exploit: [[Reroll by reloading#Quit and resume|Reroll by reloading]] · [[Overlap two Doc Moth zones for permanent double lifesteal]]
 %% col-break:50,b:secondary,sb:1,bc:gray %%
 ## Other
 - [[Danger Levels]]
