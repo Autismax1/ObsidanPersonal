@@ -20,3 +20,5 @@
 4. Inhalte zur Person (Adresse, kontaktinformationen, Aussehen,…)
 **Dieser Ordner darf nicht von einem Model gelesen/ geändert werden dürfen, dass diese Information online speichern kann für potenzielle Dritte, bzw. höchstens im Support der Notes wie Template Erstellungen oder Layout Design. Ein Lokaler Harness würde sein Memory nur auf dem Server speichern auf den nur er und ich Zugriff habe -> würde gehen, Claude oder andere ai Models mit subscription fallen raus**
 
+## Studium Ordner + Notes
+#### Ähnliche Schranke/ Sperrung wie bei ich Ordner um Daten der Uni nicht veröffentlichen/ zum Training geben zu können
