@@ -80,8 +80,6 @@ properties:
     displayName: Run
   note.datum:
     displayName: Datum
-  note.dauer_min: dauer_min
-	displayName: Dauer
   note.bereich:
     displayName: Bereich
   note.modifier:
@@ -93,10 +91,11 @@ views:
     name: Letzte Runs
     order:
       - file.name
-      - datum
       - bereich
+      - dauer_min
       - formula.bewertung
       - modifier
+      - datum
     sort:
       - property: file.name
         direction: ASC
