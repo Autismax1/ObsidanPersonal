@@ -7,6 +7,7 @@ kh:
 fett:
 ballaststoffe:
 packung:
+portionen:
 shop:
 grundvorrat: false
 marke:

@@ -65,7 +65,7 @@ Script.complete();
 3. Testeintrag wieder löschen (oder behalten, wenn du heute schon Oats hattest).
 
 ## Was die Skripte machen
-- **LG Mahlzeit:** legt die Daily Note an, falls sie fehlt · Quelle wählen · Rezept × Portionen, Zutaten × Gramm (fehlende direkt anlegen) oder schätzen · Zeile unter 🍽️ Essen · zählt `kcal`/`protein` hoch · Mitteilung mit Medaille.
+- **LG Mahlzeit:** legt die Daily Note an, falls sie fehlt · Quelle wählen · Rezept × Portionen, Zutaten × Gramm oder × Portionen (Portion = `packung` ÷ `portionen`; fehlende direkt anlegen, dabei Packung + Portionen abfragen) oder schätzen · Zeile unter 🍽️ Essen · zählt `kcal`/`protein` hoch · Mitteilung mit Medaille.
 - **LG Zutat:** Barcode (Open Food Facts) oder Werte → Zutat im Archiv wählen → Unterschiede zeigen und aktualisieren, oder neu aus `Ernährung – Zutat` anlegen. Merkt sich den Barcode (`barcode`-Property), beim nächsten Scan findet es die Zutat selbst.
 - **LG Check:** `prep` / `einkauf` abfragen und abhaken, oder `kcal`: „Noch X kcal bis 🥇“.
 - **LG Würfeln:** Bereich wählen · Wochen-Mutator würfeln (einmal pro Woche) · Studium: Fach würfeln (nächste Prüfung zählt mehr) oder wählen · Draft 3 aus d20, 1 Reroll pro Woche und Bereich gratis · legt den Run in `LifeGame/Runs` an (`status: läuft`, Startzeit).

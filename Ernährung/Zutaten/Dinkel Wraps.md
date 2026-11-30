@@ -7,6 +7,7 @@ kh: 45.7
 fett: 8.6
 ballaststoffe: 3.1
 packung: "225g"
+portionen: 3
 shop:
 grundvorrat: false
 marke: "Mestemacher"

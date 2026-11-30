@@ -4,7 +4,7 @@
 const BOOKMARK = "Vault";
 const SOURCES = ["🍳 selbst", "📦 Mealprep", "🍽️ auswärts", "🛵 Lieferung", "🎉 eingeladen", "🍫 Snack"];
 const MACROS = ["kcal", "protein", "kh", "fett", "ballaststoffe"];
-const META = ["marke", "packung", "ernaehrung", "nova", "nutriscore", "bild"];
+const META = ["marke", "packung", "portionen", "ernaehrung", "nova", "nutriscore", "bild"];
 const GOAL_KCAL = 2500, GOAL_PROTEIN = 120;
 
 class Cancel extends Error {}
@@ -66,6 +66,26 @@ function diff(text, vals, meta = {}) {
   return [...n, ...m];
 }
 
+// Packungsgröße in g aus Texten wie "225g", "500 g", "1,5 kg", "500 ml" (ml ≈ g). 0 = unbekannt.
+function packG(s) {
+  const m = String(s ?? "").replace(",", ".").match(/(\d+(?:\.\d+)?)\s*(kg|g|ml|cl|l)\b/i);
+  if (!m) return num(s);
+  return parseFloat(m[1]) * ({ kg: 1000, l: 1000, cl: 10 }[m[2].toLowerCase()] || 1);
+}
+
+// Gramm pro Portion aus packung ÷ portionen (Zutaten-Note). 0 = unbekannt.
+function portionG(text) {
+  const g = packG(getProp(text, "packung")), n = num(getProp(text, "portionen"));
+  return g > 0 && n > 0 ? g / n : 0;
+}
+
+// Infozeile für den Gramm-Dialog: "Packung 225 g · 3 Portionen à 75 g".
+function packInfo(text) {
+  const g = packG(getProp(text, "packung")), n = num(getProp(text, "portionen"));
+  if (!g) return "";
+  return `Packung ${fmt(g)} g` + (n > 0 ? ` · ${fmt(n)} Portionen à ${fmt(g / n)} g` : "");
+}
+
 const isBarcode = s => /^\d{8,14}$/.test(String(s ?? "").trim());
 
 function setImage(text, url) {
@@ -77,7 +97,7 @@ function setImage(text, url) {
 
 function applyInfo(text, vals, meta = {}, code) {
   for (const k of Object.keys(vals)) text = setProp(text, k, fmt(vals[k]));
-  for (const [k, v] of Object.entries(meta)) text = setProp(text, k, k === "nova" ? v : JSON.stringify(v));
+  for (const [k, v] of Object.entries(meta)) text = setProp(text, k, k === "nova" || k === "portionen" ? v : JSON.stringify(v));
   if (code) text = setProp(text, "barcode", JSON.stringify(code));
   if (meta.bild) text = setImage(text, meta.bild);
   return text;
@@ -99,11 +119,14 @@ function parseOff(json) {
   const meta = {
     marke: (p.brands || "").split(",")[0].trim(),
     packung: (p.quantity || "").trim(),
+    portionen: "",
     ernaehrung: diet([...(p.ingredients_analysis_tags || []), ...(p.labels_tags || [])]),
     nova: p.nova_group ? String(p.nova_group) : "",
     nutriscore: /^[a-e]$/.test(p.nutriscore_grade || "") ? p.nutriscore_grade.toUpperCase() : "",
     bild: p.image_front_small_url || "",
   };
+  const pg = packG(meta.packung), sg = num(p.serving_quantity);
+  if (pg > 0 && sg > 0 && pg / sg >= 1) meta.portionen = fmt(Math.round(pg / sg * 10) / 10);
   for (const k of META) if (!meta[k]) delete meta[k];
   return { name: p.product_name || "", vals, meta };
 }
@@ -303,14 +326,22 @@ async function mahlzeit() {
     const parts = [];
     for (;;) {
       const names = listNotes("Ernährung/Zutaten");
-      const i = await pick(parts.length ? `Bisher: ${parts.length} Zutat(en)` : "Welche Zutat?", ["✅ Fertig", "➕ Neue Zutat anlegen", ...names]);
+      const labels = names.map(n => { const pg = portionG(read(`Ernährung/Zutaten/${n}.md`)); return pg ? `${n} · ${fmt(pg)} g/Portion` : n; });
+      const i = await pick(parts.length ? `Bisher: ${parts.length} Zutat(en)` : "Welche Zutat?", ["✅ Fertig", "➕ Neue Zutat anlegen", ...labels]);
       if (i === 0) break;
       let name = names[i - 2];
       if (i === 1) {
         try { name = await zutat(); } catch (e) { if (e instanceof Cancel) continue; throw e; }
       }
-      const t = read(`Ernährung/Zutaten/${name}.md`);
-      const [g] = await ask(name, [{ label: "Gramm", number: true }], `${getProp(t, "kcal")} kcal · ${getProp(t, "protein")} g Protein pro 100 g`);
+      const t = read(`Ernährung/Zutaten/${name}.md`), pg = portionG(t);
+      const info = [`${getProp(t, "kcal")} kcal · ${getProp(t, "protein")} g Protein pro 100 g`, packInfo(t)].filter(Boolean).join("\n");
+      let g;
+      if (pg) {
+        const [por, gr] = await ask(name, [{ label: "Portionen", value: 1, number: true }, { label: "oder Gramm", number: true }], info);
+        g = gr > 0 ? gr : por * pg;
+      } else {
+        [g] = await ask(name, [{ label: "Gramm", number: true }], info);
+      }
       kcal += num(getProp(t, "kcal")) * g / 100;
       protein += num(getProp(t, "protein")) * g / 100;
       parts.push(`[[${name}]] ${fmt(g)} g`);
@@ -334,7 +365,21 @@ async function mahlzeit() {
   await notify(`+${kcal} kcal ${medal(tk, tp)}`.trim(), `Heute ${tk} kcal · ${tp} g Protein`);
 }
 
-// input: Barcode-Text oder Wörterbuch {kcal, protein, kh, fett, ballaststoffe} aus Kurzbefehle. Gibt den Zutatennamen zurück.
+const packFields = (packung, portionen) => [
+  { label: "Packung (g), z. B. 225", value: packG(packung) || "" },
+  { label: "Portionen/Stück pro Packung", value: portionen || "" },
+];
+function packMeta(pack, por) {
+  const m = {}, g = packG(pack), n = num(por);
+  if (g > 0) m.packung = `${fmt(g)} g`;
+  if (n > 0) m.portionen = fmt(n);
+  return m;
+}
+async function askPack(title, packung, portionen) {
+  const [pack, por] = await ask(title, packFields(packung, portionen), "Packung & Portionen (leer lassen = überspringen)");
+  return packMeta(pack, por);
+}
+
 async function scanBarcode() {
   for (;;) {
     const c = String(await runShortcut("LG Barcode")).trim();
@@ -367,7 +412,7 @@ async function zutat(input) {
   if (code) {
     let r = null;
     try {
-      const fields = "product_name,brands,quantity,nutriments,ingredients_analysis_tags,labels_tags,nova_group,nutriscore_grade,image_front_small_url";
+      const fields = "product_name,brands,quantity,serving_quantity,nutriments,ingredients_analysis_tags,labels_tags,nova_group,nutriscore_grade,image_front_small_url";
       const req = new Request(`https://world.openfoodfacts.org/api/v2/product/${code}.json?fields=${fields}`);
       req.headers = { "User-Agent": "LifeGameScriptable/1.0" };
       r = parseOff(await req.loadJSON());
@@ -386,7 +431,11 @@ async function zutat(input) {
   }
 
   if (target) {
-    const path = `Ernährung/Zutaten/${target}.md`, t = read(path), d = diff(t, vals, meta);
+    const path = `Ernährung/Zutaten/${target}.md`, t = read(path);
+    if (!num(getProp(t, "portionen"))) {
+      try { Object.assign(meta, await askPack(target, meta.packung || getProp(t, "packung"), meta.portionen)); } catch (e) { if (!(e instanceof Cancel)) throw e; }
+    }
+    const d = diff(t, vals, meta);
     const changed = d.length || (code && getProp(t, "barcode") !== code) || (meta.bild && getProp(t, "bild") !== meta.bild);
     if (!changed) { await notify("Keine Unterschiede", target); return target; }
     if (await pick(target, ["Aktualisieren", "Behalten"], warn + (d.length ? d.join("\n") : "Werte gleich. Barcode/Bild speichern?")) === 0)
@@ -394,8 +443,10 @@ async function zutat(input) {
     return target;
   }
 
-  const n = cleanName((await ask("Name der Zutat", [{ label: "Name", value: name }], warn || undefined))[0]);
+  const [rawName, pack, por] = await ask("Name der Zutat", [{ label: "Name", value: name }, ...packFields(meta.packung, meta.portionen)], warn || undefined);
+  const n = cleanName(rawName);
   if (!n) throw new Cancel();
+  Object.assign(meta, packMeta(pack, por));
   const path = `Ernährung/Zutaten/${n}.md`;
   if (exists(path)) { await notify("Existiert schon", n); return n; }
   const full = Object.fromEntries(MACROS.map(k => [k, vals[k] ?? 0]));
@@ -603,4 +654,4 @@ async function run(fn) {
   Script.complete();
 }
 
-module.exports = { wuerfeln, beenden, getList, parseDice, rarity, draft, subjectWeights, weightedPick, isoWeek, rerollsUsed, minutesBetween, dailyPath, run, mahlzeit, zutat, check, widget, parseJsonVals, isBarcode, applyInfo, setImage, getProp, setProp, insertMeal, medal, streak, essenOk, lernenOk, diff, parseOff, dateStr, cleanName };
+module.exports = { wuerfeln, beenden, getList, parseDice, rarity, draft, subjectWeights, weightedPick, isoWeek, rerollsUsed, minutesBetween, dailyPath, run, mahlzeit, zutat, check, widget, parseJsonVals, isBarcode, applyInfo, setImage, getProp, setProp, insertMeal, medal, streak, essenOk, lernenOk, diff, parseOff, dateStr, cleanName, packG, portionG, packInfo, packMeta };
