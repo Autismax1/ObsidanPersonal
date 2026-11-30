@@ -1,6 +1,8 @@
 ---
 tags:
   - lifegame/bereich
+mutator:
+mutator_woche:
 streak_minimum: 1500 kcal
 ---
 # 🍽️ Ernährung
@@ -22,7 +24,7 @@ Minimum: **Bronze (1500 kcal)**. 2 Freezes pro Monat (`freeze_essen` in der Dail
 
 ## 🎲 Runs: Koch- / Mealprep-Session
 **Draft:** 3× d20 würfeln, 1 aussuchen. 1 freier Reroll pro Woche.
-Danach mit Vorlage `LifeGame – Run` loggen (`bereich: "[[Ernährung]]"`).
+Am Handy: **LG Würfeln** startet den Run (Draft, Reroll, Wochen-Mutator), **LG Run beenden** bewertet ihn. Von Hand: Vorlage `LifeGame – Run`.
 
 %% col-start %%
 %% col-break:b:secondary,sb:1,bc:muted %%

@@ -5,7 +5,7 @@ tags:
 topic: TOPIC
 applies_to: []
 verified: tested
-added: {{date:YYYY-MM-DD}}
+added: "{{date:YYYY-MM-DD}}"
 ---
 # {{title}}
 

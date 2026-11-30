@@ -4,7 +4,7 @@ tags:
 typ: synergie
 bereich:
 status: vermutung
-entdeckt: {{date:YYYY-MM-DD}}
+entdeckt: "{{date:YYYY-MM-DD}}"
 ---
 %% Ein Satz reicht. typ: synergie · anti-synergie · glückswert. bereich als Link. status: vermutung → nach 3 passenden Runs bestätigt, sonst widerlegt. Im Run unter codex verlinken. %%
 > [!abstract] Effekt

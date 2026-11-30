@@ -18,7 +18,7 @@ Scriptable auf **beiden** Geräten installieren (gratis), die Schritte unten pro
 ## 1. Lesezeichen auf den Vault
 Scriptable → ⚙️ Einstellungen → **Datei-Lesezeichen** → **+** → Ordner `ObsidanPersonal` wählen (Dateien → *Auf meinem iPhone/iPad* → *Obsidian*) → Name genau: **`Vault`**
 
-## 2. Vier Skripte anlegen
+## 2. Skripte anlegen
 In Scriptable **+** tippen, Code einfügen, oben den Namen setzen. Die Namen genau so schreiben, Mitteilungen und Widget rufen sie beim Namen auf.
 
 **LG Mahlzeit**
@@ -39,6 +39,18 @@ const lg = importModule(FileManager.local().bookmarkedPath("Vault") + "/_Utiliti
 await lg.run(() => lg.check(args.shortcutParameter || args.queryParameters.kind || "kcal"));
 ```
 
+**LG Würfeln**
+```js
+const lg = importModule(FileManager.local().bookmarkedPath("Vault") + "/_Utilities/Scriptable/lifegame.js");
+await lg.run(() => lg.wuerfeln());
+```
+
+**LG Run beenden**
+```js
+const lg = importModule(FileManager.local().bookmarkedPath("Vault") + "/_Utilities/Scriptable/lifegame.js");
+await lg.run(() => lg.beenden());
+```
+
 **LG Widget**
 ```js
 const lg = importModule(FileManager.local().bookmarkedPath("Vault") + "/_Utilities/Scriptable/lifegame.js");
@@ -56,7 +68,9 @@ Script.complete();
 - **LG Mahlzeit:** legt die Daily Note an, falls sie fehlt · Quelle wählen · Rezept × Portionen, Zutaten × Gramm (fehlende direkt anlegen) oder schätzen · Zeile unter 🍽️ Essen · zählt `kcal`/`protein` hoch · Mitteilung mit Medaille.
 - **LG Zutat:** Barcode (Open Food Facts) oder Werte → Zutat im Archiv wählen → Unterschiede zeigen und aktualisieren, oder neu aus `Ernährung – Zutat` anlegen. Merkt sich den Barcode (`barcode`-Property), beim nächsten Scan findet es die Zutat selbst.
 - **LG Check:** `prep` / `einkauf` abfragen und abhaken, oder `kcal`: „Noch X kcal bis 🥇“.
-- **LG Widget:** kcal + Medaille, Protein, Essens- und Lern-Streak, Prep-Status. Tippen startet LG Mahlzeit.
+- **LG Würfeln:** Bereich wählen · Wochen-Mutator würfeln (einmal pro Woche) · Studium: Fach würfeln (nächste Prüfung zählt mehr) oder wählen · Draft 3 aus d20, 1 Reroll pro Woche und Bereich gratis · legt den Run in `LifeGame/Runs` an (`status: läuft`, Startzeit).
+- **LG Run beenden:** Bewertung, Ursache, Dauer (aus der Startzeit vorgeschlagen) · Studium-Minuten landen in `studium_min` · optional Codex-Eintrag verlinken oder neue Vermutung anlegen.
+- **LG Widget:** kcal + Medaille, Protein, Essens- und Lern-Streak, Prep-Status, laufender Run. Tippen startet LG Mahlzeit, bei laufendem Run LG Run beenden.
 
 ## Jahreswechsel
 Daily Notes liegen in `_Daily/<Jahr>/`. Am 1. Januar auf **jedem Gerät** in Obsidian → Einstellungen → Tagesnotizen den Ordner auf das neue Jahr stellen (z. B. `_Daily/2027`). Die Skripte und der Hub finden die Jahresordner selbst.

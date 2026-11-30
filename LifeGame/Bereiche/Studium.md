@@ -1,6 +1,8 @@
 ---
 tags:
   - lifegame/bereich
+mutator:
+mutator_woche:
 streak_minimum: 25 min
 ---
 # 📚 Studium
@@ -45,10 +47,10 @@ views:
 Minimum: **25 min** lernen (`studium_min` in der Daily Note). 2 Freezes pro Monat (`freeze_studium`).
 
 ## 🎲 Runs: Lernblock
-1. **Fach (d6):** 1–2 [[Software Engineering|SE]] · 3–4 [[Architektur von Rechnersystemen und Betriebssystemkonzepte und verteilte Systeme|ARBKVS]] · 5–6 [[Digitale Signalverarbeitung|DSV]]
-   RNG beeinflussen: Fach mit der nächsten Prüfung bekommt mehr Seiten (z. B. 1–4).
+1. **Fach (d6):** [[Software Engineering|SE]] · [[Architektur von Rechnersystemen und Betriebssystemkonzepte und verteilte Systeme|ARBKVS]] · [[Digitale Signalverarbeitung|DSV]]
+   RNG beeinflussen: nächste Prüfung 3 Seiten, zweitnächste 2, Rest 1 (aus `pruefung` in den Modulnotizen). Ohne Termine alle gleich. Selbst wählen geht auch.
 2. **Draft:** 3× d20, 1 aussuchen. 1 freier Reroll pro Woche.
-3. Danach mit Vorlage `LifeGame – Run` loggen (`bereich: "[[Studium]]"`).
+3. Am Handy: **LG Würfeln** startet den Run (Draft, Reroll, Wochen-Mutator), **LG Run beenden** bewertet ihn. Von Hand: Vorlage `LifeGame – Run`.
 
 %% col-start %%
 %% col-break:b:secondary,sb:1,bc:muted %%

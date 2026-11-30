@@ -1,7 +1,7 @@
 ---
 tags:
   - lifegame/review
-datum: {{date:YYYY-MM-DD}}
+datum: "{{date:YYYY-MM-DD}}"
 ---
 # 🏙️ Wochenreview {{date:YYYY-[KW]WW}}
 

@@ -27,7 +27,7 @@ function setProp(text, key, value) {
   const line = `${key}: ${value}`;
   const m = text.match(/^---\n([\s\S]*?)\n---/);
   if (!m) return `---\n${line}\n---\n` + text;
-  const re = new RegExp("^" + esc(key) + ":.*$", "m");
+  const re = new RegExp("^" + esc(key) + ":.*(?:\\n[ \\t]+- .*)*$", "m");
   const fm = re.test(m[1]) ? m[1].replace(re, () => line) : m[1] + "\n" + line;
   return text.replace(m[0], () => `---\n${fm}\n---`);
 }
@@ -126,6 +126,88 @@ function dateStr(offset = 0, now = new Date()) {
 }
 
 const cleanName = s => s.replace(/[\\/:*?"<>|#^[\]]/g, "").trim();
+
+
+// ---------- Runs: Würfeln und Beenden (reine Helfer) ----------
+const unq = v => v.replace(/^"(.*)"$/, "$1");
+
+// Liste aus Frontmatter, egal ob `key: ["a"]` oder Block-Liste mit `  - a`.
+function getList(text, key) {
+  const fm = (text.match(/^---\n([\s\S]*?)\n---/) || [, ""])[1];
+  const m = fm.match(new RegExp("^" + esc(key) + ":[ \\t]*(.*)((?:\\n[ \\t]+- .*)*)", "m"));
+  if (!m) return [];
+  if (m[2]) return m[2].split("\n").filter(Boolean).map(l => unq(l.replace(/^[ \t]+- /, "").trim()));
+  const v = m[1].trim();
+  if (v.startsWith("[")) {
+    try { return JSON.parse(v); } catch (e) { return v.slice(1, -1).split(",").map(x => unq(x.trim())).filter(Boolean); }
+  }
+  return v ? [unq(v)] : [];
+}
+
+function section(text, startRe, endRe) {
+  const i = text.search(startRe);
+  if (i < 0) return "";
+  const nl = text.indexOf("\n", i);
+  const rest = nl < 0 ? "" : text.slice(nl + 1), j = rest.search(endRe);
+  return j < 0 ? rest : rest.slice(0, j);
+}
+
+// Würfeltabellen aus der Bereichs-Notiz: d20 = nummerierte Liste in den Spalten unter „🎲 Runs“, Mutatoren = Liste unter „Wochen-Mutator“.
+function parseDice(text) {
+  const runs = section(text, /^## 🎲 Runs/m, /^### Wochen-Mutator/m);
+  const cols = section(runs, /^%% col-start %%/m, /^%% col-end %%/m);
+  const list = s => [...s.matchAll(/^(\d+)\. (.+)$/gm)].map(m => ({ n: +m[1], text: m[2].trim() }));
+  return { d20: list(cols), mutators: list(section(text, /^### Wochen-Mutator/m, /^## /m)) };
+}
+
+const rarity = n => n <= 12 ? "⚪" : n <= 18 ? "🔵" : "🟡";
+
+function draft(entries, k, rng) {
+  const a = entries.slice();
+  for (let i = 0; i < Math.min(k, a.length); i++) {
+    const j = i + Math.floor(rng() * (a.length - i));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a.slice(0, k);
+}
+
+// Nächste Prüfung bekommt 3 Seiten, die zweitnächste 2, alle anderen 1. Ohne Termine alle gleich.
+function subjectWeights(mods, today) {
+  const dated = mods.filter(m => /^\d{4}-\d{2}-\d{2}/.test(m.pruefung || "") && m.pruefung >= today)
+    .sort((a, b) => a.pruefung < b.pruefung ? -1 : 1);
+  const rest = mods.filter(m => !dated.includes(m));
+  return [...dated.map((m, i) => ({ ...m, w: [3, 2][i] ?? 1 })), ...rest.map(m => ({ ...m, w: 1 }))];
+}
+
+function weightedPick(items, rng) {
+  let r = rng() * items.reduce((s, x) => s + x.w, 0);
+  for (const x of items) if ((r -= x.w) < 0) return x;
+  return items[items.length - 1];
+}
+
+function isoWeek(ds) {
+  const [y, m, d] = ds.split("-").map(Number);
+  const t = new Date(Date.UTC(y, m - 1, d));
+  t.setUTCDate(t.getUTCDate() + 4 - (t.getUTCDay() || 7));
+  const w = Math.ceil(((t - Date.UTC(t.getUTCFullYear(), 0, 1)) / 86400000 + 1) / 7);
+  return `${t.getUTCFullYear()}-W${String(w).padStart(2, "0")}`;
+}
+
+function rerollsUsed(runTexts, area, week) {
+  return runTexts.filter(t => getProp(t, "reroll") === "true" && (getProp(t, "bereich") || "").includes(area)
+    && /^\d{4}-\d{2}-\d{2}/.test(getProp(t, "datum") || "") && isoWeek(getProp(t, "datum")) === week).length;
+}
+
+const hhmm = d => `${String(d.getHours()).padStart(2, "0")}:${String(d.getMinutes()).padStart(2, "0")}`;
+
+function minutesBetween(start, end) {
+  const toMin = s => { const m = /^(\d{1,2}):(\d{2})/.exec(s || ""); return m ? +m[1] * 60 + +m[2] : null; };
+  const a = toMin(start), b = toMin(end);
+  if (a === null || b === null) return 0;
+  return (b - a + 1440) % 1440;
+}
+
+const RATINGS = ["💀 Bad", "😐 Ok", "👍 Gut", "🌟 Godrun"];
 
 // ---------- Dateien (Scriptable) ----------
 function root() {
@@ -349,11 +431,126 @@ function widget() {
   line(`💪 ${p} / ${GOAL_PROTEIN} g`);
   line(`🔥 Essen ${streak(days, essenOk)} · 📚 ${streak(days, lernenOk)}`);
   line(`🌙 Prep ${getProp(t, "prep") === "true" ? "✅" : "❌"}`);
+  const active = runNotes().find(r => getProp(r.t, "status") === "läuft");
+  if (active) {
+    const mod = (getProp(active.t, "modifier") || "").replace(/^\d+\. /, "");
+    line(`▶️ ${mod.slice(0, 22)} · ${minutesBetween(getProp(active.t, "start"), hhmm(new Date()))} min`, 12, true);
+    w.url = "scriptable:///run/LG%20Run%20beenden";
+  }
   return w;
 }
 
+// ---------- Runs: LG Würfeln / LG Run beenden ----------
+const runNotes = () => exists("LifeGame/Runs")
+  ? listNotes("LifeGame/Runs").map(n => ({ n, t: read(`LifeGame/Runs/${n}.md`) })) : [];
+
+function uniqueName(dir, base) {
+  let n = base, i = 2;
+  while (exists(`${dir}/${n}.md`)) n = `${base} ${i++}`;
+  return n;
+}
+
+async function wuerfeln() {
+  const area = ["Ernährung", "Studium"][await pick("Welcher Bereich?", ["🍳 Ernährung", "📚 Studium"])];
+  const areaPath = `LifeGame/Bereiche/${area}.md`;
+  let areaText = read(areaPath);
+  const dice = parseDice(areaText), today = dateStr(), week = isoWeek(today);
+
+  let mutator = getProp(areaText, "mutator_woche") === week ? getProp(areaText, "mutator") : "";
+  if (!mutator && dice.mutators.length && await pick(`Wochen-Mutator ${week}`, ["🎲 Jetzt würfeln", "Später"]) === 0) {
+    mutator = dice.mutators[Math.floor(Math.random() * dice.mutators.length)].text;
+    areaText = setProp(setProp(areaText, "mutator", JSON.stringify(mutator)), "mutator_woche", week);
+    write(areaPath, areaText);
+  }
+
+  let bezug = "", short = "", info = mutator ? `Wochen-Mutator: ${mutator}` : "";
+  if (area === "Studium") {
+    const mods = listNotes("Studium").map(n => ({ name: n, t: read(`Studium/${n}.md`) }))
+      .filter(m => getProp(m.t, "kuerzel") && getProp(m.t, "status") === "offen")
+      .map(m => ({ name: m.name, kuerzel: getProp(m.t, "kuerzel"), pruefung: getProp(m.t, "pruefung") }));
+    const w = subjectWeights(mods, today), total = w.reduce((a, x) => a + x.w, 0);
+    const i = await pick("Welches Fach?", [`🎲 Würfeln (${w.map(x => `${x.kuerzel} ${x.w}/${total}`).join(" · ")})`, ...w.map(x => x.kuerzel)], info || undefined);
+    const f = i === 0 ? weightedPick(w, Math.random) : w[i - 1];
+    bezug = `[[${f.name}]]`;
+    short = f.kuerzel;
+    if (i === 0) info = `🎲 Fach: ${f.kuerzel}` + (info ? `\n${info}` : "");
+  }
+
+  const free = rerollsUsed(runNotes().map(r => r.t), area, week) === 0;
+  let rerolled = false, chosen;
+  for (;;) {
+    const d = draft(dice.d20, 3, Math.random);
+    const opts = d.map(e => `${rarity(e.n)} ${e.n}. ${e.text}`);
+    if (free && !rerolled) opts.push("🔄 Reroll (1× gratis diese Woche)");
+    const i = await pick("Draft: 1 aussuchen", opts, info || undefined);
+    if (i === 3) { rerolled = true; continue; }
+    chosen = d[i];
+    break;
+  }
+
+  if (area === "Ernährung" && /Zufälliges Rezept/i.test(chosen.text)) {
+    const rs = listNotes("Ernährung/Rezepte");
+    const r = rs[Math.floor(Math.random() * rs.length)];
+    bezug = `[[${r}]]`;
+    short = r;
+  }
+
+  const name = uniqueName("LifeGame/Runs", cleanName(`${today} ${area}${short ? " " + short : ""}`));
+  let t = read("_Templates/LifeGame – Run.md").replace(/\{\{date:YYYY-MM-DD\}\}/g, today);
+  t = setProp(t, "bereich", JSON.stringify(`[[${area}]]`));
+  if (bezug) t = setProp(t, "bezug", JSON.stringify(bezug));
+  t = setProp(t, "modifier", JSON.stringify(`${chosen.n}. ${chosen.text}`));
+  t = setProp(t, "start", JSON.stringify(hhmm(new Date())));
+  t = setProp(t, "status", "läuft");
+  if (rerolled) t = setProp(t, "reroll", "true");
+  write(`LifeGame/Runs/${name}.md`, t);
+  await notify(`▶️ Run gestartet: ${rarity(chosen.n)} ${chosen.text}`, [short, mutator && `Mutator: ${mutator}`].filter(Boolean).join(" · ") || area, "LG Run beenden");
+}
+
+async function beenden() {
+  const open = runNotes().filter(r => getProp(r.t, "status") === "läuft").sort((a, b) => a.n < b.n ? 1 : -1);
+  if (!open.length) { await notify("Kein laufender Run", "Mit LG Würfeln einen starten."); return; }
+  const r = open.length === 1 ? open[0] : open[await pick("Welcher Run?", open.map(o => o.n))];
+  const end = hhmm(new Date());
+  const b = await pick("Bewertung", RATINGS, `${r.n}\n${getProp(r.t, "modifier") || ""}`) + 1;
+  const [seed, dur] = await ask("Run beenden", [{ label: "Ursache / Seed (optional)" }, { label: "Dauer (min)", value: minutesBetween(getProp(r.t, "start"), end), number: true }]);
+  const area = (getProp(r.t, "bereich") || "").replace(/\[|\]/g, "");
+  const minutes = Math.round(dur);
+
+  let t = setProp(setProp(setProp(setProp(r.t, "bewertung", b), "status", "fertig"), "ende", JSON.stringify(end)), "dauer_min", minutes);
+  if (seed) t = t.replace(/^\*\*Ursache \/ Seed:\*\*.*$/m, () => `**Ursache / Seed:** ${seed}`);
+
+  const entries = exists("LifeGame/Codex") ? listNotes("LifeGame/Codex").map(n => ({ n, t: read(`LifeGame/Codex/${n}.md`) }))
+    .filter(e => !getProp(e.t, "bereich") || getProp(e.t, "bereich").includes(area)) : [];
+  const ci = await pick("Codex: hat der Run etwas getestet?", ["Nein", "➕ Neue Vermutung", ...entries.map(e => e.n)]);
+  let link = ci > 1 ? entries[ci - 2].n : null;
+  if (ci === 1) {
+    const [sentence] = await ask("Neue Vermutung", [{ label: "Kombination → Wirkung" }]);
+    const cn = cleanName(sentence).slice(0, 80);
+    if (cn) {
+      link = uniqueName("LifeGame/Codex", cn);
+      let ct = read("_Templates/LifeGame – Codex-Eintrag.md").replace(/\{\{date:YYYY-MM-DD\}\}/g, dateStr());
+      ct = setProp(ct, "bereich", JSON.stringify(`[[${area}]]`)).replace(/^> Kombination → Wirkung$/m, () => `> ${sentence}`);
+      write(`LifeGame/Codex/${link}.md`, ct);
+    }
+  }
+  if (link) t = setProp(t, "codex", JSON.stringify([...getList(t, "codex"), `[[${link}]]`]));
+  write(`LifeGame/Runs/${r.n}.md`, t);
+
+  let body = `${minutes} min`;
+  if (area === "Studium" && minutes > 0) {
+    const date = /^\d{4}-\d{2}-\d{2}/.test(getProp(t, "datum") || "") ? getProp(t, "datum") : dateStr();
+    const path = dailyPath(date);
+    if (!exists(path)) write(path, read("_Templates/Daily – Tagesnotiz.md"));
+    const dt = read(path), total = Math.round(num(getProp(dt, "studium_min"))) + minutes;
+    write(path, setProp(dt, "studium_min", total));
+    body = `+${minutes} min Lernen · heute ${total} min ${total >= 25 ? "🔥" : ""}`.trim();
+  }
+  await notify(`${RATINGS[b - 1]}-Run beendet`, body + (link ? ` · Codex: ${link}` : ""));
+}
+
 // Interaktive Skripte als Homescreen-Widget: statt Dialogen (gehen im Widget nicht) ein Button, der das Skript in der App startet.
-const BUTTONS = { "LG Mahlzeit": ["🍽️", "Mahlzeit loggen"], "LG Zutat": ["🥕", "Zutat scannen"], "LG Check": ["✅", "kcal-Check"] };
+const BUTTONS = { "LG Würfeln": ["🎲", "Run würfeln"], "LG Run beenden": ["🏁", "Run beenden"], "LG Mahlzeit": ["🍽️", "Mahlzeit loggen"], "LG Zutat": ["🥕", "Zutat scannen"], "LG Check": ["✅", "kcal-Check"] };
 
 function buttonWidget(name) {
   const [icon, label] = BUTTONS[name] || ["▶️", name];
@@ -382,4 +579,4 @@ async function run(fn) {
   Script.complete();
 }
 
-module.exports = { dailyPath, run, mahlzeit, zutat, check, widget, parseJsonVals, isBarcode, applyInfo, setImage, getProp, setProp, insertMeal, medal, streak, essenOk, lernenOk, diff, parseOff, dateStr, cleanName };
+module.exports = { wuerfeln, beenden, getList, parseDice, rarity, draft, subjectWeights, weightedPick, isoWeek, rerollsUsed, minutesBetween, dailyPath, run, mahlzeit, zutat, check, widget, parseJsonVals, isBarcode, applyInfo, setImage, getProp, setProp, insertMeal, medal, streak, essenOk, lernenOk, diff, parseOff, dateStr, cleanName };
