@@ -8,7 +8,7 @@ entdeckt: "2026-11-30"
 ---
 %% Ein Satz reicht. typ: synergie · anti-synergie · glückswert. bereich als Link. status: vermutung → nach 3 passenden Runs bestätigt, sonst widerlegt. Im Run unter codex verlinken. %%
 > [!abstract] Effekt
-> spät abends lernen & DSV = anstrengend, höchstens gut Bewertung
+> spät abends lernen & [[Di]] = anstrengend, höchstens gut Bewertung
 
 ## Warum (vermutlich)
 - 
