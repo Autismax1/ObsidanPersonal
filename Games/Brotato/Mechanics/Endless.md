@@ -4,7 +4,7 @@ tags:
 ---
 # Endless
 
-[[Brotato]] › Endless · tips: [[Banned level-ups return from wave 20]], [[Keep curse low for endless]]
+[[Brotato]] › Endless · tips: [[Banned level-ups return from wave 20]], [[Curse cost in endless]]
 
 > [!summary] At a glance
 > - Everything scales with the **endless factor** `f`, which is `0` until wave 20 and grows fast: about `1` at wave 30, `6` at wave 40, `23` at wave 50.
@@ -34,7 +34,7 @@ Enemy values are on top of danger level and accessibility settings, with Curse `
 
 ## Enemies
 - **HP:** `×(1 + 2.25f × (1 + √curse / 10))`. **Damage:** `×(1 + f × (1 + √curse / 25))`. **Speed:** `×(1 + min(1.75, f / 13.33))`, so at most `×2.75`.
-- **Curse:** your average Curse stat (negative counts as 0) speeds up the HP and damage scaling. Curse 25: HP scaling `×1.5`, damage scaling `×1.2`. See [[Keep curse low for endless]].
+- **Curse:** your average Curse stat (negative counts as 0) speeds up the HP and damage scaling. Curse 25: HP scaling `×1.5`, damage scaling `×1.2`. See [[Curse cost in endless]].
 - **Extra elites:** elite waves get `ceil((wave − 20) / 10)` extra elites.
 - **Evolved and cursed enemies** are more likely: their chance is `×(1 + f/2)` ([[Evolved Enemies]], [[Cursed Enemies]]).
 - **Charm** chance is `÷ max(1, f/2)`.
@@ -67,7 +67,7 @@ What still grows on your side:
 - **Meca:** meca parts still drop at `2.5%` per meca kill with pity, not reduced by the endless factor, and meca damage has no cap ([[Meca#Meca power]]).
 - Shop items, at `×(1 + f/5)` prices with shrinking harvesting.
 
-What shrinks: harvesting `−20%` per wave, consumable drops `÷(1 + f)`, iframes from wave 30, mutation fruit from wave 30. Curse makes enemy growth faster: [[Keep curse low for endless]].
+What shrinks: harvesting `−20%` per wave, consumable drops `÷(1 + f)`, iframes from wave 30, mutation fruit from wave 30. Curse makes enemy growth faster: [[Curse cost in endless]].
 
 ## Shop and drops
 - **Prices** `×(1 + f/5)`, reroll steps `×√(1 + f)` ([[Prices and Rerolls]]).

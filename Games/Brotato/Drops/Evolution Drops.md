@@ -11,6 +11,7 @@ tags:
 > - Meca/mutant fruit: flat `2%` per normal kill (no pity, no luck), your side only past `±2`.
 > - Mutation fruit: `4%` per [[Evolved Enemies|mutant]] kill. Meca parts (`+2`): `2.5%` per [[Evolved Enemies|meca]] kill. Both have pity.
 > - Each extra drop in the same wave makes the next one rarer: `÷(1 + 0.5 × dropped)`.
+> - **No wave limit:** all of them can drop from wave 1. Mutation fruit and meca parts need [[Evolved Enemies|evolved enemies]], which need evolution other than `0`. At `±1`–`±5` evolution only `1–4.5%` of normal enemies are evolved, so the first parts or mutation fruit usually come around wave 5–7.
 
 ^glance
 

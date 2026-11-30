@@ -21,6 +21,7 @@ tags:
 
 ## Reroll price
 - Reroll price % reduces it, down to 10% at most.
+- **Empty shop:** when no item is left (bought, stolen, dismantled or banned), the next reroll is free and doesn't raise the reroll price. Locked items count as filled slots.
 
 ## Recycling
 - An item worth 1 always recycles for 1.

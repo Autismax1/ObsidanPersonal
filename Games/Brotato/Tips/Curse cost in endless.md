@@ -10,7 +10,7 @@ verified: code
 added: 2026-11-30
 ---
 
-# Keep curse low for endless
+# Curse cost in endless
 
 [[Brotato]] › [[Tips]]
 
