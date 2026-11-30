@@ -64,7 +64,7 @@ Hidden values and rules read from the game's own scripts. Start at **[[Run Cheat
 - [[Meca vs mutation]]: which evolution side to play
 - [[Reset without a side by wave 5]] · [[Mutation runs - only buy useful items]] · [[Early mutation for Nightmare]]
 - [[Kill loot aliens after trees]] · [[Skip low-rolled cursed limited items]]
-- Exploit: [[Reroll locked item curses by reloading]]
+- Exploit: [[Reroll by reloading#Quit and resume|Reroll by reloading]]
 %% col-break:50,b:secondary,sb:1,bc:gray %%
 ## Other
 - [[Danger Levels]]

@@ -28,4 +28,4 @@ added: 2026-11-30
 ## Bad with
 - Weak builds: an extra elite can end the run
 - Endless: elites drop a normal crate there, with the falloff ([[Endless#Shop and drops]])
-- [[Undo a caught steal by closing the game]]: undo only when the extra elite is a risk
+- [[Reroll by reloading#Close the game without pausing|Reroll by reloading]]: undo only when the extra elite is a risk

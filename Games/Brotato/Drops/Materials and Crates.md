@@ -18,6 +18,12 @@ tags:
 - Elites and bosses always drop.
 - Meca, mutant and cursed enemies give **+33% material value**. See [[Evolved Enemies]], [[Cursed Enemies]].
 
+## Bonus materials
+- Materials still on the ground when the wave ends go into a **bag** (shown next to your HP) instead of being lost.
+- Next wave, every material that drops is doubled from the bag until it's empty: `value + min(value, bag)`. Each material gives `1` XP per value, so the XP comes back too.
+- Leaving materials only delays them by a wave. Prices rise meanwhile ([[Spend gold every wave, especially in endless]]).
+- [[Builder]] turns every `5` bonus materials into `+1` Structure range and `+1` Structure attack speed, so for Builder, materials left at wave end also give stats.
+
 ## Consumables
 Every kill first rolls for a consumable:
 ```

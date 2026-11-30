@@ -60,6 +60,7 @@ starting_weapons:
 - Lifesteal +10 🧬
 - **When you heal: deal damage equal to 100% of your Max HP (boosted by Damage %) to a random enemy** (`Deal dmg when heal (+100)`)
   - 100% chance
+  - Once per heal, whatever the amount; only below full HP. See [[Lich deals damage per heal, not per HP healed]].
 - -50% gains of Percent damage, Ranged damage, Melee damage, Elemental damage, Piercing damage, Explosion damage, Bounce damage, Damage against bosses
 
 🧬 copied into the Tumor when your character is the picked item ([[Mutation#Copy strength|scaled down]], not past a stat cap).

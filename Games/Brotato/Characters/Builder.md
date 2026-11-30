@@ -49,7 +49,7 @@ starting_weapons:
 %% col-break:60 %%
 ## Starting effects
 - Only your strongest turret is kept (max 1 turret) (`Max turret count`) ⟵ **hidden**, not shown in the tooltip ([[Hidden Effects]])
-- Every 5 bonus materials → +1 Structure range and +1 Structure attack speed (`Convert bonus gold two (+5)`) *(only from scale 0.7, about −58 evolution)* 🧬
+- Every 5 bonus materials → +1 Structure range and +1 Structure attack speed (`Convert bonus gold two (+5)`). Bonus materials are the ones left on the ground at wave end; they come back doubled next wave ([[Materials and Crates#Bonus materials]]) *(only from scale 0.7, about −58 evolution)* 🧬
 - +50% gains of Engineering 🧬
 - Harvesting +20 🧬
 - No structure weapons in the shop (`No structures`)
