@@ -1,8 +1,8 @@
 
 ## Wohnung Ordner + Notes
-#### Praktisch für:
+#### notizen könnte sein für:
 1. Ideen/ Pläne physisch innerhalb der Wohnung: Maße/ Grundriss, Möbel planen 
-2. als LifeGame Bereich für z.b wöchentliche Putz Streak, … (gehörig zur Wohnung)
+2. als LifeGame Bereich für z.b wöchentliche Putz Streak, … (gehörig zur Wohnung) (Haushaltsmanagement)
 
 ## Weisheiten/ Erfahrungen Ordner + Notes
 #### Weisheiten oder Erfahrungen aus dem Leben dokumentieren, könnte sein:
