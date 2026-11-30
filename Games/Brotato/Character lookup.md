@@ -1,7 +1,7 @@
 ---
 tags:
   - brotato/index
-character: "[[Games/Brotato/Characters/Baby.md|Baby]]"
+character: "[[Games/Brotato/Characters/Technomage.md|Technomage]]"
 ---
 # Character lookup
 
@@ -10,7 +10,7 @@ character: "[[Games/Brotato/Characters/Baby.md|Baby]]"
 **Character:** `INPUT[suggester(optionQuery("Games/Brotato/Characters"), useLinks(true)):character]`
 
 ```dataview
-TABLE WITHOUT ID file.link AS Character, dlc AS DLC, wanted_tags AS "Wanted tags", banned_item_groups AS "Banned groups", banned_level_ups AS "Banned level-ups", banned_meca_stats AS "Banned meca stats"
+TABLE WITHOUT ID file.link AS Character, dlc AS DLC, banned_item_groups AS "Banned groups", banned_level_ups AS "Banned level-ups", banned_meca_stats AS "Banned meca stats"
 FROM "Games/Brotato/Characters"
 WHERE file.path = this.character.file.path
 ```
@@ -18,21 +18,24 @@ WHERE file.path = this.character.file.path
 %% col-start %%
 %% col-break:50,b:red-soft,sb:1,bc:red %%
 ## Never in the shop
-Until endless ([[Shop Item Rolls#Character bans]]).
+Until the shop after wave 20 ([[Shop Item Rolls#Character bans]]).
 ```dataview
-TABLE WITHOUT ID file.link AS Item, tier AS Tier, item_tags AS Tags
+TABLE WITHOUT ID file.link AS Item, tier AS Tier
 FROM "Games/Brotato/Items"
 WHERE contains(never_offered_to, this.character)
 SORT tier ASC, file.name ASC
 ```
 %% col-break:50,b:green-soft,sb:1,bc:green %%
 ## Shows up more often
-Wanted tags, `5%` of item rolls ([[Shop Item Rolls#Wanted tags]]).
+Per wanted tag: `5%` of item rolls offer only items with one of these tags ([[Shop Item Rolls#Wanted tags]]).
 ```dataview
-TABLE WITHOUT ID file.link AS Item, tier AS Tier, item_tags AS Tags
+TABLE WITHOUT ID tag AS "Wanted tag", rows.file.link AS Items
 FROM "Games/Brotato/Items"
 WHERE contains(favoured_by, this.character)
-SORT tier ASC, file.name ASC
+FLATTEN item_tags AS tag
+WHERE contains(this.character.wanted_tags, tag)
+GROUP BY tag
+SORT tag ASC
 ```
 %% col-end %%
 
