@@ -1,7 +1,7 @@
 ---
 tags:
   - brotato/index
-character: "[[Games/Brotato/Characters/Baby.md|Baby]]"
+character: "[[Games/Brotato/Characters/Buccaneer.md|Buccaneer]]"
 ---
 # Character lookup
 
