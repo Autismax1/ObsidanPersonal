@@ -15,4 +15,5 @@
 1. Inhalte zu glauben
 2. Inhalte zu politischer Meinung
 3. Inhalte zu körperlicher/ geistiger Gesundheit
+4. Inhalte zur Person (Adresse, kontaktinformationen, Aussehen,…)
 **Dieser Ordner darf nicht von einem Model gelesen/ geändert werden dürfen, bzw. höchstens im Support der Notes wie Template Erstellungen oder Layout Design**
