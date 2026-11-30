@@ -51,26 +51,48 @@ Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 | Effect slow in zone | `2 → 3` | `2 → 3` | `2 → 3` |
 
 ## Cursed vs Meca
-Weapon stats only. **Cursed** worst (+10%) → best (+110%) roll, see [[Curse#Curse strength]]. **Meca** rank 1 (power 1, how shop meca weapons arrive) → rank 8 (power 36, 36 parts total), see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
+A weapon is cursed **or** meca, never both. Cursed: worst `+10%` → best `+110%` roll ([[Curse#Curse strength]]). Meca: rank 1 (how shop meca weapons arrive) → rank 8 (36 parts), see [[Meca#Meca power]]. Damage is before your stats.
 
-| Tier | Stat | Base | Cursed worst → best | Meca R1 → R8 |
+%% col-start %%
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Base · tier 4**
+
+Damage **20**
+
+Crit ×1.5
+%% col-break:33,b:pink-soft,sb:1,bc:pink %%
+**Cursed max**
+
+Damage **42**
+
+worst roll `22`
+%% col-break:33,b:orange-soft,sb:1,bc:orange %%
+**Meca max (R8)**
+
+Damage **42**
+
+no cap: R10 `53` · R12 `67` (78 parts)
+%% col-end %%
+
+%% col-start %%
+%% col-break:50,b:pink-soft,sb:1,bc:pink %%
+**Cursed** · worst → best roll
+
+| Tier | Damage | Scaling | Crit dmg | Piercing |
 |---|---|---|---|---|
-| 2 | Damage | **5** | `6 → 11` | `6 → 11` |
-| 2 | Scaling Ranged damage | 100% | 110% → 210% | 103% → 208% |
-| 2 | Scaling Melee damage | 100% | 110% → 210% | 103% → 208% |
-| 2 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 2 | Piercing | 3 | 4 → 4 | 3 (no change) |
-| 3 | Damage | **10** | `11 → 21` | `11 → 21` |
-| 3 | Scaling Ranged damage | 100% | 110% → 210% | 103% → 208% |
-| 3 | Scaling Melee damage | 100% | 110% → 210% | 103% → 208% |
-| 3 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 3 | Piercing | 4 | 5 → 5 | 4 (no change) |
-| 4 | Damage | **20** | `22 → 42` | `21 → 42` |
-| 4 | Scaling Ranged damage | 100% | 110% → 210% | 103% → 208% |
-| 4 | Scaling Melee damage | 100% | 110% → 210% | 103% → 208% |
-| 4 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 4 | Piercing | 5 | 6 → 6 | 5 (no change) |
+| 2 | `6 → 11` | 110% → 210% Ranged damage, 110% → 210% Melee damage | ×1.5 → ×1.8 | 4 → 4 |
+| 3 | `11 → 21` | 110% → 210% Ranged damage, 110% → 210% Melee damage | ×1.5 → ×1.8 | 5 → 5 |
+| 4 | `22 → 42` | 110% → 210% Ranged damage, 110% → 210% Melee damage | ×1.5 → ×1.8 | 6 → 6 |
+%% col-break:50,b:orange-soft,sb:1,bc:orange %%
+**Meca** · R1 → R8
 
-**Max damage (tier 4):** cursed best `42` · meca R8 `42`. Meca has no cap: R10 (55 parts) `53`, R12 (78 parts) `67`.
+| Tier | Damage | Scaling | Crit dmg |
+|---|---|---|---|
+| 2 | `6 → 11` | 103% → 208% Ranged damage, 103% → 208% Melee damage | ×1.5 → ×2.6 |
+| 3 | `11 → 21` | 103% → 208% Ranged damage, 103% → 208% Melee damage | ×1.5 → ×2.6 |
+| 4 | `21 → 42` | 103% → 208% Ranged damage, 103% → 208% Melee damage | ×1.5 → ×2.6 |
 
-Cursed also adds a curse stat and boosts effects (see [[#Cursed]]). Meca adds +1 evolution and a picked stat per rank instead.
+Piercing unchanged by meca.
+%% col-end %%
+
+Higher max damage at tier 4: **tie**. Cursed also adds a curse stat and boosts some non-damage effects (see [[#Cursed]]); meca adds +1 evolution and one picked stat per rank.

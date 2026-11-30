@@ -45,15 +45,42 @@ Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 | Tier 4: Temp stats per interval (+10) | value | `11 → 21` |
 
 ## Cursed vs Meca
-Weapon stats only. **Cursed** worst (+10%) → best (+110%) roll, see [[Curse#Curse strength]]. **Meca** rank 1 (power 1, how shop meca weapons arrive) → rank 8 (power 36, 36 parts total), see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
+A weapon is cursed **or** meca, never both. Cursed: worst `+10%` → best `+110%` roll ([[Curse#Curse strength]]). Meca: rank 1 (how shop meca weapons arrive) → rank 8 (36 parts), see [[Meca#Meca power]]. Damage is before your stats.
 
-| Tier | Stat | Base | Cursed worst → best | Meca R1 → R8 |
-|---|---|---|---|---|
-| 4 | Damage | **10** | `11 → 21` | `11 → 21` |
-| 4 | Scaling Melee damage | 100% | 110% → 210% | 103% → 208% |
-| 4 | Scaling Engineering | 100% | 110% → 210% | 103% → 208% |
-| 4 | Crit damage | ×2.5 | ×2.5 → ×3 | ×2.5 → ×4.3 |
+%% col-start %%
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Base · tier 4**
 
-**Max damage (tier 4):** cursed best `21` · meca R8 `21`. Meca has no cap: R10 (55 parts) `27`, R12 (78 parts) `34`.
+Damage **10**
 
-Cursed also adds a curse stat and boosts effects (see [[#Cursed]]). Meca adds +1 evolution and a picked stat per rank instead.
+Crit ×2.5
+%% col-break:33,b:pink-soft,sb:1,bc:pink %%
+**Cursed max**
+
+Damage **21**
+
+worst roll `11`
+%% col-break:33,b:orange-soft,sb:1,bc:orange %%
+**Meca max (R8)**
+
+Damage **21**
+
+no cap: R10 `27` · R12 `34` (78 parts)
+%% col-end %%
+
+%% col-start %%
+%% col-break:50,b:pink-soft,sb:1,bc:pink %%
+**Cursed** · worst → best roll
+
+| Tier | Damage | Scaling | Crit dmg |
+|---|---|---|---|
+| 4 | `11 → 21` | 110% → 210% Melee damage, 110% → 210% Engineering | ×2.5 → ×3 |
+%% col-break:50,b:orange-soft,sb:1,bc:orange %%
+**Meca** · R1 → R8
+
+| Tier | Damage | Scaling | Crit dmg |
+|---|---|---|---|
+| 4 | `11 → 21` | 103% → 208% Melee damage, 103% → 208% Engineering | ×2.5 → ×4.3 |
+%% col-end %%
+
+Higher max damage at tier 4: **tie**. Cursed also adds a curse stat and boosts some non-damage effects (see [[#Cursed]]); meca adds +1 evolution and one picked stat per rank.

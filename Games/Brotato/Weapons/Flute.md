@@ -56,27 +56,48 @@ Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 | Charm below hp no scaling | `11 → 21` | `17 → 32` | `22 → 42` | `28 → 53` |
 
 ## Cursed vs Meca
-Weapon stats only. **Cursed** worst (+10%) → best (+110%) roll, see [[Curse#Curse strength]]. **Meca** rank 1 (power 1, how shop meca weapons arrive) → rank 8 (power 36, 36 parts total), see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
+A weapon is cursed **or** meca, never both. Cursed: worst `+10%` → best `+110%` roll ([[Curse#Curse strength]]). Meca: rank 1 (how shop meca weapons arrive) → rank 8 (36 parts), see [[Meca#Meca power]]. Damage is before your stats.
 
-| Tier | Stat | Base | Cursed worst → best | Meca R1 → R8 |
-|---|---|---|---|---|
-| 1 | Damage | **6** | `7 → 13` | `7 → 13` |
-| 1 | Scaling Ranged damage | 50% | 55% → 105% | 52% → 104% |
-| 1 | Scaling Luck | 10% | 11% → 21% | 10% → 21% |
-| 1 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 2 | Damage | **8** | `9 → 17` | `9 → 17` |
-| 2 | Scaling Ranged damage | 50% | 55% → 105% | 52% → 104% |
-| 2 | Scaling Luck | 15% | 16% → 32% | 15% → 31% |
-| 2 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 3 | Damage | **11** | `13 → 24` | `12 → 23` |
-| 3 | Scaling Ranged damage | 50% | 55% → 105% | 52% → 104% |
-| 3 | Scaling Luck | 20% | 22% → 42% | 21% → 42% |
-| 3 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 4 | Damage | **15** | `17 → 32` | `16 → 32` |
-| 4 | Scaling Ranged damage | 50% | 55% → 105% | 52% → 104% |
-| 4 | Scaling Luck | 25% | 28% → 52% | 26% → 52% |
-| 4 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
+%% col-start %%
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Base · tier 4**
 
-**Max damage (tier 4):** cursed best `32` · meca R8 `32`. Meca has no cap: R10 (55 parts) `40`, R12 (78 parts) `51`.
+Damage **15**
 
-Cursed also adds a curse stat and boosts effects (see [[#Cursed]]). Meca adds +1 evolution and a picked stat per rank instead.
+Crit ×1.5
+%% col-break:33,b:pink-soft,sb:1,bc:pink %%
+**Cursed max**
+
+Damage **32**
+
+worst roll `17`
+%% col-break:33,b:orange-soft,sb:1,bc:orange %%
+**Meca max (R8)**
+
+Damage **32**
+
+no cap: R10 `40` · R12 `51` (78 parts)
+%% col-end %%
+
+%% col-start %%
+%% col-break:50,b:pink-soft,sb:1,bc:pink %%
+**Cursed** · worst → best roll
+
+| Tier | Damage | Scaling | Crit dmg |
+|---|---|---|---|
+| 1 | `7 → 13` | 55% → 105% Ranged damage, 11% → 21% Luck | ×1.5 → ×1.8 |
+| 2 | `9 → 17` | 55% → 105% Ranged damage, 16% → 32% Luck | ×1.5 → ×1.8 |
+| 3 | `13 → 24` | 55% → 105% Ranged damage, 22% → 42% Luck | ×1.5 → ×1.8 |
+| 4 | `17 → 32` | 55% → 105% Ranged damage, 28% → 52% Luck | ×1.5 → ×1.8 |
+%% col-break:50,b:orange-soft,sb:1,bc:orange %%
+**Meca** · R1 → R8
+
+| Tier | Damage | Scaling | Crit dmg |
+|---|---|---|---|
+| 1 | `7 → 13` | 52% → 104% Ranged damage, 10% → 21% Luck | ×1.5 → ×2.6 |
+| 2 | `9 → 17` | 52% → 104% Ranged damage, 15% → 31% Luck | ×1.5 → ×2.6 |
+| 3 | `12 → 23` | 52% → 104% Ranged damage, 21% → 42% Luck | ×1.5 → ×2.6 |
+| 4 | `16 → 32` | 52% → 104% Ranged damage, 26% → 52% Luck | ×1.5 → ×2.6 |
+%% col-end %%
+
+Higher max damage at tier 4: **tie**. Cursed also adds a curse stat and boosts some non-damage effects (see [[#Cursed]]); meca adds +1 evolution and one picked stat per rank.
