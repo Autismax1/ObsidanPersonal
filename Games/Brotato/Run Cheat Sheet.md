@@ -75,6 +75,9 @@ Each box below is the live "At a glance" of its note, so the numbers are stored 
 ![[Evolved Enemies#^glance]]
 %% col-end %%
 
+**[[Meca vs Mutation]]**
+![[Meca vs Mutation#^glance]]
+
 
 ## Curse
 %% col-start %%
