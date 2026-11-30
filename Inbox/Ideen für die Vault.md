@@ -3,6 +3,8 @@
 #### notizen könnte sein für:
 1. Ideen/ Pläne physisch innerhalb der Wohnung: Maße/ Grundriss, Möbel planen 
 2. als LifeGame Bereich für z.b wöchentliche Putz Streak, … (gehörig zur Wohnung) (Haushaltsmanagement)
+3. Netzwerk Übersicht (Basis für Home Assistant Ideen)
+4. generell Ideen mit eigenem Server in Netzwerk (z.b. lokales Git für dieses repository, homesssistant, ai harness,…)
 
 ## Weisheiten/ Erfahrungen Ordner + Notes
 #### Weisheiten oder Erfahrungen aus dem Leben dokumentieren, könnte sein:
