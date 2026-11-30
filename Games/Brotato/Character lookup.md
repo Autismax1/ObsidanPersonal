@@ -1,7 +1,7 @@
 ---
 tags:
   - brotato/index
-character: "[[Knight]]"
+character: "[[Games/Brotato/Characters/Baby.md|Baby]]"
 ---
 # Character lookup
 
@@ -13,14 +13,6 @@ character: "[[Knight]]"
 TABLE WITHOUT ID file.link AS Character, dlc AS DLC, wanted_tags AS "Wanted tags", banned_item_groups AS "Banned groups", banned_level_ups AS "Banned level-ups", banned_meca_stats AS "Banned meca stats"
 FROM "Games/Brotato/Characters"
 WHERE file.path = this.character.file.path
-```
-
-## Starting weapons
-```dataview
-TABLE WITHOUT ID file.link AS Weapon, type AS Type, classes AS Classes, lowest_tier AS "Lowest tier"
-FROM "Games/Brotato/Weapons"
-WHERE contains(this.character.starting_weapons, file.link)
-SORT type ASC, file.name ASC
 ```
 
 %% col-start %%
@@ -43,6 +35,12 @@ WHERE contains(favoured_by, this.character)
 SORT tier ASC, file.name ASC
 ```
 %% col-end %%
+
+```dataview
+LIST WITHOUT ID "**Starting weapons:** " + choice(starting_weapons, join(starting_weapons, " · "), "none")
+FROM "Games/Brotato/Characters"
+WHERE file.path = this.character.file.path
+```
 
 ## Tips
 ```dataview
