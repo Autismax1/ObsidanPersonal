@@ -28,50 +28,94 @@ dlc: Primal Dread
 ## Stats per tier
 **All tiers** Knockback 10 · Accuracy 100% · Other can't gain bounces
 
-| Tier | Price | Damage | Scaling | Cooldown (0 attack speed) | Crit | Range |
-|---|---|---|---|---|---|---|
-| 2 | 39 | **50** | 160% Ranged damage, 15% Range | 2.08s | 15% ×2.5 | 600 |
-| 3 | 74 | **80** | 180% Ranged damage, 20% Range | 2.05s | 18% ×3 | 700 |
-| 4 | 149 | **120** | 200% Ranged damage, 25% Range | 2.03s | 20% ×3.5 | 800 |
+%% col-start %%
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Tier 2** · price 39
+Damage **50**
+max: cursed **105** · meca **104**
+Scaling 160% Ranged damage, 15% Range
+Cooldown 2.08s
+Crit 15% ×2.5
+Range 600
 
-## Effects per tier
-| Effect | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|
-| **Slow area on hit (+50)** | 2s · radius 150 | 2s · radius 175 | 2s · radius 200 |
+**Effects**
+**Slow area on hit (+50)** 2s · radius 150
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Tier 3** · price 74
+Damage **80**
+max: cursed **168** · meca **167**
+Scaling 180% Ranged damage, 20% Range
+Cooldown 2.05s
+Crit 18% ×3
+Range 700
+
+**Effects**
+**Slow area on hit (+50)** 2s · radius 175
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Tier 4** · price 149
+Damage **120**
+max: cursed **252** · meca **250**
+Scaling 200% Ranged damage, 25% Range
+Cooldown 2.03s
+Crit 20% ×3.5
+Range 800
+
+**Effects**
+**Slow area on hit (+50)** 2s · radius 200
+%% col-end %%
 
 ## Cursed
-Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
+Worst `+10%` → best `+110%` roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 
-| Tier | Damage | Scaling | Crit damage | Curse stat added |
-|---|---|---|---|---|
-| 2 | `56 → 105` | 176% → 336% Ranged damage, 16% → 32% Range | ×2.5 → ×3 | `+2 → 3` |
-| 3 | `88 → 168` | 198% → 378% Ranged damage, 22% → 42% Range | ×3.1 → ×3.7 | `+3 → 6` |
-| 4 | `132 → 252` | 220% → 420% Ranged damage, 28% → 52% Range | ×3.6 → ×4.3 | `+7 → 13` |
+%% col-start %%
+%% col-break:33,b:pink-soft,sb:1,bc:pink %%
+**Tier 2**
+Damage `56 → 105`
+Scaling 176% → 336% Ranged damage, 16% → 32% Range
+Crit ×2.5 → ×3
+Curse stat `+2 → 3`
 
-**Effects when cursed**
+**Effects**
+**Slow area on hit (+50)** `56 → 105`
+%% col-break:33,b:pink-soft,sb:1,bc:pink %%
+**Tier 3**
+Damage `88 → 168`
+Scaling 198% → 378% Ranged damage, 22% → 42% Range
+Crit ×3.1 → ×3.7
+Curse stat `+3 → 6`
 
-| Effect | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|
-| Slow area on hit (+50) | `56 → 105` | `56 → 105` | `56 → 105` |
+**Effects**
+**Slow area on hit (+50)** `56 → 105`
+%% col-break:33,b:pink-soft,sb:1,bc:pink %%
+**Tier 4**
+Damage `132 → 252`
+Scaling 220% → 420% Ranged damage, 28% → 52% Range
+Crit ×3.6 → ×4.3
+Curse stat `+7 → 13`
 
-## Cursed vs Meca
-Weapon stats only. **Cursed** worst (+10%) → best (+110%) roll, see [[Curse#Curse strength]]. **Meca** rank 1 (power 1, how shop meca weapons arrive) → rank 8 (power 36, 36 parts total), see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
+**Effects**
+**Slow area on hit (+50)** `56 → 105`
+%% col-end %%
 
-| Tier | Stat | Base | Cursed worst → best | Meca R1 → R8 |
-|---|---|---|---|---|
-| 2 | Damage | **50** | `56 → 105` | `52 → 104` |
-| 2 | Scaling Ranged damage | 160% | 176% → 336% | 165% → 333% |
-| 2 | Scaling Range | 15% | 16% → 32% | 15% → 31% |
-| 2 | Crit damage | ×2.5 | ×2.5 → ×3 | ×2.5 → ×4.3 |
-| 3 | Damage | **80** | `88 → 168` | `83 → 167` |
-| 3 | Scaling Ranged damage | 180% | 198% → 378% | 185% → 374% |
-| 3 | Scaling Range | 20% | 22% → 42% | 21% → 42% |
-| 3 | Crit damage | ×3 | ×3.1 → ×3.7 | ×3.1 → ×5.2 |
-| 4 | Damage | **120** | `132 → 252` | `124 → 250` |
-| 4 | Scaling Ranged damage | 200% | 220% → 420% | 206% → 416% |
-| 4 | Scaling Range | 25% | 28% → 52% | 26% → 52% |
-| 4 | Crit damage | ×3.5 | ×3.6 → ×4.3 | ×3.6 → ×6 |
+## Meca
+Worst `+3%` → `+108%` damage after 8 mechanizes, and it keeps growing after that, see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
 
-**Max damage (tier 4):** cursed best `252` · meca R8 `250`. Meca has no cap: R10 (55 parts) `318`, R12 (78 parts) `401`.
+%% col-start %%
+%% col-break:33,b:orange-soft,sb:1,bc:orange %%
+**Tier 2**
+Damage `52 → 104`
+Scaling 165% → 333% Ranged damage, 15% → 31% Range
+Crit ×2.5 → ×4.3
+%% col-break:33,b:orange-soft,sb:1,bc:orange %%
+**Tier 3**
+Damage `83 → 167`
+Scaling 185% → 374% Ranged damage, 21% → 42% Range
+Crit ×3.1 → ×5.2
+%% col-break:33,b:orange-soft,sb:1,bc:orange %%
+**Tier 4**
+Damage `124 → 250`
+Scaling 206% → 416% Ranged damage, 26% → 52% Range
+Crit ×3.6 → ×6
+%% col-end %%
 
-Cursed also adds a curse stat and boosts effects (see [[#Cursed]]). Meca adds +1 evolution and a picked stat per rank instead.
+Cursed also adds the curse stat above. Meca adds +1 evolution and one picked stat per rank instead.

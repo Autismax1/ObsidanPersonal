@@ -28,61 +28,129 @@ dlc: Primal Dread
 ## Stats per tier
 **All tiers** Crit 1% ×1.5 · Knockback 3
 
-| Tier | Price | Damage | Scaling | Cooldown (0 attack speed) | Range | Extra | Accuracy | Other |
-|---|---|---|---|---|---|---|---|---|
-| 1 | 28 | **2** | 40% Ranged damage | 0.09s | 350 | – | 80% | **reload** every `60` shots: `2.0s` (cooldown ×40) · shoots without a target · on-hit effect size ×0.1 |
-| 2 | 52 | **3** | 50% Ranged damage | 0.09s | 375 | Piercing 1 | 83% | −50% damage per pierce · **reload** every `70` shots: `1.8s` (cooldown ×36) · shoots without a target · on-hit effect size ×0.1 |
-| 3 | 120 | **4** | 65% Ranged damage | 0.09s | 400 | Piercing 1 | 86% | −50% damage per pierce · **reload** every `80` shots: `1.6s` (cooldown ×32) · shoots without a target · on-hit effect size ×0.1 |
-| 4 | 245 | **6** | 80% Ranged damage | 0.07s | 450 | Piercing 2 | 90% | −50% damage per pierce · **reload** every `90` shots: `1.4s` (cooldown ×42) · shoots without a target · on-hit effect size ×0.1 |
+%% col-start %%
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 1** · price 28
+Damage **2**
+max: cursed **5** · meca **5**
+Scaling 40% Ranged damage
+Cooldown 0.09s
+Range 350
+Accuracy 80%
+Other **reload** every `60` shots: `2.0s` (cooldown ×40) · shoots without a target · on-hit effect size ×0.1
 
-## Effects per tier
-| Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| **Speed -3** | ✓ | ✓ | ✓ | ✓ |
+**Effects**
+**Speed -3**
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 2** · price 52
+Damage **3**
+max: cursed **7** · meca **7**
+Scaling 50% Ranged damage
+Cooldown 0.09s
+Range 375
+Extra Piercing 1
+Accuracy 83%
+Other −50% damage per pierce · **reload** every `70` shots: `1.8s` (cooldown ×36) · shoots without a target · on-hit effect size ×0.1
+
+**Effects**
+**Speed -3**
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 3** · price 120
+Damage **4**
+max: cursed **9** · meca **9**
+Scaling 65% Ranged damage
+Cooldown 0.09s
+Range 400
+Extra Piercing 1
+Accuracy 86%
+Other −50% damage per pierce · **reload** every `80` shots: `1.6s` (cooldown ×32) · shoots without a target · on-hit effect size ×0.1
+
+**Effects**
+**Speed -3**
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 4** · price 245
+Damage **6**
+max: cursed **13** · meca **13**
+Scaling 80% Ranged damage
+Cooldown 0.07s
+Range 450
+Extra Piercing 2
+Accuracy 90%
+Other −50% damage per pierce · **reload** every `90` shots: `1.4s` (cooldown ×42) · shoots without a target · on-hit effect size ×0.1
+
+**Effects**
+**Speed -3**
+%% col-end %%
 
 ## Cursed
-Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
+Worst `+10%` → best `+110%` roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 
-| Tier | Damage | Scaling | Crit damage | Curse stat added |
-|---|---|---|---|---|
-| 1 | `3 → 5` | 44% → 84% Ranged damage | ×1.5 → ×1.8 | `+1 → 2` |
-| 2 | `4 → 7` | 55% → 105% Ranged damage | ×1.5 → ×1.8 | `+2 → 4` |
-| 3 | `5 → 9` | 72% → 136% Ranged damage | ×1.5 → ×1.8 | `+5 → 10` |
-| 4 | `7 → 13` | 88% → 168% Ranged damage | ×1.5 → ×1.8 | `+11 → 21` |
+%% col-start %%
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 1**
+Damage `3 → 5`
+Scaling 44% → 84% Ranged damage
+Crit ×1.5 → ×1.8
+Curse stat `+1 → 2`
 
-**Effects when cursed**
+**Effects**
+**Speed -3 · value** `-2 → -1`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 2**
+Damage `4 → 7`
+Scaling 55% → 105% Ranged damage
+Crit ×1.5 → ×1.8
+Curse stat `+2 → 4`
 
-| Effect | What changes | Cursed (worst → best) |
-|---|---|---|
-| Tier 1: Speed -3 | value | `-2 → -1` |
-| Tier 2: weapon | Piercing | `2 → 2` |
-| Tier 2: Speed -3 | value | `-2 → -1` |
-| Tier 3: weapon | Piercing | `2 → 2` |
-| Tier 3: Speed -3 | value | `-2 → -1` |
-| Tier 4: weapon | Piercing | `3 → 3` |
-| Tier 4: Speed -3 | value | `-2 → -1` |
+**Effects**
+**weapon · Piercing** `2 → 2`
+**Speed -3 · value** `-2 → -1`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 3**
+Damage `5 → 9`
+Scaling 72% → 136% Ranged damage
+Crit ×1.5 → ×1.8
+Curse stat `+5 → 10`
 
-## Cursed vs Meca
-Weapon stats only. **Cursed** worst (+10%) → best (+110%) roll, see [[Curse#Curse strength]]. **Meca** rank 1 (power 1, how shop meca weapons arrive) → rank 8 (power 36, 36 parts total), see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
+**Effects**
+**weapon · Piercing** `2 → 2`
+**Speed -3 · value** `-2 → -1`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 4**
+Damage `7 → 13`
+Scaling 88% → 168% Ranged damage
+Crit ×1.5 → ×1.8
+Curse stat `+11 → 21`
 
-| Tier | Stat | Base | Cursed worst → best | Meca R1 → R8 |
-|---|---|---|---|---|
-| 1 | Damage | **2** | `3 → 5` | `3 → 5` |
-| 1 | Scaling Ranged damage | 40% | 44% → 84% | 41% → 83% |
-| 1 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 2 | Damage | **3** | `4 → 7` | `4 → 7` |
-| 2 | Scaling Ranged damage | 50% | 55% → 105% | 52% → 104% |
-| 2 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 2 | Piercing | 1 | 2 → 2 | 1 (no change) |
-| 3 | Damage | **4** | `5 → 9` | `5 → 9` |
-| 3 | Scaling Ranged damage | 65% | 72% → 137% | 67% → 135% |
-| 3 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 3 | Piercing | 1 | 2 → 2 | 1 (no change) |
-| 4 | Damage | **6** | `7 → 13` | `7 → 13` |
-| 4 | Scaling Ranged damage | 80% | 88% → 168% | 82% → 166% |
-| 4 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 4 | Piercing | 2 | 3 → 3 | 2 (no change) |
+**Effects**
+**weapon · Piercing** `3 → 3`
+**Speed -3 · value** `-2 → -1`
+%% col-end %%
 
-**Max damage (tier 4):** cursed best `13` · meca R8 `13`. Meca has no cap: R10 (55 parts) `16`, R12 (78 parts) `21`.
+## Meca
+Worst `+3%` → `+108%` damage after 8 mechanizes, and it keeps growing after that, see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both. Piercing unchanged.
 
-Cursed also adds a curse stat and boosts effects (see [[#Cursed]]). Meca adds +1 evolution and a picked stat per rank instead.
+%% col-start %%
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 1**
+Damage `3 → 5`
+Scaling 41% → 83% Ranged damage
+Crit ×1.5 → ×2.6
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 2**
+Damage `4 → 7`
+Scaling 52% → 104% Ranged damage
+Crit ×1.5 → ×2.6
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 3**
+Damage `5 → 9`
+Scaling 67% → 135% Ranged damage
+Crit ×1.5 → ×2.6
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 4**
+Damage `7 → 13`
+Scaling 82% → 166% Ranged damage
+Crit ×1.5 → ×2.6
+%% col-end %%
+
+Cursed also adds the curse stat above. Meca adds +1 evolution and one picked stat per rank instead.

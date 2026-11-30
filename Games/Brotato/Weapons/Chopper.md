@@ -27,77 +27,119 @@ dlc: Base game
 ## Stats per tier
 **All tiers** Knockback 2 · Accuracy 100% · Other Sweep
 
-| Tier | Price | Damage | Scaling | Cooldown (0 attack speed) | Crit | Range |
-|---|---|---|---|---|---|---|
-| 1 | 15 | **6** | 50% Melee damage, 15% Max hp | 0.99s | 10% ×2 | 135 |
-| 2 | 31 | **12** | 50% Melee damage, 20% Max hp | 0.98s | 15% ×2 | 150 |
-| 3 | 61 | **18** | 50% Melee damage, 25% Max hp | 0.96s | 20% ×2 | 165 |
-| 4 | 122 | **30** | 50% Melee damage, 30% Max hp | 0.89s | 25% ×2 | 180 |
+%% col-start %%
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 1** · price 15
+Damage **6**
+max: cursed **13** · meca **13**
+Scaling 50% Melee damage, 15% Max hp
+Cooldown 0.99s
+Crit 10% ×2
+Range 135
 
-## Effects per tier
-| Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| **Consumable heal** | (+1) | (+1) | (+1) | (+2) |
+**Effects**
+**Consumable heal** (+1)
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 2** · price 31
+Damage **12**
+max: cursed **26** · meca **25**
+Scaling 50% Melee damage, 20% Max hp
+Cooldown 0.98s
+Crit 15% ×2
+Range 150
+
+**Effects**
+**Consumable heal** (+1)
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 3** · price 61
+Damage **18**
+max: cursed **38** · meca **38**
+Scaling 50% Melee damage, 25% Max hp
+Cooldown 0.96s
+Crit 20% ×2
+Range 165
+
+**Effects**
+**Consumable heal** (+1)
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 4** · price 122
+Damage **30**
+max: cursed **63** · meca **63**
+Scaling 50% Melee damage, 30% Max hp
+Cooldown 0.89s
+Crit 25% ×2
+Range 180
+
+**Effects**
+**Consumable heal** (+2)
+%% col-end %%
 
 ## Cursed
-Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
-
-| Tier | Damage | Scaling | Crit damage | Curse stat added |
-|---|---|---|---|---|
-| 1 | `7 → 13` | 55% → 105% Melee damage, 16% → 32% Max hp | ×2 → ×2.4 | `+1` |
-| 2 | `14 → 26` | 55% → 105% Melee damage, 22% → 42% Max hp | ×2 → ×2.4 | `+1 → 3` |
-| 3 | `20 → 38` | 55% → 105% Melee damage, 28% → 52% Max hp | ×2 → ×2.4 | `+3 → 5` |
-| 4 | `33 → 63` | 55% → 105% Melee damage, 33% → 63% Max hp | ×2 → ×2.4 | `+5 → 10` |
-
-**Effects when cursed**
-
-| Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| Consumable heal | `2 → 3` | `2 → 3` | `2 → 3` | `3 → 5` |
-
-## Cursed vs Meca
-A weapon is cursed **or** meca, never both. Cursed: worst `+10%` → best `+110%` roll ([[Curse#Curse strength]]). Meca: rank 1 (how shop meca weapons arrive) → rank 8 (36 parts), see [[Meca#Meca power]]. Damage is before your stats.
+Worst `+10%` → best `+110%` roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 
 %% col-start %%
-%% col-break:33,b:blue-soft,sb:1,bc:blue %%
-**Base · tier 4**
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 1**
+Damage `7 → 13`
+Scaling 55% → 105% Melee damage, 16% → 32% Max hp
+Crit ×2 → ×2.4
+Curse stat `+1`
 
-Damage **30**
+**Effects**
+**Consumable heal** `2 → 3`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 2**
+Damage `14 → 26`
+Scaling 55% → 105% Melee damage, 22% → 42% Max hp
+Crit ×2 → ×2.4
+Curse stat `+1 → 3`
 
-Crit ×2
-%% col-break:33,b:pink-soft,sb:1,bc:pink %%
-**Cursed max**
+**Effects**
+**Consumable heal** `2 → 3`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 3**
+Damage `20 → 38`
+Scaling 55% → 105% Melee damage, 28% → 52% Max hp
+Crit ×2 → ×2.4
+Curse stat `+3 → 5`
 
-Damage **63**
+**Effects**
+**Consumable heal** `2 → 3`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 4**
+Damage `33 → 63`
+Scaling 55% → 105% Melee damage, 33% → 63% Max hp
+Crit ×2 → ×2.4
+Curse stat `+5 → 10`
 
-worst roll `33`
-%% col-break:33,b:orange-soft,sb:1,bc:orange %%
-**Meca max (R8)**
-
-Damage **63**
-
-no cap: R10 `80` · R12 `101` (78 parts)
+**Effects**
+**Consumable heal** `3 → 5`
 %% col-end %%
+
+## Meca
+Worst `+3%` → `+108%` damage after 8 mechanizes, and it keeps growing after that, see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
 
 %% col-start %%
-%% col-break:50,b:pink-soft,sb:1,bc:pink %%
-**Cursed** · worst → best roll
-
-| Tier | Damage | Scaling | Crit dmg |
-|---|---|---|---|
-| 1 | `7 → 13` | 55% → 105% Melee damage, 16% → 32% Max hp | ×2 → ×2.4 |
-| 2 | `14 → 26` | 55% → 105% Melee damage, 22% → 42% Max hp | ×2 → ×2.4 |
-| 3 | `20 → 38` | 55% → 105% Melee damage, 28% → 52% Max hp | ×2 → ×2.4 |
-| 4 | `33 → 63` | 55% → 105% Melee damage, 33% → 63% Max hp | ×2 → ×2.4 |
-%% col-break:50,b:orange-soft,sb:1,bc:orange %%
-**Meca** · R1 → R8
-
-| Tier | Damage | Scaling | Crit dmg |
-|---|---|---|---|
-| 1 | `7 → 13` | 52% → 104% Melee damage, 15% → 31% Max hp | ×2 → ×3.4 |
-| 2 | `13 → 25` | 52% → 104% Melee damage, 21% → 42% Max hp | ×2 → ×3.4 |
-| 3 | `19 → 38` | 52% → 104% Melee damage, 26% → 52% Max hp | ×2 → ×3.4 |
-| 4 | `31 → 63` | 52% → 104% Melee damage, 31% → 62% Max hp | ×2 → ×3.4 |
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 1**
+Damage `7 → 13`
+Scaling 52% → 104% Melee damage, 15% → 31% Max hp
+Crit ×2 → ×3.4
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 2**
+Damage `13 → 25`
+Scaling 52% → 104% Melee damage, 21% → 42% Max hp
+Crit ×2 → ×3.4
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 3**
+Damage `19 → 38`
+Scaling 52% → 104% Melee damage, 26% → 52% Max hp
+Crit ×2 → ×3.4
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 4**
+Damage `31 → 63`
+Scaling 52% → 104% Melee damage, 31% → 62% Max hp
+Crit ×2 → ×3.4
 %% col-end %%
 
-Higher max damage at tier 4: **tie**. Cursed also adds a curse stat and boosts some non-damage effects (see [[#Cursed]]); meca adds +1 evolution and one picked stat per rank.
+Cursed also adds the curse stat above. Meca adds +1 evolution and one picked stat per rank instead.

@@ -27,65 +27,135 @@ dlc: Primal Dread
 ## Stats per tier
 **All tiers** Crit 3% ×1.5 · Knockback 0 · Accuracy 90% · Other projectile speed 1200 · can't gain bounces
 
-| Tier | Price | Damage | Scaling | Cooldown (0 attack speed) | Range |
-|---|---|---|---|---|---|
-| 1 | 12 | **4** | 30% Elemental damage | 1.70s | 300 |
-| 2 | 26 | **6** | 45% Elemental damage | 1.62s | 325 |
-| 3 | 52 | **8** | 60% Elemental damage | 1.53s | 350 |
-| 4 | 105 | **12** | 80% Elemental damage | 1.45s | 375 |
+%% col-start %%
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 1** · price 12
+Damage **4**
+max: cursed **9** · meca **9**
+Scaling 30% Elemental damage
+Cooldown 1.70s
+Range 300
 
-## Effects per tier
-| Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| **Fire puddle on hit: Burning … (100% Elemental damage)** | 3×4 · puddle lasts 3s | 5×5 · puddle lasts 3.5s | 8×6 · puddle lasts 4s | 12×9 · puddle lasts 4.5s |
-| **Burning … (100% Elemental damage)** | 3×4 | 5×5 | 8×6 | 12×9 |
+**Effects**
+**Fire puddle on hit: Burning … (100% Elemental damage)** 3×4 · puddle lasts 3s
+**Burning … (100% Elemental damage)** 3×4
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 2** · price 26
+Damage **6**
+max: cursed **13** · meca **13**
+Scaling 45% Elemental damage
+Cooldown 1.62s
+Range 325
+
+**Effects**
+**Fire puddle on hit: Burning … (100% Elemental damage)** 5×5 · puddle lasts 3.5s
+**Burning … (100% Elemental damage)** 5×5
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 3** · price 52
+Damage **8**
+max: cursed **17** · meca **17**
+Scaling 60% Elemental damage
+Cooldown 1.53s
+Range 350
+
+**Effects**
+**Fire puddle on hit: Burning … (100% Elemental damage)** 8×6 · puddle lasts 4s
+**Burning … (100% Elemental damage)** 8×6
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 4** · price 105
+Damage **12**
+max: cursed **26** · meca **25**
+Scaling 80% Elemental damage
+Cooldown 1.45s
+Range 375
+
+**Effects**
+**Fire puddle on hit: Burning … (100% Elemental damage)** 12×9 · puddle lasts 4.5s
+**Burning … (100% Elemental damage)** 12×9
+%% col-end %%
 
 ## Cursed
-Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
+Worst `+10%` → best `+110%` roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 
-| Tier | Damage | Scaling | Crit damage | Curse stat added |
-|---|---|---|---|---|
-| 1 | `5 → 9` | 33% → 63% Elemental damage | ×1.5 → ×1.8 | `+1` |
-| 2 | `7 → 13` | 50% → 94% Elemental damage | ×1.5 → ×1.8 | `+1 → 2` |
-| 3 | `9 → 17` | 66% → 126% Elemental damage | ×1.5 → ×1.8 | `+2 → 4` |
-| 4 | `14 → 26` | 88% → 168% Elemental damage | ×1.5 → ×1.8 | `+5 → 9` |
+%% col-start %%
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 1**
+Damage `5 → 9`
+Scaling 33% → 63% Elemental damage
+Crit ×1.5 → ×1.8
+Curse stat `+1`
 
-**Effects when cursed**
+**Effects**
+**Burning … (100% Elemental damage) · Burning** `4×5 → 7×9`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 2**
+Damage `7 → 13`
+Scaling 50% → 94% Elemental damage
+Crit ×1.5 → ×1.8
+Curse stat `+1 → 2`
 
-| Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| Burning … (100% Elemental damage) · Burning | `4×5 → 7×9` | `6×6 → 11×11` | `9×7 → 17×13` | `14×10 → 26×19` |
+**Effects**
+**Burning … (100% Elemental damage) · Burning** `6×6 → 11×11`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 3**
+Damage `9 → 17`
+Scaling 66% → 126% Elemental damage
+Crit ×1.5 → ×1.8
+Curse stat `+2 → 4`
 
-## Cursed vs Meca
-Weapon stats only. **Cursed** worst (+10%) → best (+110%) roll, see [[Curse#Curse strength]]. **Meca** rank 1 (power 1, how shop meca weapons arrive) → rank 8 (power 36, 36 parts total), see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
+**Effects**
+**Burning … (100% Elemental damage) · Burning** `9×7 → 17×13`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 4**
+Damage `14 → 26`
+Scaling 88% → 168% Elemental damage
+Crit ×1.5 → ×1.8
+Curse stat `+5 → 9`
 
-| Tier | Stat | Base | Cursed worst → best | Meca R1 → R8 |
-|---|---|---|---|---|
-| 1 | Damage | **4** | `5 → 9` | `5 → 9` |
-| 1 | Scaling Elemental damage | 30% | 33% → 63% | 31% → 62% |
-| 1 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 1 | Damage | **4** | `5 → 9` | `5 → 9` |
-| 1 | Scaling Elemental damage | 30% | 33% → 63% | 31% → 62% |
-| 1 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 2 | Damage | **6** | `7 → 13` | `7 → 13` |
-| 2 | Scaling Elemental damage | 45% | 50% → 94% | 46% → 94% |
-| 2 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 2 | Damage | **6** | `7 → 13` | `7 → 13` |
-| 2 | Scaling Elemental damage | 45% | 50% → 94% | 46% → 94% |
-| 2 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 3 | Damage | **8** | `9 → 17` | `9 → 17` |
-| 3 | Scaling Elemental damage | 60% | 66% → 126% | 62% → 125% |
-| 3 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 3 | Damage | **8** | `9 → 17` | `9 → 17` |
-| 3 | Scaling Elemental damage | 60% | 66% → 126% | 62% → 125% |
-| 3 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 4 | Damage | **12** | `14 → 26` | `13 → 25` |
-| 4 | Scaling Elemental damage | 80% | 88% → 168% | 82% → 166% |
-| 4 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 4 | Damage | **12** | `14 → 26` | `13 → 25` |
-| 4 | Scaling Elemental damage | 80% | 88% → 168% | 82% → 166% |
-| 4 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
+**Effects**
+**Burning … (100% Elemental damage) · Burning** `14×10 → 26×19`
+%% col-end %%
 
-**Max damage (tier 4):** cursed best `26` · meca R8 `25`. Meca has no cap: R10 (55 parts) `32`, R12 (78 parts) `41`.
+## Meca
+Worst `+3%` → `+108%` damage after 8 mechanizes, and it keeps growing after that, see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
 
-Cursed also adds a curse stat and boosts effects (see [[#Cursed]]). Meca adds +1 evolution and a picked stat per rank instead.
+%% col-start %%
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 1**
+Damage `5 → 9`
+Scaling 31% → 62% Elemental damage
+Crit ×1.5 → ×2.6
+
+**Effects**
+**Fire puddle** no boost
+**Burning** no boost
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 2**
+Damage `7 → 13`
+Scaling 46% → 94% Elemental damage
+Crit ×1.5 → ×2.6
+
+**Effects**
+**Fire puddle** no boost
+**Burning** no boost
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 3**
+Damage `9 → 17`
+Scaling 62% → 125% Elemental damage
+Crit ×1.5 → ×2.6
+
+**Effects**
+**Fire puddle** no boost
+**Burning** no boost
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 4**
+Damage `13 → 25`
+Scaling 82% → 166% Elemental damage
+Crit ×1.5 → ×2.6
+
+**Effects**
+**Fire puddle** no boost
+**Burning** no boost
+%% col-end %%
+
+Cursed also adds the curse stat above. Meca adds +1 evolution and one picked stat per rank instead.

@@ -27,105 +27,150 @@ dlc: Primal Dread
 ## Stats per tier
 **All tiers** Scaling 100% Engineering · Crit 3% ×2 · Range 190 · Knockback 0 · Accuracy 100% · Other Sweep
 
-| Tier | Price | Damage | Cooldown (0 attack speed) |
-|---|---|---|---|
-| 1 | 20 | **14** | 1.80s |
-| 2 | 39 | **18** | 1.74s |
-| 3 | 74 | **23** | 1.65s |
-| 4 | 149 | **28** | 1.59s |
+%% col-start %%
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 1** · price 20
+Damage **14**
+max: cursed **30** · meca **30**
+Cooldown 1.80s
 
-## Effects per tier
-| Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| **Spawn turret every killed enemies**<br>· structure: `8` damage (80% Engineering) · every `0.73s` · range `300` · Enemies hit take +10% damage (5s, up to 3 stacks) | (+16) | (+14) | (+12) | (+10) |
-| **Turret damage taken**<br>· `8` damage (80% Engineering) · about every `0.53s` (random `0.37–0.69s`) · range `300`<br>Enemies hit take +10% damage (5s, up to 3 stacks) | ✓ | ✓ | ✓ | ✓ |
+**Effects**
+**Spawn turret every killed enemies** (+16)
+structure: `8` damage (80% Engineering) · every `0.73s` · range `300` · Enemies hit take +10% damage (5s, up to 3 stacks)
+**Turret damage taken**
+`8` damage (80% Engineering) · about every `0.53s` (random `0.37–0.69s`) · range `300`
+Enemies hit take +10% damage (5s, up to 3 stacks)
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 2** · price 39
+Damage **18**
+max: cursed **38** · meca **38**
+Cooldown 1.74s
+
+**Effects**
+**Spawn turret every killed enemies** (+14)
+structure: `8` damage (80% Engineering) · every `0.73s` · range `300` · Enemies hit take +10% damage (5s, up to 3 stacks)
+**Turret damage taken**
+`8` damage (80% Engineering) · about every `0.53s` (random `0.37–0.69s`) · range `300`
+Enemies hit take +10% damage (5s, up to 3 stacks)
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 3** · price 74
+Damage **23**
+max: cursed **49** · meca **48**
+Cooldown 1.65s
+
+**Effects**
+**Spawn turret every killed enemies** (+12)
+structure: `8` damage (80% Engineering) · every `0.73s` · range `300` · Enemies hit take +10% damage (5s, up to 3 stacks)
+**Turret damage taken**
+`8` damage (80% Engineering) · about every `0.53s` (random `0.37–0.69s`) · range `300`
+Enemies hit take +10% damage (5s, up to 3 stacks)
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 4** · price 149
+Damage **28**
+max: cursed **59** · meca **59**
+Cooldown 1.59s
+
+**Effects**
+**Spawn turret every killed enemies** (+10)
+structure: `8` damage (80% Engineering) · every `0.73s` · range `300` · Enemies hit take +10% damage (5s, up to 3 stacks)
+**Turret damage taken**
+`8` damage (80% Engineering) · about every `0.53s` (random `0.37–0.69s`) · range `300`
+Enemies hit take +10% damage (5s, up to 3 stacks)
+%% col-end %%
 
 > [!note] Structures
 > Its structures use structure % damage, structure range and **structure attack speed** (e.g. [[Improved Tools]]). See [[Structures and Pets]].
 
 ## Cursed
-Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
-
-| Tier | Damage | Scaling | Crit damage | Curse stat added |
-|---|---|---|---|---|
-| 1 | `16 → 30` | 110% → 210% Engineering | ×2 → ×2.4 | `+1 → 2` |
-| 2 | `20 → 38` | 110% → 210% Engineering | ×2 → ×2.4 | `+2 → 3` |
-| 3 | `26 → 49` | 110% → 210% Engineering | ×2 → ×2.4 | `+3 → 6` |
-| 4 | `31 → 59` | 110% → 210% Engineering | ×2 → ×2.4 | `+7 → 13` |
-
-**Effects when cursed**
-
-| Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| Spawn turret every killed enemies … · damage | `9 → 17` | `9 → 17` | `9 → 17` | `9 → 17` |
-| Spawn turret every killed enemies … · scaling | `×1.10 → ×2.10` | `×1.10 → ×2.10` | `×1.10 → ×2.10` | `×1.10 → ×2.10` |
-| Turret damage taken · damage | `9 → 17` | `9 → 17` | `9 → 17` | `9 → 17` |
-| Turret damage taken · scaling | `×1.10 → ×2.10` | `×1.10 → ×2.10` | `×1.10 → ×2.10` | `×1.10 → ×2.10` |
-
-## Cursed vs Meca
-A weapon is cursed **or** meca, never both. Cursed: worst `+10%` → best `+110%` roll ([[Curse#Curse strength]]). Meca: rank 1 (how shop meca weapons arrive) → rank 8 (36 parts), see [[Meca#Meca power]]. Damage is before your stats.
+Worst `+10%` → best `+110%` roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 
 %% col-start %%
-%% col-break:33,b:blue-soft,sb:1,bc:blue %%
-**Base · tier 4**
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 1**
+Damage `16 → 30`
+Scaling 110% → 210% Engineering
+Crit ×2 → ×2.4
+Curse stat `+1 → 2`
 
-Damage **28**
+**Effects**
+**Spawn turret every killed enemies … · damage** `9 → 17`
+**Spawn turret every killed enemies … · scaling** `×1.10 → ×2.10`
+**Turret damage taken · damage** `9 → 17`
+**Turret damage taken · scaling** `×1.10 → ×2.10`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 2**
+Damage `20 → 38`
+Scaling 110% → 210% Engineering
+Crit ×2 → ×2.4
+Curse stat `+2 → 3`
 
-Crit ×2
-%% col-break:33,b:pink-soft,sb:1,bc:pink %%
-**Cursed max**
+**Effects**
+**Spawn turret every killed enemies … · damage** `9 → 17`
+**Spawn turret every killed enemies … · scaling** `×1.10 → ×2.10`
+**Turret damage taken · damage** `9 → 17`
+**Turret damage taken · scaling** `×1.10 → ×2.10`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 3**
+Damage `26 → 49`
+Scaling 110% → 210% Engineering
+Crit ×2 → ×2.4
+Curse stat `+3 → 6`
 
-Damage **59**
+**Effects**
+**Spawn turret every killed enemies … · damage** `9 → 17`
+**Spawn turret every killed enemies … · scaling** `×1.10 → ×2.10`
+**Turret damage taken · damage** `9 → 17`
+**Turret damage taken · scaling** `×1.10 → ×2.10`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 4**
+Damage `31 → 59`
+Scaling 110% → 210% Engineering
+Crit ×2 → ×2.4
+Curse stat `+7 → 13`
 
-worst roll `31`
-%% col-break:33,b:orange-soft,sb:1,bc:orange %%
-**Meca max (R8)**
-
-Damage **59**
-
-no cap: R10 `75` · R12 `94` (78 parts)
+**Effects**
+**Spawn turret every killed enemies … · damage** `9 → 17`
+**Spawn turret every killed enemies … · scaling** `×1.10 → ×2.10`
+**Turret damage taken · damage** `9 → 17`
+**Turret damage taken · scaling** `×1.10 → ×2.10`
 %% col-end %%
+
+## Meca
+Worst `+3%` → `+108%` damage after 8 mechanizes, and it keeps growing after that, see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
 
 %% col-start %%
-%% col-break:50,b:pink-soft,sb:1,bc:pink %%
-**Cursed** · worst → best roll
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 1**
+Damage `15 → 30`
+Scaling 103% → 208% Engineering
+Crit ×2 → ×3.4
 
-| Tier | Damage | Scaling | Crit dmg |
-|---|---|---|---|
-| 1 | `16 → 30` | 110% → 210% Engineering | ×2 → ×2.4 |
-| 2 | `20 → 38` | 110% → 210% Engineering | ×2 → ×2.4 |
-| 3 | `26 → 49` | 110% → 210% Engineering | ×2 → ×2.4 |
-| 4 | `31 → 59` | 110% → 210% Engineering | ×2 → ×2.4 |
-%% col-break:50,b:orange-soft,sb:1,bc:orange %%
-**Meca** · R1 → R8
+**Effects**
+**Bleeding turret** damage `9 → 17` · 82% → 166% Engineering
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 2**
+Damage `19 → 38`
+Scaling 103% → 208% Engineering
+Crit ×2 → ×3.4
 
-| Tier | Damage | Scaling | Crit dmg |
-|---|---|---|---|
-| 1 | `15 → 30` | 103% → 208% Engineering | ×2 → ×3.4 |
-| 2 | `19 → 38` | 103% → 208% Engineering | ×2 → ×3.4 |
-| 3 | `24 → 48` | 103% → 208% Engineering | ×2 → ×3.4 |
-| 4 | `29 → 59` | 103% → 208% Engineering | ×2 → ×3.4 |
+**Effects**
+**Bleeding turret** damage `9 → 17` · 82% → 166% Engineering
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 3**
+Damage `24 → 48`
+Scaling 103% → 208% Engineering
+Crit ×2 → ×3.4
+
+**Effects**
+**Bleeding turret** damage `9 → 17` · 82% → 166% Engineering
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 4**
+Damage `29 → 59`
+Scaling 103% → 208% Engineering
+Crit ×2 → ×3.4
+
+**Effects**
+**Bleeding turret** damage `9 → 17` · 82% → 166% Engineering
 %% col-end %%
 
-**Turret & effect damage**
-
-| Tier | Effect | Stat | Base | Cursed worst → best | Meca R1 → R8 |
-|---|---|---|---|---|---|
-| 1 | Bleeding turret | damage | `8` | `9 → 17` | `9 → 17` |
-| 1 | Bleeding turret | scaling Engineering | 80% | 88% → 168% | 82% → 166% |
-| 1 | Bleeding turret | damage | `8` | `9 → 17` | `9 → 17` |
-| 1 | Bleeding turret | scaling Engineering | 80% | 88% → 168% | 82% → 166% |
-| 2 | Bleeding turret | damage | `8` | `9 → 17` | `9 → 17` |
-| 2 | Bleeding turret | scaling Engineering | 80% | 88% → 168% | 82% → 166% |
-| 2 | Bleeding turret | damage | `8` | `9 → 17` | `9 → 17` |
-| 2 | Bleeding turret | scaling Engineering | 80% | 88% → 168% | 82% → 166% |
-| 3 | Bleeding turret | damage | `8` | `9 → 17` | `9 → 17` |
-| 3 | Bleeding turret | scaling Engineering | 80% | 88% → 168% | 82% → 166% |
-| 3 | Bleeding turret | damage | `8` | `9 → 17` | `9 → 17` |
-| 3 | Bleeding turret | scaling Engineering | 80% | 88% → 168% | 82% → 166% |
-| 4 | Bleeding turret | damage | `8` | `9 → 17` | `9 → 17` |
-| 4 | Bleeding turret | scaling Engineering | 80% | 88% → 168% | 82% → 166% |
-| 4 | Bleeding turret | damage | `8` | `9 → 17` | `9 → 17` |
-| 4 | Bleeding turret | scaling Engineering | 80% | 88% → 168% | 82% → 166% |
-
-Higher max damage at tier 4: **tie**. Cursed also adds a curse stat and boosts some non-damage effects (see [[#Cursed]]); meca adds +1 evolution and one picked stat per rank.
+Cursed also adds the curse stat above. Meca adds +1 evolution and one picked stat per rank instead.

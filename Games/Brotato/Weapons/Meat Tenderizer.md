@@ -28,45 +28,95 @@ dlc: Primal Dread
 ## Stats per tier
 **All tiers** Crit 3% ×1.75 · Range 175 · Accuracy 100%
 
-| Tier | Price | Damage | Scaling | Cooldown (0 attack speed) | Knockback | Other |
-|---|---|---|---|---|---|---|
-| 1 | 20 | **15** | 100% Melee damage, 100% Hp regeneration | 1.50s | 15 | Sweep · ignores 10% knockback resistance |
-| 2 | 39 | **25** | 115% Melee damage, 115% Hp regeneration | 1.44s | 15 | Sweep · ignores 10% knockback resistance |
-| 3 | 74 | **45** | 130% Melee damage, 130% Hp regeneration | 1.34s | 20 | Sweep · ignores 15% knockback resistance |
-| 4 | 149 | **75** | 150% Melee damage, 150% Hp regeneration | 1.25s | 25 | Sweep · ignores 20% knockback resistance |
+%% col-start %%
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 1** · price 20
+Damage **15**
+max: cursed **32** · meca **32**
+Scaling 100% Melee damage, 100% Hp regeneration
+Cooldown 1.50s
+Knockback 15
+Other Sweep · ignores 10% knockback resistance
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 2** · price 39
+Damage **25**
+max: cursed **53** · meca **52**
+Scaling 115% Melee damage, 115% Hp regeneration
+Cooldown 1.44s
+Knockback 15
+Other Sweep · ignores 10% knockback resistance
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 3** · price 74
+Damage **45**
+max: cursed **95** · meca **94**
+Scaling 130% Melee damage, 130% Hp regeneration
+Cooldown 1.34s
+Knockback 20
+Other Sweep · ignores 15% knockback resistance
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 4** · price 149
+Damage **75**
+max: cursed **158** · meca **156**
+Scaling 150% Melee damage, 150% Hp regeneration
+Cooldown 1.25s
+Knockback 25
+Other Sweep · ignores 20% knockback resistance
+%% col-end %%
 
 ## Cursed
-Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
+Worst `+10%` → best `+110%` roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 
-| Tier | Damage | Scaling | Crit damage | Curse stat added |
-|---|---|---|---|---|
-| 1 | `17 → 32` | 110% → 210% Melee damage, 110% → 210% Hp regeneration | ×1.8 → ×2.1 | `+1 → 2` |
-| 2 | `28 → 53` | 126% → 241% Melee damage, 126% → 241% Hp regeneration | ×1.8 → ×2.1 | `+2 → 3` |
-| 3 | `50 → 95` | 143% → 273% Melee damage, 143% → 273% Hp regeneration | ×1.8 → ×2.1 | `+3 → 6` |
-| 4 | `83 → 158` | 165% → 315% Melee damage, 165% → 315% Hp regeneration | ×1.8 → ×2.1 | `+7 → 13` |
+%% col-start %%
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 1**
+Damage `17 → 32`
+Scaling 110% → 210% Melee damage, 110% → 210% Hp regeneration
+Crit ×1.8 → ×2.1
+Curse stat `+1 → 2`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 2**
+Damage `28 → 53`
+Scaling 126% → 241% Melee damage, 126% → 241% Hp regeneration
+Crit ×1.8 → ×2.1
+Curse stat `+2 → 3`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 3**
+Damage `50 → 95`
+Scaling 143% → 273% Melee damage, 143% → 273% Hp regeneration
+Crit ×1.8 → ×2.1
+Curse stat `+3 → 6`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 4**
+Damage `83 → 158`
+Scaling 165% → 315% Melee damage, 165% → 315% Hp regeneration
+Crit ×1.8 → ×2.1
+Curse stat `+7 → 13`
+%% col-end %%
 
-## Cursed vs Meca
-Weapon stats only. **Cursed** worst (+10%) → best (+110%) roll, see [[Curse#Curse strength]]. **Meca** rank 1 (power 1, how shop meca weapons arrive) → rank 8 (power 36, 36 parts total), see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
+## Meca
+Worst `+3%` → `+108%` damage after 8 mechanizes, and it keeps growing after that, see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
 
-| Tier | Stat | Base | Cursed worst → best | Meca R1 → R8 |
-|---|---|---|---|---|
-| 1 | Damage | **15** | `17 → 32` | `16 → 32` |
-| 1 | Scaling Melee damage | 100% | 110% → 210% | 103% → 208% |
-| 1 | Scaling Hp regeneration | 100% | 110% → 210% | 103% → 208% |
-| 1 | Crit damage | ×1.8 | ×1.8 → ×2.1 | ×1.8 → ×3 |
-| 2 | Damage | **25** | `28 → 53` | `26 → 52` |
-| 2 | Scaling Melee damage | 115% | 126% → 242% | 118% → 239% |
-| 2 | Scaling Hp regeneration | 115% | 126% → 242% | 118% → 239% |
-| 2 | Crit damage | ×1.8 | ×1.8 → ×2.1 | ×1.8 → ×3 |
-| 3 | Damage | **45** | `50 → 95` | `47 → 94` |
-| 3 | Scaling Melee damage | 130% | 143% → 273% | 134% → 270% |
-| 3 | Scaling Hp regeneration | 130% | 143% → 273% | 134% → 270% |
-| 3 | Crit damage | ×1.8 | ×1.8 → ×2.1 | ×1.8 → ×3 |
-| 4 | Damage | **75** | `83 → 158` | `78 → 156` |
-| 4 | Scaling Melee damage | 150% | 165% → 315% | 154% → 312% |
-| 4 | Scaling Hp regeneration | 150% | 165% → 315% | 154% → 312% |
-| 4 | Crit damage | ×1.8 | ×1.8 → ×2.1 | ×1.8 → ×3 |
+%% col-start %%
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 1**
+Damage `16 → 32`
+Scaling 103% → 208% Melee damage, 103% → 208% Hp regeneration
+Crit ×1.8 → ×3
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 2**
+Damage `26 → 52`
+Scaling 118% → 239% Melee damage, 118% → 239% Hp regeneration
+Crit ×1.8 → ×3
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 3**
+Damage `47 → 94`
+Scaling 134% → 270% Melee damage, 134% → 270% Hp regeneration
+Crit ×1.8 → ×3
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 4**
+Damage `78 → 156`
+Scaling 154% → 312% Melee damage, 154% → 312% Hp regeneration
+Crit ×1.8 → ×3
+%% col-end %%
 
-**Max damage (tier 4):** cursed best `158` · meca R8 `156`. Meca has no cap: R10 (55 parts) `199`, R12 (78 parts) `251`.
-
-Cursed also adds a curse stat and boosts effects (see [[#Cursed]]). Meca adds +1 evolution and a picked stat per rank instead.
+Cursed also adds the curse stat above. Meca adds +1 evolution and one picked stat per rank instead.

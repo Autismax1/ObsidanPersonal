@@ -27,39 +27,70 @@ dlc: Base game
 ## Stats per tier
 **All tiers** Scaling 40% Ranged damage, 20% Max hp · Crit 3% ×1.5 · Range 500 · Accuracy 90% · Other projectile speed 2000
 
-| Tier | Price | Damage | Cooldown (0 attack speed) | Knockback |
-|---|---|---|---|---|
-| 2 | 36 | **3** | 0.45s | 20 |
-| 3 | 69 | **5** | 0.37s | 25 |
-| 4 | 139 | **10** | 0.28s | 30 |
+%% col-start %%
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Tier 2** · price 36
+Damage **3**
+max: cursed **7** · meca **7**
+Cooldown 0.45s
+Knockback 20
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Tier 3** · price 69
+Damage **5**
+max: cursed **11** · meca **11**
+Cooldown 0.37s
+Knockback 25
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Tier 4** · price 139
+Damage **10**
+max: cursed **21** · meca **21**
+Cooldown 0.28s
+Knockback 30
+%% col-end %%
 
 ## Cursed
-Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
+Worst `+10%` → best `+110%` roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 
-| Tier | Damage | Scaling | Crit damage | Curse stat added |
-|---|---|---|---|---|
-| 2 | `4 → 7` | 44% → 84% Ranged damage, 22% → 42% Max hp | ×1.5 → ×1.8 | `+2 → 3` |
-| 3 | `6 → 11` | 44% → 84% Ranged damage, 22% → 42% Max hp | ×1.5 → ×1.8 | `+3 → 6` |
-| 4 | `11 → 21` | 44% → 84% Ranged damage, 22% → 42% Max hp | ×1.5 → ×1.8 | `+6 → 12` |
+%% col-start %%
+%% col-break:33,b:pink-soft,sb:1,bc:pink %%
+**Tier 2**
+Damage `4 → 7`
+Scaling 44% → 84% Ranged damage, 22% → 42% Max hp
+Crit ×1.5 → ×1.8
+Curse stat `+2 → 3`
+%% col-break:33,b:pink-soft,sb:1,bc:pink %%
+**Tier 3**
+Damage `6 → 11`
+Scaling 44% → 84% Ranged damage, 22% → 42% Max hp
+Crit ×1.5 → ×1.8
+Curse stat `+3 → 6`
+%% col-break:33,b:pink-soft,sb:1,bc:pink %%
+**Tier 4**
+Damage `11 → 21`
+Scaling 44% → 84% Ranged damage, 22% → 42% Max hp
+Crit ×1.5 → ×1.8
+Curse stat `+6 → 12`
+%% col-end %%
 
-## Cursed vs Meca
-Weapon stats only. **Cursed** worst (+10%) → best (+110%) roll, see [[Curse#Curse strength]]. **Meca** rank 1 (power 1, how shop meca weapons arrive) → rank 8 (power 36, 36 parts total), see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
+## Meca
+Worst `+3%` → `+108%` damage after 8 mechanizes, and it keeps growing after that, see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
 
-| Tier | Stat | Base | Cursed worst → best | Meca R1 → R8 |
-|---|---|---|---|---|
-| 2 | Damage | **3** | `4 → 7` | `4 → 7` |
-| 2 | Scaling Ranged damage | 40% | 44% → 84% | 41% → 83% |
-| 2 | Scaling Max hp | 20% | 22% → 42% | 21% → 42% |
-| 2 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 3 | Damage | **5** | `6 → 11` | `6 → 11` |
-| 3 | Scaling Ranged damage | 40% | 44% → 84% | 41% → 83% |
-| 3 | Scaling Max hp | 20% | 22% → 42% | 21% → 42% |
-| 3 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 4 | Damage | **10** | `11 → 21` | `11 → 21` |
-| 4 | Scaling Ranged damage | 40% | 44% → 84% | 41% → 83% |
-| 4 | Scaling Max hp | 20% | 22% → 42% | 21% → 42% |
-| 4 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
+%% col-start %%
+%% col-break:33,b:orange-soft,sb:1,bc:orange %%
+**Tier 2**
+Damage `4 → 7`
+Scaling 41% → 83% Ranged damage, 21% → 42% Max hp
+Crit ×1.5 → ×2.6
+%% col-break:33,b:orange-soft,sb:1,bc:orange %%
+**Tier 3**
+Damage `6 → 11`
+Scaling 41% → 83% Ranged damage, 21% → 42% Max hp
+Crit ×1.5 → ×2.6
+%% col-break:33,b:orange-soft,sb:1,bc:orange %%
+**Tier 4**
+Damage `11 → 21`
+Scaling 41% → 83% Ranged damage, 21% → 42% Max hp
+Crit ×1.5 → ×2.6
+%% col-end %%
 
-**Max damage (tier 4):** cursed best `21` · meca R8 `21`. Meca has no cap: R10 (55 parts) `27`, R12 (78 parts) `34`.
-
-Cursed also adds a curse stat and boosts effects (see [[#Cursed]]). Meca adds +1 evolution and a picked stat per rank instead.
+Cursed also adds the curse stat above. Meca adds +1 evolution and one picked stat per rank instead.

@@ -28,52 +28,115 @@ dlc: Base game
 ## Stats per tier
 **All tiers** Crit 3% ×2 · Range 200 · Knockback 0 · Accuracy 100%
 
-| Tier | Price | Damage | Scaling | Cooldown (0 attack speed) | Other |
-|---|---|---|---|---|---|
-| 1 | 15 | **7** | 80% Elemental damage | 0.95s | projectile speed 2000 |
-| 2 | 31 | **7 ×2** | 70% Elemental damage | 0.95s | spread 29° · projectile speed 2000 |
-| 3 | 61 | **7 ×3** | 60% Elemental damage | 0.95s | spread 40° · projectile speed 2000 |
-| 4 | 122 | **14 ×4** | 50% Elemental damage | 0.95s | spread 40° · projectile speed 2000 |
+%% col-start %%
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 1** · price 15
+Damage **7**
+max: cursed **15** · meca **15**
+Scaling 80% Elemental damage
+Cooldown 0.95s
+Other projectile speed 2000
 
-## Effects per tier
-| Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| **Effect slow in zone** | ✓ | ✓ | ✓ | ✓ |
+**Effects**
+**Effect slow in zone**
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 2** · price 31
+Damage **7 ×2**
+max: cursed **15** · meca **15**
+Scaling 70% Elemental damage
+Cooldown 0.95s
+Other spread 29° · projectile speed 2000
+
+**Effects**
+**Effect slow in zone**
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 3** · price 61
+Damage **7 ×3**
+max: cursed **15** · meca **15**
+Scaling 60% Elemental damage
+Cooldown 0.95s
+Other spread 40° · projectile speed 2000
+
+**Effects**
+**Effect slow in zone**
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 4** · price 122
+Damage **14 ×4**
+max: cursed **30** · meca **30**
+Scaling 50% Elemental damage
+Cooldown 0.95s
+Other spread 40° · projectile speed 2000
+
+**Effects**
+**Effect slow in zone**
+%% col-end %%
 
 ## Cursed
-Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
+Worst `+10%` → best `+110%` roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 
-| Tier | Damage | Scaling | Crit damage | Curse stat added |
-|---|---|---|---|---|
-| 1 | `8 → 15` | 88% → 168% Elemental damage | ×2 → ×2.4 | `+1` |
-| 2 | `8 → 15` | 77% → 147% Elemental damage | ×2 → ×2.4 | `+1 → 3` |
-| 3 | `8 → 15` | 66% → 126% Elemental damage | ×2 → ×2.4 | `+3 → 5` |
-| 4 | `16 → 30` | 55% → 105% Elemental damage | ×2 → ×2.4 | `+5 → 10` |
+%% col-start %%
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 1**
+Damage `8 → 15`
+Scaling 88% → 168% Elemental damage
+Crit ×2 → ×2.4
+Curse stat `+1`
 
-**Effects when cursed**
+**Effects**
+**Effect slow in zone** `2 → 3`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 2**
+Damage `8 → 15`
+Scaling 77% → 147% Elemental damage
+Crit ×2 → ×2.4
+Curse stat `+1 → 3`
 
-| Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| Effect slow in zone | `2 → 3` | `2 → 3` | `2 → 3` | `2 → 3` |
+**Effects**
+**Effect slow in zone** `2 → 3`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 3**
+Damage `8 → 15`
+Scaling 66% → 126% Elemental damage
+Crit ×2 → ×2.4
+Curse stat `+3 → 5`
 
-## Cursed vs Meca
-Weapon stats only. **Cursed** worst (+10%) → best (+110%) roll, see [[Curse#Curse strength]]. **Meca** rank 1 (power 1, how shop meca weapons arrive) → rank 8 (power 36, 36 parts total), see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
+**Effects**
+**Effect slow in zone** `2 → 3`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 4**
+Damage `16 → 30`
+Scaling 55% → 105% Elemental damage
+Crit ×2 → ×2.4
+Curse stat `+5 → 10`
 
-| Tier | Stat | Base | Cursed worst → best | Meca R1 → R8 |
-|---|---|---|---|---|
-| 1 | Damage | **7** | `8 → 15` | `8 → 15` |
-| 1 | Scaling Elemental damage | 80% | 88% → 168% | 82% → 166% |
-| 1 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
-| 2 | Damage | **7** | `8 → 15` | `8 → 15` |
-| 2 | Scaling Elemental damage | 70% | 77% → 147% | 72% → 146% |
-| 2 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
-| 3 | Damage | **7** | `8 → 15` | `8 → 15` |
-| 3 | Scaling Elemental damage | 60% | 66% → 126% | 62% → 125% |
-| 3 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
-| 4 | Damage | **14** | `16 → 30` | `15 → 30` |
-| 4 | Scaling Elemental damage | 50% | 55% → 105% | 52% → 104% |
-| 4 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
+**Effects**
+**Effect slow in zone** `2 → 3`
+%% col-end %%
 
-**Max damage (tier 4):** cursed best `30` · meca R8 `30`. Meca has no cap: R10 (55 parts) `38`, R12 (78 parts) `47`.
+## Meca
+Worst `+3%` → `+108%` damage after 8 mechanizes, and it keeps growing after that, see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
 
-Cursed also adds a curse stat and boosts effects (see [[#Cursed]]). Meca adds +1 evolution and a picked stat per rank instead.
+%% col-start %%
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 1**
+Damage `8 → 15`
+Scaling 82% → 166% Elemental damage
+Crit ×2 → ×3.4
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 2**
+Damage `8 → 15`
+Scaling 72% → 146% Elemental damage
+Crit ×2 → ×3.4
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 3**
+Damage `8 → 15`
+Scaling 62% → 125% Elemental damage
+Crit ×2 → ×3.4
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 4**
+Damage `15 → 30`
+Scaling 52% → 104% Elemental damage
+Crit ×2 → ×3.4
+%% col-end %%
+
+Cursed also adds the curse stat above. Meca adds +1 evolution and one picked stat per rank instead.

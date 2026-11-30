@@ -23,45 +23,77 @@ dlc: Base game
 ## Stats per tier
 **All tiers** Knockback 30 · Accuracy 100%
 
-| Tier | Price | Damage | Scaling | Cooldown (0 attack speed) | Crit | Range |
-|---|---|---|---|---|---|---|
-| 3 | 115 | **50** | 100% Ranged damage, 20% Range | 2.40s | 20% ×3 | 800 |
-| 4 | 245 | **80** | 100% Ranged damage, 30% Range | 2.40s | 20% ×4 | 1000 |
+%% col-start %%
+%% col-break:50,b:blue-soft,sb:1,bc:blue %%
+**Tier 3** · price 115
+Damage **50**
+max: cursed **105** · meca **104**
+Scaling 100% Ranged damage, 20% Range
+Cooldown 2.40s
+Crit 20% ×3
+Range 800
 
-## Effects per tier
-| Effect | Tier 3 | Tier 4 |
-|---|---|---|
-| **Effect projectiles on hit** | +5 · `5` damage (10% Range) · every `1.20s` · range `10000` · crit 20% ×3 | +8 · `5` damage (15% Range) · every `1.20s` · range `10000` · crit 20% ×4 |
+**Effects**
+**Effect projectiles on hit** +5 · `5` damage (10% Range) · every `1.20s` · range `10000` · crit 20% ×3
+%% col-break:50,b:blue-soft,sb:1,bc:blue %%
+**Tier 4** · price 245
+Damage **80**
+max: cursed **168** · meca **167**
+Scaling 100% Ranged damage, 30% Range
+Cooldown 2.40s
+Crit 20% ×4
+Range 1000
+
+**Effects**
+**Effect projectiles on hit** +8 · `5` damage (15% Range) · every `1.20s` · range `10000` · crit 20% ×4
+%% col-end %%
 
 ## Cursed
-Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
+Worst `+10%` → best `+110%` roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 
-| Tier | Damage | Scaling | Crit damage | Curse stat added |
-|---|---|---|---|---|
-| 3 | `56 → 105` | 110% → 210% Ranged damage, 22% → 42% Range | ×3.1 → ×3.7 | `+5 → 10` |
-| 4 | `88 → 168` | 110% → 210% Ranged damage, 33% → 63% Range | ×4.1 → ×4.9 | `+11 → 21` |
+%% col-start %%
+%% col-break:50,b:pink-soft,sb:1,bc:pink %%
+**Tier 3**
+Damage `56 → 105`
+Scaling 110% → 210% Ranged damage, 22% → 42% Range
+Crit ×3.1 → ×3.7
+Curse stat `+5 → 10`
 
-**Effects when cursed**
+**Effects**
+**Effect projectiles on hit … · damage** `6 → 11`
+**Effect projectiles on hit … · scaling** `×1.10 → ×2.10`
+%% col-break:50,b:pink-soft,sb:1,bc:pink %%
+**Tier 4**
+Damage `88 → 168`
+Scaling 110% → 210% Ranged damage, 33% → 63% Range
+Crit ×4.1 → ×4.9
+Curse stat `+11 → 21`
 
-| Effect | Tier 3 | Tier 4 |
-|---|---|---|
-| Effect projectiles on hit … · damage | `6 → 11` | `6 → 11` |
-| Effect projectiles on hit … · scaling | `×1.10 → ×2.10` | `×1.10 → ×2.10` |
+**Effects**
+**Effect projectiles on hit … · damage** `6 → 11`
+**Effect projectiles on hit … · scaling** `×1.10 → ×2.10`
+%% col-end %%
 
-## Cursed vs Meca
-Weapon stats only. **Cursed** worst (+10%) → best (+110%) roll, see [[Curse#Curse strength]]. **Meca** rank 1 (power 1, how shop meca weapons arrive) → rank 8 (power 36, 36 parts total), see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
+## Meca
+Worst `+3%` → `+108%` damage after 8 mechanizes, and it keeps growing after that, see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
 
-| Tier | Stat | Base | Cursed worst → best | Meca R1 → R8 |
-|---|---|---|---|---|
-| 3 | Damage | **50** | `56 → 105` | `52 → 104` |
-| 3 | Scaling Ranged damage | 100% | 110% → 210% | 103% → 208% |
-| 3 | Scaling Range | 20% | 22% → 42% | 21% → 42% |
-| 3 | Crit damage | ×3 | ×3.1 → ×3.7 | ×3.1 → ×5.2 |
-| 4 | Damage | **80** | `88 → 168` | `83 → 167` |
-| 4 | Scaling Ranged damage | 100% | 110% → 210% | 103% → 208% |
-| 4 | Scaling Range | 30% | 33% → 63% | 31% → 62% |
-| 4 | Crit damage | ×4 | ×4.1 → ×4.9 | ×4.1 → ×6.9 |
+%% col-start %%
+%% col-break:50,b:orange-soft,sb:1,bc:orange %%
+**Tier 3**
+Damage `52 → 104`
+Scaling 103% → 208% Ranged damage, 21% → 42% Range
+Crit ×3.1 → ×5.2
 
-**Max damage (tier 4):** cursed best `168` · meca R8 `167`. Meca has no cap: R10 (55 parts) `212`, R12 (78 parts) `268`.
+**Effects**
+**Projectiles on hit** no boost
+%% col-break:50,b:orange-soft,sb:1,bc:orange %%
+**Tier 4**
+Damage `83 → 167`
+Scaling 103% → 208% Ranged damage, 31% → 62% Range
+Crit ×4.1 → ×6.9
 
-Cursed also adds a curse stat and boosts effects (see [[#Cursed]]). Meca adds +1 evolution and a picked stat per rank instead.
+**Effects**
+**Projectiles on hit** no boost
+%% col-end %%
+
+Cursed also adds the curse stat above. Meca adds +1 evolution and one picked stat per rank instead.

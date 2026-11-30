@@ -28,52 +28,107 @@ dlc: Base game
 ## Stats per tier
 **All tiers** Scaling 50% Melee damage · Crit 1% ×1.5 · Range 150 · Knockback 30 · Accuracy 100% · Other Thrust
 
-| Tier | Price | Damage | Cooldown (0 attack speed) |
-|---|---|---|---|
-| 1 | 10 | **1** | 1.01s |
-| 2 | 22 | **1** | 0.93s |
-| 3 | 45 | **1** | 0.86s |
-| 4 | 91 | **1** | 0.71s |
+%% col-start %%
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 1** · price 10
+Damage **1**
+max: cursed **3** · meca **3**
+Cooldown 1.01s
 
-## Effects per tier
-| Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| **Harvesting** | +3 | +6 | +12 | +25 |
+**Effects**
+**Harvesting** +3
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 2** · price 22
+Damage **1**
+max: cursed **3** · meca **3**
+Cooldown 0.93s
+
+**Effects**
+**Harvesting** +6
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 3** · price 45
+Damage **1**
+max: cursed **3** · meca **3**
+Cooldown 0.86s
+
+**Effects**
+**Harvesting** +12
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 4** · price 91
+Damage **1**
+max: cursed **3** · meca **3**
+Cooldown 0.71s
+
+**Effects**
+**Harvesting** +25
+%% col-end %%
 
 ## Cursed
-Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
+Worst `+10%` → best `+110%` roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 
-| Tier | Damage | Scaling | Crit damage | Curse stat added |
-|---|---|---|---|---|
-| 1 | `2 → 3` | 55% → 105% Melee damage | ×1.5 → ×1.8 | `+1` |
-| 2 | `2 → 3` | 55% → 105% Melee damage | ×1.5 → ×1.8 | `+1 → 2` |
-| 3 | `2 → 3` | 55% → 105% Melee damage | ×1.5 → ×1.8 | `+2 → 4` |
-| 4 | `2 → 3` | 55% → 105% Melee damage | ×1.5 → ×1.8 | `+4 → 8` |
+%% col-start %%
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 1**
+Damage `2 → 3`
+Scaling 55% → 105% Melee damage
+Crit ×1.5 → ×1.8
+Curse stat `+1`
 
-**Effects when cursed**
+**Effects**
+**Harvesting** `4 → 7`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 2**
+Damage `2 → 3`
+Scaling 55% → 105% Melee damage
+Crit ×1.5 → ×1.8
+Curse stat `+1 → 2`
 
-| Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| Harvesting | `4 → 7` | `7 → 13` | `14 → 26` | `28 → 53` |
+**Effects**
+**Harvesting** `7 → 13`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 3**
+Damage `2 → 3`
+Scaling 55% → 105% Melee damage
+Crit ×1.5 → ×1.8
+Curse stat `+2 → 4`
 
-## Cursed vs Meca
-Weapon stats only. **Cursed** worst (+10%) → best (+110%) roll, see [[Curse#Curse strength]]. **Meca** rank 1 (power 1, how shop meca weapons arrive) → rank 8 (power 36, 36 parts total), see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
+**Effects**
+**Harvesting** `14 → 26`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 4**
+Damage `2 → 3`
+Scaling 55% → 105% Melee damage
+Crit ×1.5 → ×1.8
+Curse stat `+4 → 8`
 
-| Tier | Stat | Base | Cursed worst → best | Meca R1 → R8 |
-|---|---|---|---|---|
-| 1 | Damage | **1** | `2 → 3` | `2 → 3` |
-| 1 | Scaling Melee damage | 50% | 55% → 105% | 52% → 104% |
-| 1 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 2 | Damage | **1** | `2 → 3` | `2 → 3` |
-| 2 | Scaling Melee damage | 50% | 55% → 105% | 52% → 104% |
-| 2 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 3 | Damage | **1** | `2 → 3` | `2 → 3` |
-| 3 | Scaling Melee damage | 50% | 55% → 105% | 52% → 104% |
-| 3 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 4 | Damage | **1** | `2 → 3` | `2 → 3` |
-| 4 | Scaling Melee damage | 50% | 55% → 105% | 52% → 104% |
-| 4 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
+**Effects**
+**Harvesting** `28 → 53`
+%% col-end %%
 
-**Max damage (tier 4):** cursed best `3` · meca R8 `3`. Meca has no cap: R10 (55 parts) `3`, R12 (78 parts) `4`.
+## Meca
+Worst `+3%` → `+108%` damage after 8 mechanizes, and it keeps growing after that, see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
 
-Cursed also adds a curse stat and boosts effects (see [[#Cursed]]). Meca adds +1 evolution and a picked stat per rank instead.
+%% col-start %%
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 1**
+Damage `2 → 3`
+Scaling 52% → 104% Melee damage
+Crit ×1.5 → ×2.6
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 2**
+Damage `2 → 3`
+Scaling 52% → 104% Melee damage
+Crit ×1.5 → ×2.6
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 3**
+Damage `2 → 3`
+Scaling 52% → 104% Melee damage
+Crit ×1.5 → ×2.6
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 4**
+Damage `2 → 3`
+Scaling 52% → 104% Melee damage
+Crit ×1.5 → ×2.6
+%% col-end %%
+
+Cursed also adds the curse stat above. Meca adds +1 evolution and one picked stat per rank instead.

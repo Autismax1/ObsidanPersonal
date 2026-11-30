@@ -28,41 +28,94 @@ dlc: Base game
 ## Stats per tier
 **All tiers** Scaling 100% Ranged damage · Crit 3% ×2 · Knockback 15 · Other projectile speed 2000
 
-| Tier | Price | Damage | Cooldown (0 attack speed) | Range | Accuracy |
-|---|---|---|---|---|---|
-| 2 | 56 | **30** | 1.78s | 500 | 80% |
-| 3 | 103 | **50** | 1.37s | 550 | 90% |
-| 4 | 207 | **80** | 1.03s | 600 | 100% |
+%% col-start %%
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Tier 2** · price 56
+Damage **30**
+max: cursed **63** · meca **63**
+Cooldown 1.78s
+Range 500
+Accuracy 80%
 
-## Effects per tier
-| Effect | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|
-| **Explodes on hit**<br>· 100% chance · explosion size 120% · uses the weapon's damage | ✓ | ✓ | ✓ |
+**Effects**
+**Explodes on hit**
+100% chance · explosion size 120% · uses the weapon's damage
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Tier 3** · price 103
+Damage **50**
+max: cursed **105** · meca **104**
+Cooldown 1.37s
+Range 550
+Accuracy 90%
+
+**Effects**
+**Explodes on hit**
+100% chance · explosion size 120% · uses the weapon's damage
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Tier 4** · price 207
+Damage **80**
+max: cursed **168** · meca **167**
+Cooldown 1.03s
+Range 600
+Accuracy 100%
+
+**Effects**
+**Explodes on hit**
+100% chance · explosion size 120% · uses the weapon's damage
+%% col-end %%
 
 ## Cursed
-Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
+Worst `+10%` → best `+110%` roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 
-| Tier | Damage | Scaling | Crit damage | Curse stat added |
-|---|---|---|---|---|
-| 2 | `33 → 63` | 110% → 210% Ranged damage | ×2 → ×2.4 | `+2 → 5` |
-| 3 | `56 → 105` | 110% → 210% Ranged damage | ×2 → ×2.4 | `+5 → 9` |
-| 4 | `88 → 168` | 110% → 210% Ranged damage | ×2 → ×2.4 | `+9 → 17` |
+%% col-start %%
+%% col-break:33,b:pink-soft,sb:1,bc:pink %%
+**Tier 2**
+Damage `33 → 63`
+Scaling 110% → 210% Ranged damage
+Crit ×2 → ×2.4
+Curse stat `+2 → 5`
+%% col-break:33,b:pink-soft,sb:1,bc:pink %%
+**Tier 3**
+Damage `56 → 105`
+Scaling 110% → 210% Ranged damage
+Crit ×2 → ×2.4
+Curse stat `+5 → 9`
+%% col-break:33,b:pink-soft,sb:1,bc:pink %%
+**Tier 4**
+Damage `88 → 168`
+Scaling 110% → 210% Ranged damage
+Crit ×2 → ×2.4
+Curse stat `+9 → 17`
+%% col-end %%
 
-## Cursed vs Meca
-Weapon stats only. **Cursed** worst (+10%) → best (+110%) roll, see [[Curse#Curse strength]]. **Meca** rank 1 (power 1, how shop meca weapons arrive) → rank 8 (power 36, 36 parts total), see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
+## Meca
+Worst `+3%` → `+108%` damage after 8 mechanizes, and it keeps growing after that, see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
 
-| Tier | Stat | Base | Cursed worst → best | Meca R1 → R8 |
-|---|---|---|---|---|
-| 2 | Damage | **30** | `33 → 63` | `31 → 63` |
-| 2 | Scaling Ranged damage | 100% | 110% → 210% | 103% → 208% |
-| 2 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
-| 3 | Damage | **50** | `56 → 105` | `52 → 104` |
-| 3 | Scaling Ranged damage | 100% | 110% → 210% | 103% → 208% |
-| 3 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
-| 4 | Damage | **80** | `88 → 168` | `83 → 167` |
-| 4 | Scaling Ranged damage | 100% | 110% → 210% | 103% → 208% |
-| 4 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
+%% col-start %%
+%% col-break:33,b:orange-soft,sb:1,bc:orange %%
+**Tier 2**
+Damage `31 → 63`
+Scaling 103% → 208% Ranged damage
+Crit ×2 → ×3.4
 
-**Max damage (tier 4):** cursed best `168` · meca R8 `167`. Meca has no cap: R10 (55 parts) `212`, R12 (78 parts) `268`.
+**Effects**
+**Explosion** follows weapon damage
+%% col-break:33,b:orange-soft,sb:1,bc:orange %%
+**Tier 3**
+Damage `52 → 104`
+Scaling 103% → 208% Ranged damage
+Crit ×2 → ×3.4
 
-Cursed also adds a curse stat and boosts effects (see [[#Cursed]]). Meca adds +1 evolution and a picked stat per rank instead.
+**Effects**
+**Explosion** follows weapon damage
+%% col-break:33,b:orange-soft,sb:1,bc:orange %%
+**Tier 4**
+Damage `83 → 167`
+Scaling 103% → 208% Ranged damage
+Crit ×2 → ×3.4
+
+**Effects**
+**Explosion** follows weapon damage
+%% col-end %%
+
+Cursed also adds the curse stat above. Meca adds +1 evolution and one picked stat per rank instead.

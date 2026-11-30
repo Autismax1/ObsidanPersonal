@@ -28,56 +28,119 @@ dlc: Base game
 ## Stats per tier
 **All tiers** Knockback 2 · Accuracy 100% · Other Thrust
 
-| Tier | Price | Damage | Scaling | Cooldown (0 attack speed) | Crit | Range |
-|---|---|---|---|---|---|---|
-| 1 | 12 | **5** | 50% Melee damage, 50% Lifesteal | 1.14s | 3% ×2 | 150 |
-| 2 | 26 | **8** | 50% Melee damage, 65% Lifesteal | 1.07s | 6% ×2.15 | 160 |
-| 3 | 52 | **11** | 50% Melee damage, 80% Lifesteal | 1.00s | 9% ×2.3 | 170 |
-| 4 | 105 | **15** | 50% Melee damage, 100% Lifesteal | 0.93s | 12% ×2.5 | 180 |
+%% col-start %%
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 1** · price 12
+Damage **5**
+max: cursed **11** · meca **11**
+Scaling 50% Melee damage, 50% Lifesteal
+Cooldown 1.14s
+Crit 3% ×2
+Range 150
 
-## Effects per tier
-| Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| **+1 Lifesteal for every … Percent player missing health** | 25 | 20 | 15 | 10 |
+**Effects**
+**+1 Lifesteal for every … Percent player missing health** 25
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 2** · price 26
+Damage **8**
+max: cursed **17** · meca **17**
+Scaling 50% Melee damage, 65% Lifesteal
+Cooldown 1.07s
+Crit 6% ×2.15
+Range 160
+
+**Effects**
+**+1 Lifesteal for every … Percent player missing health** 20
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 3** · price 52
+Damage **11**
+max: cursed **24** · meca **23**
+Scaling 50% Melee damage, 80% Lifesteal
+Cooldown 1.00s
+Crit 9% ×2.3
+Range 170
+
+**Effects**
+**+1 Lifesteal for every … Percent player missing health** 15
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 4** · price 105
+Damage **15**
+max: cursed **32** · meca **32**
+Scaling 50% Melee damage, 100% Lifesteal
+Cooldown 0.93s
+Crit 12% ×2.5
+Range 180
+
+**Effects**
+**+1 Lifesteal for every … Percent player missing health** 10
+%% col-end %%
 
 ## Cursed
-Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
+Worst `+10%` → best `+110%` roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 
-| Tier | Damage | Scaling | Crit damage | Curse stat added |
-|---|---|---|---|---|
-| 1 | `6 → 11` | 55% → 105% Melee damage, 55% → 105% Lifesteal | ×2 → ×2.4 | `+1` |
-| 2 | `9 → 17` | 55% → 105% Melee damage, 72% → 136% Lifesteal | ×2.2 → ×2.6 | `+1 → 2` |
-| 3 | `13 → 24` | 55% → 105% Melee damage, 88% → 168% Lifesteal | ×2.3 → ×2.8 | `+2 → 4` |
-| 4 | `17 → 32` | 55% → 105% Melee damage, 110% → 210% Lifesteal | ×2.5 → ×3 | `+5 → 9` |
+%% col-start %%
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 1**
+Damage `6 → 11`
+Scaling 55% → 105% Melee damage, 55% → 105% Lifesteal
+Crit ×2 → ×2.4
+Curse stat `+1`
 
-**Effects when cursed**
+**Effects**
+**+1 Lifesteal for every … Percent player missing health** `2 → 3`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 2**
+Damage `9 → 17`
+Scaling 55% → 105% Melee damage, 72% → 136% Lifesteal
+Crit ×2.2 → ×2.6
+Curse stat `+1 → 2`
 
-| Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| +1 Lifesteal for every … Percent player missing health | `2 → 3` | `2 → 3` | `2 → 3` | `2 → 3` |
+**Effects**
+**+1 Lifesteal for every … Percent player missing health** `2 → 3`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 3**
+Damage `13 → 24`
+Scaling 55% → 105% Melee damage, 88% → 168% Lifesteal
+Crit ×2.3 → ×2.8
+Curse stat `+2 → 4`
 
-## Cursed vs Meca
-Weapon stats only. **Cursed** worst (+10%) → best (+110%) roll, see [[Curse#Curse strength]]. **Meca** rank 1 (power 1, how shop meca weapons arrive) → rank 8 (power 36, 36 parts total), see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
+**Effects**
+**+1 Lifesteal for every … Percent player missing health** `2 → 3`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 4**
+Damage `17 → 32`
+Scaling 55% → 105% Melee damage, 110% → 210% Lifesteal
+Crit ×2.5 → ×3
+Curse stat `+5 → 9`
 
-| Tier | Stat | Base | Cursed worst → best | Meca R1 → R8 |
-|---|---|---|---|---|
-| 1 | Damage | **5** | `6 → 11` | `6 → 11` |
-| 1 | Scaling Melee damage | 50% | 55% → 105% | 52% → 104% |
-| 1 | Scaling Lifesteal | 50% | 55% → 105% | 52% → 104% |
-| 1 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
-| 2 | Damage | **8** | `9 → 17` | `9 → 17` |
-| 2 | Scaling Melee damage | 50% | 55% → 105% | 52% → 104% |
-| 2 | Scaling Lifesteal | 65% | 72% → 137% | 67% → 135% |
-| 2 | Crit damage | ×2.1 | ×2.2 → ×2.6 | ×2.2 → ×3.7 |
-| 3 | Damage | **11** | `13 → 24` | `12 → 23` |
-| 3 | Scaling Melee damage | 50% | 55% → 105% | 52% → 104% |
-| 3 | Scaling Lifesteal | 80% | 88% → 168% | 82% → 166% |
-| 3 | Crit damage | ×2.3 | ×2.3 → ×2.8 | ×2.3 → ×4 |
-| 4 | Damage | **15** | `17 → 32` | `16 → 32` |
-| 4 | Scaling Melee damage | 50% | 55% → 105% | 52% → 104% |
-| 4 | Scaling Lifesteal | 100% | 110% → 210% | 103% → 208% |
-| 4 | Crit damage | ×2.5 | ×2.5 → ×3 | ×2.5 → ×4.3 |
+**Effects**
+**+1 Lifesteal for every … Percent player missing health** `2 → 3`
+%% col-end %%
 
-**Max damage (tier 4):** cursed best `32` · meca R8 `32`. Meca has no cap: R10 (55 parts) `40`, R12 (78 parts) `51`.
+## Meca
+Worst `+3%` → `+108%` damage after 8 mechanizes, and it keeps growing after that, see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
 
-Cursed also adds a curse stat and boosts effects (see [[#Cursed]]). Meca adds +1 evolution and a picked stat per rank instead.
+%% col-start %%
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 1**
+Damage `6 → 11`
+Scaling 52% → 104% Melee damage, 52% → 104% Lifesteal
+Crit ×2 → ×3.4
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 2**
+Damage `9 → 17`
+Scaling 52% → 104% Melee damage, 67% → 135% Lifesteal
+Crit ×2.2 → ×3.7
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 3**
+Damage `12 → 23`
+Scaling 52% → 104% Melee damage, 82% → 166% Lifesteal
+Crit ×2.3 → ×4
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 4**
+Damage `16 → 32`
+Scaling 52% → 104% Melee damage, 103% → 208% Lifesteal
+Crit ×2.5 → ×4.3
+%% col-end %%
+
+Cursed also adds the curse stat above. Meca adds +1 evolution and one picked stat per rank instead.

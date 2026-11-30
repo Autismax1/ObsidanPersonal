@@ -27,77 +27,115 @@ dlc: Abyssal Terrors
 ## Stats per tier
 **All tiers** Crit 3% ×1.5 · Knockback 0 · Accuracy 100% · Other projectile speed 2000
 
-| Tier | Price | Damage | Scaling | Cooldown (0 attack speed) | Range |
-|---|---|---|---|---|---|
-| 1 | 20 | **6** | 50% Ranged damage, 10% Luck | 1.03s | 300 |
-| 2 | 45 | **8** | 50% Ranged damage, 15% Luck | 0.95s | 325 |
-| 3 | 80 | **11** | 50% Ranged damage, 20% Luck | 0.87s | 350 |
-| 4 | 165 | **15** | 50% Ranged damage, 25% Luck | 0.78s | 375 |
+%% col-start %%
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 1** · price 20
+Damage **6**
+max: cursed **13** · meca **13**
+Scaling 50% Ranged damage, 10% Luck
+Cooldown 1.03s
+Range 300
 
-## Effects per tier
-| Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| **Charm below hp no scaling** | (+10) · second value 60 | (+15) · second value 65 | (+20) · second value 70 | (+25) · second value 75 |
+**Effects**
+**Charm below hp no scaling** (+10) · second value 60
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 2** · price 45
+Damage **8**
+max: cursed **17** · meca **17**
+Scaling 50% Ranged damage, 15% Luck
+Cooldown 0.95s
+Range 325
+
+**Effects**
+**Charm below hp no scaling** (+15) · second value 65
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 3** · price 80
+Damage **11**
+max: cursed **24** · meca **23**
+Scaling 50% Ranged damage, 20% Luck
+Cooldown 0.87s
+Range 350
+
+**Effects**
+**Charm below hp no scaling** (+20) · second value 70
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 4** · price 165
+Damage **15**
+max: cursed **32** · meca **32**
+Scaling 50% Ranged damage, 25% Luck
+Cooldown 0.78s
+Range 375
+
+**Effects**
+**Charm below hp no scaling** (+25) · second value 75
+%% col-end %%
 
 ## Cursed
-Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
-
-| Tier | Damage | Scaling | Crit damage | Curse stat added |
-|---|---|---|---|---|
-| 1 | `7 → 13` | 55% → 105% Ranged damage, 11% → 21% Luck | ×1.5 → ×1.8 | `+1 → 2` |
-| 2 | `9 → 17` | 55% → 105% Ranged damage, 16% → 32% Luck | ×1.5 → ×1.8 | `+2 → 4` |
-| 3 | `13 → 24` | 55% → 105% Ranged damage, 22% → 42% Luck | ×1.5 → ×1.8 | `+4 → 7` |
-| 4 | `17 → 32` | 55% → 105% Ranged damage, 28% → 52% Luck | ×1.5 → ×1.8 | `+7 → 14` |
-
-**Effects when cursed**
-
-| Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| Charm below hp no scaling | `11 → 21` | `17 → 32` | `22 → 42` | `28 → 53` |
-
-## Cursed vs Meca
-A weapon is cursed **or** meca, never both. Cursed: worst `+10%` → best `+110%` roll ([[Curse#Curse strength]]). Meca: rank 1 (how shop meca weapons arrive) → rank 8 (36 parts), see [[Meca#Meca power]]. Damage is before your stats.
+Worst `+10%` → best `+110%` roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 
 %% col-start %%
-%% col-break:33,b:blue-soft,sb:1,bc:blue %%
-**Base · tier 4**
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 1**
+Damage `7 → 13`
+Scaling 55% → 105% Ranged damage, 11% → 21% Luck
+Crit ×1.5 → ×1.8
+Curse stat `+1 → 2`
 
-Damage **15**
+**Effects**
+**Charm below hp no scaling** `11 → 21`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 2**
+Damage `9 → 17`
+Scaling 55% → 105% Ranged damage, 16% → 32% Luck
+Crit ×1.5 → ×1.8
+Curse stat `+2 → 4`
 
-Crit ×1.5
-%% col-break:33,b:pink-soft,sb:1,bc:pink %%
-**Cursed max**
+**Effects**
+**Charm below hp no scaling** `17 → 32`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 3**
+Damage `13 → 24`
+Scaling 55% → 105% Ranged damage, 22% → 42% Luck
+Crit ×1.5 → ×1.8
+Curse stat `+4 → 7`
 
-Damage **32**
+**Effects**
+**Charm below hp no scaling** `22 → 42`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 4**
+Damage `17 → 32`
+Scaling 55% → 105% Ranged damage, 28% → 52% Luck
+Crit ×1.5 → ×1.8
+Curse stat `+7 → 14`
 
-worst roll `17`
-%% col-break:33,b:orange-soft,sb:1,bc:orange %%
-**Meca max (R8)**
-
-Damage **32**
-
-no cap: R10 `40` · R12 `51` (78 parts)
+**Effects**
+**Charm below hp no scaling** `28 → 53`
 %% col-end %%
+
+## Meca
+Worst `+3%` → `+108%` damage after 8 mechanizes, and it keeps growing after that, see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
 
 %% col-start %%
-%% col-break:50,b:pink-soft,sb:1,bc:pink %%
-**Cursed** · worst → best roll
-
-| Tier | Damage | Scaling | Crit dmg |
-|---|---|---|---|
-| 1 | `7 → 13` | 55% → 105% Ranged damage, 11% → 21% Luck | ×1.5 → ×1.8 |
-| 2 | `9 → 17` | 55% → 105% Ranged damage, 16% → 32% Luck | ×1.5 → ×1.8 |
-| 3 | `13 → 24` | 55% → 105% Ranged damage, 22% → 42% Luck | ×1.5 → ×1.8 |
-| 4 | `17 → 32` | 55% → 105% Ranged damage, 28% → 52% Luck | ×1.5 → ×1.8 |
-%% col-break:50,b:orange-soft,sb:1,bc:orange %%
-**Meca** · R1 → R8
-
-| Tier | Damage | Scaling | Crit dmg |
-|---|---|---|---|
-| 1 | `7 → 13` | 52% → 104% Ranged damage, 10% → 21% Luck | ×1.5 → ×2.6 |
-| 2 | `9 → 17` | 52% → 104% Ranged damage, 15% → 31% Luck | ×1.5 → ×2.6 |
-| 3 | `12 → 23` | 52% → 104% Ranged damage, 21% → 42% Luck | ×1.5 → ×2.6 |
-| 4 | `16 → 32` | 52% → 104% Ranged damage, 26% → 52% Luck | ×1.5 → ×2.6 |
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 1**
+Damage `7 → 13`
+Scaling 52% → 104% Ranged damage, 10% → 21% Luck
+Crit ×1.5 → ×2.6
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 2**
+Damage `9 → 17`
+Scaling 52% → 104% Ranged damage, 15% → 31% Luck
+Crit ×1.5 → ×2.6
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 3**
+Damage `12 → 23`
+Scaling 52% → 104% Ranged damage, 21% → 42% Luck
+Crit ×1.5 → ×2.6
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 4**
+Damage `16 → 32`
+Scaling 52% → 104% Ranged damage, 26% → 52% Luck
+Crit ×1.5 → ×2.6
 %% col-end %%
 
-Higher max damage at tier 4: **tie**. Cursed also adds a curse stat and boosts some non-damage effects (see [[#Cursed]]); meca adds +1 evolution and one picked stat per rank.
+Cursed also adds the curse stat above. Meca adds +1 evolution and one picked stat per rank instead.

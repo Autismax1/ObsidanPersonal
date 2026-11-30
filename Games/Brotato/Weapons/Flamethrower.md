@@ -23,63 +23,103 @@ dlc: Base game
 ## Stats per tier
 **All tiers** Scaling 1% Elemental damage · Crit 0% ×2 · Extra Piercing 99 · Knockback 0 · Accuracy 60%
 
-| Tier | Price | Damage | Cooldown (0 attack speed) | Range | Other |
-|---|---|---|---|---|---|
-| 2 | 56 | **1** | 0.12s | 250 | −100% damage per pierce · projectile speed 800 · projectiles get faster with range · on-hit effect size ×0.1 |
-| 3 | 103 | **1** | 0.12s | 300 | −100% damage per pierce · projectile speed 900 · projectiles get faster with range · on-hit effect size ×0.1 |
-| 4 | 207 | **1** | 0.09s | 400 | −100% damage per pierce · projectile speed 1000 · projectiles get faster with range · on-hit effect size ×0.1 |
+%% col-start %%
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Tier 2** · price 56
+Damage **1**
+max: cursed **3** · meca **3**
+Cooldown 0.12s
+Range 250
+Other −100% damage per pierce · projectile speed 800 · projectiles get faster with range · on-hit effect size ×0.1
 
-## Effects per tier
-| Effect | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|
-| **Burning … (100% Elemental damage)** | 1×3 | 3×5 | 5×8 |
+**Effects**
+**Burning … (100% Elemental damage)** 1×3
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Tier 3** · price 103
+Damage **1**
+max: cursed **3** · meca **3**
+Cooldown 0.12s
+Range 300
+Other −100% damage per pierce · projectile speed 900 · projectiles get faster with range · on-hit effect size ×0.1
+
+**Effects**
+**Burning … (100% Elemental damage)** 3×5
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Tier 4** · price 207
+Damage **1**
+max: cursed **3** · meca **3**
+Cooldown 0.09s
+Range 400
+Other −100% damage per pierce · projectile speed 1000 · projectiles get faster with range · on-hit effect size ×0.1
+
+**Effects**
+**Burning … (100% Elemental damage)** 5×8
+%% col-end %%
 
 ## Cursed
-Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
+Worst `+10%` → best `+110%` roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 
-| Tier | Damage | Scaling | Crit damage | Curse stat added |
-|---|---|---|---|---|
-| 2 | `2 → 3` | 1% → 2% Elemental damage | ×2 → ×2.4 | `+2 → 5` |
-| 3 | `2 → 3` | 1% → 2% Elemental damage | ×2 → ×2.4 | `+5 → 9` |
-| 4 | `2 → 3` | 1% → 2% Elemental damage | ×2 → ×2.4 | `+9 → 17` |
+%% col-start %%
+%% col-break:33,b:pink-soft,sb:1,bc:pink %%
+**Tier 2**
+Damage `2 → 3`
+Scaling 1% → 2% Elemental damage
+Crit ×2 → ×2.4
+Curse stat `+2 → 5`
 
-**Effects when cursed**
+**Effects**
+**weapon · Piercing** `100 → 100`
+**Burning … (100% Elemental damage) · Burning** `2×4 → 3×7`
+%% col-break:33,b:pink-soft,sb:1,bc:pink %%
+**Tier 3**
+Damage `2 → 3`
+Scaling 1% → 2% Elemental damage
+Crit ×2 → ×2.4
+Curse stat `+5 → 9`
 
-| Effect | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|
-| weapon · Piercing | `100 → 100` | `100 → 100` | `100 → 100` |
-| Burning … (100% Elemental damage) · Burning | `2×4 → 3×7` | `4×6 → 7×11` | `6×9 → 11×17` |
+**Effects**
+**weapon · Piercing** `100 → 100`
+**Burning … (100% Elemental damage) · Burning** `4×6 → 7×11`
+%% col-break:33,b:pink-soft,sb:1,bc:pink %%
+**Tier 4**
+Damage `2 → 3`
+Scaling 1% → 2% Elemental damage
+Crit ×2 → ×2.4
+Curse stat `+9 → 17`
 
-## Cursed vs Meca
-Weapon stats only. **Cursed** worst (+10%) → best (+110%) roll, see [[Curse#Curse strength]]. **Meca** rank 1 (power 1, how shop meca weapons arrive) → rank 8 (power 36, 36 parts total), see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
+**Effects**
+**weapon · Piercing** `100 → 100`
+**Burning … (100% Elemental damage) · Burning** `6×9 → 11×17`
+%% col-end %%
 
-| Tier | Stat | Base | Cursed worst → best | Meca R1 → R8 |
-|---|---|---|---|---|
-| 2 | Damage | **1** | `2 → 3` | `2 → 3` |
-| 2 | Scaling Elemental damage | 1% | 1% → 2% | 1% → 2% |
-| 2 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
-| 2 | Piercing | 99 | 100 → 100 | 99 (no change) |
-| 2 | Damage | **1** | `2 → 3` | `2 → 3` |
-| 2 | Scaling Elemental damage | 1% | 1% → 2% | 1% → 2% |
-| 2 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
-| 2 | Piercing | 99 | 100 → 100 | 99 (no change) |
-| 3 | Damage | **1** | `2 → 3` | `2 → 3` |
-| 3 | Scaling Elemental damage | 1% | 1% → 2% | 1% → 2% |
-| 3 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
-| 3 | Piercing | 99 | 100 → 100 | 99 (no change) |
-| 3 | Damage | **1** | `2 → 3` | `2 → 3` |
-| 3 | Scaling Elemental damage | 1% | 1% → 2% | 1% → 2% |
-| 3 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
-| 3 | Piercing | 99 | 100 → 100 | 99 (no change) |
-| 4 | Damage | **1** | `2 → 3` | `2 → 3` |
-| 4 | Scaling Elemental damage | 1% | 1% → 2% | 1% → 2% |
-| 4 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
-| 4 | Piercing | 99 | 100 → 100 | 99 (no change) |
-| 4 | Damage | **1** | `2 → 3` | `2 → 3` |
-| 4 | Scaling Elemental damage | 1% | 1% → 2% | 1% → 2% |
-| 4 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
-| 4 | Piercing | 99 | 100 → 100 | 99 (no change) |
+## Meca
+Worst `+3%` → `+108%` damage after 8 mechanizes, and it keeps growing after that, see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both. Piercing unchanged.
 
-**Max damage (tier 4):** cursed best `3` · meca R8 `3`. Meca has no cap: R10 (55 parts) `3`, R12 (78 parts) `4`.
+%% col-start %%
+%% col-break:33,b:orange-soft,sb:1,bc:orange %%
+**Tier 2**
+Damage `2 → 3`
+Scaling 1% → 2% Elemental damage
+Crit ×2 → ×3.4
 
-Cursed also adds a curse stat and boosts effects (see [[#Cursed]]). Meca adds +1 evolution and a picked stat per rank instead.
+**Effects**
+**Burning** no boost
+%% col-break:33,b:orange-soft,sb:1,bc:orange %%
+**Tier 3**
+Damage `2 → 3`
+Scaling 1% → 2% Elemental damage
+Crit ×2 → ×3.4
+
+**Effects**
+**Burning** no boost
+%% col-break:33,b:orange-soft,sb:1,bc:orange %%
+**Tier 4**
+Damage `2 → 3`
+Scaling 1% → 2% Elemental damage
+Crit ×2 → ×3.4
+
+**Effects**
+**Burning** no boost
+%% col-end %%
+
+Cursed also adds the curse stat above. Meca adds +1 evolution and one picked stat per rank instead.

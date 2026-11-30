@@ -27,80 +27,127 @@ dlc: Abyssal Terrors
 ## Stats per tier
 **All tiers** Scaling 100% Melee damage · Knockback 0 · Accuracy 100% · Other −25% damage per pierce · projectile speed 2000
 
-| Tier | Price | Damage | Cooldown (0 attack speed) | Crit | Range | Extra |
-|---|---|---|---|---|---|---|
-| 1 | 18 | **8** | 1.20s | 0% ×2.5 | 350 | Piercing 2 |
-| 2 | 36 | **12** | 1.12s | 0% ×2.75 | 375 | Piercing 3 |
-| 3 | 66 | **16** | 1.03s | 0% ×3 | 400 | Piercing 4 |
-| 4 | 140 | **20** | 0.95s | 0% ×3.25 | 425 | Piercing 5 |
+%% col-start %%
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 1** · price 18
+Damage **8**
+max: cursed **17** · meca **17**
+Cooldown 1.20s
+Crit 0% ×2.5
+Range 350
+Extra Piercing 2
 
-## Effects per tier
-| Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| **Modify every x projectile**<br>· Crit chance +100 | (+5) | (+4) | third (+3) | second (+2) |
+**Effects**
+**Modify every x projectile** (+5)
+Crit chance +100
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 2** · price 36
+Damage **12**
+max: cursed **26** · meca **25**
+Cooldown 1.12s
+Crit 0% ×2.75
+Range 375
+Extra Piercing 3
+
+**Effects**
+**Modify every x projectile** (+4)
+Crit chance +100
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 3** · price 66
+Damage **16**
+max: cursed **34** · meca **34**
+Cooldown 1.03s
+Crit 0% ×3
+Range 400
+Extra Piercing 4
+
+**Effects**
+**Modify every x projectile** third (+3)
+Crit chance +100
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 4** · price 140
+Damage **20**
+max: cursed **42** · meca **42**
+Cooldown 0.95s
+Crit 0% ×3.25
+Range 425
+Extra Piercing 5
+
+**Effects**
+**Modify every x projectile** second (+2)
+Crit chance +100
+%% col-end %%
 
 ## Cursed
-Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
-
-| Tier | Damage | Scaling | Crit damage | Curse stat added |
-|---|---|---|---|---|
-| 1 | `9 → 17` | 110% → 210% Melee damage | ×2.5 → ×3 | `+1 → 2` |
-| 2 | `14 → 26` | 110% → 210% Melee damage | ×2.8 → ×3.4 | `+2 → 3` |
-| 3 | `18 → 34` | 110% → 210% Melee damage | ×3.1 → ×3.7 | `+3 → 6` |
-| 4 | `22 → 42` | 110% → 210% Melee damage | ×3.3 → ×4 | `+6 → 12` |
-
-**Effects when cursed**
-
-| Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| weapon · Piercing | `3 → 3` | `4 → 4` | `5 → 5` | `6 → 6` |
-| Modify every x projectile | `4 → 2` | `3 → 1` | `2 → 1` | `1` |
-
-## Cursed vs Meca
-A weapon is cursed **or** meca, never both. Cursed: worst `+10%` → best `+110%` roll ([[Curse#Curse strength]]). Meca: rank 1 (how shop meca weapons arrive) → rank 8 (36 parts), see [[Meca#Meca power]]. Damage is before your stats.
+Worst `+10%` → best `+110%` roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 
 %% col-start %%
-%% col-break:33,b:blue-soft,sb:1,bc:blue %%
-**Base · tier 4**
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 1**
+Damage `9 → 17`
+Scaling 110% → 210% Melee damage
+Crit ×2.5 → ×3
+Curse stat `+1 → 2`
 
-Damage **20**
+**Effects**
+**weapon · Piercing** `3 → 3`
+**Modify every x projectile** `4 → 2`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 2**
+Damage `14 → 26`
+Scaling 110% → 210% Melee damage
+Crit ×2.8 → ×3.4
+Curse stat `+2 → 3`
 
-Crit ×3.25
-%% col-break:33,b:pink-soft,sb:1,bc:pink %%
-**Cursed max**
+**Effects**
+**weapon · Piercing** `4 → 4`
+**Modify every x projectile** `3 → 1`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 3**
+Damage `18 → 34`
+Scaling 110% → 210% Melee damage
+Crit ×3.1 → ×3.7
+Curse stat `+3 → 6`
 
-Damage **42**
+**Effects**
+**weapon · Piercing** `5 → 5`
+**Modify every x projectile** `2 → 1`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 4**
+Damage `22 → 42`
+Scaling 110% → 210% Melee damage
+Crit ×3.3 → ×4
+Curse stat `+6 → 12`
 
-worst roll `22`
-%% col-break:33,b:orange-soft,sb:1,bc:orange %%
-**Meca max (R8)**
-
-Damage **42**
-
-no cap: R10 `53` · R12 `67` (78 parts)
+**Effects**
+**weapon · Piercing** `6 → 6`
+**Modify every x projectile** `1`
 %% col-end %%
+
+## Meca
+Worst `+3%` → `+108%` damage after 8 mechanizes, and it keeps growing after that, see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both. Piercing unchanged.
 
 %% col-start %%
-%% col-break:50,b:pink-soft,sb:1,bc:pink %%
-**Cursed** · worst → best roll
-
-| Tier | Damage | Scaling | Crit dmg | Piercing |
-|---|---|---|---|---|
-| 1 | `9 → 17` | 110% → 210% Melee damage | ×2.5 → ×3 | 3 → 3 |
-| 2 | `14 → 26` | 110% → 210% Melee damage | ×2.8 → ×3.4 | 4 → 4 |
-| 3 | `18 → 34` | 110% → 210% Melee damage | ×3.1 → ×3.7 | 5 → 5 |
-| 4 | `22 → 42` | 110% → 210% Melee damage | ×3.3 → ×4 | 6 → 6 |
-%% col-break:50,b:orange-soft,sb:1,bc:orange %%
-**Meca** · R1 → R8
-
-| Tier | Damage | Scaling | Crit dmg |
-|---|---|---|---|
-| 1 | `9 → 17` | 103% → 208% Melee damage | ×2.5 → ×4.3 |
-| 2 | `13 → 25` | 103% → 208% Melee damage | ×2.8 → ×4.7 |
-| 3 | `17 → 34` | 103% → 208% Melee damage | ×3.1 → ×5.2 |
-| 4 | `21 → 42` | 103% → 208% Melee damage | ×3.3 → ×5.6 |
-
-Piercing unchanged by meca.
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 1**
+Damage `9 → 17`
+Scaling 103% → 208% Melee damage
+Crit ×2.5 → ×4.3
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 2**
+Damage `13 → 25`
+Scaling 103% → 208% Melee damage
+Crit ×2.8 → ×4.7
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 3**
+Damage `17 → 34`
+Scaling 103% → 208% Melee damage
+Crit ×3.1 → ×5.2
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 4**
+Damage `21 → 42`
+Scaling 103% → 208% Melee damage
+Crit ×3.3 → ×5.6
 %% col-end %%
 
-Higher max damage at tier 4: **tie**. Cursed also adds a curse stat and boosts some non-damage effects (see [[#Cursed]]); meca adds +1 evolution and one picked stat per rank.
+Cursed also adds the curse stat above. Meca adds +1 evolution and one picked stat per rank instead.

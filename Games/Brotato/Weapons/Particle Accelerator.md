@@ -23,59 +23,75 @@ dlc: Base game
 ## Stats per tier
 **All tiers** Scaling 100% Elemental damage, 100% Engineering · Crit 3% ×2 · Range 800 · Extra Piercing 99 · Knockback 0 · Accuracy 100% · Other no damage loss on pierce · projectile speed 500 · can't gain bounces
 
-| Tier | Price | Damage | Cooldown (0 attack speed) |
-|---|---|---|---|
-| 3 | 144 | **60** | 1.95s |
-| 4 | 289 | **120** | 1.62s |
+%% col-start %%
+%% col-break:50,b:blue-soft,sb:1,bc:blue %%
+**Tier 3** · price 144
+Damage **60**
+max: cursed **126** · meca **125**
+Cooldown 1.95s
 
-## Effects per tier
-| Effect | Tier 3 | Tier 4 |
-|---|---|---|
-| **Burning … (100% Elemental damage)** | 8×8 | 10×10 |
-| **Effect weapon slow on hit**<br>· scales with Engineering | – | +2 |
+**Effects**
+**Burning … (100% Elemental damage)** 8×8
+%% col-break:50,b:blue-soft,sb:1,bc:blue %%
+**Tier 4** · price 289
+Damage **120**
+max: cursed **252** · meca **250**
+Cooldown 1.62s
+
+**Effects**
+**Burning … (100% Elemental damage)** 10×10
+**Effect weapon slow on hit** +2
+scales with Engineering
+%% col-end %%
 
 ## Cursed
-Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
+Worst `+10%` → best `+110%` roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 
-| Tier | Damage | Scaling | Crit damage | Curse stat added |
-|---|---|---|---|---|
-| 3 | `66 → 126` | 110% → 210% Elemental damage, 110% → 210% Engineering | ×2 → ×2.4 | `+6 → 12` |
-| 4 | `132 → 252` | 110% → 210% Elemental damage, 110% → 210% Engineering | ×2 → ×2.4 | `+13 → 24` |
+%% col-start %%
+%% col-break:50,b:pink-soft,sb:1,bc:pink %%
+**Tier 3**
+Damage `66 → 126`
+Scaling 110% → 210% Elemental damage, 110% → 210% Engineering
+Crit ×2 → ×2.4
+Curse stat `+6 → 12`
 
-**Effects when cursed**
+**Effects**
+**weapon · Piercing** `100 → 100`
+**Burning … (100% Elemental damage) · Burning** `9×9 → 17×17`
+**Effect weapon slow on hit** `2 → 3`
+%% col-break:50,b:pink-soft,sb:1,bc:pink %%
+**Tier 4**
+Damage `132 → 252`
+Scaling 110% → 210% Elemental damage, 110% → 210% Engineering
+Crit ×2 → ×2.4
+Curse stat `+13 → 24`
 
-| Effect | Tier 3 | Tier 4 |
-|---|---|---|
-| weapon · Piercing | `100 → 100` | `100 → 100` |
-| Burning … (100% Elemental damage) · Burning | `9×9 → 17×17` | `11×11 → 21×21` |
-| Effect weapon slow on hit | `2 → 3` | `3 → 5` |
+**Effects**
+**weapon · Piercing** `100 → 100`
+**Burning … (100% Elemental damage) · Burning** `11×11 → 21×21`
+**Effect weapon slow on hit** `3 → 5`
+%% col-end %%
 
-## Cursed vs Meca
-Weapon stats only. **Cursed** worst (+10%) → best (+110%) roll, see [[Curse#Curse strength]]. **Meca** rank 1 (power 1, how shop meca weapons arrive) → rank 8 (power 36, 36 parts total), see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
+## Meca
+Worst `+3%` → `+108%` damage after 8 mechanizes, and it keeps growing after that, see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both. Piercing unchanged.
 
-| Tier | Stat | Base | Cursed worst → best | Meca R1 → R8 |
-|---|---|---|---|---|
-| 3 | Damage | **60** | `66 → 126` | `62 → 125` |
-| 3 | Scaling Elemental damage | 100% | 110% → 210% | 103% → 208% |
-| 3 | Scaling Engineering | 100% | 110% → 210% | 103% → 208% |
-| 3 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
-| 3 | Piercing | 99 | 100 → 100 | 99 (no change) |
-| 3 | Damage | **60** | `66 → 126` | `62 → 125` |
-| 3 | Scaling Elemental damage | 100% | 110% → 210% | 103% → 208% |
-| 3 | Scaling Engineering | 100% | 110% → 210% | 103% → 208% |
-| 3 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
-| 3 | Piercing | 99 | 100 → 100 | 99 (no change) |
-| 4 | Damage | **120** | `132 → 252` | `124 → 250` |
-| 4 | Scaling Elemental damage | 100% | 110% → 210% | 103% → 208% |
-| 4 | Scaling Engineering | 100% | 110% → 210% | 103% → 208% |
-| 4 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
-| 4 | Piercing | 99 | 100 → 100 | 99 (no change) |
-| 4 | Damage | **120** | `132 → 252` | `124 → 250` |
-| 4 | Scaling Elemental damage | 100% | 110% → 210% | 103% → 208% |
-| 4 | Scaling Engineering | 100% | 110% → 210% | 103% → 208% |
-| 4 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
-| 4 | Piercing | 99 | 100 → 100 | 99 (no change) |
+%% col-start %%
+%% col-break:50,b:orange-soft,sb:1,bc:orange %%
+**Tier 3**
+Damage `62 → 125`
+Scaling 103% → 208% Elemental damage, 103% → 208% Engineering
+Crit ×2 → ×3.4
 
-**Max damage (tier 4):** cursed best `252` · meca R8 `250`. Meca has no cap: R10 (55 parts) `318`, R12 (78 parts) `401`.
+**Effects**
+**Burning** no boost
+%% col-break:50,b:orange-soft,sb:1,bc:orange %%
+**Tier 4**
+Damage `124 → 250`
+Scaling 103% → 208% Elemental damage, 103% → 208% Engineering
+Crit ×2 → ×3.4
 
-Cursed also adds a curse stat and boosts effects (see [[#Cursed]]). Meca adds +1 evolution and a picked stat per rank instead.
+**Effects**
+**Burning** no boost
+%% col-end %%
+
+Cursed also adds the curse stat above. Meca adds +1 evolution and one picked stat per rank instead.

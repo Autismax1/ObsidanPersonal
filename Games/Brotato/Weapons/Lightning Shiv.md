@@ -28,53 +28,127 @@ dlc: Base game
 ## Stats per tier
 **All tiers** Scaling 80% Melee damage · Range 150 · Knockback 0 · Accuracy 100% · Other Thrust
 
-| Tier | Price | Damage | Cooldown (0 attack speed) | Crit |
-|---|---|---|---|---|
-| 1 | 18 | **3** | 1.01s | 4% ×2 |
-| 2 | 36 | **6** | 0.93s | 6% ×2 |
-| 3 | 66 | **9** | 0.86s | 8% ×2 |
-| 4 | 142 | **15** | 0.78s | 10% ×2 |
+%% col-start %%
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 1** · price 18
+Damage **3**
+max: cursed **7** · meca **7**
+Cooldown 1.01s
+Crit 4% ×2
 
-## Effects per tier
-| Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| **Effect lightning on hit** | `5` damage (80% Elemental damage) · every `1.20s` · range `9999` · crit 4% ×2 | `6` damage (80% Elemental damage) · every `1.20s` · range `9999` · crit 6% ×2 · bounce 1 | `8` damage (80% Elemental damage) · every `1.20s` · range `9999` · crit 8% ×2 · bounce 2 | `11` damage (80% Elemental damage) · every `1.20s` · range `9999` · crit 10% ×2 · bounce 3 |
+**Effects**
+**Effect lightning on hit** `5` damage (80% Elemental damage) · every `1.20s` · range `9999` · crit 4% ×2
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 2** · price 36
+Damage **6**
+max: cursed **13** · meca **13**
+Cooldown 0.93s
+Crit 6% ×2
+
+**Effects**
+**Effect lightning on hit** `6` damage (80% Elemental damage) · every `1.20s` · range `9999` · crit 6% ×2 · bounce 1
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 3** · price 66
+Damage **9**
+max: cursed **19** · meca **19**
+Cooldown 0.86s
+Crit 8% ×2
+
+**Effects**
+**Effect lightning on hit** `8` damage (80% Elemental damage) · every `1.20s` · range `9999` · crit 8% ×2 · bounce 2
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 4** · price 142
+Damage **15**
+max: cursed **32** · meca **32**
+Cooldown 0.78s
+Crit 10% ×2
+
+**Effects**
+**Effect lightning on hit** `11` damage (80% Elemental damage) · every `1.20s` · range `9999` · crit 10% ×2 · bounce 3
+%% col-end %%
 
 ## Cursed
-Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
+Worst `+10%` → best `+110%` roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 
-| Tier | Damage | Scaling | Crit damage | Curse stat added |
-|---|---|---|---|---|
-| 1 | `4 → 7` | 88% → 168% Melee damage | ×2 → ×2.4 | `+1 → 2` |
-| 2 | `7 → 13` | 88% → 168% Melee damage | ×2 → ×2.4 | `+2 → 3` |
-| 3 | `10 → 19` | 88% → 168% Melee damage | ×2 → ×2.4 | `+3 → 6` |
-| 4 | `17 → 32` | 88% → 168% Melee damage | ×2 → ×2.4 | `+6 → 12` |
+%% col-start %%
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 1**
+Damage `4 → 7`
+Scaling 88% → 168% Melee damage
+Crit ×2 → ×2.4
+Curse stat `+1 → 2`
 
-**Effects when cursed**
+**Effects**
+**Effect lightning on hit · damage** `6 → 11`
+**Effect lightning on hit · scaling** `×1.10 → ×2.10`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 2**
+Damage `7 → 13`
+Scaling 88% → 168% Melee damage
+Crit ×2 → ×2.4
+Curse stat `+2 → 3`
 
-| Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| Effect lightning on hit · damage | `6 → 11` | `7 → 13` | `9 → 17` | `13 → 24` |
-| Effect lightning on hit · scaling | `×1.10 → ×2.10` | `×1.10 → ×2.10` | `×1.10 → ×2.10` | `×1.10 → ×2.10` |
+**Effects**
+**Effect lightning on hit · damage** `7 → 13`
+**Effect lightning on hit · scaling** `×1.10 → ×2.10`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 3**
+Damage `10 → 19`
+Scaling 88% → 168% Melee damage
+Crit ×2 → ×2.4
+Curse stat `+3 → 6`
 
-## Cursed vs Meca
-Weapon stats only. **Cursed** worst (+10%) → best (+110%) roll, see [[Curse#Curse strength]]. **Meca** rank 1 (power 1, how shop meca weapons arrive) → rank 8 (power 36, 36 parts total), see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
+**Effects**
+**Effect lightning on hit · damage** `9 → 17`
+**Effect lightning on hit · scaling** `×1.10 → ×2.10`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 4**
+Damage `17 → 32`
+Scaling 88% → 168% Melee damage
+Crit ×2 → ×2.4
+Curse stat `+6 → 12`
 
-| Tier | Stat | Base | Cursed worst → best | Meca R1 → R8 |
-|---|---|---|---|---|
-| 1 | Damage | **3** | `4 → 7` | `4 → 7` |
-| 1 | Scaling Melee damage | 80% | 88% → 168% | 82% → 166% |
-| 1 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
-| 2 | Damage | **6** | `7 → 13` | `7 → 13` |
-| 2 | Scaling Melee damage | 80% | 88% → 168% | 82% → 166% |
-| 2 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
-| 3 | Damage | **9** | `10 → 19` | `10 → 19` |
-| 3 | Scaling Melee damage | 80% | 88% → 168% | 82% → 166% |
-| 3 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
-| 4 | Damage | **15** | `17 → 32` | `16 → 32` |
-| 4 | Scaling Melee damage | 80% | 88% → 168% | 82% → 166% |
-| 4 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
+**Effects**
+**Effect lightning on hit · damage** `13 → 24`
+**Effect lightning on hit · scaling** `×1.10 → ×2.10`
+%% col-end %%
 
-**Max damage (tier 4):** cursed best `32` · meca R8 `32`. Meca has no cap: R10 (55 parts) `40`, R12 (78 parts) `51`.
+## Meca
+Worst `+3%` → `+108%` damage after 8 mechanizes, and it keeps growing after that, see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
 
-Cursed also adds a curse stat and boosts effects (see [[#Cursed]]). Meca adds +1 evolution and a picked stat per rank instead.
+%% col-start %%
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 1**
+Damage `4 → 7`
+Scaling 82% → 166% Melee damage
+Crit ×2 → ×3.4
+
+**Effects**
+**Projectiles on hit** no boost
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 2**
+Damage `7 → 13`
+Scaling 82% → 166% Melee damage
+Crit ×2 → ×3.4
+
+**Effects**
+**Projectiles on hit** no boost
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 3**
+Damage `10 → 19`
+Scaling 82% → 166% Melee damage
+Crit ×2 → ×3.4
+
+**Effects**
+**Projectiles on hit** no boost
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 4**
+Damage `16 → 32`
+Scaling 82% → 166% Melee damage
+Crit ×2 → ×3.4
+
+**Effects**
+**Projectiles on hit** no boost
+%% col-end %%
+
+Cursed also adds the curse stat above. Meca adds +1 evolution and one picked stat per rank instead.

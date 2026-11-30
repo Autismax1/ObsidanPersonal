@@ -28,82 +28,127 @@ dlc: Base game
 ## Stats per tier
 **All tiers** Crit 0% ×1.5 · Range 175 · Knockback 20 · Accuracy 100% · Other Sweep
 
-| Tier | Price | Damage | Scaling | Cooldown (0 attack speed) |
-|---|---|---|---|---|
-| 1 | 10 | **1** | 50% Melee damage, 50% Elemental damage | 1.10s |
-| 2 | 22 | **1** | 65% Melee damage, 65% Elemental damage | 1.04s |
-| 3 | 45 | **1** | 80% Melee damage, 80% Elemental damage | 0.95s |
-| 4 | 91 | **1** | 100% Melee damage, 100% Elemental damage | 0.80s |
+%% col-start %%
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 1** · price 10
+Damage **1**
+max: cursed **3** · meca **3**
+Scaling 50% Melee damage, 50% Elemental damage
+Cooldown 1.10s
 
-## Effects per tier
-| Tier | Effect | Details |
-|---|---|---|
-| 1 | **Burning 3×3 (100% Elemental damage)** | – |
-| 2 | **Burning 5×5 (100% Elemental damage)** | – |
-| 3 | **Burning 8×6 (100% Elemental damage)** | – |
-| 3 | **Burning spread (+1)** | – |
-| 4 | **Burning 12×9 (100% Elemental damage)** | – |
-| 4 | **Burning spread (+1)** | – |
+**Effects**
+**Burning 3×3 (100% Elemental damage)**
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 2** · price 22
+Damage **1**
+max: cursed **3** · meca **3**
+Scaling 65% Melee damage, 65% Elemental damage
+Cooldown 1.04s
+
+**Effects**
+**Burning 5×5 (100% Elemental damage)**
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 3** · price 45
+Damage **1**
+max: cursed **3** · meca **3**
+Scaling 80% Melee damage, 80% Elemental damage
+Cooldown 0.95s
+
+**Effects**
+**Burning 8×6 (100% Elemental damage)**
+**Burning spread (+1)**
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 4** · price 91
+Damage **1**
+max: cursed **3** · meca **3**
+Scaling 100% Melee damage, 100% Elemental damage
+Cooldown 0.80s
+
+**Effects**
+**Burning 12×9 (100% Elemental damage)**
+**Burning spread (+1)**
+%% col-end %%
 
 ## Cursed
-Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
+Worst `+10%` → best `+110%` roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 
-| Tier | Damage | Scaling | Crit damage | Curse stat added |
-|---|---|---|---|---|
-| 1 | `2 → 3` | 55% → 105% Melee damage, 55% → 105% Elemental damage | ×1.5 → ×1.8 | `+1` |
-| 2 | `2 → 3` | 72% → 136% Melee damage, 72% → 136% Elemental damage | ×1.5 → ×1.8 | `+1 → 2` |
-| 3 | `2 → 3` | 88% → 168% Melee damage, 88% → 168% Elemental damage | ×1.5 → ×1.8 | `+2 → 4` |
-| 4 | `2 → 3` | 110% → 210% Melee damage, 110% → 210% Elemental damage | ×1.5 → ×1.8 | `+4 → 8` |
+%% col-start %%
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 1**
+Damage `2 → 3`
+Scaling 55% → 105% Melee damage, 55% → 105% Elemental damage
+Crit ×1.5 → ×1.8
+Curse stat `+1`
 
-**Effects when cursed**
+**Effects**
+**Burning 3×3 (100% Elemental damage) · Burning** `4×4 → 7×7`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 2**
+Damage `2 → 3`
+Scaling 72% → 136% Melee damage, 72% → 136% Elemental damage
+Crit ×1.5 → ×1.8
+Curse stat `+1 → 2`
 
-| Effect | What changes | Cursed (worst → best) |
-|---|---|---|
-| Tier 1: Burning 3×3 (100% Elemental damage) | Burning | `4×4 → 7×7` |
-| Tier 2: Burning 5×5 (100% Elemental damage) | Burning | `6×6 → 11×11` |
-| Tier 3: Burning 8×6 (100% Elemental damage) | Burning | `9×7 → 17×13` |
-| Tier 3: Burning spread | value | `2 → 3` |
-| Tier 4: Burning 12×9 (100% Elemental damage) | Burning | `14×10 → 26×19` |
-| Tier 4: Burning spread | value | `2 → 3` |
+**Effects**
+**Burning 5×5 (100% Elemental damage) · Burning** `6×6 → 11×11`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 3**
+Damage `2 → 3`
+Scaling 88% → 168% Melee damage, 88% → 168% Elemental damage
+Crit ×1.5 → ×1.8
+Curse stat `+2 → 4`
 
-## Cursed vs Meca
-Weapon stats only. **Cursed** worst (+10%) → best (+110%) roll, see [[Curse#Curse strength]]. **Meca** rank 1 (power 1, how shop meca weapons arrive) → rank 8 (power 36, 36 parts total), see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
+**Effects**
+**Burning 8×6 (100% Elemental damage) · Burning** `9×7 → 17×13`
+**Burning spread · value** `2 → 3`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 4**
+Damage `2 → 3`
+Scaling 110% → 210% Melee damage, 110% → 210% Elemental damage
+Crit ×1.5 → ×1.8
+Curse stat `+4 → 8`
 
-| Tier | Stat | Base | Cursed worst → best | Meca R1 → R8 |
-|---|---|---|---|---|
-| 1 | Damage | **1** | `2 → 3` | `2 → 3` |
-| 1 | Scaling Melee damage | 50% | 55% → 105% | 52% → 104% |
-| 1 | Scaling Elemental damage | 50% | 55% → 105% | 52% → 104% |
-| 1 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 1 | Damage | **1** | `2 → 3` | `2 → 3` |
-| 1 | Scaling Melee damage | 50% | 55% → 105% | 52% → 104% |
-| 1 | Scaling Elemental damage | 50% | 55% → 105% | 52% → 104% |
-| 1 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 2 | Damage | **1** | `2 → 3` | `2 → 3` |
-| 2 | Scaling Melee damage | 65% | 72% → 137% | 67% → 135% |
-| 2 | Scaling Elemental damage | 65% | 72% → 137% | 67% → 135% |
-| 2 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 2 | Damage | **1** | `2 → 3` | `2 → 3` |
-| 2 | Scaling Melee damage | 65% | 72% → 137% | 67% → 135% |
-| 2 | Scaling Elemental damage | 65% | 72% → 137% | 67% → 135% |
-| 2 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 3 | Damage | **1** | `2 → 3` | `2 → 3` |
-| 3 | Scaling Melee damage | 80% | 88% → 168% | 82% → 166% |
-| 3 | Scaling Elemental damage | 80% | 88% → 168% | 82% → 166% |
-| 3 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 3 | Damage | **1** | `2 → 3` | `2 → 3` |
-| 3 | Scaling Melee damage | 80% | 88% → 168% | 82% → 166% |
-| 3 | Scaling Elemental damage | 80% | 88% → 168% | 82% → 166% |
-| 3 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 4 | Damage | **1** | `2 → 3` | `2 → 3` |
-| 4 | Scaling Melee damage | 100% | 110% → 210% | 103% → 208% |
-| 4 | Scaling Elemental damage | 100% | 110% → 210% | 103% → 208% |
-| 4 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 4 | Damage | **1** | `2 → 3` | `2 → 3` |
-| 4 | Scaling Melee damage | 100% | 110% → 210% | 103% → 208% |
-| 4 | Scaling Elemental damage | 100% | 110% → 210% | 103% → 208% |
-| 4 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
+**Effects**
+**Burning 12×9 (100% Elemental damage) · Burning** `14×10 → 26×19`
+**Burning spread · value** `2 → 3`
+%% col-end %%
 
-**Max damage (tier 4):** cursed best `3` · meca R8 `3`. Meca has no cap: R10 (55 parts) `3`, R12 (78 parts) `4`.
+## Meca
+Worst `+3%` → `+108%` damage after 8 mechanizes, and it keeps growing after that, see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
 
-Cursed also adds a curse stat and boosts effects (see [[#Cursed]]). Meca adds +1 evolution and a picked stat per rank instead.
+%% col-start %%
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 1**
+Damage `2 → 3`
+Scaling 52% → 104% Melee damage, 52% → 104% Elemental damage
+Crit ×1.5 → ×2.6
+
+**Effects**
+**Burning** no boost
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 2**
+Damage `2 → 3`
+Scaling 67% → 135% Melee damage, 67% → 135% Elemental damage
+Crit ×1.5 → ×2.6
+
+**Effects**
+**Burning** no boost
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 3**
+Damage `2 → 3`
+Scaling 82% → 166% Melee damage, 82% → 166% Elemental damage
+Crit ×1.5 → ×2.6
+
+**Effects**
+**Burning** no boost
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 4**
+Damage `2 → 3`
+Scaling 103% → 208% Melee damage, 103% → 208% Elemental damage
+Crit ×1.5 → ×2.6
+
+**Effects**
+**Burning** no boost
+%% col-end %%
+
+Cursed also adds the curse stat above. Meca adds +1 evolution and one picked stat per rank instead.

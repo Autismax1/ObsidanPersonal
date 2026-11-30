@@ -27,99 +27,134 @@ dlc: Primal Dread
 ## Stats per tier
 **All tiers** Range 135 · Knockback 0 · Accuracy 100% · Other Thrust
 
-| Tier | Price | Damage | Scaling | Cooldown (0 attack speed) | Crit |
-|---|---|---|---|---|---|
-| 1 | 12 | **10** | 50% Melee damage, 50% Engineering | 1.06s | 10% ×2 |
-| 2 | 26 | **15** | 50% Melee damage, 60% Engineering | 1.01s | 15% ×2.15 |
-| 3 | 52 | **20** | 50% Melee damage, 70% Engineering | 0.98s | 20% ×2.3 |
-| 4 | 104 | **25** | 50% Melee damage, 80% Engineering | 0.88s | 30% ×2.5 |
+%% col-start %%
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 1** · price 12
+Damage **10**
+max: cursed **21** · meca **21**
+Scaling 50% Melee damage, 50% Engineering
+Cooldown 1.06s
+Crit 10% ×2
 
-## Effects per tier
-| Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| **Dart trap** | 6 darts · spawns every 6s · `8` damage (100% Engineering) · range `10000` | 9 darts · spawns every 6s · `8` damage (100% Engineering) · range `10000` | 12 darts · spawns every 6s · `8` damage (100% Engineering) · range `10000` | 15 darts · spawns every 6s · `8` damage (100% Engineering) · range `10000` |
+**Effects**
+**Dart trap** 6 darts · spawns every 6s · `8` damage (100% Engineering) · range `10000`
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 2** · price 26
+Damage **15**
+max: cursed **32** · meca **32**
+Scaling 50% Melee damage, 60% Engineering
+Cooldown 1.01s
+Crit 15% ×2.15
+
+**Effects**
+**Dart trap** 9 darts · spawns every 6s · `8` damage (100% Engineering) · range `10000`
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 3** · price 52
+Damage **20**
+max: cursed **42** · meca **42**
+Scaling 50% Melee damage, 70% Engineering
+Cooldown 0.98s
+Crit 20% ×2.3
+
+**Effects**
+**Dart trap** 12 darts · spawns every 6s · `8` damage (100% Engineering) · range `10000`
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 4** · price 104
+Damage **25**
+max: cursed **53** · meca **52**
+Scaling 50% Melee damage, 80% Engineering
+Cooldown 0.88s
+Crit 30% ×2.5
+
+**Effects**
+**Dart trap** 15 darts · spawns every 6s · `8` damage (100% Engineering) · range `10000`
+%% col-end %%
 
 > [!note] Structures
 > Its structures use structure % damage, structure range and **structure attack speed** (e.g. [[Improved Tools]]). See [[Structures and Pets]].
 
 ## Cursed
-Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
-
-| Tier | Damage | Scaling | Crit damage | Curse stat added |
-|---|---|---|---|---|
-| 1 | `11 → 21` | 55% → 105% Melee damage, 55% → 105% Engineering | ×2 → ×2.4 | `+1` |
-| 2 | `17 → 32` | 55% → 105% Melee damage, 66% → 126% Engineering | ×2.2 → ×2.6 | `+1 → 2` |
-| 3 | `22 → 42` | 55% → 105% Melee damage, 77% → 147% Engineering | ×2.3 → ×2.8 | `+2 → 4` |
-| 4 | `28 → 53` | 55% → 105% Melee damage, 88% → 168% Engineering | ×2.5 → ×3 | `+5 → 9` |
-
-**Effects when cursed**
-
-| Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| Dart trap · spawn interval | `5s → 2s` | `5s → 2s` | `5s → 2s` | `5s → 2s` |
-| Dart trap · damage | `9 → 17` | `9 → 17` | `9 → 17` | `9 → 17` |
-| Dart trap · scaling | `×1.10 → ×2.10` | `×1.10 → ×2.10` | `×1.10 → ×2.10` | `×1.10 → ×2.10` |
-
-## Cursed vs Meca
-A weapon is cursed **or** meca, never both. Cursed: worst `+10%` → best `+110%` roll ([[Curse#Curse strength]]). Meca: rank 1 (how shop meca weapons arrive) → rank 8 (36 parts), see [[Meca#Meca power]]. Damage is before your stats.
+Worst `+10%` → best `+110%` roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 
 %% col-start %%
-%% col-break:33,b:blue-soft,sb:1,bc:blue %%
-**Base · tier 4**
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 1**
+Damage `11 → 21`
+Scaling 55% → 105% Melee damage, 55% → 105% Engineering
+Crit ×2 → ×2.4
+Curse stat `+1`
 
-Damage **25**
+**Effects**
+**Dart trap · spawn interval** `5s → 2s`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 2**
+Damage `17 → 32`
+Scaling 55% → 105% Melee damage, 66% → 126% Engineering
+Crit ×2.2 → ×2.6
+Curse stat `+1 → 2`
 
-Crit ×2.5
-%% col-break:33,b:pink-soft,sb:1,bc:pink %%
-**Cursed max**
+**Effects**
+**Dart trap · spawn interval** `5s → 2s`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 3**
+Damage `22 → 42`
+Scaling 55% → 105% Melee damage, 77% → 147% Engineering
+Crit ×2.3 → ×2.8
+Curse stat `+2 → 4`
 
-Damage **53**
+**Effects**
+**Dart trap · spawn interval** `5s → 2s`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 4**
+Damage `28 → 53`
+Scaling 55% → 105% Melee damage, 88% → 168% Engineering
+Crit ×2.5 → ×3
+Curse stat `+5 → 9`
 
-worst roll `28`
-%% col-break:33,b:orange-soft,sb:1,bc:orange %%
-**Meca max (R8)**
-
-Damage **52**
-
-no cap: R10 `67` · R12 `84` (78 parts)
+**Effects**
+**Dart trap · spawn interval** `5s → 2s`
 %% col-end %%
+
+## Meca
+Worst `+3%` → `+108%` damage after 8 mechanizes, and it keeps growing after that, see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
 
 %% col-start %%
-%% col-break:50,b:pink-soft,sb:1,bc:pink %%
-**Cursed** · worst → best roll
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 1**
+Damage `11 → 21`
+Scaling 52% → 104% Melee damage, 52% → 104% Engineering
+Crit ×2 → ×3.4
 
-| Tier | Damage | Scaling | Crit dmg |
-|---|---|---|---|
-| 1 | `11 → 21` | 55% → 105% Melee damage, 55% → 105% Engineering | ×2 → ×2.4 |
-| 2 | `17 → 32` | 55% → 105% Melee damage, 66% → 126% Engineering | ×2.2 → ×2.6 |
-| 3 | `22 → 42` | 55% → 105% Melee damage, 77% → 147% Engineering | ×2.3 → ×2.8 |
-| 4 | `28 → 53` | 55% → 105% Melee damage, 88% → 168% Engineering | ×2.5 → ×3 |
-%% col-break:50,b:orange-soft,sb:1,bc:orange %%
-**Meca** · R1 → R8
+**Effects**
+**Dart trap** spawns `+3% → +108%` faster
+**Dart trap** damage `9 → 17` · 103% → 208% Engineering
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 2**
+Damage `16 → 32`
+Scaling 52% → 104% Melee damage, 62% → 125% Engineering
+Crit ×2.2 → ×3.7
 
-| Tier | Damage | Scaling | Crit dmg |
-|---|---|---|---|
-| 1 | `11 → 21` | 52% → 104% Melee damage, 52% → 104% Engineering | ×2 → ×3.4 |
-| 2 | `16 → 32` | 52% → 104% Melee damage, 62% → 125% Engineering | ×2.2 → ×3.7 |
-| 3 | `21 → 42` | 52% → 104% Melee damage, 72% → 146% Engineering | ×2.3 → ×4 |
-| 4 | `26 → 52` | 52% → 104% Melee damage, 82% → 166% Engineering | ×2.5 → ×4.3 |
+**Effects**
+**Dart trap** spawns `+3% → +108%` faster
+**Dart trap** damage `9 → 17` · 103% → 208% Engineering
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 3**
+Damage `21 → 42`
+Scaling 52% → 104% Melee damage, 72% → 146% Engineering
+Crit ×2.3 → ×4
+
+**Effects**
+**Dart trap** spawns `+3% → +108%` faster
+**Dart trap** damage `9 → 17` · 103% → 208% Engineering
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 4**
+Damage `26 → 52`
+Scaling 52% → 104% Melee damage, 82% → 166% Engineering
+Crit ×2.5 → ×4.3
+
+**Effects**
+**Dart trap** spawns `+3% → +108%` faster
+**Dart trap** damage `9 → 17` · 103% → 208% Engineering
 %% col-end %%
 
-**Turret & effect damage**
-
-| Tier | Effect | Stat | Base | Cursed worst → best | Meca R1 → R8 |
-|---|---|---|---|---|---|
-| 1 | Dart trap | spawn rate | – | +10% → +110% | +3% → +108% |
-| 1 | Dart trap | damage | `8` | same (no boost) | `9 → 17` |
-| 1 | Dart trap | scaling Engineering | 100% | same (no boost) | 103% → 208% |
-| 2 | Dart trap | spawn rate | – | +10% → +110% | +3% → +108% |
-| 2 | Dart trap | damage | `8` | same (no boost) | `9 → 17` |
-| 2 | Dart trap | scaling Engineering | 100% | same (no boost) | 103% → 208% |
-| 3 | Dart trap | spawn rate | – | +10% → +110% | +3% → +108% |
-| 3 | Dart trap | damage | `8` | same (no boost) | `9 → 17` |
-| 3 | Dart trap | scaling Engineering | 100% | same (no boost) | 103% → 208% |
-| 4 | Dart trap | spawn rate | – | +10% → +110% | +3% → +108% |
-| 4 | Dart trap | damage | `8` | same (no boost) | `9 → 17` |
-| 4 | Dart trap | scaling Engineering | 100% | same (no boost) | 103% → 208% |
-
-Higher max damage at tier 4: **cursed best roll**. Cursed also adds a curse stat and boosts some non-damage effects (see [[#Cursed]]); meca adds +1 evolution and one picked stat per rank.
+Cursed also adds the curse stat above. Meca adds +1 evolution and one picked stat per rank instead.

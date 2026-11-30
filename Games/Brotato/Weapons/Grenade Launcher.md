@@ -28,83 +28,106 @@ dlc: Abyssal Terrors
 ## Stats per tier
 **All tiers** Scaling 100% Ranged damage · Extra Bounce 1 · Knockback 0 · Accuracy 80%
 
-| Tier | Price | Damage | Cooldown (0 attack speed) | Crit | Range | Other |
-|---|---|---|---|---|---|---|
-| 2 | 58 | **12** | 0.37s | 5% ×2.5 | 350 | no damage loss on bounce · projectile speed 2000 · **reload** every `2` shots: `3.5s` (cooldown ×21) |
-| 3 | 108 | **18** | 0.37s | 10% ×3 | 400 | no damage loss on bounce · projectile speed 2000 · **reload** every `3` shots: `3.0s` (cooldown ×18) |
-| 4 | 212 | **30** | 0.37s | 20% ×3.5 | 450 | no damage loss on bounce · projectile speed 2000 · **reload** every `4` shots: `2.5s` (cooldown ×15) |
-
-## Effects per tier
-| Effect | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|
-| **Explodes on hit**<br>· 100% chance · explosion size 75% · uses the weapon's damage | ✓ | ✓ | ✓ |
-
-## Cursed
-Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
-
-| Tier | Damage | Scaling | Crit damage | Curse stat added |
-|---|---|---|---|---|
-| 2 | `14 → 26` | 110% → 210% Ranged damage | ×2.5 → ×3 | `+3 → 5` |
-| 3 | `20 → 38` | 110% → 210% Ranged damage | ×3.1 → ×3.7 | `+5 → 9` |
-| 4 | `33 → 63` | 110% → 210% Ranged damage | ×3.6 → ×4.3 | `+9 → 18` |
-
-**Effects when cursed**
-
-| Effect | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|
-| weapon · Bounce | `2 → 2` | `2 → 2` | `2 → 2` |
-
-## Cursed vs Meca
-A weapon is cursed **or** meca, never both. Cursed: worst `+10%` → best `+110%` roll ([[Curse#Curse strength]]). Meca: rank 1 (how shop meca weapons arrive) → rank 8 (36 parts), see [[Meca#Meca power]]. Damage is before your stats.
-
 %% col-start %%
 %% col-break:33,b:blue-soft,sb:1,bc:blue %%
-**Base · tier 4**
+**Tier 2** · price 58
+Damage **12**
+max: cursed **26** · meca **25**
+Cooldown 0.37s
+Crit 5% ×2.5
+Range 350
+Other no damage loss on bounce · projectile speed 2000 · **reload** every `2` shots: `3.5s` (cooldown ×21)
 
+**Effects**
+**Explodes on hit**
+100% chance · explosion size 75% · uses the weapon's damage
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Tier 3** · price 108
+Damage **18**
+max: cursed **38** · meca **38**
+Cooldown 0.37s
+Crit 10% ×3
+Range 400
+Other no damage loss on bounce · projectile speed 2000 · **reload** every `3` shots: `3.0s` (cooldown ×18)
+
+**Effects**
+**Explodes on hit**
+100% chance · explosion size 75% · uses the weapon's damage
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Tier 4** · price 212
 Damage **30**
+max: cursed **63** · meca **63**
+Cooldown 0.37s
+Crit 20% ×3.5
+Range 450
+Other no damage loss on bounce · projectile speed 2000 · **reload** every `4` shots: `2.5s` (cooldown ×15)
 
-Crit ×3.5
-%% col-break:33,b:pink-soft,sb:1,bc:pink %%
-**Cursed max**
-
-Damage **63**
-
-worst roll `33`
-%% col-break:33,b:orange-soft,sb:1,bc:orange %%
-**Meca max (R8)**
-
-Damage **63**
-
-no cap: R10 `80` · R12 `101` (78 parts)
+**Effects**
+**Explodes on hit**
+100% chance · explosion size 75% · uses the weapon's damage
 %% col-end %%
+
+## Cursed
+Worst `+10%` → best `+110%` roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 
 %% col-start %%
-%% col-break:50,b:pink-soft,sb:1,bc:pink %%
-**Cursed** · worst → best roll
+%% col-break:33,b:pink-soft,sb:1,bc:pink %%
+**Tier 2**
+Damage `14 → 26`
+Scaling 110% → 210% Ranged damage
+Crit ×2.5 → ×3
+Curse stat `+3 → 5`
 
-| Tier | Damage | Scaling | Crit dmg | Bounce |
-|---|---|---|---|---|
-| 2 | `14 → 26` | 110% → 210% Ranged damage | ×2.5 → ×3 | 2 → 2 |
-| 3 | `20 → 38` | 110% → 210% Ranged damage | ×3.1 → ×3.7 | 2 → 2 |
-| 4 | `33 → 63` | 110% → 210% Ranged damage | ×3.6 → ×4.3 | 2 → 2 |
-%% col-break:50,b:orange-soft,sb:1,bc:orange %%
-**Meca** · R1 → R8
+**Effects**
+**weapon · Bounce** `2 → 2`
+%% col-break:33,b:pink-soft,sb:1,bc:pink %%
+**Tier 3**
+Damage `20 → 38`
+Scaling 110% → 210% Ranged damage
+Crit ×3.1 → ×3.7
+Curse stat `+5 → 9`
 
-| Tier | Damage | Scaling | Crit dmg |
-|---|---|---|---|
-| 2 | `13 → 25` | 103% → 208% Ranged damage | ×2.5 → ×4.3 |
-| 3 | `19 → 38` | 103% → 208% Ranged damage | ×3.1 → ×5.2 |
-| 4 | `31 → 63` | 103% → 208% Ranged damage | ×3.6 → ×6 |
+**Effects**
+**weapon · Bounce** `2 → 2`
+%% col-break:33,b:pink-soft,sb:1,bc:pink %%
+**Tier 4**
+Damage `33 → 63`
+Scaling 110% → 210% Ranged damage
+Crit ×3.6 → ×4.3
+Curse stat `+9 → 18`
 
-Bounce unchanged by meca.
+**Effects**
+**weapon · Bounce** `2 → 2`
 %% col-end %%
 
-**Turret & effect damage**
+## Meca
+Worst `+3%` → `+108%` damage after 8 mechanizes, and it keeps growing after that, see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both. Bounce unchanged.
 
-| Tier | Effect | Stat | Base | Cursed worst → best | Meca R1 → R8 |
-|---|---|---|---|---|---|
-| 2 | Explosion | damage | weapon damage | follows weapon | follows weapon |
-| 3 | Explosion | damage | weapon damage | follows weapon | follows weapon |
-| 4 | Explosion | damage | weapon damage | follows weapon | follows weapon |
+%% col-start %%
+%% col-break:33,b:orange-soft,sb:1,bc:orange %%
+**Tier 2**
+Damage `13 → 25`
+Scaling 103% → 208% Ranged damage
+Crit ×2.5 → ×4.3
 
-Higher max damage at tier 4: **tie**. Cursed also adds a curse stat and boosts some non-damage effects (see [[#Cursed]]); meca adds +1 evolution and one picked stat per rank.
+**Effects**
+**Explosion** follows weapon damage
+%% col-break:33,b:orange-soft,sb:1,bc:orange %%
+**Tier 3**
+Damage `19 → 38`
+Scaling 103% → 208% Ranged damage
+Crit ×3.1 → ×5.2
+
+**Effects**
+**Explosion** follows weapon damage
+%% col-break:33,b:orange-soft,sb:1,bc:orange %%
+**Tier 4**
+Damage `31 → 63`
+Scaling 103% → 208% Ranged damage
+Crit ×3.6 → ×6
+
+**Effects**
+**Explosion** follows weapon damage
+%% col-end %%
+
+Cursed also adds the curse stat above. Meca adds +1 evolution and one picked stat per rank instead.

@@ -23,7 +23,8 @@ The picked stat bonuses count toward your stats while you hold the weapon.
 4. **First time only:** +1 evolution, weapon becomes meca.
 
 ## Meca power
-Recalculated from the original weapon, not stacked:
+Meca power = all parts spent on the weapon, so it grows `1, 3, 6, 10…` and has **no cap**. Recalculated from the original weapon, not stacked:
+- damage and stat scaling: **+3% per power** (`+108%` after 8 mechanizes, then still growing)
 - crit damage: **+2% per power**
 - lifesteal: **+3% per power** (weapons that have some)
 - structure weapons: damage and spawn rate
@@ -54,7 +55,7 @@ Here Rn is the n-th mechanize of the weapon: it costs n parts and takes meca ran
 | Crit chance | 3 | 4 | 5 | 6 | 6 | 7 | 8 | 9 |
 | Melee | 2 | 3 | 4 | 5 | 5 | 6 | 7 | 8 |
 
-R1 matches a common level-up, R8 a legendary one. Could be off by 1 where rounding lands on exactly .5.
+R1 matches a common level-up, R8 a legendary one. From the 9th mechanize on, the stat value stays at R8, but meca power (damage) keeps growing. Source: game code, and the 12 Nov 2026 *Balancing Patch* notes ("stat options … stop growing after rank 8"; damage bonus cut from +5% to +3% per meca power, extra piercing and bounce removed). Part costs: [[Meca Rank Costs]]. Could be off by 1 where rounding lands on exactly .5.
 
 ## Combining and selling
 - **Combining** two meca weapons adds their power and parts, keeps the higher rank and merges stat bonuses. No new choice.
@@ -74,26 +75,26 @@ Top tier, base damage before your stats. Cursed best = +110% roll. Meca R8 = 36 
 | Weapon | Top tier | Base | Cursed best | Meca R8 | Meca R12 |
 |---|---|---|---|---|---|
 | [[Obliterator]] | 4 | 400 | 840 | **832** | 1336 |
-| [[War Hammer]] | 4 | 200 | 420 | **416** | 668 |
 | [[Excalibur]] | 4 | 200 | 420 | **416** | 668 |
+| [[War Hammer]] | 4 | 200 | 420 | **416** | 668 |
 | [[Scythe]] | 4 | 150 | 315 | **312** | 501 |
 | [[Brick]] | 4 | 120 | 252 | **250** | 401 |
 | [[Hammer]] | 4 | 120 | 252 | **250** | 401 |
-| [[Plasma Sledgehammer]] | 4 | 120 | 252 | **250** | 401 |
 | [[Nuclear Launcher]] | 4 | 120 | 252 | **250** | 401 |
 | [[Particle Accelerator]] | 4 | 120 | 252 | **250** | 401 |
+| [[Plasma Sledgehammer]] | 4 | 120 | 252 | **250** | 401 |
 | [[Tranq Rifle]] | 4 | 120 | 252 | **250** | 401 |
 | [[Anchor]] | 4 | 110 | 231 | **229** | 368 |
-| [[Mace]] | 4 | 100 | 210 | **208** | 334 |
 | [[Cestus]] | 4 | 100 | 210 | **208** | 334 |
 | [[Dextroyer]] | 4 | 100 | 210 | **208** | 334 |
 | [[Laser Gun]] | 4 | 100 | 210 | **208** | 334 |
+| [[Mace]] | 4 | 100 | 210 | **208** | 334 |
 | [[Captains Sword]] | 4 | 80 | 168 | **167** | 268 |
-| [[Trident]] | 4 | 80 | 168 | **167** | 268 |
 | [[Flaming Brass Knuckles]] | 4 | 80 | 168 | **167** | 268 |
 | [[Power Fist]] | 4 | 80 | 168 | **167** | 268 |
 | [[Rocket Launcher]] | 4 | 80 | 168 | **167** | 268 |
 | [[Sniper Gun]] | 4 | 80 | 168 | **167** | 268 |
+| [[Trident]] | 4 | 80 | 168 | **167** | 268 |
 | [[Meat Tenderizer]] | 4 | 75 | 158 | **156** | 251 |
 | [[Thunder Sword]] | 4 | 75 | 158 | **156** | 251 |
 | [[Blunderbuss]] | 4 | 70 | 147 | **146** | 234 |
@@ -115,47 +116,47 @@ Top tier, base damage before your stats. Cursed best = +110% roll. Meca R8 = 36 
 | [[Sticky Grenade]] | 4 | 35 | 74 | **73** | 117 |
 | [[Boomerang]] | 4 | 34 | 72 | **71** | 114 |
 | [[Flail]] | 4 | 32 | 68 | **67** | 107 |
-| [[Hiking Stick]] | 4 | 30 | 63 | **63** | 101 |
-| [[Grenade Launcher]] | 4 | 30 | 63 | **63** | 101 |
 | [[Chopper]] | 4 | 30 | 63 | **63** | 101 |
-| [[Thief Dagger]] | 4 | 30 | 63 | **63** | 101 |
 | [[Fighting Stick]] | 4 | 30 | 63 | **63** | 101 |
+| [[Ghost Scepter]] | 4 | 30 | 63 | **63** | 101 |
+| [[Grenade Launcher]] | 4 | 30 | 63 | **63** | 101 |
+| [[Hiking Stick]] | 4 | 30 | 63 | **63** | 101 |
+| [[Medical Gun]] | 4 | 30 | 63 | **63** | 101 |
 | [[Plank]] | 4 | 30 | 63 | **63** | 101 |
 | [[Spiky Shield]] | 4 | 30 | 63 | **63** | 101 |
-| [[Ghost Scepter]] | 4 | 30 | 63 | **63** | 101 |
-| [[Medical Gun]] | 4 | 30 | 63 | **63** | 101 |
+| [[Thief Dagger]] | 4 | 30 | 63 | **63** | 101 |
 | [[Crowbar]] | 4 | 28 | 59 | **59** | 94 |
-| [[Spoon]] | 4 | 25 | 53 | **52** | 84 |
 | [[Awl]] | 4 | 25 | 53 | **52** | 84 |
 | [[Circular Saw]] | 4 | 25 | 53 | **52** | 84 |
 | [[Claw]] | 4 | 25 | 53 | **52** | 84 |
 | [[Knife]] | 4 | 25 | 53 | **52** | 84 |
 | [[Pruner]] | 4 | 25 | 53 | **52** | 84 |
 | [[Shredder]] | 4 | 25 | 53 | **52** | 84 |
+| [[Spoon]] | 4 | 25 | 53 | **52** | 84 |
 | [[Wrench]] | 4 | 24 | 51 | **50** | 81 |
 | [[Whip]] | 4 | 21 | 45 | **44** | 71 |
 | [[Chainsaw]] | 4 | 20 | 42 | **42** | 67 |
+| [[Fireball]] | 4 | 20 | 42 | **42** | 67 |
+| [[Ghost Flint]] | 4 | 20 | 42 | **42** | 67 |
 | [[Harpoon Gun]] | 4 | 20 | 42 | **42** | 67 |
 | [[Javelin]] | 4 | 20 | 42 | **42** | 67 |
-| [[Ghost Flint]] | 4 | 20 | 42 | **42** | 67 |
 | [[Scissors]] | 4 | 20 | 42 | **42** | 67 |
 | [[Screwdriver]] | 4 | 20 | 42 | **42** | 67 |
-| [[Fireball]] | 4 | 20 | 42 | **42** | 67 |
 | [[Slingshot]] | 4 | 20 | 42 | **42** | 67 |
 | [[Carbon Bow]] | 4 | 18 | 38 | **38** | 61 |
+| [[Crossbow]] | 4 | 18 | 38 | **38** | 61 |
 | [[Lute]] | 4 | 16 | 34 | **34** | 54 |
-| [[Sickle]] | 4 | 15 | 32 | **32** | 51 |
 | [[Flute]] | 4 | 15 | 32 | **32** | 51 |
 | [[Lightning Shiv]] | 4 | 15 | 32 | **32** | 51 |
 | [[Sharp Tooth]] | 4 | 15 | 32 | **32** | 51 |
 | [[Shuriken]] | 4 | 15 | 32 | **32** | 51 |
+| [[Sickle]] | 4 | 15 | 32 | **32** | 51 |
 | [[Taser]] | 4 | 14 | 30 | **30** | 47 |
-| [[Stick]] | 4 | 12 | 26 | **25** | 41 |
 | [[Molotov]] | 4 | 12 | 26 | **25** | 41 |
+| [[Stick]] | 4 | 12 | 26 | **25** | 41 |
 | [[Blowgun]] | 4 | 11 | 24 | **23** | 37 |
-| [[Drill]] | 4 | 10 | 21 | **21** | 34 |
 | [[Combat Shotgun]] | 4 | 10 | 21 | **21** | 34 |
-| [[Crossbow]] | 1 | 10 | 21 | **21** | 34 |
+| [[Drill]] | 4 | 10 | 21 | **21** | 34 |
 | [[Gatling Laser]] | 4 | 10 | 21 | **21** | 34 |
 | [[Potato Thrower]] | 4 | 10 | 21 | **21** | 34 |
 | [[Double Barrel Shotgun]] | 4 | 9 | 19 | **19** | 31 |
@@ -164,7 +165,7 @@ Top tier, base damage before your stats. Cursed best = +110% roll. Meca R8 = 36 
 | [[Pan Flute]] | 4 | 6 | 13 | **13** | 21 |
 | [[Minigun]] | 4 | 5 | 11 | **11** | 17 |
 | [[Chain Gun]] | 4 | 2 | 5 | **5** | 7 |
+| [[Flamethrower]] | 4 | 1 | 3 | **3** | 4 |
 | [[Hand]] | 4 | 1 | 3 | **3** | 4 |
 | [[Torch]] | 4 | 1 | 3 | **3** | 4 |
-| [[Flamethrower]] | 4 | 1 | 3 | **3** | 4 |
 | [[Wand]] | 4 | 1 | 3 | **3** | 4 |

@@ -27,52 +27,107 @@ dlc: Base game
 ## Stats per tier
 **All tiers** Scaling 100% Melee damage · Crit 3% ×1.5 · Range 175 · Knockback 0 · Accuracy 100% · Other Thrust
 
-| Tier | Price | Damage | Cooldown (0 attack speed) |
-|---|---|---|---|
-| 1 | 10 | **8** | 1.29s |
-| 2 | 22 | **9** | 1.22s |
-| 3 | 45 | **10** | 1.15s |
-| 4 | 91 | **12** | 1.09s |
+%% col-start %%
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 1** · price 10
+Damage **8**
+max: cursed **17** · meca **17**
+Cooldown 1.29s
 
-## Effects per tier
-| Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| **… Damage for every Stick you hold** | +4 | +6 | +8 | +10 |
+**Effects**
+**… Damage for every Stick you hold** +4
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 2** · price 22
+Damage **9**
+max: cursed **19** · meca **19**
+Cooldown 1.22s
+
+**Effects**
+**… Damage for every Stick you hold** +6
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 3** · price 45
+Damage **10**
+max: cursed **21** · meca **21**
+Cooldown 1.15s
+
+**Effects**
+**… Damage for every Stick you hold** +8
+%% col-break:25,b:blue-soft,sb:1,bc:blue %%
+**Tier 4** · price 91
+Damage **12**
+max: cursed **26** · meca **25**
+Cooldown 1.09s
+
+**Effects**
+**… Damage for every Stick you hold** +10
+%% col-end %%
 
 ## Cursed
-Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
+Worst `+10%` → best `+110%` roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 
-| Tier | Damage | Scaling | Crit damage | Curse stat added |
-|---|---|---|---|---|
-| 1 | `9 → 17` | 110% → 210% Melee damage | ×1.5 → ×1.8 | `+1` |
-| 2 | `10 → 19` | 110% → 210% Melee damage | ×1.5 → ×1.8 | `+1 → 2` |
-| 3 | `11 → 21` | 110% → 210% Melee damage | ×1.5 → ×1.8 | `+2 → 4` |
-| 4 | `14 → 26` | 110% → 210% Melee damage | ×1.5 → ×1.8 | `+4 → 8` |
+%% col-start %%
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 1**
+Damage `9 → 17`
+Scaling 110% → 210% Melee damage
+Crit ×1.5 → ×1.8
+Curse stat `+1`
 
-**Effects when cursed**
+**Effects**
+**… Damage for every Stick you hold** `5 → 9`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 2**
+Damage `10 → 19`
+Scaling 110% → 210% Melee damage
+Crit ×1.5 → ×1.8
+Curse stat `+1 → 2`
 
-| Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
-|---|---|---|---|---|
-| … Damage for every Stick you hold | `5 → 9` | `7 → 13` | `9 → 17` | `11 → 21` |
+**Effects**
+**… Damage for every Stick you hold** `7 → 13`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 3**
+Damage `11 → 21`
+Scaling 110% → 210% Melee damage
+Crit ×1.5 → ×1.8
+Curse stat `+2 → 4`
 
-## Cursed vs Meca
-Weapon stats only. **Cursed** worst (+10%) → best (+110%) roll, see [[Curse#Curse strength]]. **Meca** rank 1 (power 1, how shop meca weapons arrive) → rank 8 (power 36, 36 parts total), see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
+**Effects**
+**… Damage for every Stick you hold** `9 → 17`
+%% col-break:25,b:pink-soft,sb:1,bc:pink %%
+**Tier 4**
+Damage `14 → 26`
+Scaling 110% → 210% Melee damage
+Crit ×1.5 → ×1.8
+Curse stat `+4 → 8`
 
-| Tier | Stat | Base | Cursed worst → best | Meca R1 → R8 |
-|---|---|---|---|---|
-| 1 | Damage | **8** | `9 → 17` | `9 → 17` |
-| 1 | Scaling Melee damage | 100% | 110% → 210% | 103% → 208% |
-| 1 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 2 | Damage | **9** | `10 → 19` | `10 → 19` |
-| 2 | Scaling Melee damage | 100% | 110% → 210% | 103% → 208% |
-| 2 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 3 | Damage | **10** | `11 → 21` | `11 → 21` |
-| 3 | Scaling Melee damage | 100% | 110% → 210% | 103% → 208% |
-| 3 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
-| 4 | Damage | **12** | `14 → 26` | `13 → 25` |
-| 4 | Scaling Melee damage | 100% | 110% → 210% | 103% → 208% |
-| 4 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
+**Effects**
+**… Damage for every Stick you hold** `11 → 21`
+%% col-end %%
 
-**Max damage (tier 4):** cursed best `26` · meca R8 `25`. Meca has no cap: R10 (55 parts) `32`, R12 (78 parts) `41`.
+## Meca
+Worst `+3%` → `+108%` damage after 8 mechanizes, and it keeps growing after that, see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
 
-Cursed also adds a curse stat and boosts effects (see [[#Cursed]]). Meca adds +1 evolution and a picked stat per rank instead.
+%% col-start %%
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 1**
+Damage `9 → 17`
+Scaling 103% → 208% Melee damage
+Crit ×1.5 → ×2.6
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 2**
+Damage `10 → 19`
+Scaling 103% → 208% Melee damage
+Crit ×1.5 → ×2.6
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 3**
+Damage `11 → 21`
+Scaling 103% → 208% Melee damage
+Crit ×1.5 → ×2.6
+%% col-break:25,b:orange-soft,sb:1,bc:orange %%
+**Tier 4**
+Damage `13 → 25`
+Scaling 103% → 208% Melee damage
+Crit ×1.5 → ×2.6
+%% col-end %%
+
+Cursed also adds the curse stat above. Meca adds +1 evolution and one picked stat per rank instead.

@@ -14,7 +14,7 @@ added: 2026-11-30
 [[Brotato]] › [[Tips]]
 
 > [!tip]
-> Start mutating as early as possible (**wave 1 or 2**) and make sure the first copies are good ones: your character's effects plus only strong items ([[Mutation Runs - Only Buy Useful Items]]). This makes Nightmare (Danger 6) much easier.
+> Start mutating as early as possible (**wave 1 or 2**) and make sure the first copies are good ones: your character's effects plus only strong items ([[Mutation Runs - Only Buy Useful Items]]). This makes Nightmare (Danger 6) easier.
 
 ## Why
 - Every mutation gives the Tumor `−1` evolution, so an early start snowballs: more mutations, a more negative evolution, stronger copies ([[Mutation#Copy strength]]).
