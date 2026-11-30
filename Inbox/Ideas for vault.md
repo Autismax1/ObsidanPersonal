@@ -4,4 +4,12 @@
 1. Ideen/ Pläne physisch innerhalb der Wohnung: Maße/ Grundriss, Möbel planen 
 2. als LifeGame Bereich für z.b wöchentliche Putz Streak, … (gehörig zur Wohnung)
 
-## Weisheiten/ Erfahrun
+## Weisheiten/ Erfahrungen Ordner + Notes
+#### Weisheiten oder Erfahrungen aus dem Leben dokumentieren, könnte sein:
+1. Berühmte Sätze und Zitate von Dichtern und Denkern
+2. Zitate aus Serien/ Filmen/ Spielen/ Büchern/../ die im Kopf hängen bleiben
+3. Erfahrungen anderer Personen 
+
+##  Ich Ordner + Notes
+####  persönliche Notizen, kann sein:
+1. Inhalte 
