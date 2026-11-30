@@ -450,6 +450,22 @@ function uniqueName(dir, base) {
   return n;
 }
 
+// Plausibilitäts-Check: 3 h nach Start fragen, ob der Run noch läuft. „Weiter“ fragt 1 h später wieder.
+const checkId = name => `lg-run-check:${name}`;
+
+async function scheduleCheck(name, inMinutes, elapsedAtFire) {
+  const base = "scriptable:///run/LG%20Run%20beenden?run=" + encodeURIComponent(name);
+  const n = new Notification();
+  n.identifier = checkId(name);
+  n.title = "⏱️ Run läuft noch?";
+  n.body = `${name} läuft seit ca. ${Math.round(elapsedAtFire / 60)} h. Weiter oder beenden?`;
+  n.openURL = base;
+  n.addAction("▶️ Weiter (1 h)", base + "&weiter=1");
+  n.addAction("🏁 Beenden", base);
+  n.setTriggerDate(new Date(Date.now() + inMinutes * 60000));
+  await n.schedule();
+}
+
 async function wuerfeln() {
   const area = ["Ernährung", "Studium"][await pick("Welcher Bereich?", ["🍳 Ernährung", "📚 Studium"])];
   const areaPath = `LifeGame/Bereiche/${area}.md`;
@@ -504,16 +520,23 @@ async function wuerfeln() {
   t = setProp(t, "status", "läuft");
   if (rerolled) t = setProp(t, "reroll", "true");
   write(`LifeGame/Runs/${name}.md`, t);
+  await scheduleCheck(name, 180, 180);
   await notify(`▶️ Run gestartet: ${rarity(chosen.n)} ${chosen.text}`, [short, mutator && `Mutator: ${mutator}`].filter(Boolean).join(" · ") || area, "LG Run beenden");
 }
 
 async function beenden() {
+  const q = (typeof args !== "undefined" && args.queryParameters) || {};
   const open = runNotes().filter(r => getProp(r.t, "status") === "läuft").sort((a, b) => a.n < b.n ? 1 : -1);
   if (!open.length) { await notify("Kein laufender Run", "Mit LG Würfeln einen starten."); return; }
-  const r = open.length === 1 ? open[0] : open[await pick("Welcher Run?", open.map(o => o.n))];
+  const byName = q.run ? open.find(o => o.n === q.run) : null;
+  if (q.run && !byName) return; // schon beendet
   const end = hhmm(new Date());
-  const b = await pick("Bewertung", RATINGS, `${r.n}\n${getProp(r.t, "modifier") || ""}`) + 1;
-  const [seed, dur] = await ask("Run beenden", [{ label: "Ursache / Seed (optional)" }, { label: "Dauer (min)", value: minutesBetween(getProp(r.t, "start"), end), number: true }]);
+  if (byName && q.weiter) { await scheduleCheck(byName.n, 60, minutesBetween(getProp(byName.t, "start"), end) + 60); return; }
+  const r = byName || (open.length === 1 ? open[0] : open[await pick("Welcher Run?", open.map(o => o.n))]);
+  const suggested = minutesBetween(getProp(r.t, "start"), end);
+  const warn = suggested > 180 ? "\n⚠️ Lief über 3 h, Dauer prüfen." : "";
+  const b = await pick("Bewertung", RATINGS, `${r.n}\n${getProp(r.t, "modifier") || ""}${warn}`) + 1;
+  const [seed, dur] = await ask("Run beenden", [{ label: "Ursache / Seed (optional)" }, { label: "Dauer (min)", value: suggested, number: true }]);
   const area = (getProp(r.t, "bereich") || "").replace(/\[|\]/g, "");
   const minutes = Math.round(dur);
 
@@ -536,6 +559,7 @@ async function beenden() {
   }
   if (link) t = setProp(t, "codex", JSON.stringify([...getList(t, "codex"), `[[${link}]]`]));
   write(`LifeGame/Runs/${r.n}.md`, t);
+  Notification.removePending([checkId(r.n)]);
 
   let body = `${minutes} min`;
   if (area === "Studium" && minutes > 0) {
