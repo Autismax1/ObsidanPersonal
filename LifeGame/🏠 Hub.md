@@ -74,12 +74,14 @@ filters:
   and:
     - file.hasTag("lifegame/run")
 formulas:
-  bewertung: 'if(note.bewertung == 4, "🌟 Godrun", if(note.bewertung == 3, "👍 Gut", if(note.bewertung == 2, "😐 Ok", if(note.bewertung == 1, "💀 Bad", "—"))))'
+  bewertung: if(note.bewertung == 4, "🌟 Godrun", if(note.bewertung == 3, "👍 Gut", if(note.bewertung == 2, "😐 Ok", if(note.bewertung == 1, "💀 Bad", "—"))))
 properties:
   file.name:
     displayName: Run
   note.datum:
     displayName: Datum
+  note.dauer_min: dauer_min
+	displayName: Dauer
   note.bereich:
     displayName: Bereich
   note.modifier:
@@ -96,9 +98,12 @@ views:
       - formula.bewertung
       - modifier
     sort:
+      - property: file.name
+        direction: ASC
       - property: datum
         direction: DESC
     limit: 10
+
 ```
 
 ## Tracks & Medaillen
