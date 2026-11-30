@@ -11,6 +11,16 @@ item_tags:
   - Crit chance
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Arsonist]]"
+  - "[[Crazy]]"
+  - "[[Diver]]"
+  - "[[Hunter]]"
+  - "[[Mage]]"
+  - "[[Technomage]]"
+never_offered_to:
+  - "[[Chef]]"
+  - "[[Cyborg]]"
 ---
 
 # Frozen Heart

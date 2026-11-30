@@ -12,6 +12,18 @@ item_tags:
   - Engineering
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Builder]]"
+  - "[[Bull]]"
+  - "[[Doctor]]"
+  - "[[Dwarf]]"
+  - "[[Engineer]]"
+  - "[[Hunter]]"
+  - "[[Lich]]"
+  - "[[Masochist]]"
+  - "[[Pacifist]]"
+  - "[[Ranger]]"
+  - "[[Technomage]]"
 ---
 
 # Shackles

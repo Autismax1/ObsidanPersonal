@@ -14,6 +14,23 @@ item_tags:
   - Luck
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Bull]]"
+  - "[[Chunky]]"
+  - "[[Curious]]"
+  - "[[Doctor]]"
+  - "[[Druid]]"
+  - "[[Explorer]]"
+  - "[[Golem]]"
+  - "[[Hiker]]"
+  - "[[Lich]]"
+  - "[[Lucky]]"
+  - "[[Masochist]]"
+  - "[[Ogre]]"
+  - "[[One Armed]]"
+  - "[[Pacifist]]"
+  - "[[Speedy]]"
+  - "[[Time Shifter]]"
 ---
 
 # Potato

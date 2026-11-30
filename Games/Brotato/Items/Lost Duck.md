@@ -10,6 +10,11 @@ item_tags:
   - Luck
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Chunky]]"
+  - "[[Curious]]"
+  - "[[Druid]]"
+  - "[[Lucky]]"
 ---
 
 # Lost Duck

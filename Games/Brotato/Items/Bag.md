@@ -12,6 +12,14 @@ item_tags:
   - Economy
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Chunky]]"
+  - "[[Cryptid]]"
+  - "[[Curious]]"
+  - "[[Druid]]"
+  - "[[Entrepreneur]]"
+  - "[[Explorer]]"
+  - "[[Lucky]]"
 ---
 
 # Bag

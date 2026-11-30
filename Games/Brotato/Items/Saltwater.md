@@ -12,6 +12,18 @@ item_tags:
   - Speed
 dlc: Abyssal Terrors
 in_shop: true
+favoured_by:
+  - "[[Brawler]]"
+  - "[[Crazy]]"
+  - "[[Diver]]"
+  - "[[Explorer]]"
+  - "[[Generalist]]"
+  - "[[Gladiator]]"
+  - "[[Glutton]]"
+  - "[[Hiker]]"
+  - "[[Ogre]]"
+  - "[[Speedy]]"
+  - "[[Time Shifter]]"
 ---
 
 # Saltwater

@@ -11,6 +11,12 @@ item_tags:
   - Dodge
 dlc: Abyssal Terrors
 in_shop: true
+favoured_by:
+  - "[[Cryptid]]"
+  - "[[Cyborg]]"
+  - "[[Generalist]]"
+  - "[[Ghost]]"
+  - "[[Ranger]]"
 ---
 
 # Feather

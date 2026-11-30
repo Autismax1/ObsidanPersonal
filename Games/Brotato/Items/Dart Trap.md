@@ -11,6 +11,13 @@ item_tags:
   - Structure
 dlc: Primal Dread
 in_shop: true
+favoured_by:
+  - "[[Builder]]"
+  - "[[Cyborg]]"
+  - "[[Dwarf]]"
+  - "[[Engineer]]"
+  - "[[Streamer]]"
+  - "[[Technomage]]"
 ---
 
 # Dart Trap

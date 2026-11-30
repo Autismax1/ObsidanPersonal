@@ -11,6 +11,10 @@ item_tags:
   - Curse
 dlc: Abyssal Terrors
 in_shop: true
+favoured_by:
+  - "[[Creature]]"
+  - "[[One Armed]]"
+  - "[[Sailor]]"
 ---
 
 # Corrupted Shard

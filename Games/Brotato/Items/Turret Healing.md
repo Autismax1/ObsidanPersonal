@@ -11,6 +11,17 @@ item_tags:
   - Structure
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Builder]]"
+  - "[[Cyborg]]"
+  - "[[Dwarf]]"
+  - "[[Engineer]]"
+  - "[[Streamer]]"
+  - "[[Technomage]]"
+never_offered_to:
+  - "[[Droid]]"
+  - "[[Golem]]"
+  - "[[Wounded]]"
 ---
 
 # Turret Healing

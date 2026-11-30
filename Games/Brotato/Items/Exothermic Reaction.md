@@ -11,6 +11,12 @@ item_tags:
   - Explosive
 dlc: Primal Dread
 in_shop: true
+favoured_by:
+  - "[[Arsonist]]"
+  - "[[Artificer]]"
+  - "[[Bull]]"
+  - "[[Glutton]]"
+  - "[[Ogre]]"
 ---
 
 # Exothermic Reaction

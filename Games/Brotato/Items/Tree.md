@@ -10,6 +10,10 @@ item_tags:
   - Exploration
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Cryptid]]"
+  - "[[Explorer]]"
+  - "[[Lucky]]"
 ---
 
 # Tree

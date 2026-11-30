@@ -9,6 +9,27 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Knife]]"
+  - "[[Stick]]"
+  - "[[Chopper]]"
+  - "[[Fighting Stick]]"
+  - "[[Cacti Club]]"
+  - "[[Hatchet]]"
+  - "[[Slingshot]]"
+  - "[[Taser]]"
+  - "[[Rail Gun]]"
+  - "[[Crowbar]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Molotov]]"
+  - "[[Pan Flute]]"
+  - "[[Flail]]"
+  - "[[Carbon Bow]]"
+  - "[[Sharp Tooth]]"
+  - "[[Shovel]]"
 ---
 
 # Archaeologist

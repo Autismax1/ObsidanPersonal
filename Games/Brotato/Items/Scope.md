@@ -11,6 +11,11 @@ item_tags:
   - Range
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Cyborg]]"
+  - "[[Generalist]]"
+  - "[[Hunter]]"
+  - "[[Ranger]]"
 ---
 
 # Scope

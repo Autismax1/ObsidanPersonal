@@ -11,6 +11,16 @@ item_tags:
   - Speed
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Cyborg]]"
+  - "[[Dwarf]]"
+  - "[[Engineer]]"
+  - "[[Explorer]]"
+  - "[[Hiker]]"
+  - "[[Speedy]]"
+  - "[[Streamer]]"
+  - "[[Technomage]]"
+  - "[[Time Shifter]]"
 ---
 
 # Clockwork Wasp

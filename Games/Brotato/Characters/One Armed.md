@@ -10,6 +10,37 @@ banned_items_count: 1
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Claw]]"
+  - "[[Thief Dagger]]"
+  - "[[Ghost Axe]]"
+  - "[[Lightning Shiv]]"
+  - "[[Scissors]]"
+  - "[[Cacti Club]]"
+  - "[[Torch]]"
+  - "[[Plank]]"
+  - "[[Hatchet]]"
+  - "[[Pruner]]"
+  - "[[Jousting Lance]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Shredder]]"
+  - "[[Smg]]"
+  - "[[Taser]]"
+  - "[[Revolver]]"
+  - "[[Icicle]]"
+  - "[[Shuriken]]"
+  - "[[Javelin]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Molotov]]"
+  - "[[Pan Flute]]"
+  - "[[Flail]]"
+  - "[[Carbon Bow]]"
+  - "[[Slingshot]]"
 ---
 
 # One Armed

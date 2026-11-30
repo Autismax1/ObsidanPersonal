@@ -12,6 +12,30 @@ banned_level_ups: []
 banned_meca_stats:
   - Hp regeneration
 hidden_effect: false
+starting_weapons:
+  - "[[Fist]]"
+  - "[[Scissors]]"
+  - "[[Hatchet]]"
+  - "[[Ghost Flint]]"
+  - "[[Cacti Club]]"
+  - "[[Lightning Shiv]]"
+  - "[[Sharp Tooth]]"
+  - "[[Pruner]]"
+  - "[[Ghost Scepter]]"
+  - "[[Slingshot]]"
+  - "[[Smg]]"
+  - "[[Medical Gun]]"
+  - "[[Sickle]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Molotov]]"
+  - "[[Carbon Bow]]"
+  - "[[Pan Flute]]"
 ---
 
 # Sick

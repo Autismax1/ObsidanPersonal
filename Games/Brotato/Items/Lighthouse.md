@@ -10,6 +10,13 @@ item_tags:
   - Engineering
 dlc: Abyssal Terrors
 in_shop: true
+favoured_by:
+  - "[[Builder]]"
+  - "[[Dwarf]]"
+  - "[[Engineer]]"
+  - "[[Technomage]]"
+never_offered_to:
+  - "[[Pacifist]]"
 ---
 
 # Lighthouse

@@ -12,6 +12,17 @@ banned_meca_stats:
   - Hp regeneration
   - Lifesteal
 hidden_effect: false
+starting_weapons:
+  - "[[Screwdriver]]"
+  - "[[Wrench]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Laser Gun]]"
+  - "[[Medical Gun]]"
+  - "[[Pistol]]"
+  - "[[Rail Gun]]"
+  - "[[Shredder]]"
+  - "[[Smg]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Droid

@@ -9,6 +9,38 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Knife]]"
+  - "[[Jousting Lance]]"
+  - "[[Wrench]]"
+  - "[[Torch]]"
+  - "[[Hatchet]]"
+  - "[[Stick]]"
+  - "[[Spear]]"
+  - "[[Spiky Shield]]"
+  - "[[Shuriken]]"
+  - "[[Boomerang]]"
+  - "[[Laser Gun]]"
+  - "[[Revolver]]"
+  - "[[Crossbow]]"
+  - "[[Taser]]"
+  - "[[Wand]]"
+  - "[[Icicle]]"
+  - "[[Rail Gun]]"
+  - "[[Brick]]"
+  - "[[Lute]]"
+  - "[[Spoon]]"
+  - "[[Flute]]"
+  - "[[Molotov]]"
+  - "[[Sticky Grenade]]"
+  - "[[Awl]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Machinegun]]"
+  - "[[Pan Flute]]"
+  - "[[Flail]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Jack

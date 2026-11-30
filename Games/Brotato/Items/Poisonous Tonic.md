@@ -12,6 +12,11 @@ item_tags:
   - Range
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Crazy]]"
+  - "[[Diver]]"
+  - "[[Hunter]]"
+  - "[[Ranger]]"
 ---
 
 # Poisonous Tonic

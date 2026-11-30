@@ -17,6 +17,39 @@ banned_meca_stats:
   - Lifesteal
   - Armor
 hidden_effect: false
+starting_weapons:
+  - "[[Knife]]"
+  - "[[Stick]]"
+  - "[[Fist]]"
+  - "[[Chopper]]"
+  - "[[Fighting Stick]]"
+  - "[[Cacti Club]]"
+  - "[[Hatchet]]"
+  - "[[Spiky Shield]]"
+  - "[[Ghost Flint]]"
+  - "[[Wrench]]"
+  - "[[Pistol]]"
+  - "[[Smg]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Slingshot]]"
+  - "[[Boomerang]]"
+  - "[[Taser]]"
+  - "[[Wand]]"
+  - "[[Icicle]]"
+  - "[[Rail Gun]]"
+  - "[[Lute]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Machinegun]]"
+  - "[[Molotov]]"
+  - "[[Pan Flute]]"
+  - "[[Flail]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Wounded

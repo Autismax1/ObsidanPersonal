@@ -12,6 +12,20 @@ item_tags:
   - Pet
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Beast Master]]"
+  - "[[Bull]]"
+  - "[[Doctor]]"
+  - "[[Lich]]"
+  - "[[Masochist]]"
+  - "[[Pacifist]]"
+  - "[[Sick]]"
+  - "[[Vampire]]"
+never_offered_to:
+  - "[[Droid]]"
+  - "[[Druid]]"
+  - "[[Golem]]"
+  - "[[Wounded]]"
 ---
 
 # Doc Moth

@@ -11,6 +11,14 @@ item_tags:
   - Engineering
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Builder]]"
+  - "[[Cyborg]]"
+  - "[[Dwarf]]"
+  - "[[Engineer]]"
+  - "[[Generalist]]"
+  - "[[Ranger]]"
+  - "[[Technomage]]"
 ---
 
 # Reinforced Steel

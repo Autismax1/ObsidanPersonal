@@ -11,6 +11,21 @@ item_tags:
   - Structure
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Chunky]]"
+  - "[[Cyborg]]"
+  - "[[Druid]]"
+  - "[[Dwarf]]"
+  - "[[Engineer]]"
+  - "[[Explorer]]"
+  - "[[Farmer]]"
+  - "[[Glutton]]"
+  - "[[Streamer]]"
+  - "[[Technomage]]"
+never_offered_to:
+  - "[[Droid]]"
+  - "[[Golem]]"
+  - "[[Wounded]]"
 ---
 
 # Garden

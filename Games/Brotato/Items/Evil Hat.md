@@ -11,6 +11,10 @@ item_tags:
   - Pickup
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Buccaneer]]"
+  - "[[Entrepreneur]]"
+  - "[[Lucky]]"
 ---
 
 # Evil Hat

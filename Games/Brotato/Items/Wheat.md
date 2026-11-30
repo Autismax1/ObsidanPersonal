@@ -12,6 +12,18 @@ item_tags:
   - Harvesting
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Brawler]]"
+  - "[[Crazy]]"
+  - "[[Cyborg]]"
+  - "[[Diver]]"
+  - "[[Entrepreneur]]"
+  - "[[Farmer]]"
+  - "[[Generalist]]"
+  - "[[Gladiator]]"
+  - "[[Glutton]]"
+  - "[[Ogre]]"
+  - "[[Ranger]]"
 ---
 
 # Wheat

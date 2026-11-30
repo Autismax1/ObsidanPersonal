@@ -9,6 +9,34 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Lute]]"
+  - "[[Chopper]]"
+  - "[[Fist]]"
+  - "[[Spoon]]"
+  - "[[Scissors]]"
+  - "[[Sharp Tooth]]"
+  - "[[Hatchet]]"
+  - "[[Flute]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Shuriken]]"
+  - "[[Boomerang]]"
+  - "[[Slingshot]]"
+  - "[[Medical Gun]]"
+  - "[[Smg]]"
+  - "[[Taser]]"
+  - "[[Cacti Club]]"
+  - "[[Claw]]"
+  - "[[Pan Flute]]"
+  - "[[Awl]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Machinegun]]"
+  - "[[Molotov]]"
+  - "[[Flail]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Romantic

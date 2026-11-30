@@ -13,6 +13,20 @@ banned_level_ups: []
 banned_meca_stats:
   - Melee damage
 hidden_effect: false
+starting_weapons:
+  - "[[Pistol]]"
+  - "[[Smg]]"
+  - "[[Revolver]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Laser Gun]]"
+  - "[[Shredder]]"
+  - "[[Crossbow]]"
+  - "[[Slingshot]]"
+  - "[[Rail Gun]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Machinegun]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Ranger

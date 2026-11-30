@@ -11,6 +11,8 @@ item_tags:
   - Number of enemies
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[One Armed]]"
 ---
 
 # Bait

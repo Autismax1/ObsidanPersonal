@@ -11,6 +11,37 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Fist]]"
+  - "[[Claw]]"
+  - "[[Hand]]"
+  - "[[Knife]]"
+  - "[[Thief Dagger]]"
+  - "[[Pruner]]"
+  - "[[Fighting Stick]]"
+  - "[[Hatchet]]"
+  - "[[Ghost Flint]]"
+  - "[[Wrench]]"
+  - "[[Plank]]"
+  - "[[Pistol]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Taser]]"
+  - "[[Shuriken]]"
+  - "[[Crossbow]]"
+  - "[[Icicle]]"
+  - "[[Hiking Stick]]"
+  - "[[Lute]]"
+  - "[[Sickle]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Sticky Grenade]]"
+  - "[[Machinegun]]"
+  - "[[Molotov]]"
+  - "[[Pan Flute]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Entrepreneur

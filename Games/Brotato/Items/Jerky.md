@@ -10,6 +10,17 @@ item_tags:
   - Consumable
 dlc: Abyssal Terrors
 in_shop: true
+favoured_by:
+  - "[[Chunky]]"
+  - "[[Druid]]"
+  - "[[Explorer]]"
+  - "[[Farmer]]"
+  - "[[Glutton]]"
+never_offered_to:
+  - "[[Droid]]"
+  - "[[Golem]]"
+  - "[[Vampire]]"
+  - "[[Wounded]]"
 ---
 
 # Jerky

@@ -10,6 +10,20 @@ item_tags:
   - Hp regeneration
 dlc: Abyssal Terrors
 in_shop: true
+favoured_by:
+  - "[[Bull]]"
+  - "[[Doctor]]"
+  - "[[Lich]]"
+  - "[[Masochist]]"
+  - "[[Pacifist]]"
+never_offered_to:
+  - "[[Droid]]"
+  - "[[Druid]]"
+  - "[[Golem]]"
+  - "[[Sick]]"
+  - "[[Vampire]]"
+  - "[[Veteran]]"
+  - "[[Wounded]]"
 ---
 
 # Penguin

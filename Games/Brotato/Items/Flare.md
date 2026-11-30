@@ -12,6 +12,12 @@ item_tags:
   - Lifesteal
 dlc: Primal Dread
 in_shop: true
+favoured_by:
+  - "[[Lich]]"
+  - "[[Loud]]"
+  - "[[Masochist]]"
+  - "[[Sick]]"
+  - "[[Vampire]]"
 ---
 
 # Flare

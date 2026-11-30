@@ -12,6 +12,19 @@ item_tags:
   - Knockback
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Brawler]]"
+  - "[[Bull]]"
+  - "[[Crazy]]"
+  - "[[Diver]]"
+  - "[[Doctor]]"
+  - "[[Generalist]]"
+  - "[[Gladiator]]"
+  - "[[Glutton]]"
+  - "[[Lich]]"
+  - "[[Masochist]]"
+  - "[[Ogre]]"
+  - "[[Pacifist]]"
 ---
 
 # Mammoth

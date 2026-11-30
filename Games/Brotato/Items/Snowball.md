@@ -10,6 +10,13 @@ item_tags:
   - Elemental damage
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Arsonist]]"
+  - "[[Mage]]"
+  - "[[Technomage]]"
+never_offered_to:
+  - "[[Chef]]"
+  - "[[Cyborg]]"
 ---
 
 # Snowball

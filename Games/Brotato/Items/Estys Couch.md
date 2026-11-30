@@ -11,6 +11,18 @@ item_tags:
   - Max hp
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Bull]]"
+  - "[[Chunky]]"
+  - "[[Doctor]]"
+  - "[[Golem]]"
+  - "[[Lich]]"
+  - "[[Masochist]]"
+  - "[[Ogre]]"
+  - "[[Pacifist]]"
+never_offered_to:
+  - "[[Droid]]"
+  - "[[Wounded]]"
 ---
 
 # Estys Couch

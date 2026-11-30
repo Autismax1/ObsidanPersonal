@@ -10,6 +10,26 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Spoon]]"
+  - "[[Chopper]]"
+  - "[[Fist]]"
+  - "[[Knife]]"
+  - "[[Hatchet]]"
+  - "[[Stick]]"
+  - "[[Torch]]"
+  - "[[Screwdriver]]"
+  - "[[Wrench]]"
+  - "[[Pruner]]"
+  - "[[Cacti Club]]"
+  - "[[Wand]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Awl]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Flail]]"
+  - "[[Shovel]]"
+  - "[[Molotov]]"
 ---
 
 # Chef

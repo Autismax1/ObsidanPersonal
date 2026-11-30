@@ -11,6 +11,20 @@ item_tags:
   - Ranged damage
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Brawler]]"
+  - "[[Crazy]]"
+  - "[[Cyborg]]"
+  - "[[Diver]]"
+  - "[[Generalist]]"
+  - "[[Gladiator]]"
+  - "[[Glutton]]"
+  - "[[Ogre]]"
+  - "[[Ranger]]"
+never_offered_to:
+  - "[[Arsonist]]"
+  - "[[Mage]]"
+  - "[[Technomage]]"
 ---
 
 # Hedgehog

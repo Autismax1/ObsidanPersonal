@@ -10,6 +10,14 @@ item_tags:
   - Harvesting
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Entrepreneur]]"
+  - "[[Farmer]]"
+never_offered_to:
+  - "[[Hunter]]"
+  - "[[Knight]]"
+  - "[[Sailor]]"
+  - "[[Wounded]]"
 ---
 
 # Blood Donation

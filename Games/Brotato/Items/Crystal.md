@@ -10,6 +10,8 @@ item_tags:
   - Attack speed
 dlc: Abyssal Terrors
 in_shop: true
+never_offered_to:
+  - "[[Bull]]"
 ---
 
 # Crystal

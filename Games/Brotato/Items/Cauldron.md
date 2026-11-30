@@ -10,6 +10,9 @@ item_tags:
   - Pickup
 dlc: Abyssal Terrors
 in_shop: true
+favoured_by:
+  - "[[Buccaneer]]"
+  - "[[Lucky]]"
 ---
 
 # Cauldron

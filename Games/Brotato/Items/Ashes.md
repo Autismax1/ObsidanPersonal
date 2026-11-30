@@ -12,6 +12,10 @@ item_tags:
   - Range
 dlc: Abyssal Terrors
 in_shop: true
+favoured_by:
+  - "[[Hunter]]"
+  - "[[One Armed]]"
+  - "[[Ranger]]"
 ---
 
 # Ashes

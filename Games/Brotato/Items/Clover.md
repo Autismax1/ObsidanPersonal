@@ -11,6 +11,13 @@ item_tags:
   - Dodge
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Chunky]]"
+  - "[[Cryptid]]"
+  - "[[Curious]]"
+  - "[[Druid]]"
+  - "[[Ghost]]"
+  - "[[Lucky]]"
 ---
 
 # Clover

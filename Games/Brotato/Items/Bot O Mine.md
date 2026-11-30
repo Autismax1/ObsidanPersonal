@@ -12,6 +12,14 @@ item_tags:
   - Structure
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Beast Master]]"
+  - "[[Builder]]"
+  - "[[Cyborg]]"
+  - "[[Dwarf]]"
+  - "[[Engineer]]"
+  - "[[Streamer]]"
+  - "[[Technomage]]"
 ---
 
 # Bot O Mine

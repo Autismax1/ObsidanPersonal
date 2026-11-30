@@ -10,6 +10,9 @@ item_tags:
   - Harvesting
 dlc: Abyssal Terrors
 in_shop: true
+favoured_by:
+  - "[[Entrepreneur]]"
+  - "[[Farmer]]"
 ---
 
 # Starfish

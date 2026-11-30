@@ -11,6 +11,13 @@ item_tags:
   - Harvesting
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Chunky]]"
+  - "[[Curious]]"
+  - "[[Druid]]"
+  - "[[Entrepreneur]]"
+  - "[[Farmer]]"
+  - "[[Lucky]]"
 ---
 
 # Bowler Hat

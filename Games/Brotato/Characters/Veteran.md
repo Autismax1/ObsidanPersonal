@@ -14,6 +14,14 @@ banned_meca_stats:
   - Hp regeneration
   - Lifesteal
 hidden_effect: false
+starting_weapons:
+  - "[[Double Barrel Shotgun]]"
+  - "[[Rail Gun]]"
+  - "[[Smg]]"
+  - "[[Sticky Grenade]]"
+  - "[[Molotov]]"
+  - "[[Machinegun]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Veteran

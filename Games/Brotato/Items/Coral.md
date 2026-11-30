@@ -11,6 +11,21 @@ item_tags:
   - Stand still
 dlc: Abyssal Terrors
 in_shop: true
+favoured_by:
+  - "[[Bull]]"
+  - "[[Doctor]]"
+  - "[[Lich]]"
+  - "[[Masochist]]"
+  - "[[Pacifist]]"
+  - "[[Soldier]]"
+never_offered_to:
+  - "[[Droid]]"
+  - "[[Druid]]"
+  - "[[Golem]]"
+  - "[[Sick]]"
+  - "[[Vampire]]"
+  - "[[Veteran]]"
+  - "[[Wounded]]"
 ---
 
 # Coral

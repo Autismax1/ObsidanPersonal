@@ -10,6 +10,8 @@ item_tags:
   - Evolution
 dlc: Primal Dread
 in_shop: true
+never_offered_to:
+  - "[[Droid]]"
 ---
 
 # Failsafe Core

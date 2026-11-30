@@ -17,6 +17,21 @@ banned_meca_stats:
   - Melee damage
   - Elemental damage
 hidden_effect: false
+starting_weapons:
+  - "[[Wrench]]"
+  - "[[Screwdriver]]"
+  - "[[Plank]]"
+  - "[[Pistol]]"
+  - "[[Smg]]"
+  - "[[Revolver]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Crossbow]]"
+  - "[[Brick]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Machinegun]]"
+  - "[[Carbon Bow]]"
+  - "[[Sticky Grenade]]"
 ---
 
 # Cyborg

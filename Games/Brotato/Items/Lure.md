@@ -10,6 +10,12 @@ item_tags:
   - Hp regeneration
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Bull]]"
+  - "[[Doctor]]"
+  - "[[Lich]]"
+  - "[[Masochist]]"
+  - "[[Pacifist]]"
 ---
 
 # Lure

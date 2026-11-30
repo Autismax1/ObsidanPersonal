@@ -10,6 +10,9 @@ item_tags:
   - Range
 dlc: Primal Dread
 in_shop: true
+favoured_by:
+  - "[[Hunter]]"
+  - "[[Ranger]]"
 ---
 
 # Fossil Right Leg

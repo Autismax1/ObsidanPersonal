@@ -11,6 +11,8 @@ item_tags:
   - Stand still
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Soldier]]"
 ---
 
 # Statue

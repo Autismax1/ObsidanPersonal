@@ -10,6 +10,32 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Cacti Club]]"
+  - "[[Ghost Axe]]"
+  - "[[Stick]]"
+  - "[[Fighting Stick]]"
+  - "[[Rock]]"
+  - "[[Plank]]"
+  - "[[Lightning Shiv]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Smg]]"
+  - "[[Revolver]]"
+  - "[[Shredder]]"
+  - "[[Crossbow]]"
+  - "[[Taser]]"
+  - "[[Wand]]"
+  - "[[Icicle]]"
+  - "[[Brick]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Molotov]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Mutant

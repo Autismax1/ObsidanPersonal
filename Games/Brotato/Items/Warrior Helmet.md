@@ -11,6 +11,17 @@ item_tags:
   - Max hp
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Bull]]"
+  - "[[Chunky]]"
+  - "[[Golem]]"
+  - "[[Knight]]"
+  - "[[Lich]]"
+  - "[[Masochist]]"
+  - "[[Ogre]]"
+  - "[[Pacifist]]"
+never_offered_to:
+  - "[[Wounded]]"
 ---
 
 # Warrior Helmet

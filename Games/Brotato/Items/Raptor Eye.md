@@ -10,6 +10,10 @@ item_tags:
   - Crit chance
 dlc: Primal Dread
 in_shop: true
+favoured_by:
+  - "[[Crazy]]"
+  - "[[Diver]]"
+  - "[[Hunter]]"
 ---
 
 # Raptor Eye

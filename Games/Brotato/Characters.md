@@ -11,7 +11,7 @@ tags:
 > **Starting weapon choices** are what the weapon-select screen can offer; it only shows weapons you have unlocked. "(tier 2)" marks a choice that starts above that weapon's lowest tier.
 > Base game: `50` · Abyssal Terrors: `14` · Primal Dread: `10`
 
-The table below is a [[Characters.base|Base]] you can sort and filter.
+The table below is a [[Characters.base|Base]] you can sort and filter. To see one character's banned and favoured items, starting weapons and tips on one page: [[Character lookup]].
 
 ![[Characters.base]]
 

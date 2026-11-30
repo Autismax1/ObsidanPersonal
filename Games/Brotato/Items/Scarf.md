@@ -12,6 +12,23 @@ item_tags:
   - Speed
 dlc: Abyssal Terrors
 in_shop: true
+favoured_by:
+  - "[[Brawler]]"
+  - "[[Bull]]"
+  - "[[Crazy]]"
+  - "[[Diver]]"
+  - "[[Doctor]]"
+  - "[[Explorer]]"
+  - "[[Generalist]]"
+  - "[[Gladiator]]"
+  - "[[Glutton]]"
+  - "[[Hiker]]"
+  - "[[Lich]]"
+  - "[[Masochist]]"
+  - "[[Ogre]]"
+  - "[[Pacifist]]"
+  - "[[Speedy]]"
+  - "[[Time Shifter]]"
 ---
 
 # Scarf

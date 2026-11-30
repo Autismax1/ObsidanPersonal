@@ -11,6 +11,9 @@ item_tags:
   - Lock
 dlc: Abyssal Terrors
 in_shop: true
+favoured_by:
+  - "[[Creature]]"
+  - "[[Sailor]]"
 ---
 
 # Fish Hook

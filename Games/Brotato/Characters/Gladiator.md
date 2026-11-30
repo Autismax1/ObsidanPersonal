@@ -12,6 +12,27 @@ banned_level_ups: []
 banned_meca_stats:
   - Ranged damage
 hidden_effect: false
+starting_weapons:
+  - "[[Spear]]"
+  - "[[Jousting Lance]]"
+  - "[[Cacti Club]]"
+  - "[[Torch]]"
+  - "[[Thief Dagger]]"
+  - "[[Knife]]"
+  - "[[Plank]]"
+  - "[[Ghost Axe]]"
+  - "[[Ghost Flint]]"
+  - "[[Sharp Tooth]]"
+  - "[[Fist]]"
+  - "[[Claw]]"
+  - "[[Fighting Stick]]"
+  - "[[Hatchet]]"
+  - "[[Lightning Shiv]]"
+  - "[[Flail]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
 ---
 
 # Gladiator

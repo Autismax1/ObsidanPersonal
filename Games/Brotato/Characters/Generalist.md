@@ -11,6 +11,33 @@ banned_items_count: 1
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: true
+starting_weapons:
+  - "[[Fist]]"
+  - "[[Cacti Club]]"
+  - "[[Ghost Axe]]"
+  - "[[Ghost Flint]]"
+  - "[[Lightning Shiv]]"
+  - "[[Knife]]"
+  - "[[Scissors]]"
+  - "[[Spear]]"
+  - "[[Shuriken]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Smg]]"
+  - "[[Shredder]]"
+  - "[[Revolver]]"
+  - "[[Laser Gun]]"
+  - "[[Slingshot]]"
+  - "[[Ghost Scepter]]"
+  - "[[Javelin]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Carbon Bow]]"
+  - "[[Machinegun]]"
 ---
 
 # Generalist

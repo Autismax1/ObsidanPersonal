@@ -11,6 +11,13 @@ item_tags:
   - Ranged damage
 dlc: Abyssal Terrors
 in_shop: true
+favoured_by:
+  - "[[Crazy]]"
+  - "[[Cyborg]]"
+  - "[[Diver]]"
+  - "[[Generalist]]"
+  - "[[Hunter]]"
+  - "[[Ranger]]"
 ---
 
 # Eyepatch

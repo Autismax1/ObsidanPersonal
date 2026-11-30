@@ -13,6 +13,17 @@ item_tags:
   - Economy
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Buccaneer]]"
+  - "[[Builder]]"
+  - "[[Chunky]]"
+  - "[[Curious]]"
+  - "[[Druid]]"
+  - "[[Dwarf]]"
+  - "[[Engineer]]"
+  - "[[Entrepreneur]]"
+  - "[[Lucky]]"
+  - "[[Technomage]]"
 ---
 
 # Metal Detector

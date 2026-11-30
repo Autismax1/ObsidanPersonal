@@ -9,6 +9,8 @@ max: 1
 item_tags: []
 dlc: Primal Dread
 in_shop: true
+never_offered_to:
+  - "[[Wounded]]"
 ---
 
 # Pocket Watch

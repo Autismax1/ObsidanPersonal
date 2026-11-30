@@ -10,6 +10,12 @@ item_tags:
   - Dodge
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Cryptid]]"
+  - "[[Ghost]]"
+never_offered_to:
+  - "[[Golem]]"
+  - "[[Sailor]]"
 ---
 
 # Adrenaline

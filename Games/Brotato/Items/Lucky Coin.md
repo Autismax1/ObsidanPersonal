@@ -11,6 +11,14 @@ item_tags:
   - Luck
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Chunky]]"
+  - "[[Crazy]]"
+  - "[[Curious]]"
+  - "[[Diver]]"
+  - "[[Druid]]"
+  - "[[Hunter]]"
+  - "[[Lucky]]"
 ---
 
 # Lucky Coin

@@ -13,6 +13,35 @@ banned_level_ups: []
 banned_meca_stats:
   - Lifesteal
 hidden_effect: false
+starting_weapons:
+  - "[[Fist]]"
+  - "[[Hand]]"
+  - "[[Claw]]"
+  - "[[Knife]]"
+  - "[[Cacti Club]]"
+  - "[[Pruner]]"
+  - "[[Chopper]]"
+  - "[[Ghost Axe]]"
+  - "[[Thief Dagger]]"
+  - "[[Lightning Shiv]]"
+  - "[[Ghost Flint]]"
+  - "[[Rock]]"
+  - "[[Stick]]"
+  - "[[Hatchet]]"
+  - "[[Jousting Lance]]"
+  - "[[Screwdriver]]"
+  - "[[Plank]]"
+  - "[[Ghost Scepter]]"
+  - "[[Shredder]]"
+  - "[[Pistol]]"
+  - "[[Smg]]"
+  - "[[Lute]]"
+  - "[[Sickle]]"
+  - "[[Whip]]"
+  - "[[Sticky Grenade]]"
+  - "[[Machinegun]]"
+  - "[[Molotov]]"
+  - "[[Pan Flute]]"
 ---
 
 # Cryptid

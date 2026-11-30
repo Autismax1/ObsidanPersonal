@@ -13,6 +13,29 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Rock]]"
+  - "[[Scissors]]"
+  - "[[Cacti Club]]"
+  - "[[Ghost Axe]]"
+  - "[[Spiky Shield]]"
+  - "[[Sharp Tooth]]"
+  - "[[Torch]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Medical Gun]]"
+  - "[[Wand]]"
+  - "[[Icicle]]"
+  - "[[Brick]]"
+  - "[[Lute]]"
+  - "[[Sickle]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Molotov]]"
+  - "[[Pan Flute]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Masochist

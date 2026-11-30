@@ -11,6 +11,10 @@ item_tags:
   - More enemies
 dlc: Abyssal Terrors
 in_shop: true
+favoured_by:
+  - "[[Creature]]"
+  - "[[Loud]]"
+  - "[[Sailor]]"
 ---
 
 # Black Flag

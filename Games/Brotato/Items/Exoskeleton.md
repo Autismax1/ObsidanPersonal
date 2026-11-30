@@ -13,6 +13,23 @@ item_tags:
   - Speed
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Builder]]"
+  - "[[Bull]]"
+  - "[[Crazy]]"
+  - "[[Diver]]"
+  - "[[Dwarf]]"
+  - "[[Engineer]]"
+  - "[[Explorer]]"
+  - "[[Golem]]"
+  - "[[Hiker]]"
+  - "[[Hunter]]"
+  - "[[Knight]]"
+  - "[[Masochist]]"
+  - "[[Pacifist]]"
+  - "[[Speedy]]"
+  - "[[Technomage]]"
+  - "[[Time Shifter]]"
 ---
 
 # Exoskeleton

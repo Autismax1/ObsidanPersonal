@@ -10,6 +10,20 @@ item_tags:
   - Melee damage
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Brawler]]"
+  - "[[Crazy]]"
+  - "[[Diver]]"
+  - "[[Generalist]]"
+  - "[[Gladiator]]"
+  - "[[Glutton]]"
+  - "[[Ogre]]"
+never_offered_to:
+  - "[[Arsonist]]"
+  - "[[Cyborg]]"
+  - "[[Mage]]"
+  - "[[Ranger]]"
+  - "[[Technomage]]"
 ---
 
 # Goat Skull

@@ -9,6 +9,33 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Fist]]"
+  - "[[Chopper]]"
+  - "[[Thief Dagger]]"
+  - "[[Ghost Flint]]"
+  - "[[Pruner]]"
+  - "[[Lightning Shiv]]"
+  - "[[Cacti Club]]"
+  - "[[Spear]]"
+  - "[[Pistol]]"
+  - "[[Revolver]]"
+  - "[[Laser Gun]]"
+  - "[[Taser]]"
+  - "[[Wand]]"
+  - "[[Icicle]]"
+  - "[[Lute]]"
+  - "[[Sickle]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Molotov]]"
+  - "[[Pan Flute]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Saver

@@ -11,6 +11,33 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Fist]]"
+  - "[[Claw]]"
+  - "[[Cacti Club]]"
+  - "[[Sharp Tooth]]"
+  - "[[Sickle]]"
+  - "[[Hatchet]]"
+  - "[[Rock]]"
+  - "[[Stick]]"
+  - "[[Spiky Shield]]"
+  - "[[Chopper]]"
+  - "[[Torch]]"
+  - "[[Plank]]"
+  - "[[Smg]]"
+  - "[[Shredder]]"
+  - "[[Icicle]]"
+  - "[[Ghost Scepter]]"
+  - "[[Javelin]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Boomerang]]"
+  - "[[Sticky Grenade]]"
+  - "[[Machinegun]]"
+  - "[[Pan Flute]]"
+  - "[[Flail]]"
 ---
 
 # Creature

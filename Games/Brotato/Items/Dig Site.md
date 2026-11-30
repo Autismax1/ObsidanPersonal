@@ -10,6 +10,11 @@ item_tags:
   - Luck
 dlc: Primal Dread
 in_shop: true
+favoured_by:
+  - "[[Chunky]]"
+  - "[[Curious]]"
+  - "[[Druid]]"
+  - "[[Lucky]]"
 ---
 
 # Dig Site

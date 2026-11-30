@@ -11,6 +11,9 @@ item_tags:
   - Range
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Hunter]]"
+  - "[[Ranger]]"
 ---
 
 # Gummy Berserker

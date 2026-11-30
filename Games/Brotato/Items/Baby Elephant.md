@@ -11,6 +11,12 @@ item_tags:
   - Pickup
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Buccaneer]]"
+  - "[[Chunky]]"
+  - "[[Curious]]"
+  - "[[Druid]]"
+  - "[[Lucky]]"
 ---
 
 # Baby Elephant

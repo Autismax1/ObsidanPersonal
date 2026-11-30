@@ -11,6 +11,16 @@ item_tags:
   - Elemental damage
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Arsonist]]"
+  - "[[Builder]]"
+  - "[[Dwarf]]"
+  - "[[Engineer]]"
+  - "[[Mage]]"
+  - "[[Technomage]]"
+never_offered_to:
+  - "[[Chef]]"
+  - "[[Cyborg]]"
 ---
 
 # Strange Book

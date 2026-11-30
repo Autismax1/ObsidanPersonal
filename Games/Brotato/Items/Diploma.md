@@ -11,6 +11,16 @@ item_tags:
   - Xp gain
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Apprentice]]"
+  - "[[Baby]]"
+  - "[[Builder]]"
+  - "[[Captain]]"
+  - "[[Creature]]"
+  - "[[Dwarf]]"
+  - "[[Engineer]]"
+  - "[[Mutant]]"
+  - "[[Technomage]]"
 ---
 
 # Diploma

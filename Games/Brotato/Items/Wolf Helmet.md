@@ -11,6 +11,14 @@ item_tags:
   - Luck
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Arsonist]]"
+  - "[[Chunky]]"
+  - "[[Curious]]"
+  - "[[Druid]]"
+  - "[[Lucky]]"
+  - "[[Mage]]"
+  - "[[Technomage]]"
 ---
 
 # Wolf Helmet

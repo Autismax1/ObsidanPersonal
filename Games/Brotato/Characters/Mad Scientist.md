@@ -9,6 +9,25 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: true
+starting_weapons:
+  - "[[Ghost Flint]]"
+  - "[[Wrench]]"
+  - "[[Pistol]]"
+  - "[[Smg]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Taser]]"
+  - "[[Wand]]"
+  - "[[Icicle]]"
+  - "[[Rail Gun]]"
+  - "[[Carbon Bow]]"
+  - "[[Crowbar]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Laser Gun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Machinegun]]"
+  - "[[Molotov]]"
+  - "[[Flail]]"
+  - "[[Shovel]]"
 ---
 
 # Mad Scientist

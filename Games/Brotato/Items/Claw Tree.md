@@ -11,6 +11,15 @@ item_tags:
   - Crit chance
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Brawler]]"
+  - "[[Crazy]]"
+  - "[[Diver]]"
+  - "[[Generalist]]"
+  - "[[Gladiator]]"
+  - "[[Glutton]]"
+  - "[[Hunter]]"
+  - "[[Ogre]]"
 ---
 
 # Claw Tree

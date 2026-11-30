@@ -11,6 +11,19 @@ item_tags:
   - Melee damage
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Brawler]]"
+  - "[[Chunky]]"
+  - "[[Crazy]]"
+  - "[[Diver]]"
+  - "[[Generalist]]"
+  - "[[Gladiator]]"
+  - "[[Glutton]]"
+  - "[[Golem]]"
+  - "[[Lich]]"
+  - "[[Masochist]]"
+  - "[[Ogre]]"
+  - "[[Pacifist]]"
 ---
 
 # Defective Steroids

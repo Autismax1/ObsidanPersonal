@@ -11,6 +11,13 @@ item_tags:
   - Structure
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Builder]]"
+  - "[[Cyborg]]"
+  - "[[Dwarf]]"
+  - "[[Engineer]]"
+  - "[[Streamer]]"
+  - "[[Technomage]]"
 ---
 
 # Turret Flame

@@ -10,6 +10,15 @@ item_tags:
   - Armor
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Bull]]"
+  - "[[Golem]]"
+  - "[[Knight]]"
+  - "[[Masochist]]"
+  - "[[Pacifist]]"
+never_offered_to:
+  - "[[Ghost]]"
+  - "[[Wounded]]"
 ---
 
 # Helmet

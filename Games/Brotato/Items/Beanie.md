@@ -10,6 +10,13 @@ item_tags:
   - Speed
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Explorer]]"
+  - "[[Hiker]]"
+  - "[[Speedy]]"
+  - "[[Time Shifter]]"
+never_offered_to:
+  - "[[Chunky]]"
 ---
 
 # Beanie

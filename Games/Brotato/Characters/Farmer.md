@@ -11,6 +11,28 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Hand]]"
+  - "[[Spear]]"
+  - "[[Stick]]"
+  - "[[Torch]]"
+  - "[[Fighting Stick]]"
+  - "[[Screwdriver]]"
+  - "[[Pruner]]"
+  - "[[Thief Dagger]]"
+  - "[[Wrench]]"
+  - "[[Taser]]"
+  - "[[Wand]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Slingshot]]"
+  - "[[Potato Thrower]]"
+  - "[[Lute]]"
+  - "[[Sickle]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Whip]]"
+  - "[[Pan Flute]]"
 ---
 
 # Farmer

@@ -13,6 +13,20 @@ item_tags:
   - Speed
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Bull]]"
+  - "[[Chunky]]"
+  - "[[Explorer]]"
+  - "[[Golem]]"
+  - "[[Hiker]]"
+  - "[[Knight]]"
+  - "[[Lich]]"
+  - "[[Masochist]]"
+  - "[[Ogre]]"
+  - "[[One Armed]]"
+  - "[[Pacifist]]"
+  - "[[Speedy]]"
+  - "[[Time Shifter]]"
 ---
 
 # Medal

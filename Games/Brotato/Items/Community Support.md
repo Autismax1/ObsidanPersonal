@@ -10,6 +10,8 @@ item_tags:
   - Attack speed
 dlc: Base game
 in_shop: true
+never_offered_to:
+  - "[[Bull]]"
 ---
 
 # Community Support

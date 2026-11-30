@@ -11,6 +11,13 @@ item_tags:
   - Range
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Explorer]]"
+  - "[[Hiker]]"
+  - "[[Hunter]]"
+  - "[[Ranger]]"
+  - "[[Speedy]]"
+  - "[[Time Shifter]]"
 ---
 
 # Wings

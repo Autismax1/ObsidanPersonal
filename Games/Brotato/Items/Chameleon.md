@@ -11,6 +11,12 @@ item_tags:
   - Stand still
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Cryptid]]"
+  - "[[Ghost]]"
+  - "[[Soldier]]"
+never_offered_to:
+  - "[[Sailor]]"
 ---
 
 # Chameleon

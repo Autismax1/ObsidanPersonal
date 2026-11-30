@@ -9,6 +9,27 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Ghost Flint]]"
+  - "[[Pistol]]"
+  - "[[Smg]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Slingshot]]"
+  - "[[Taser]]"
+  - "[[Wand]]"
+  - "[[Icicle]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Machinegun]]"
+  - "[[Molotov]]"
+  - "[[Pan Flute]]"
+  - "[[Flail]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Variant

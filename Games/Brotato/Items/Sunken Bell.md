@@ -10,6 +10,15 @@ item_tags:
   - Explosive
 dlc: Abyssal Terrors
 in_shop: true
+favoured_by:
+  - "[[Arsonist]]"
+  - "[[Artificer]]"
+  - "[[Bull]]"
+  - "[[Glutton]]"
+  - "[[Ogre]]"
+never_offered_to:
+  - "[[Droid]]"
+  - "[[Wounded]]"
 ---
 
 # Sunken Bell

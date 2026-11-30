@@ -10,6 +10,29 @@ banned_items_count: 1
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: true
+starting_weapons:
+  - "[[Brick]]"
+  - "[[Plank]]"
+  - "[[Javelin]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Laser Gun]]"
+  - "[[Medical Gun]]"
+  - "[[Revolver]]"
+  - "[[Shredder]]"
+  - "[[Smg]]"
+  - "[[Slingshot]]"
+  - "[[Boomerang]]"
+  - "[[Ghost Scepter]]"
+  - "[[Flute]]"
+  - "[[Taser]]"
+  - "[[Wand]]"
+  - "[[Rail Gun]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Machinegun]]"
+  - "[[Molotov]]"
+  - "[[Pan Flute]]"
+  - "[[Shovel]]"
 ---
 
 # Builder

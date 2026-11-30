@@ -11,6 +11,13 @@ item_tags:
   - Harvesting
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Cryptid]]"
+  - "[[Entrepreneur]]"
+  - "[[Farmer]]"
+  - "[[Ghost]]"
+never_offered_to:
+  - "[[Sailor]]"
 ---
 
 # Peaceful Bee

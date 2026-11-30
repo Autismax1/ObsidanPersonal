@@ -11,6 +11,10 @@ item_tags:
   - Attack speed
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Cyborg]]"
+  - "[[Generalist]]"
+  - "[[Ranger]]"
 ---
 
 # Small Magazine

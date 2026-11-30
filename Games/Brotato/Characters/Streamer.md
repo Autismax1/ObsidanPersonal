@@ -10,6 +10,42 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Fist]]"
+  - "[[Stick]]"
+  - "[[Cacti Club]]"
+  - "[[Ghost Flint]]"
+  - "[[Ghost Axe]]"
+  - "[[Scissors]]"
+  - "[[Screwdriver]]"
+  - "[[Wrench]]"
+  - "[[Spear]]"
+  - "[[Plank]]"
+  - "[[Pruner]]"
+  - "[[Spiky Shield]]"
+  - "[[Crossbow]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Laser Gun]]"
+  - "[[Medical Gun]]"
+  - "[[Pistol]]"
+  - "[[Shredder]]"
+  - "[[Smg]]"
+  - "[[Revolver]]"
+  - "[[Slingshot]]"
+  - "[[Ghost Scepter]]"
+  - "[[Taser]]"
+  - "[[Wand]]"
+  - "[[Icicle]]"
+  - "[[Javelin]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Machinegun]]"
+  - "[[Pan Flute]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Streamer

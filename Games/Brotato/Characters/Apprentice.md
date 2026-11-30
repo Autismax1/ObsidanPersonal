@@ -10,6 +10,36 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Fist]]"
+  - "[[Knife]]"
+  - "[[Lightning Shiv]]"
+  - "[[Cacti Club]]"
+  - "[[Fighting Stick]]"
+  - "[[Ghost Flint]]"
+  - "[[Ghost Axe]]"
+  - "[[Hatchet]]"
+  - "[[Torch]]"
+  - "[[Plank]]"
+  - "[[Pruner]]"
+  - "[[Screwdriver]]"
+  - "[[Wrench]]"
+  - "[[Medical Gun]]"
+  - "[[Smg]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Shredder]]"
+  - "[[Slingshot]]"
+  - "[[Taser]]"
+  - "[[Icicle]]"
+  - "[[Shuriken]]"
+  - "[[Ghost Scepter]]"
+  - "[[Rail Gun]]"
+  - "[[Brick]]"
+  - "[[Shovel]]"
+  - "[[Whip]]"
+  - "[[Flail]]"
+  - "[[Carbon Bow]]"
+  - "[[Molotov]]"
 ---
 
 # Apprentice

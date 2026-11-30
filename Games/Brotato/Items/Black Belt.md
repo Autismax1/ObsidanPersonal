@@ -12,6 +12,19 @@ item_tags:
   - Knockback
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Apprentice]]"
+  - "[[Baby]]"
+  - "[[Brawler]]"
+  - "[[Captain]]"
+  - "[[Crazy]]"
+  - "[[Creature]]"
+  - "[[Diver]]"
+  - "[[Generalist]]"
+  - "[[Gladiator]]"
+  - "[[Glutton]]"
+  - "[[Mutant]]"
+  - "[[Ogre]]"
 ---
 
 # Black Belt

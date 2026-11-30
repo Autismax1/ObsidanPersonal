@@ -10,6 +10,29 @@ banned_level_ups: []
 banned_meca_stats:
   - Melee damage
 hidden_effect: false
+starting_weapons:
+  - "[[Pistol]]"
+  - "[[Revolver]]"
+  - "[[Shredder]]"
+  - "[[Smg]]"
+  - "[[Laser Gun]]"
+  - "[[Medical Gun]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Taser]]"
+  - "[[Wand]]"
+  - "[[Icicle]]"
+  - "[[Ghost Scepter]]"
+  - "[[Crossbow]]"
+  - "[[Shuriken]]"
+  - "[[Slingshot]]"
+  - "[[Rail Gun]]"
+  - "[[Flute]]"
+  - "[[Javelin]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Molotov]]"
+  - "[[Carbon Bow]]"
+  - "[[Machinegun]]"
 ---
 
 # Renegade

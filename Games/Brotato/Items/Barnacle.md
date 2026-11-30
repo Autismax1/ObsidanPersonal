@@ -11,6 +11,16 @@ item_tags:
   - Xp gain
 dlc: Abyssal Terrors
 in_shop: true
+favoured_by:
+  - "[[Apprentice]]"
+  - "[[Baby]]"
+  - "[[Captain]]"
+  - "[[Creature]]"
+  - "[[Mutant]]"
+  - "[[Sailor]]"
+never_offered_to:
+  - "[[Baby]]"
+  - "[[Droid]]"
 ---
 
 # Barnacle

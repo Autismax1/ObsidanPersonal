@@ -12,6 +12,12 @@ item_tags:
   - Range
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Cyborg]]"
+  - "[[Generalist]]"
+  - "[[Hunter]]"
+  - "[[One Armed]]"
+  - "[[Ranger]]"
 ---
 
 # Heavy Bullets

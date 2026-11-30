@@ -10,6 +10,40 @@ banned_items_count: 1
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Fist]]"
+  - "[[Scissors]]"
+  - "[[Screwdriver]]"
+  - "[[Pruner]]"
+  - "[[Sharp Tooth]]"
+  - "[[Fighting Stick]]"
+  - "[[Knife]]"
+  - "[[Stick]]"
+  - "[[Plank]]"
+  - "[[Rock]]"
+  - "[[Wrench]]"
+  - "[[Shuriken]]"
+  - "[[Taser]]"
+  - "[[Wand]]"
+  - "[[Icicle]]"
+  - "[[Slingshot]]"
+  - "[[Pistol]]"
+  - "[[Rail Gun]]"
+  - "[[Hiking Stick]]"
+  - "[[Spoon]]"
+  - "[[Flute]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Machinegun]]"
+  - "[[Molotov]]"
+  - "[[Pan Flute]]"
+  - "[[Flail]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Baby

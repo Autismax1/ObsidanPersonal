@@ -9,6 +9,24 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: true
+starting_weapons:
+  - "[[Knife]]"
+  - "[[Thief Dagger]]"
+  - "[[Lightning Shiv]]"
+  - "[[Pistol]]"
+  - "[[Revolver]]"
+  - "[[Smg]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Machinegun]]"
+  - "[[Molotov]]"
+  - "[[Flail]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Gangster

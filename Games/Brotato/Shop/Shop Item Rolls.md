@@ -41,3 +41,9 @@ How one shop slot (or a crate) picks its item. Same logic for every slot.
 - **Axolotl** shows up at about half the normal rate (re-rolled once at 50%).
 - Locked shop items count toward [[Item Caps]].
 - **Lifeform Scanner** needs Danger 2+.
+
+## Randomness
+- **No run seed and no history:** every roll uses the engine's random generator, seeded from the clock once when the game starts (`progress_data.gd`, `utils.gd`). A seed function exists in the code but is never called. Chance rolls are `random(0–1) ≤ chance`.
+- **The only thing from past runs is your unlocks:** the shop pool holds only unlocked items and weapons, so each new unlock makes every other item slightly rarer.
+- **What differs between characters** within a run: bans ([[Characters]]), wanted tags (`5%` of item rolls), the same-weapon and same-class bonus from your weapons ([[Weapon Rolls]]), luck for rarity ([[Rarity Odds]]) and item caps ([[Item Caps]]). A character with more bans has a smaller pool, so each remaining item shows up more often.
+- **Pity exists only for:** Fish Hook curses on locked items ([[Curse]]), meca parts and mutation fruit ([[Evolution Drops]]). Shop items, crates and meca/mutant fruit have none. Crates get rarer with each crate dropped in the wave instead ([[Materials and Crates#Crates]]).

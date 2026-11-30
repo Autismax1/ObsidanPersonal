@@ -9,6 +9,36 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Knife]]"
+  - "[[Rock]]"
+  - "[[Spear]]"
+  - "[[Fighting Stick]]"
+  - "[[Spiky Shield]]"
+  - "[[Torch]]"
+  - "[[Stick]]"
+  - "[[Sharp Tooth]]"
+  - "[[Plank]]"
+  - "[[Pruner]]"
+  - "[[Scissors]]"
+  - "[[Pistol]]"
+  - "[[Smg]]"
+  - "[[Crossbow]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Laser Gun]]"
+  - "[[Revolver]]"
+  - "[[Shredder]]"
+  - "[[Slingshot]]"
+  - "[[Boomerang]]"
+  - "[[Icicle]]"
+  - "[[Javelin]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Machinegun]]"
+  - "[[Molotov]]"
+  - "[[Pan Flute]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Fisherman

@@ -9,6 +9,32 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Knife]]"
+  - "[[Stick]]"
+  - "[[Fist]]"
+  - "[[Chopper]]"
+  - "[[Fighting Stick]]"
+  - "[[Cacti Club]]"
+  - "[[Hatchet]]"
+  - "[[Wrench]]"
+  - "[[Pistol]]"
+  - "[[Smg]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Slingshot]]"
+  - "[[Taser]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Machinegun]]"
+  - "[[Molotov]]"
+  - "[[Flail]]"
+  - "[[Carbon Bow]]"
+  - "[[Sharp Tooth]]"
 ---
 
 # Poacher

@@ -12,6 +12,36 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: true
+starting_weapons:
+  - "[[Hand]]"
+  - "[[Cacti Club]]"
+  - "[[Screwdriver]]"
+  - "[[Thief Dagger]]"
+  - "[[Wrench]]"
+  - "[[Stick]]"
+  - "[[Torch]]"
+  - "[[Chopper]]"
+  - "[[Plank]]"
+  - "[[Hatchet]]"
+  - "[[Jousting Lance]]"
+  - "[[Ghost Axe]]"
+  - "[[Crossbow]]"
+  - "[[Shredder]]"
+  - "[[Taser]]"
+  - "[[Wand]]"
+  - "[[Hiking Stick]]"
+  - "[[Spoon]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Molotov]]"
+  - "[[Carbon Bow]]"
+  - "[[Pan Flute]]"
+  - "[[Boomerang]]"
 ---
 
 # Explorer

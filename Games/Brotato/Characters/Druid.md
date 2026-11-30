@@ -16,6 +16,34 @@ banned_meca_stats:
   - Hp regeneration
   - Lifesteal
 hidden_effect: false
+starting_weapons:
+  - "[[Fist]]"
+  - "[[Claw]]"
+  - "[[Ghost Flint]]"
+  - "[[Cacti Club]]"
+  - "[[Rock]]"
+  - "[[Chopper]]"
+  - "[[Fighting Stick]]"
+  - "[[Pruner]]"
+  - "[[Sickle]]"
+  - "[[Lute]]"
+  - "[[Stick]]"
+  - "[[Spear]]"
+  - "[[Torch]]"
+  - "[[Flute]]"
+  - "[[Slingshot]]"
+  - "[[Ghost Scepter]]"
+  - "[[Icicle]]"
+  - "[[Wand]]"
+  - "[[Javelin]]"
+  - "[[Pan Flute]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Molotov]]"
+  - "[[Flail]]"
 ---
 
 # Druid

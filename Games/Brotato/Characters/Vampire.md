@@ -13,6 +13,38 @@ banned_level_ups: []
 banned_meca_stats:
   - Hp regeneration
 hidden_effect: false
+starting_weapons:
+  - "[[Fist]]"
+  - "[[Claw]]"
+  - "[[Sharp Tooth]]"
+  - "[[Ghost Flint]]"
+  - "[[Hatchet]]"
+  - "[[Knife]]"
+  - "[[Thief Dagger]]"
+  - "[[Lightning Shiv]]"
+  - "[[Scissors]]"
+  - "[[Spiky Shield]]"
+  - "[[Stick]]"
+  - "[[Torch]]"
+  - "[[Screwdriver]]"
+  - "[[Wrench]]"
+  - "[[Shuriken]]"
+  - "[[Pistol]]"
+  - "[[Smg]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Medical Gun]]"
+  - "[[Revolver]]"
+  - "[[Shredder]]"
+  - "[[Crossbow]]"
+  - "[[Sickle]]"
+  - "[[Awl]]"
+  - "[[Shovel]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Machinegun]]"
+  - "[[Flail]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Vampire

@@ -11,6 +11,31 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Scissors]]"
+  - "[[Screwdriver]]"
+  - "[[Wrench]]"
+  - "[[Rock]]"
+  - "[[Plank]]"
+  - "[[Chopper]]"
+  - "[[Pruner]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Revolver]]"
+  - "[[Taser]]"
+  - "[[Wand]]"
+  - "[[Icicle]]"
+  - "[[Lute]]"
+  - "[[Sickle]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Molotov]]"
+  - "[[Carbon Bow]]"
+  - "[[Boomerang]]"
 ---
 
 # Old

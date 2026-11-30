@@ -18,6 +18,34 @@ banned_meca_stats:
   - Lifesteal
   - Speed
 hidden_effect: false
+starting_weapons:
+  - "[[Fist]]"
+  - "[[Cacti Club]]"
+  - "[[Rock]]"
+  - "[[Stick]]"
+  - "[[Torch]]"
+  - "[[Plank]]"
+  - "[[Chopper]]"
+  - "[[Pruner]]"
+  - "[[Spiky Shield]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Taser]]"
+  - "[[Ghost Scepter]]"
+  - "[[Shredder]]"
+  - "[[Revolver]]"
+  - "[[Spoon]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Molotov]]"
+  - "[[Flail]]"
+  - "[[Carbon Bow]]"
+  - "[[Pan Flute]]"
+  - "[[Machinegun]]"
 ---
 
 # Chunky

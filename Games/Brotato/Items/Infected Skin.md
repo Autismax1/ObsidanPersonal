@@ -10,6 +10,12 @@ item_tags:
   - Armor
 dlc: Primal Dread
 in_shop: true
+favoured_by:
+  - "[[Bull]]"
+  - "[[Golem]]"
+  - "[[Knight]]"
+  - "[[Masochist]]"
+  - "[[Pacifist]]"
 ---
 
 # Infected Skin

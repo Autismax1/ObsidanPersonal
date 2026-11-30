@@ -10,6 +10,8 @@ item_tags:
   - Percent damage
 dlc: Abyssal Terrors
 in_shop: true
+favoured_by:
+  - "[[One Armed]]"
 ---
 
 # Small Fish

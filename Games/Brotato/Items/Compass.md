@@ -11,6 +11,15 @@ item_tags:
   - Engineering
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Builder]]"
+  - "[[Dwarf]]"
+  - "[[Engineer]]"
+  - "[[Explorer]]"
+  - "[[Hiker]]"
+  - "[[Speedy]]"
+  - "[[Technomage]]"
+  - "[[Time Shifter]]"
 ---
 
 # Compass

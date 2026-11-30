@@ -12,6 +12,19 @@ item_tags:
   - Elemental damage
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Arsonist]]"
+  - "[[Brawler]]"
+  - "[[Crazy]]"
+  - "[[Cyborg]]"
+  - "[[Diver]]"
+  - "[[Generalist]]"
+  - "[[Gladiator]]"
+  - "[[Glutton]]"
+  - "[[Mage]]"
+  - "[[Ogre]]"
+  - "[[Ranger]]"
+  - "[[Technomage]]"
 ---
 
 # Handcuffs

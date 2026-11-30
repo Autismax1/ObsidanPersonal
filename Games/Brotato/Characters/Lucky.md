@@ -12,6 +12,31 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Stick]]"
+  - "[[Rock]]"
+  - "[[Fist]]"
+  - "[[Chopper]]"
+  - "[[Plank]]"
+  - "[[Screwdriver]]"
+  - "[[Jousting Lance]]"
+  - "[[Torch]]"
+  - "[[Pruner]]"
+  - "[[Slingshot]]"
+  - "[[Wand]]"
+  - "[[Icicle]]"
+  - "[[Lute]]"
+  - "[[Flute]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Molotov]]"
+  - "[[Carbon Bow]]"
+  - "[[Pan Flute]]"
 ---
 
 # Lucky

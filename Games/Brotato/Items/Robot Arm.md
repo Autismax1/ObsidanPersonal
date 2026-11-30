@@ -11,6 +11,18 @@ item_tags:
   - Engineering
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Brawler]]"
+  - "[[Builder]]"
+  - "[[Crazy]]"
+  - "[[Diver]]"
+  - "[[Dwarf]]"
+  - "[[Engineer]]"
+  - "[[Generalist]]"
+  - "[[Gladiator]]"
+  - "[[Glutton]]"
+  - "[[Ogre]]"
+  - "[[Technomage]]"
 ---
 
 # Robot Arm

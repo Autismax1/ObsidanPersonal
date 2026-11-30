@@ -11,6 +11,13 @@ item_tags:
   - Elemental damage
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Arsonist]]"
+  - "[[Crazy]]"
+  - "[[Diver]]"
+  - "[[Hunter]]"
+  - "[[Mage]]"
+  - "[[Technomage]]"
 ---
 
 # Energy Bracelet

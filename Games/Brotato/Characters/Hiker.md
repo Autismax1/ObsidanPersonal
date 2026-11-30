@@ -10,6 +10,29 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Hiking Stick]]"
+  - "[[Fist]]"
+  - "[[Hand]]"
+  - "[[Lute]]"
+  - "[[Flute]]"
+  - "[[Thief Dagger]]"
+  - "[[Jousting Lance]]"
+  - "[[Stick]]"
+  - "[[Pistol]]"
+  - "[[Taser]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Spoon]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Boomerang]]"
+  - "[[Sticky Grenade]]"
+  - "[[Molotov]]"
+  - "[[Pan Flute]]"
+  - "[[Flail]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Hiker

@@ -20,6 +20,15 @@ banned_meca_stats:
   - Ranged damage
   - Engineering
 hidden_effect: false
+starting_weapons:
+  - "[[Torch]]"
+  - "[[Molotov]]"
+  - "[[Shredder]]"
+  - "[[Sticky Grenade]]"
+  - "[[Plank]]"
+  - "[[Lightning Shiv]]"
+  - "[[Wand]]"
+  - "[[Screwdriver]]"
 ---
 
 # Arsonist

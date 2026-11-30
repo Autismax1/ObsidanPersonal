@@ -10,6 +10,8 @@ item_tags:
   - Percent damage
 dlc: Primal Dread
 in_shop: true
+favoured_by:
+  - "[[One Armed]]"
 ---
 
 # Cybernetic Arm

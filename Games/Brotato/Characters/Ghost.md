@@ -12,6 +12,11 @@ banned_level_ups: []
 banned_meca_stats:
   - Armor
 hidden_effect: false
+starting_weapons:
+  - "[[Ghost Flint]]"
+  - "[[Ghost Axe]]"
+  - "[[Ghost Scepter]]"
+  - "[[Rail Gun]]"
 ---
 
 # Ghost

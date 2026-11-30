@@ -10,6 +10,15 @@ banned_level_ups: []
 banned_meca_stats:
   - Ranged damage
 hidden_effect: false
+starting_weapons:
+  - "[[Cacti Club]]"
+  - "[[Hatchet]]"
+  - "[[Rock]]"
+  - "[[Sharp Tooth]]"
+  - "[[Spear]]"
+  - "[[Fighting Stick]]"
+  - "[[Stick]]"
+  - "[[Torch]]"
 ---
 
 # Caveman

@@ -12,6 +12,16 @@ item_tags:
   - Structure
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Builder]]"
+  - "[[Cryptid]]"
+  - "[[Cyborg]]"
+  - "[[Dwarf]]"
+  - "[[Engineer]]"
+  - "[[Explorer]]"
+  - "[[Lucky]]"
+  - "[[Streamer]]"
+  - "[[Technomage]]"
 ---
 
 # Pocket Factory

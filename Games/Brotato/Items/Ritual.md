@@ -11,6 +11,12 @@ item_tags:
   - Lifesteal
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Lich]]"
+  - "[[Masochist]]"
+  - "[[One Armed]]"
+  - "[[Sick]]"
+  - "[[Vampire]]"
 ---
 
 # Ritual

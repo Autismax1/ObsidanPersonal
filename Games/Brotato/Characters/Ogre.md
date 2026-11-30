@@ -13,6 +13,17 @@ banned_level_ups: []
 banned_meca_stats:
   - Ranged damage
 hidden_effect: false
+starting_weapons:
+  - "[[Fist]]"
+  - "[[Brick]]"
+  - "[[Rock]]"
+  - "[[Plank]]"
+  - "[[Cacti Club]]"
+  - "[[Chopper]]"
+  - "[[Spoon]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Flail]]"
 ---
 
 # Ogre

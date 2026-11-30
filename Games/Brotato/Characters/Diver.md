@@ -13,6 +13,16 @@ banned_level_ups: []
 banned_meca_stats:
   - Ranged damage
 hidden_effect: false
+starting_weapons:
+  - "[[Claw]]"
+  - "[[Thief Dagger]]"
+  - "[[Knife]]"
+  - "[[Scissors]]"
+  - "[[Sharp Tooth]]"
+  - "[[Shuriken]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Blowgun]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Diver

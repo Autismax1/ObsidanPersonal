@@ -17,6 +17,19 @@ banned_meca_stats:
   - Melee damage
   - Ranged damage
 hidden_effect: false
+starting_weapons:
+  - "[[Wand]]"
+  - "[[Torch]]"
+  - "[[Plank]]"
+  - "[[Taser]]"
+  - "[[Lightning Shiv]]"
+  - "[[Icicle]]"
+  - "[[Smg]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Molotov]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Pan Flute]]"
 ---
 
 # Mage

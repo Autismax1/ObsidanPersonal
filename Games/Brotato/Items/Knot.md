@@ -11,6 +11,14 @@ item_tags:
   - Max hp
 dlc: Abyssal Terrors
 in_shop: true
+favoured_by:
+  - "[[Chunky]]"
+  - "[[Golem]]"
+  - "[[Lich]]"
+  - "[[Masochist]]"
+  - "[[Ogre]]"
+  - "[[One Armed]]"
+  - "[[Pacifist]]"
 ---
 
 # Knot

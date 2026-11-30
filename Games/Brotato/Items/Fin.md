@@ -11,6 +11,17 @@ item_tags:
   - Lifesteal
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Explorer]]"
+  - "[[Hiker]]"
+  - "[[Lich]]"
+  - "[[Masochist]]"
+  - "[[Sick]]"
+  - "[[Speedy]]"
+  - "[[Time Shifter]]"
+  - "[[Vampire]]"
+never_offered_to:
+  - "[[Chunky]]"
 ---
 
 # Fin

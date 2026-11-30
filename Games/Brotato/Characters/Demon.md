@@ -9,6 +9,27 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Thief Dagger]]"
+  - "[[Lightning Shiv]]"
+  - "[[Ghost Axe]]"
+  - "[[Ghost Flint]]"
+  - "[[Torch]]"
+  - "[[Chopper]]"
+  - "[[Sharp Tooth]]"
+  - "[[Wrench]]"
+  - "[[Ghost Scepter]]"
+  - "[[Wand]]"
+  - "[[Taser]]"
+  - "[[Icicle]]"
+  - "[[Spoon]]"
+  - "[[Flute]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Molotov]]"
+  - "[[Pan Flute]]"
 ---
 
 # Demon

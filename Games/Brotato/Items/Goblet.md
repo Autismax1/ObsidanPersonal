@@ -9,6 +9,10 @@ max: 3
 item_tags: []
 dlc: Abyssal Terrors
 in_shop: true
+never_offered_to:
+  - "[[Droid]]"
+  - "[[Golem]]"
+  - "[[Wounded]]"
 ---
 
 # Goblet

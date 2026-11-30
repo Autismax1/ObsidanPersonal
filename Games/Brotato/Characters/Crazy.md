@@ -11,6 +11,15 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Knife]]"
+  - "[[Thief Dagger]]"
+  - "[[Scissors]]"
+  - "[[Lightning Shiv]]"
+  - "[[Claw]]"
+  - "[[Sharp Tooth]]"
+  - "[[Shuriken]]"
+  - "[[Icicle]]"
 ---
 
 # Crazy

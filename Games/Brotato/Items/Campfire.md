@@ -11,6 +11,15 @@ item_tags:
   - Hp regeneration
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Arsonist]]"
+  - "[[Bull]]"
+  - "[[Doctor]]"
+  - "[[Lich]]"
+  - "[[Mage]]"
+  - "[[Masochist]]"
+  - "[[Pacifist]]"
+  - "[[Technomage]]"
 ---
 
 # Campfire

@@ -14,6 +14,23 @@ item_tags:
   - Elemental damage
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Arsonist]]"
+  - "[[Brawler]]"
+  - "[[Builder]]"
+  - "[[Crazy]]"
+  - "[[Cyborg]]"
+  - "[[Diver]]"
+  - "[[Dwarf]]"
+  - "[[Engineer]]"
+  - "[[Generalist]]"
+  - "[[Gladiator]]"
+  - "[[Glutton]]"
+  - "[[Hunter]]"
+  - "[[Mage]]"
+  - "[[Ogre]]"
+  - "[[Ranger]]"
+  - "[[Technomage]]"
 ---
 
 # Alloy

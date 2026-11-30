@@ -11,6 +11,15 @@ item_tags:
   - Explosive
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Arsonist]]"
+  - "[[Artificer]]"
+  - "[[Bull]]"
+  - "[[Cyborg]]"
+  - "[[Generalist]]"
+  - "[[Glutton]]"
+  - "[[Ogre]]"
+  - "[[Ranger]]"
 ---
 
 # Honey

@@ -9,6 +9,20 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Stick]]"
+  - "[[Spear]]"
+  - "[[Torch]]"
+  - "[[Rock]]"
+  - "[[Cacti Club]]"
+  - "[[Hatchet]]"
+  - "[[Fighting Stick]]"
+  - "[[Sharp Tooth]]"
+  - "[[Slingshot]]"
+  - "[[Javelin]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Boomerang]]"
 ---
 
 # Wildling

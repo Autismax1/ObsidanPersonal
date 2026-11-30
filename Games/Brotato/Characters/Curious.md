@@ -10,6 +10,35 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Brick]]"
+  - "[[Cacti Club]]"
+  - "[[Ghost Axe]]"
+  - "[[Hatchet]]"
+  - "[[Knife]]"
+  - "[[Plank]]"
+  - "[[Rock]]"
+  - "[[Torch]]"
+  - "[[Lightning Shiv]]"
+  - "[[Pistol]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Icicle]]"
+  - "[[Lute]]"
+  - "[[Javelin]]"
+  - "[[Slingshot]]"
+  - "[[Boomerang]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Machinegun]]"
+  - "[[Molotov]]"
+  - "[[Pan Flute]]"
+  - "[[Flail]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Curious

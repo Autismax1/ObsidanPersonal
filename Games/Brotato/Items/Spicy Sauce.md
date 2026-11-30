@@ -12,6 +12,22 @@ item_tags:
   - Explosive
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Arsonist]]"
+  - "[[Artificer]]"
+  - "[[Bull]]"
+  - "[[Chunky]]"
+  - "[[Curious]]"
+  - "[[Druid]]"
+  - "[[Glutton]]"
+  - "[[Golem]]"
+  - "[[Lich]]"
+  - "[[Lucky]]"
+  - "[[Masochist]]"
+  - "[[Ogre]]"
+  - "[[Pacifist]]"
+never_offered_to:
+  - "[[Wounded]]"
 ---
 
 # Spicy Sauce

@@ -10,6 +10,8 @@ item_tags:
   - Less enemy speed
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Old]]"
 ---
 
 # Snail

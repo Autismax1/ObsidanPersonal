@@ -10,6 +10,13 @@ item_tags:
   - Max hp
 dlc: Primal Dread
 in_shop: true
+favoured_by:
+  - "[[Chunky]]"
+  - "[[Golem]]"
+  - "[[Lich]]"
+  - "[[Masochist]]"
+  - "[[Ogre]]"
+  - "[[Pacifist]]"
 ---
 
 # Fossil Right Arm

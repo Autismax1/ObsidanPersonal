@@ -12,6 +12,15 @@ item_tags:
   - More enemies
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Chunky]]"
+  - "[[Golem]]"
+  - "[[Lich]]"
+  - "[[Loud]]"
+  - "[[Masochist]]"
+  - "[[Ogre]]"
+  - "[[One Armed]]"
+  - "[[Pacifist]]"
 ---
 
 # Gentle Alien

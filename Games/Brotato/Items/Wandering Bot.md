@@ -12,6 +12,14 @@ item_tags:
   - Pet
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Beast Master]]"
+  - "[[Cyborg]]"
+  - "[[Dwarf]]"
+  - "[[Engineer]]"
+  - "[[Old]]"
+  - "[[Streamer]]"
+  - "[[Technomage]]"
 ---
 
 # Wandering Bot

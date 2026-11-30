@@ -11,6 +11,12 @@ item_tags:
   - Dodge
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Crazy]]"
+  - "[[Cryptid]]"
+  - "[[Diver]]"
+  - "[[Ghost]]"
+  - "[[Hunter]]"
 ---
 
 # Blindfold

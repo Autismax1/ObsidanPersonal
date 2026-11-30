@@ -9,6 +9,32 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Knife]]"
+  - "[[Stick]]"
+  - "[[Fist]]"
+  - "[[Chopper]]"
+  - "[[Fighting Stick]]"
+  - "[[Cacti Club]]"
+  - "[[Hatchet]]"
+  - "[[Spiky Shield]]"
+  - "[[Ghost Flint]]"
+  - "[[Wrench]]"
+  - "[[Slingshot]]"
+  - "[[Wand]]"
+  - "[[Icicle]]"
+  - "[[Lute]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Molotov]]"
+  - "[[Pan Flute]]"
+  - "[[Flail]]"
+  - "[[Carbon Bow]]"
+  - "[[Sharp Tooth]]"
 ---
 
 # Survivor

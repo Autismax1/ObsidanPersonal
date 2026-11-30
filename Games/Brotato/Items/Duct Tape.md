@@ -11,6 +11,18 @@ item_tags:
   - Engineering
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Builder]]"
+  - "[[Bull]]"
+  - "[[Dwarf]]"
+  - "[[Engineer]]"
+  - "[[Golem]]"
+  - "[[Knight]]"
+  - "[[Masochist]]"
+  - "[[Pacifist]]"
+  - "[[Technomage]]"
+never_offered_to:
+  - "[[Ghost]]"
 ---
 
 # Duct Tape

@@ -11,6 +11,20 @@ item_tags:
   - Luck
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Chunky]]"
+  - "[[Curious]]"
+  - "[[Druid]]"
+  - "[[Golem]]"
+  - "[[Lich]]"
+  - "[[Lucky]]"
+  - "[[Masochist]]"
+  - "[[Ogre]]"
+  - "[[Pacifist]]"
+never_offered_to:
+  - "[[Droid]]"
+  - "[[Golem]]"
+  - "[[Wounded]]"
 ---
 
 # Extra Stomach

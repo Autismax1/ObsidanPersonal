@@ -12,6 +12,21 @@ item_tags:
   - Curse
 dlc: Abyssal Terrors
 in_shop: true
+favoured_by:
+  - "[[Arsonist]]"
+  - "[[Artificer]]"
+  - "[[Bull]]"
+  - "[[Chunky]]"
+  - "[[Creature]]"
+  - "[[Glutton]]"
+  - "[[Golem]]"
+  - "[[Lich]]"
+  - "[[Masochist]]"
+  - "[[Ogre]]"
+  - "[[Pacifist]]"
+  - "[[Sailor]]"
+never_offered_to:
+  - "[[Wounded]]"
 ---
 
 # Krakens Eye

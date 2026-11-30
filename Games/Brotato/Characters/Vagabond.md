@@ -9,6 +9,37 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Cacti Club]]"
+  - "[[Chopper]]"
+  - "[[Thief Dagger]]"
+  - "[[Spear]]"
+  - "[[Sharp Tooth]]"
+  - "[[Hand]]"
+  - "[[Claw]]"
+  - "[[Fighting Stick]]"
+  - "[[Hatchet]]"
+  - "[[Plank]]"
+  - "[[Ghost Flint]]"
+  - "[[Spiky Shield]]"
+  - "[[Lightning Shiv]]"
+  - "[[Torch]]"
+  - "[[Shuriken]]"
+  - "[[Crossbow]]"
+  - "[[Revolver]]"
+  - "[[Laser Gun]]"
+  - "[[Rail Gun]]"
+  - "[[Lute]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Molotov]]"
+  - "[[Pan Flute]]"
+  - "[[Flail]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Boomerang]]"
 ---
 
 # Vagabond

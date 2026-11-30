@@ -12,6 +12,32 @@ banned_level_ups:
 banned_meca_stats:
   - Dodge
 hidden_effect: false
+starting_weapons:
+  - "[[Fist]]"
+  - "[[Claw]]"
+  - "[[Knife]]"
+  - "[[Thief Dagger]]"
+  - "[[Stick]]"
+  - "[[Spear]]"
+  - "[[Fighting Stick]]"
+  - "[[Jousting Lance]]"
+  - "[[Screwdriver]]"
+  - "[[Ghost Flint]]"
+  - "[[Pruner]]"
+  - "[[Shuriken]]"
+  - "[[Hiking Stick]]"
+  - "[[Javelin]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Molotov]]"
+  - "[[Flail]]"
+  - "[[Carbon Bow]]"
+  - "[[Machinegun]]"
 ---
 
 # Time Shifter

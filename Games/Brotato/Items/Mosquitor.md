@@ -11,6 +11,11 @@ item_tags:
   - Ranged damage
 dlc: Primal Dread
 in_shop: true
+favoured_by:
+  - "[[Beast Master]]"
+  - "[[Cyborg]]"
+  - "[[Generalist]]"
+  - "[[Ranger]]"
 ---
 
 # Mosquitor

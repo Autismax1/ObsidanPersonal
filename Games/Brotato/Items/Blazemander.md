@@ -11,6 +11,11 @@ item_tags:
   - Pet
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Arsonist]]"
+  - "[[Beast Master]]"
+  - "[[Mage]]"
+  - "[[Technomage]]"
 ---
 
 # Blazemander

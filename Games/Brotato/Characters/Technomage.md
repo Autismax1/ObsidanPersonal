@@ -19,6 +19,19 @@ banned_meca_stats:
   - Melee damage
   - Ranged damage
 hidden_effect: false
+starting_weapons:
+  - "[[Wrench]]"
+  - "[[Screwdriver]]"
+  - "[[Plank]]"
+  - "[[Torch]]"
+  - "[[Lightning Shiv]]"
+  - "[[Pruner]]"
+  - "[[Taser]]"
+  - "[[Wand]]"
+  - "[[Icicle]]"
+  - "[[Awl]]"
+  - "[[Molotov]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Technomage

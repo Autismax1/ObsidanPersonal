@@ -10,6 +10,12 @@ item_tags:
   - Explosive
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Arsonist]]"
+  - "[[Artificer]]"
+  - "[[Bull]]"
+  - "[[Glutton]]"
+  - "[[Ogre]]"
 ---
 
 # Plastic Explosive

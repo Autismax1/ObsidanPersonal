@@ -10,6 +10,8 @@ item_tags:
   - Economy
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Entrepreneur]]"
 ---
 
 # Dangerous Bunny

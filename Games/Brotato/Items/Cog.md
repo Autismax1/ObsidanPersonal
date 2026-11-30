@@ -11,6 +11,13 @@ item_tags:
   - Knockback
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Builder]]"
+  - "[[Dwarf]]"
+  - "[[Engineer]]"
+  - "[[Technomage]]"
+never_offered_to:
+  - "[[Pacifist]]"
 ---
 
 # Cog

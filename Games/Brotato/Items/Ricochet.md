@@ -10,6 +10,10 @@ item_tags:
   - Ranged damage
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Cyborg]]"
+  - "[[Generalist]]"
+  - "[[Ranger]]"
 ---
 
 # Ricochet

@@ -11,6 +11,14 @@ item_tags:
   - Percent damage
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Explorer]]"
+  - "[[Hiker]]"
+  - "[[One Armed]]"
+  - "[[Speedy]]"
+  - "[[Time Shifter]]"
+never_offered_to:
+  - "[[Chunky]]"
 ---
 
 # Power Generator

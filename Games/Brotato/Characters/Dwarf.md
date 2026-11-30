@@ -12,6 +12,17 @@ banned_level_ups: []
 banned_meca_stats:
   - Ranged damage
 hidden_effect: false
+starting_weapons:
+  - "[[Hammer]]"
+  - "[[Wrench]]"
+  - "[[Brick]]"
+  - "[[Mace]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Cestus]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Flail]]"
 ---
 
 # Dwarf

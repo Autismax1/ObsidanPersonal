@@ -11,6 +11,14 @@ item_tags:
   - Armor
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Buccaneer]]"
+  - "[[Bull]]"
+  - "[[Golem]]"
+  - "[[Knight]]"
+  - "[[Lucky]]"
+  - "[[Masochist]]"
+  - "[[Pacifist]]"
 ---
 
 # Sifds Relic

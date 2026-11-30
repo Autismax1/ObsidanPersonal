@@ -6,14 +6,14 @@
 		{"id":"n0038","type":"text","text":"### Mutant fruit\n−1 evolution","x":460,"y":-280,"width":260,"height":90,"color":"4"},
 		{"id":"n0041","type":"text","text":"## Evolution stat\n> 0 meca · < 0 mutant\n±2 locks fruit and shop side\n→ [[Evolution]]","x":-150,"y":-120,"width":360,"height":140},
 		{"id":"n0044","type":"text","text":"### Meca enemies spawn\nchance 50%·(1−1/(1+|evo|/50))\n→ [[Evolved Enemies]]","x":-700,"y":100,"width":340,"height":130,"color":"5"},
-		{"id":"n0045","type":"text","text":"### Meca parts\n2.5% per meca kill + pity\nor dismantle a shop weapon (1)\n→ [[Evolution Drops#Meca parts]]","x":-700,"y":290,"width":340,"height":150,"color":"5"},
+		{"id":"n0045","type":"text","text":"### Meca parts\n2.5% per meca kill + pity\nor dismantle a shop weapon (1)\nor buy + recycle a shop meca weapon (1)\n→ [[Evolution Drops#Meca parts]]","x":-700,"y":290,"width":340,"height":152,"color":"5"},
 		{"id":"n0046","type":"text","text":"### Mechanize in shop\ncost = rank + 1\nroll 2 stat groups → pick 1\n→ [[Meca]]","x":-700,"y":500,"width":340,"height":140,"color":"5"},
-		{"id":"n0047","type":"text","text":"### Result\n+3% damage and stat scaling per power (+3% lifesteal, +2% crit damage)\nstat bonus by rank ([[Meca#Stat value by rank]])\nfirst time: +1 evolution","x":-700,"y":700,"width":340,"height":150,"color":"5"},
+		{"id":"n0047","type":"text","text":"### Result\n+3% damage and stat scaling per power (+3% lifesteal, +2% crit damage)\npower = parts spent, no cap\nstat bonus grows up to rank 8 ([[Meca#Stat value by rank]])\nfirst time: +1 evolution","x":-700,"y":700,"width":340,"height":152,"color":"5"},
 		{"id":"n0052","type":"text","text":"### Mutant enemies spawn\nsame chance formula\n→ [[Evolved Enemies]]","x":400,"y":100,"width":340,"height":130,"color":"4"},
 		{"id":"n0053","type":"text","text":"### Mutation fruit\n4% per mutant kill + pity\nneeds 3+ mutatable items\n→ [[Evolution Drops#Mutation fruit]]","x":400,"y":290,"width":340,"height":150,"color":"4"},
 		{"id":"n0054","type":"text","text":"### Wave end: pick item\nrandom item, character included, never weapons\n→ [[Mutation#Step 1: pick the item]]","x":400,"y":500,"width":340,"height":140,"color":"4"},
 		{"id":"n0055","type":"text","text":"Wildfire Mutation / Chimera Cells?\n→ item becomes a tier+1 item\n[[Mutation#Step 2: better-tier roll (optional)]]","x":820,"y":500,"width":320,"height":140},
-		{"id":"n0056","type":"text","text":"### Remove or copy (coin flip)\nremove: delete one downside\ncopy: good effect → Tumor, scaled by |evo|\n→ [[Mutation#Step 3: remove or copy]]","x":400,"y":700,"width":340,"height":160,"color":"4"},
+		{"id":"n0056","type":"text","text":"### Remove or copy (coin flip)\nremove: delete one downside\ncopy: good effect from any item (cursed boost included) → Tumor, scaled by |evo|, rounded up\n→ [[Mutation#Step 3: remove or copy]]","x":400,"y":700,"width":340,"height":160,"color":"4"},
 		{"id":"n0057","type":"text","text":"### Tumor grows\n+1 mutation, −1 evolution\n→ [[Mutation#Step 4: the Tumor grows]]","x":400,"y":920,"width":340,"height":120,"color":"4"}
 	],
 	"edges":[

@@ -10,6 +10,11 @@ item_tags:
   - Lifesteal
 dlc: Primal Dread
 in_shop: true
+favoured_by:
+  - "[[Lich]]"
+  - "[[Masochist]]"
+  - "[[Sick]]"
+  - "[[Vampire]]"
 ---
 
 # Fossil Jaw

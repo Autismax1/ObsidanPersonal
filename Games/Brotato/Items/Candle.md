@@ -12,6 +12,16 @@ item_tags:
   - Less enemies
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Arsonist]]"
+  - "[[Bull]]"
+  - "[[Doctor]]"
+  - "[[Lich]]"
+  - "[[Mage]]"
+  - "[[Masochist]]"
+  - "[[Old]]"
+  - "[[Pacifist]]"
+  - "[[Technomage]]"
 ---
 
 # Candle

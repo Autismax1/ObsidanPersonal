@@ -10,6 +10,12 @@ item_tags:
   - Range
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Hunter]]"
+  - "[[Ranger]]"
+never_offered_to:
+  - "[[Beast Master]]"
+  - "[[Bull]]"
 ---
 
 # Glasses

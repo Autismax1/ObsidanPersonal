@@ -10,6 +10,15 @@ item_tags:
   - Ranged damage
 dlc: Abyssal Terrors
 in_shop: true
+favoured_by:
+  - "[[Cyborg]]"
+  - "[[Generalist]]"
+  - "[[Ranger]]"
+never_offered_to:
+  - "[[Bull]]"
+  - "[[Gladiator]]"
+  - "[[Knight]]"
+  - "[[Ogre]]"
 ---
 
 # Seashell

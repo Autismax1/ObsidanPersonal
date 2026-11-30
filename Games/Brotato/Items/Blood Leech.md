@@ -11,6 +11,21 @@ item_tags:
   - Hp regeneration
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Bull]]"
+  - "[[Doctor]]"
+  - "[[Lich]]"
+  - "[[Masochist]]"
+  - "[[Pacifist]]"
+  - "[[Sick]]"
+  - "[[Vampire]]"
+never_offered_to:
+  - "[[Chunky]]"
+  - "[[Droid]]"
+  - "[[Druid]]"
+  - "[[Golem]]"
+  - "[[Veteran]]"
+  - "[[Wounded]]"
 ---
 
 # Blood Leech

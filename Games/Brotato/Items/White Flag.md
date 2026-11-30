@@ -11,6 +11,10 @@ item_tags:
   - Less enemies
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Entrepreneur]]"
+  - "[[Farmer]]"
+  - "[[Old]]"
 ---
 
 # White Flag

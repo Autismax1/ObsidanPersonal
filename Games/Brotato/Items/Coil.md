@@ -11,6 +11,8 @@ item_tags:
   - Knockback
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[One Armed]]"
 ---
 
 # Coil

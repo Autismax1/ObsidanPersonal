@@ -11,6 +11,14 @@ item_tags:
   - Engineering
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Builder]]"
+  - "[[Crazy]]"
+  - "[[Diver]]"
+  - "[[Dwarf]]"
+  - "[[Engineer]]"
+  - "[[Hunter]]"
+  - "[[Technomage]]"
 ---
 
 # Pile Of Books

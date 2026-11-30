@@ -14,6 +14,26 @@ banned_level_ups:
 banned_meca_stats:
   - Harvesting
 hidden_effect: false
+starting_weapons:
+  - "[[Cacti Club]]"
+  - "[[Thief Dagger]]"
+  - "[[Spear]]"
+  - "[[Claw]]"
+  - "[[Scissors]]"
+  - "[[Shuriken]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Crossbow]]"
+  - "[[Icicle]]"
+  - "[[Rail Gun]]"
+  - "[[Knife]]"
+  - "[[Hiking Stick]]"
+  - "[[Javelin]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Molotov]]"
+  - "[[Carbon Bow]]"
+  - "[[Flail]]"
 ---
 
 # Hunter

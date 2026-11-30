@@ -12,6 +12,10 @@ item_tags:
   - Knockback
 dlc: Abyssal Terrors
 in_shop: true
+favoured_by:
+  - "[[Hunter]]"
+  - "[[One Armed]]"
+  - "[[Ranger]]"
 ---
 
 # Lantern

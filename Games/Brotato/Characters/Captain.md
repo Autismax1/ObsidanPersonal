@@ -10,6 +10,35 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Fist]]"
+  - "[[Knife]]"
+  - "[[Hatchet]]"
+  - "[[Spear]]"
+  - "[[Ghost Axe]]"
+  - "[[Ghost Flint]]"
+  - "[[Chopper]]"
+  - "[[Fighting Stick]]"
+  - "[[Torch]]"
+  - "[[Plank]]"
+  - "[[Lightning Shiv]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Smg]]"
+  - "[[Revolver]]"
+  - "[[Slingshot]]"
+  - "[[Boomerang]]"
+  - "[[Shredder]]"
+  - "[[Javelin]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Machinegun]]"
+  - "[[Molotov]]"
+  - "[[Pan Flute]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Captain

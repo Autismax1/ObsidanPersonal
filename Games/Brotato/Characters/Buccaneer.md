@@ -10,6 +10,30 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Brick]]"
+  - "[[Cacti Club]]"
+  - "[[Rock]]"
+  - "[[Spear]]"
+  - "[[Torch]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Laser Gun]]"
+  - "[[Shredder]]"
+  - "[[Icicle]]"
+  - "[[Flute]]"
+  - "[[Slingshot]]"
+  - "[[Crossbow]]"
+  - "[[Rail Gun]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Molotov]]"
+  - "[[Pan Flute]]"
+  - "[[Flail]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Buccaneer

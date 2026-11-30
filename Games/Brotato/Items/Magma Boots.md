@@ -10,6 +10,12 @@ item_tags:
   - Elemental damage
 dlc: Primal Dread
 in_shop: true
+favoured_by:
+  - "[[Arsonist]]"
+  - "[[Mage]]"
+  - "[[Technomage]]"
+never_offered_to:
+  - "[[Wounded]]"
 ---
 
 # Magma Boots

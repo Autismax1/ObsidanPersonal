@@ -11,6 +11,14 @@ item_tags:
   - Dodge
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Bull]]"
+  - "[[Cryptid]]"
+  - "[[Ghost]]"
+  - "[[Golem]]"
+  - "[[Knight]]"
+  - "[[Masochist]]"
+  - "[[Pacifist]]"
 ---
 
 # Leather Vest

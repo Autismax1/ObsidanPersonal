@@ -10,6 +10,30 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Knife]]"
+  - "[[Lightning Shiv]]"
+  - "[[Crossbow]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Laser Gun]]"
+  - "[[Pistol]]"
+  - "[[Shredder]]"
+  - "[[Revolver]]"
+  - "[[Smg]]"
+  - "[[Taser]]"
+  - "[[Wand]]"
+  - "[[Icicle]]"
+  - "[[Rail Gun]]"
+  - "[[Flute]]"
+  - "[[Javelin]]"
+  - "[[Whip]]"
+  - "[[Boomerang]]"
+  - "[[Sticky Grenade]]"
+  - "[[Molotov]]"
+  - "[[Pan Flute]]"
+  - "[[Machinegun]]"
+  - "[[Flail]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Soldier

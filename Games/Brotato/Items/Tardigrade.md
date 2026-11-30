@@ -9,6 +9,9 @@ max: none
 item_tags: []
 dlc: Base game
 in_shop: true
+never_offered_to:
+  - "[[Bull]]"
+  - "[[Sick]]"
 ---
 
 # Tardigrade

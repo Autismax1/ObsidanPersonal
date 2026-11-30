@@ -12,6 +12,35 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Scissors]]"
+  - "[[Chopper]]"
+  - "[[Thief Dagger]]"
+  - "[[Stick]]"
+  - "[[Knife]]"
+  - "[[Ghost Flint]]"
+  - "[[Sharp Tooth]]"
+  - "[[Pruner]]"
+  - "[[Hatchet]]"
+  - "[[Rock]]"
+  - "[[Spiky Shield]]"
+  - "[[Lightning Shiv]]"
+  - "[[Ghost Scepter]]"
+  - "[[Medical Gun]]"
+  - "[[Smg]]"
+  - "[[Wand]]"
+  - "[[Icicle]]"
+  - "[[Slingshot]]"
+  - "[[Crossbow]]"
+  - "[[Spoon]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Machinegun]]"
+  - "[[Pan Flute]]"
+  - "[[Carbon Bow]]"
+  - "[[Boomerang]]"
 ---
 
 # Lich

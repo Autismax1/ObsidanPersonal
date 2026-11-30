@@ -13,6 +13,28 @@ banned_level_ups: []
 banned_meca_stats:
   - Ranged damage
 hidden_effect: false
+starting_weapons:
+  - "[[Sword]]"
+  - "[[Hammer]]"
+  - "[[Spear]]"
+  - "[[Torch]]"
+  - "[[Jousting Lance]]"
+  - "[[Fighting Stick]]"
+  - "[[Plank]]"
+  - "[[Rock]]"
+  - "[[Fist]]"
+  - "[[Knife]]"
+  - "[[Scissors]]"
+  - "[[Cacti Club]]"
+  - "[[Bloody Vorpal]]"
+  - "[[Mace]]"
+  - "[[Anchor]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Cestus]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Whip]]"
+  - "[[Flail]]"
 ---
 
 # Knight

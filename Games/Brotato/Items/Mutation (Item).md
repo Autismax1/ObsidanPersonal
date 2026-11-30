@@ -11,6 +11,13 @@ item_tags:
   - Elemental damage
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Arsonist]]"
+  - "[[Cyborg]]"
+  - "[[Generalist]]"
+  - "[[Mage]]"
+  - "[[Ranger]]"
+  - "[[Technomage]]"
 ---
 
 # Mutation (Item)

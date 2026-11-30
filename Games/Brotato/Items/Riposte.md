@@ -11,6 +11,22 @@ item_tags:
   - Melee damage
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Brawler]]"
+  - "[[Crazy]]"
+  - "[[Cryptid]]"
+  - "[[Diver]]"
+  - "[[Generalist]]"
+  - "[[Ghost]]"
+  - "[[Gladiator]]"
+  - "[[Glutton]]"
+  - "[[Ogre]]"
+never_offered_to:
+  - "[[Arsonist]]"
+  - "[[Cyborg]]"
+  - "[[Mage]]"
+  - "[[Ranger]]"
+  - "[[Technomage]]"
 ---
 
 # Riposte

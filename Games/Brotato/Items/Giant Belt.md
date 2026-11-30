@@ -10,6 +10,10 @@ item_tags:
   - Crit chance
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Crazy]]"
+  - "[[Diver]]"
+  - "[[Hunter]]"
 ---
 
 # Giant Belt

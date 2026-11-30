@@ -11,6 +11,14 @@ item_tags:
   - Pet
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Beast Master]]"
+  - "[[Chunky]]"
+  - "[[Golem]]"
+  - "[[Lich]]"
+  - "[[Masochist]]"
+  - "[[Ogre]]"
+  - "[[Pacifist]]"
 ---
 
 # Ratzilla

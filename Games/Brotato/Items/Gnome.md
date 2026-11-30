@@ -11,6 +11,19 @@ item_tags:
   - Elemental damage
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Arsonist]]"
+  - "[[Brawler]]"
+  - "[[Crazy]]"
+  - "[[Diver]]"
+  - "[[Generalist]]"
+  - "[[Gladiator]]"
+  - "[[Glutton]]"
+  - "[[Mage]]"
+  - "[[Ogre]]"
+  - "[[Technomage]]"
+never_offered_to:
+  - "[[Cyborg]]"
 ---
 
 # Gnome

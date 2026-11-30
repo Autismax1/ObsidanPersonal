@@ -10,6 +10,20 @@ item_tags:
   - Lifesteal
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Lich]]"
+  - "[[Masochist]]"
+  - "[[Sick]]"
+  - "[[Vampire]]"
+never_offered_to:
+  - "[[Bull]]"
+  - "[[Chunky]]"
+  - "[[Cryptid]]"
+  - "[[Droid]]"
+  - "[[Druid]]"
+  - "[[Golem]]"
+  - "[[Veteran]]"
+  - "[[Wounded]]"
 ---
 
 # Butterfly

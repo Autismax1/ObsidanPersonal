@@ -12,6 +12,18 @@ item_tags:
   - Pet
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Arsonist]]"
+  - "[[Artificer]]"
+  - "[[Beast Master]]"
+  - "[[Brawler]]"
+  - "[[Bull]]"
+  - "[[Crazy]]"
+  - "[[Diver]]"
+  - "[[Generalist]]"
+  - "[[Gladiator]]"
+  - "[[Glutton]]"
+  - "[[Ogre]]"
 ---
 
 # Bonk Dog

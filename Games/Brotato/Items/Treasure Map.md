@@ -10,6 +10,11 @@ item_tags:
   - Luck
 dlc: Abyssal Terrors
 in_shop: true
+favoured_by:
+  - "[[Chunky]]"
+  - "[[Curious]]"
+  - "[[Druid]]"
+  - "[[Lucky]]"
 ---
 
 # Treasure Map

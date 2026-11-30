@@ -10,6 +10,8 @@ item_tags:
   - Pet
 dlc: Primal Dread
 in_shop: true
+favoured_by:
+  - "[[Beast Master]]"
 ---
 
 # Hungry Hungry Dinosaur

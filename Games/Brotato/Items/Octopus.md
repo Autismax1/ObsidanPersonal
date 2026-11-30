@@ -12,6 +12,20 @@ item_tags:
   - Hp regeneration
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Bull]]"
+  - "[[Chunky]]"
+  - "[[Doctor]]"
+  - "[[Golem]]"
+  - "[[Lich]]"
+  - "[[Masochist]]"
+  - "[[Ogre]]"
+  - "[[Pacifist]]"
+  - "[[Sick]]"
+  - "[[Vampire]]"
+never_offered_to:
+  - "[[Droid]]"
+  - "[[Wounded]]"
 ---
 
 # Octopus

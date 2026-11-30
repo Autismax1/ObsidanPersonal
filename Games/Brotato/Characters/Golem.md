@@ -19,6 +19,31 @@ banned_meca_stats:
   - Hp regeneration
   - Lifesteal
 hidden_effect: false
+starting_weapons:
+  - "[[Cacti Club]]"
+  - "[[Chopper]]"
+  - "[[Fist]]"
+  - "[[Ghost Axe]]"
+  - "[[Hatchet]]"
+  - "[[Knife]]"
+  - "[[Plank]]"
+  - "[[Rock]]"
+  - "[[Spiky Shield]]"
+  - "[[Stick]]"
+  - "[[Torch]]"
+  - "[[Pistol]]"
+  - "[[Revolver]]"
+  - "[[Slingshot]]"
+  - "[[Crossbow]]"
+  - "[[Ghost Scepter]]"
+  - "[[Brick]]"
+  - "[[Spoon]]"
+  - "[[Flute]]"
+  - "[[Awl]]"
+  - "[[Crowbar]]"
+  - "[[Shovel]]"
+  - "[[Whip]]"
+  - "[[Molotov]]"
 ---
 
 # Golem

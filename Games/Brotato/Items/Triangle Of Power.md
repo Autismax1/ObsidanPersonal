@@ -10,6 +10,8 @@ item_tags:
   - Percent damage
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[One Armed]]"
 ---
 
 # Triangle Of Power

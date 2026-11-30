@@ -12,6 +12,24 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Pruner]]"
+  - "[[Chopper]]"
+  - "[[Thief Dagger]]"
+  - "[[Fist]]"
+  - "[[Jousting Lance]]"
+  - "[[Screwdriver]]"
+  - "[[Plank]]"
+  - "[[Shredder]]"
+  - "[[Lute]]"
+  - "[[Spoon]]"
+  - "[[Flute]]"
+  - "[[Meat Tenderizer]]"
+  - "[[Shovel]]"
+  - "[[Whip]]"
+  - "[[Sticky Grenade]]"
+  - "[[Carbon Bow]]"
+  - "[[Pan Flute]]"
 ---
 
 # Glutton

@@ -11,6 +11,12 @@ item_tags:
   - More enemies
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Lich]]"
+  - "[[Loud]]"
+  - "[[Masochist]]"
+  - "[[Sick]]"
+  - "[[Vampire]]"
 ---
 
 # Mouse

@@ -10,6 +10,13 @@ item_tags:
   - Harvesting
 dlc: Primal Dread
 in_shop: true
+favoured_by:
+  - "[[Entrepreneur]]"
+  - "[[Farmer]]"
+never_offered_to:
+  - "[[Hunter]]"
+  - "[[Knight]]"
+  - "[[Sailor]]"
 ---
 
 # Lost Organ

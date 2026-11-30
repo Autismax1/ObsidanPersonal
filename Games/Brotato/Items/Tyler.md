@@ -12,6 +12,15 @@ item_tags:
   - Structure
 dlc: Base game
 in_shop: true
+favoured_by:
+  - "[[Arsonist]]"
+  - "[[Builder]]"
+  - "[[Cyborg]]"
+  - "[[Dwarf]]"
+  - "[[Engineer]]"
+  - "[[Mage]]"
+  - "[[Streamer]]"
+  - "[[Technomage]]"
 ---
 
 # Tyler

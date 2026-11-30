@@ -10,6 +10,11 @@ item_tags:
   - Speed
 dlc: Primal Dread
 in_shop: true
+favoured_by:
+  - "[[Explorer]]"
+  - "[[Hiker]]"
+  - "[[Speedy]]"
+  - "[[Time Shifter]]"
 ---
 
 # Fossil Left Leg

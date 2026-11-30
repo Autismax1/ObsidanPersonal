@@ -9,6 +9,34 @@ banned_items_count: 0
 banned_level_ups: []
 banned_meca_stats: []
 hidden_effect: false
+starting_weapons:
+  - "[[Knife]]"
+  - "[[Stick]]"
+  - "[[Fist]]"
+  - "[[Chopper]]"
+  - "[[Fighting Stick]]"
+  - "[[Cacti Club]]"
+  - "[[Hatchet]]"
+  - "[[Spiky Shield]]"
+  - "[[Ghost Flint]]"
+  - "[[Wrench]]"
+  - "[[Pistol]]"
+  - "[[Smg]]"
+  - "[[Double Barrel Shotgun]]"
+  - "[[Slingshot]]"
+  - "[[Taser]]"
+  - "[[Wand]]"
+  - "[[Icicle]]"
+  - "[[Rail Gun]]"
+  - "[[Lute]]"
+  - "[[Awl]]"
+  - "[[Shovel]]"
+  - "[[Whip]]"
+  - "[[Blowgun]]"
+  - "[[Sticky Grenade]]"
+  - "[[Molotov]]"
+  - "[[Pan Flute]]"
+  - "[[Carbon Bow]]"
 ---
 
 # Well Rounded
