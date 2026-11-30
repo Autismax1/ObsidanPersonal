@@ -22,3 +22,6 @@
 
 ## Studium Ordner + Notes
 #### Ähnliche Schranke/ Sperrung wie bei ich Ordner um Daten der Uni nicht veröffentlichen/ zum Training geben zu können
+
+## Ordner+Notes für Wissen aus Schule/ Ausbildung
+#### Ähnlich gedacht wie Studium Odner und Notizen -> vaul 
