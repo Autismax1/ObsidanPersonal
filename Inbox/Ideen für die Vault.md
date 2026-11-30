@@ -12,4 +12,7 @@
 
 ##  Ich Ordner + Notes
 ####  persönliche Notizen, kann sein:
-1. Inhalte 
+1. Inhalte zu glauben
+2. Inhalte zu politischer Meinung
+3. Inhalte zu körperlicher/ geistiger Gesundheit
+**Dieser Ordner darf nicht von einem Model gelesen/ geändert werden dürfen, bzw. höchstens im Support der Notes wie Template Erstellungen oder Layout Design**
