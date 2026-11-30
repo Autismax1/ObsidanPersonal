@@ -15,6 +15,7 @@ tags:
 
 ## Item price
 - Weapons also apply weapons price %.
+- **Locked items** keep the wave they were rolled in, so their price stays at that wave's price ([[Curse#Why low curses show up late]]).
 - [[Danger Levels#Danger 6 (Nightmare)|Nightmare]] raises the 0.1 to 0.11, a hidden effect. See [[Hidden Effects]].
 - In endless, prices grow with the endless factor.
 

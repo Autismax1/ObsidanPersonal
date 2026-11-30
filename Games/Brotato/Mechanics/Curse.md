@@ -55,4 +55,4 @@ The public wiki writes the wave part as `2% × min(wave, 20)`. The current game 
 - **Single-effect items** get one roll and land low more often.
 - **Fixed 38%:** starting items, dino eggs and Ammosaurus ignore wave and randomness.
 - **Combining** re-rolls, but never below the higher of the two inputs.
-- **Locked items** keep the roll from the shop they first appeared in.
+- **Locked items** keep the roll from the shop they first appeared in, and the **price** of that wave too: a base-100 item seen at wave 5 still costs `155` at wave 15 instead of `265` ([[Prices and Rerolls#Item price]]). Only the wave part is frozen; items price % still uses your current items.
