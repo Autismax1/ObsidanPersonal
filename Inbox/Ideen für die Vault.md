@@ -18,4 +18,5 @@
 2. Inhalte zu politischer Meinung
 3. Inhalte zu körperlicher/ geistiger Gesundheit
 4. Inhalte zur Person (Adresse, kontaktinformationen, Aussehen,…)
-**Dieser Ordner darf nicht von einem Model gelesen/ geändert werden dürfen, bzw. höchstens im Support der Notes wie Template Erstellungen oder Layout Design**
+**Dieser Ordner darf nicht von einem Model gelesen/ geändert werden dürfen, dass diese Information online speichern kann für potenzielle Dritte, bzw. höchstens im Support der Notes wie Template Erstellungen oder Layout Design. Ein Lokaler Harness würde sein Memory nur auf dem Server speichern auf den nur er und ich Zugriff habe -> würde gehen, Claude oder andere ai Models mit subscription fallen raus**
+
