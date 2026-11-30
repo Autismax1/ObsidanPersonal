@@ -36,9 +36,19 @@ Checked against every tier of all 95 weapons (320 tiers), public build:
 - **10 mechanizes:** also strictly higher on tiers with base damage 2 ([[Pan Flute]] I, [[Machinegun]] I, [[Minigun]] III, [[Chain Gun]] IV).
 - **12 mechanizes:** also strictly higher on tiers with base damage 1 ([[Wand]], [[Torch]], [[Hand]], [[Flamethrower]]). Both versions round up to the same small number before that. Their scaling, which is most of their damage, is already higher from 9.
 
-## Exceptions
-- **Burning, shrapnel and [[Carbon Bow]] sub-effects:** a curse boosts them, meca doesn't. Weapons that deal most of their damage this way can still favour the curse.
-- **Landmines and dart traps** ([[Screwdriver]], [[Awl]]): the other way round. Meca boosts their damage, a curse only makes them spawn faster.
+## Exceptions: weapon effects
+The numbers above are the weapon's own hit. Meca boosts only **structures** among a weapon's effects; a curse boosts almost every effect.
+
+| Effect | Curse | Meca |
+|---|---|---|
+| Burning, shrapnel / projectiles on hit, [[Carbon Bow]] burn and mines | ✓ | – |
+| Explosion chance below 100%, slows, stat gains, thresholds and other effect values | ✓ | – |
+| Explosions | follow the weapon's damage | follow the weapon's damage |
+| Turrets ([[Wrench]], [[Crowbar]]) | ✓ damage | ✓ damage and fire rate |
+| Landmines and dart traps ([[Screwdriver]], [[Awl]]) | spawn faster only | ✓ damage and spawn rate |
+| Fire puddles ([[Molotov]]), [[Light Saber]] deflect | – | – |
+
+So for weapons whose damage comes mostly from an effect (e.g. [[Torch]] or [[Flamethrower]] burning), the curse can still win, however many times you mechanize.
 - A curse rolls once. Meca needs the parts: 45 parts for 9 mechanizes, see [[Meca Rank Costs]].
 - Cursed weapons can't be mechanized ([[Meca#One mechanize]]).
 
