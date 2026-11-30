@@ -57,6 +57,8 @@ tags:
 
 **Weapons** [[Ghost Axe]] · [[Ghost Flint]] · [[Ghost Scepter]] · [[Scythe]]
 
+An [[Ammosaurus]] copying a Ghost weapon gains the weapon's "+1 stat every 20 kills" for you with its own kills; the copy doesn't count toward this set bonus.
+
 ## Explosive
 | Weapons held | Bonus |
 |---|---|

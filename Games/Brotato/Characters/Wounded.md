@@ -67,6 +67,7 @@ starting_weapons:
 %% col-break:60 %%
 ## Starting effects
 - Any hit that damages you kills you (`Die in one hit`)
+  - HP loss per second counts too: a [[Scythe]] (not banned) kills you within a second, and in endless [[Blood Donation]], [[Bloody Hand]] and [[Magma Boots]] come back. See [[Self-damage triggers on-hit effects every second]].
 - Speed +5 🧬
 - Harvesting +8 🧬
 - No mechanical effect, tooltip text only (`Wounded items explanation`)

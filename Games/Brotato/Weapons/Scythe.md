@@ -65,3 +65,10 @@ Lifesteal 103% → 208%
 %% col-end %%
 
 Cursed also adds the curse stat above. Meca adds +1 evolution and one picked stat per rank instead.
+
+## How it works
+- **Lose 3 HP per second** while you own a Scythe (`3` per Scythe). It ignores armor and dodge and doesn't give iframes.
+- **On hit `+3%` Damage** (until the wave ends) counts every time you take damage, and the self-damage counts too: you gain `+3%` Damage every second, `+180%` over a 60-second wave, more with several Scythes.
+- The bonus resets at wave start and end.
+- An [[Ammosaurus]] copying the Scythe doesn't make you lose HP and doesn't give the on-hit bonus: both are effects of owning the weapon. Checked in the code only (`player.gd` `take_damage`, `_on_LoseHealthTimer_timeout`).
+- **Never on [[Wounded]]:** its first HP-loss tick kills Wounded. More on-hit synergies: [[Self-damage triggers on-hit effects every second]].

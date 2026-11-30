@@ -4572,7 +4572,9 @@
    ]
   },
   "cursed_notes": [],
-  "after": {}
+  "after": {
+   "How it works": "\n- **Lose 3 HP per second** while you own a Scythe (`3` per Scythe). It ignores armor and dodge and doesn't give iframes.\n- **On hit `+3%` Damage** (until the wave ends) counts every time you take damage, and the self-damage counts too: you gain `+3%` Damage every second, `+180%` over a 60-second wave, more with several Scythes.\n- The bonus resets at wave start and end.\n- An [[Ammosaurus]] copying the Scythe doesn't make you lose HP and doesn't give the on-hit bonus: both are effects of owning the weapon. Checked in the code only (`player.gd` `take_damage`, `_on_LoseHealthTimer_timeout`).\n- **Never on [[Wounded]]:** its first HP-loss tick kills Wounded. More on-hit synergies: [[Self-damage triggers on-hit effects every second]].\n"
+  }
  },
  "Sharp Tooth": {
   "preamble": "---\ntags:\n  - brotato/weapon\n  - brotato/weapon/melee\n  - brotato/base-game\ntype: Melee\nclasses:\n  - Precise\n  - Primitive\nlowest_tier: 1\ndamage_lowest_tier: 5\ncooldown_lowest_tier: 1.14\ndlc: Base game\n---\n\n# Sharp Tooth\n\n[[Brotato]] › [[Weapons]] · **Melee** · Base game\n\n%% col-start %%\n%% col-break:60,b:blue-soft,sb:1,bc:blue %%\n**Weapon**\n**Classes** [[Weapon Classes#Precise|Precise]], [[Weapon Classes#Primitive|Primitive]] · **Tiers** 1–4 · shop odds: [[Weapon Rolls]] · [[Meca|mechanizable]] unless cursed or mutant\n%% col-break:40,b:green-soft,sb:1,bc:green %%\n**Starting weapon choice for** [[Archaeologist]], [[Baby]], [[Caveman]], [[Crazy]], [[Creature]], [[Demon]], [[Diver]], [[Fisherman]], [[Gladiator]], [[Lich]], [[Masochist]], [[Multitasker]], [[Poacher]], [[Romantic]], [[Sick]], [[Survivor]], [[Vagabond]], [[Vampire]], [[Wildling]]\n%% col-end %%",
