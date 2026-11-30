@@ -23,7 +23,7 @@
 ## Studium Ordner + Notes
 #### Ähnliche Schranke/ Sperrung wie bei ich Ordner um Daten der Uni nicht veröffentlichen/ zum Training geben zu können
 
-#### Tipps/ Wikis zum erklären verschiedener Themen. basierend auf Fakt Notizen und Beispielen via Uni Dateien oder goodnotes Notizbücher,…) als attachm
+#### Tipps/ Wikis zum erklären verschiedener Themen. basierend auf Fakt Notizen und Beispielen via Uni Dateien oder goodnotes Notizbücher,…) als attachments
 
 ## Ordner+Notes für Wissen aus Schule/ Ausbildung
-#### Ähnlich gedacht wie Studium Odner und Notizen -> mehr „Wissensberge“ aus Fakten (lerninhalte) und daraus bildenden Schlüssen, Tipps, Wikis
+#### Ähnlich gedacht wie Studium Odner und Notizen -> mehr „Wissensberge“ aus Fakten (lerninhalte) und daraus bildendende Schlüssen, Tipps, Wikis
