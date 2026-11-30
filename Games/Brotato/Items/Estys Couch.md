@@ -47,3 +47,6 @@ never_offered_to:
 | +2 Hp regeneration for every -1 Speed | `3 → 5` | copied |
 | Speed -20 | `-22 → -42` | removable |
 | Curse stat | added `+4 → 8` | |
+
+> [!warning] Mutation
+> A mutation can remove its `Speed −20` (public build; the beta blocks it). The regen comes from negative Speed, so that also costs up to `40` HP regen. Mutating Esty's Couch is a loss.

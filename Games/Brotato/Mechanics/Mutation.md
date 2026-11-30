@@ -70,3 +70,12 @@ copied = ceil(source value × scale)
 ## Step 4: the Tumor grows
 - Mutation counter +1.
 - The copied effect, if any. Same-type effects merge into one line.
+
+## How copies merge
+From `dlc_2_data.gd` `add_effect_to_tumor_effects`:
+- **Plain values** (stats, %): added.
+- **"Deal damage when …"** ([[Lucky]], [[Baby Elephant]], [[Cyberball]], [[Riposte]]): damage % **and** chance are added. Copying never stops, so past `100%` chance every copy adds damage: [[Tumor copies of chance damage stack without a cap]]. [[Lich]]'s heal damage can't be copied.
+- **Explosions:** merged by expected damage (`chance × damage`). Chance is capped at `100%`, the rest goes into damage. Death and consumable explosions stop being copied once your total chance is `100%`; only explode-on-hit damage is scaled by copy strength.
+- **Chance effects that saturate** (e.g. heal on kill or pickup, gold on crit kill, extra crate items): stop being copied once maxed.
+- **Copied at full value, ignoring copy strength:** [[Will O The Wisp]]'s burning kill stat, [[Poacher]]'s zone kill stat and [[Builder]]'s material conversion. All three need copy strength 0.7 (about −58 evolution) to be copied at all.
+- **Never copied:** price effects (items, weapons, rerolls), Hourglass, steals, weapon slots from upgrades and other one-off shop effects.
