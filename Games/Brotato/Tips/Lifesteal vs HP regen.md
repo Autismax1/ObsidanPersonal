@@ -11,7 +11,7 @@ applies_to:
 verified: code
 added: 2026-11-25
 ---
-# Lifesteal vs HP Regen
+# Lifesteal vs HP regen
 
 [[Brotato]] › [[Tips]]
 

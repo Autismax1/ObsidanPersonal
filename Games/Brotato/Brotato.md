@@ -59,11 +59,11 @@ Hidden values and rules read from the game's own scripts. Start at **[[Run Cheat
 %% col-break:50,b:accent-soft,sb:1,bc:accent %%
 ## Tips
 - [[Tips]]: strategy tips, one note each, with a sortable table
-- [[Lifesteal vs HP Regen]]: which healing stat to pick
-- [[Meca vs Mutation]]: which evolution side to play
-- [[Reset Without a Side by Wave 5]] · [[Mutation Runs - Only Buy Useful Items]] · [[Early Mutation for Nightmare]]
-- [[Kill Loot Aliens After Trees]] · [[Skip Low-Rolled Cursed Limited Items]]
-- Exploit: [[Reroll Locked Item Curses by Reloading]]
+- [[Lifesteal vs HP regen]]: which healing stat to pick
+- [[Meca vs mutation]]: which evolution side to play
+- [[Reset without a side by wave 5]] · [[Mutation runs - only buy useful items]] · [[Early mutation for Nightmare]]
+- [[Kill loot aliens after trees]] · [[Skip low-rolled cursed limited items]]
+- Exploit: [[Reroll locked item curses by reloading]]
 %% col-break:50,b:secondary,sb:1,bc:gray %%
 ## Other
 - [[Danger Levels]]

@@ -9,12 +9,12 @@ applies_to:
 verified: tested
 added: 2026-11-30
 ---
-# Early Mutation for Nightmare
+# Early mutation for Nightmare
 
 [[Brotato]] › [[Tips]]
 
 > [!tip]
-> Start mutating as early as possible (**wave 1 or 2**) and make sure the first copies are good ones: your character's effects plus only strong items ([[Mutation Runs - Only Buy Useful Items]]). This makes Nightmare (Danger 6) easier.
+> Start mutating as early as possible (**wave 1 or 2**) and make sure the first copies are good ones: your character's effects plus only strong items ([[Mutation runs - only buy useful items]]). This makes Nightmare (Danger 6) easier.
 
 ## Why
 - Every mutation gives the Tumor `−1` evolution, so an early start snowballs: more mutations, a more negative evolution, stronger copies ([[Mutation#Copy strength]]).
@@ -23,7 +23,7 @@ added: 2026-11-30
 
 ## Good with
 - Characters with strong copyable effects: effects marked 🧬 in your character's note ([[Characters]])
-- [[Reset Without a Side by Wave 5]]
+- [[Reset without a side by wave 5]]
 
 ## Bad with
 - Meca-only characters ([[Droid]]): mutation fruit does nothing

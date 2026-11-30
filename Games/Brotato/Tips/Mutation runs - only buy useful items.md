@@ -9,7 +9,7 @@ applies_to:
 verified: tested
 added: 2026-11-30
 ---
-# Mutation Runs - Only Buy Useful Items
+# Mutation runs - only buy useful items
 
 [[Brotato]] › [[Tips]]
 
@@ -24,7 +24,7 @@ added: 2026-11-30
 
 ## Good with
 - [[Variant]] (mutates at wave end on its own, and can mutate items as you buy them)
-- [[Early Mutation for Nightmare]]
+- [[Early mutation for Nightmare]]
 
 ## Bad with
-- Meca runs: there, items don't feed any copies, so normal shopping applies ([[Meca vs Mutation]])
+- Meca runs: there, items don't feed any copies, so normal shopping applies ([[Meca vs mutation]])

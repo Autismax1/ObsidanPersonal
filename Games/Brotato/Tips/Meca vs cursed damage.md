@@ -9,7 +9,7 @@ applies_to:
 verified: code
 added: 2026-11-30
 ---
-# Meca vs Cursed Damage
+# Meca vs cursed damage
 
 [[Brotato]] › [[Tips]]
 
@@ -49,8 +49,8 @@ The numbers above are the weapon's own hit. Meca boosts only **structures** amon
 | Fire puddles ([[Molotov]]), [[Light Saber]] deflect | – | – |
 
 So for weapons whose damage comes mostly from an effect (e.g. [[Torch]] or [[Flamethrower]] burning), the curse can still win, however many times you mechanize.
-- A curse rolls once. Meca needs the parts: 45 parts for 9 mechanizes, see [[Meca Rank Costs]].
+- A curse rolls once. Meca needs the parts: 45 parts for 9 mechanizes, see [[Meca rank costs]].
 - Cursed weapons can't be mechanized ([[Meca#One mechanize]]).
 
 ## Good with
-- [[Meca Rank Costs]], [[Meca vs Mutation]]
+- [[Meca rank costs]], [[Meca vs mutation]]

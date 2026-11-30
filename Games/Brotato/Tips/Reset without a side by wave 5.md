@@ -9,7 +9,7 @@ applies_to:
 verified: tested
 added: 2026-11-30
 ---
-# Reset Without a Side by Wave 5
+# Reset without a side by wave 5
 
 [[Brotato]] › [[Tips]]
 

@@ -34,7 +34,7 @@ crate = enemy crate chance × (1 + luck) × (1 + crate %) / (1 + crates dropped 
 ```
 - The second crate this wave is half as likely, the third a third.
 - Trees: 20% crate before the falloff.
-- Bosses drop a **legendary crate** (before endless).
+- Bosses and elites drop a **legendary crate** (before endless): elites are bosses in the code.
 - Dig sites can dig up crates, with their own falloff.
 
 ## Fruit

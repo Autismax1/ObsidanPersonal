@@ -4,7 +4,7 @@ tags:
 ---
 # Healing
 
-[[Brotato]] › Healing · tips: [[Lifesteal vs HP Regen]]
+[[Brotato]] › Healing · tips: [[Lifesteal vs HP regen]]
 
 > [!summary] At a glance
 > - **Lifesteal**: each hit has a lifesteal % chance to heal `1` HP (`2` while standing in a [[Doc Moth]] zone). Cooldown `0.1 s`, so max `10` HP/s. Damage doesn't matter.

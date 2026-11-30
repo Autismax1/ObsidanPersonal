@@ -34,7 +34,7 @@
 		{"id":"g_iw_1","type":"text","text":"**[[Weapons]]**\nall 95 weapons, stats per tier","x":-170,"y":750,"width":380,"height":70,"color":"2"},
 		{"id":"g_iw_2","type":"text","text":"**[[Weapon Classes]]**\nset bonuses for 2–6 weapons","x":-170,"y":834,"width":380,"height":70,"color":"2"},
 		{"id":"g_iw_0","type":"text","text":"**[[Items]]**\nall 294 item notes (282 sold in the shop) with cursed values","x":-170,"y":666,"width":380,"height":70,"color":"2"},
-		{"id":"g_tips_2","type":"text","text":"**[[Lifesteal vs HP Regen]]**\nwhich healing stat to pick","x":-170,"y":-590,"width":380,"height":70,"color":"5"},
+		{"id":"g_tips_2","type":"text","text":"**[[Lifesteal vs HP regen]]**\nwhich healing stat to pick","x":-170,"y":-590,"width":380,"height":70,"color":"5"},
 		{"id":"g_iw_3","type":"text","text":"**[[Structures and Pets]]**\nstats turrets and pets use","x":-170,"y":918,"width":380,"height":70},
 		{"id":"g_other_1","type":"text","text":"**[[About These Notes]]**\nhow these notes were made","x":720,"y":550,"width":380,"height":70}
 	],

@@ -7,7 +7,7 @@ applies_to: []
 verified: tested
 added: 2026-11-25
 ---
-# Weapon Price from Recycle Value
+# Weapon price from recycle value
 
 [[Brotato]] › [[Tips]]
 

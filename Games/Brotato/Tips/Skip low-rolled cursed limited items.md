@@ -10,7 +10,7 @@ applies_to:
 verified: tested
 added: 2026-11-30
 ---
-# Skip Low-Rolled Cursed Limited Items
+# Skip low-rolled cursed limited items
 
 [[Brotato]] › [[Tips]]
 

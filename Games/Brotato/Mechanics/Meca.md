@@ -55,7 +55,7 @@ Here Rn is the n-th mechanize of the weapon: it costs n parts and takes meca ran
 | Crit chance | 3 | 4 | 5 | 6 | 6 | 7 | 8 | 9 |
 | Melee | 2 | 3 | 4 | 5 | 5 | 6 | 7 | 8 |
 
-R1 matches a common level-up, R8 a legendary one. From the 9th mechanize on, the stat value stays at R8, but meca power (damage) keeps growing. Source: game code, and the 12 Nov 2026 *Balancing Patch* notes ("stat options … stop growing after rank 8"; damage bonus cut from +5% to +3% per meca power, extra piercing and bounce removed). Part costs: [[Meca Rank Costs]]. Could be off by 1 where rounding lands on exactly .5.
+R1 matches a common level-up, R8 a legendary one. From the 9th mechanize on, the stat value stays at R8, but meca power (damage) keeps growing. Source: game code, and the 12 Nov 2026 *Balancing Patch* notes ("stat options … stop growing after rank 8"; damage bonus cut from +5% to +3% per meca power, extra piercing and bounce removed). Part costs: [[Meca rank costs]]. Could be off by 1 where rounding lands on exactly .5.
 
 ## Combining and selling
 - **Combining** two meca weapons adds their power and parts, keeps the higher rank and merges stat bonuses. No new choice.

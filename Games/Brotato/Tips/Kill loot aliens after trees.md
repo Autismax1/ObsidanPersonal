@@ -9,7 +9,7 @@ applies_to:
 verified: tested
 added: 2026-11-30
 ---
-# Kill Loot Aliens After Trees
+# Kill loot aliens after trees
 
 [[Brotato]] › [[Tips]]
 

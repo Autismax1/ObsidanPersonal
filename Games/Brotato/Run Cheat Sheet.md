@@ -46,8 +46,8 @@ Each box below is the live "At a glance" of its note, so the numbers are stored 
 **[[Healing]]**
 ![[Healing#^glance]]
 %% col-break:50 %%
-**[[Lifesteal vs HP Regen]]**
-![[Lifesteal vs HP Regen#^glance]]
+**[[Lifesteal vs HP regen]]**
+![[Lifesteal vs HP regen#^glance]]
 %% col-end %%
 
 
@@ -75,8 +75,8 @@ Each box below is the live "At a glance" of its note, so the numbers are stored 
 ![[Evolved Enemies#^glance]]
 %% col-end %%
 
-**[[Meca vs Mutation]]**
-![[Meca vs Mutation#^glance]]
+**[[Meca vs mutation]]**
+![[Meca vs mutation#^glance]]
 
 
 ## Curse
