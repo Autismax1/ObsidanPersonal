@@ -8,7 +8,7 @@ tags:
 
 > [!summary] At a glance
 > - **Lifesteal**: each hit has a lifesteal % chance to heal `1` HP (`2` while standing in a [[Doc Moth]] zone). Cooldown `0.1 s`, so max `10` HP/s. Damage doesn't matter.
-> - **HP regen**: `1` HP every `5s / (1 + (regen − 1)/2.25)`, whether you hit anything or not. `10` regen = `1` HP/s.
+> - **HP regen**: `1` HP every `5s / (1 + (regen − 1)/2.25)`, whether you hit anything or not. `10` regen = `1` HP/s, no cap.
 
 ^glance
 
@@ -32,6 +32,25 @@ tags:
 - Grows in a straight line: every +2.25 regen adds 0.2 HP/s.
 - 0 or negative regen: no regeneration at all.
 - "Bonus HP regen below X% health" effects multiply the amount per tick.
+- **No cap:** HP per second is `(regen + 1.25) / 11.25`, e.g. `9` HP/s at 100 regen, `18` at 200. Very short intervals still count every tick.
+- [[Doc Moth]] zones add `+100%` each while below full HP, stacking.
+
+## Torture
+- [[Torture]] (max 1) replaces all other healing: while you have it, regen, lifesteal, fruit and every heal item do nothing.
+- It heals its own value every second instead: `5` HP/s, cursed `6 → 11`. HP regen and Doc Moth don't change it.
+- So Torture is only better when your other healing is below its value.
+
+## Heal-on-event items
+Each roll heals `1` HP, with no cooldown and no cap. Chances add up per copy.
+
+| Item | Heals 1 HP when | Chance per copy (cursed) | Max copies | Best total |
+|---|---|---|---|---|
+| [[Cute Monkey]] | you pick up a material | `8%` (`9 → 17%`) | 13 | `100%` from 13 copies (6 at best cursed roll) |
+| [[Goblet]] | you kill an enemy | `15%` (`17 → 32%`) | 3 | `45%`, cursed up to `96%` |
+| [[Tentacle]] | you kill with a crit | `20%` (`22 → 42%`) | 5 | `100%` |
+
+- They scale with materials picked up or kills per second, so they can outheal the lifesteal cap of 10 HP/s in dense waves.
+- Torture blocks them too.
 
 ## Characters that can't use one of them
 See the table in [[Characters]] (banned item groups and banned meca stats). For example [[Golem]], [[Druid]] and [[Veteran]] lose lifesteal and regen items, and [[Vampire]] loses regen.
