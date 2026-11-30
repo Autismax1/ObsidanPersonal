@@ -61,3 +61,25 @@ Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 | Spawn turret every killed enemies … · scaling | `×1.10 → ×2.10` | `×1.10 → ×2.10` | `×1.10 → ×2.10` | `×1.10 → ×2.10` |
 | Turret damage taken · damage | `9 → 17` | `9 → 17` | `9 → 17` | `9 → 17` |
 | Turret damage taken · scaling | `×1.10 → ×2.10` | `×1.10 → ×2.10` | `×1.10 → ×2.10` | `×1.10 → ×2.10` |
+
+## Cursed vs Meca
+Weapon stats only. **Cursed** worst (+10%) → best (+110%) roll, see [[Curse#Curse strength]]. **Meca** rank 1 (power 1, how shop meca weapons arrive) → rank 8 (power 36, 36 parts total), see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
+
+| Tier | Stat | Base | Cursed worst → best | Meca R1 → R8 |
+|---|---|---|---|---|
+| 1 | Damage | **14** | `16 → 30` | `15 → 30` |
+| 1 | Scaling Engineering | 100% | 110% → 210% | 103% → 208% |
+| 1 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
+| 2 | Damage | **18** | `20 → 38` | `19 → 38` |
+| 2 | Scaling Engineering | 100% | 110% → 210% | 103% → 208% |
+| 2 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
+| 3 | Damage | **23** | `26 → 49` | `24 → 48` |
+| 3 | Scaling Engineering | 100% | 110% → 210% | 103% → 208% |
+| 3 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
+| 4 | Damage | **28** | `31 → 59` | `29 → 59` |
+| 4 | Scaling Engineering | 100% | 110% → 210% | 103% → 208% |
+| 4 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
+
+**Max damage (tier 4):** cursed best `59` · meca R8 `59`. Meca has no cap: R10 (55 parts) `75`, R12 (78 parts) `94`.
+
+Cursed also adds a curse stat and boosts effects (see [[#Cursed]]). Meca adds +1 evolution and a picked stat per rank instead.

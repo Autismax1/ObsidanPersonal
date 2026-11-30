@@ -69,3 +69,25 @@ Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 | Carbon bow ranged | `2 → 3` | `2 → 3` | `3 → 5` | `3 → 5` |
 | Burning | `0` | `0` | `0` | `0` |
 | Carbon bow engineering | `3 → 5` | `4 → 7` | `5 → 9` | `6 → 11` |
+
+## Cursed vs Meca
+Weapon stats only. **Cursed** worst (+10%) → best (+110%) roll, see [[Curse#Curse strength]]. **Meca** rank 1 (power 1, how shop meca weapons arrive) → rank 8 (power 36, 36 parts total), see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
+
+| Tier | Stat | Base | Cursed worst → best | Meca R1 → R8 |
+|---|---|---|---|---|
+| 1 | Damage | **10** | `11 → 21` | `11 → 21` |
+| 1 | Scaling Ranged damage | 70% | 77% → 147% | 72% → 146% |
+| 1 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
+| 2 | Damage | **12** | `14 → 26` | `13 → 25` |
+| 2 | Scaling Ranged damage | 85% | 94% → 178% | 88% → 177% |
+| 2 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
+| 3 | Damage | **15** | `17 → 32` | `16 → 32` |
+| 3 | Scaling Ranged damage | 100% | 110% → 210% | 103% → 208% |
+| 3 | Crit damage | ×1.8 | ×1.8 → ×2.1 | ×1.8 → ×3 |
+| 4 | Damage | **18** | `20 → 38` | `19 → 38` |
+| 4 | Scaling Ranged damage | 110% | 121% → 231% | 113% → 229% |
+| 4 | Crit damage | ×1.8 | ×1.8 → ×2.1 | ×1.8 → ×3 |
+
+**Max damage (tier 4):** cursed best `38` · meca R8 `38`. Meca has no cap: R10 (55 parts) `48`, R12 (78 parts) `61`.
+
+Cursed also adds a curse stat and boosts effects (see [[#Cursed]]). Meca adds +1 evolution and a picked stat per rank instead.

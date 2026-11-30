@@ -47,3 +47,25 @@ Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 |---|---|---|
 | weapon · Lifesteal | `16% → 32%` | `33% → 63%` |
 | Bonus current health damage | `11 → 21` | `22 → 42` |
+
+## Cursed vs Meca
+Weapon stats only. **Cursed** worst (+10%) → best (+110%) roll, see [[Curse#Curse strength]]. **Meca** rank 1 (power 1, how shop meca weapons arrive) → rank 8 (power 36, 36 parts total), see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
+
+| Tier | Stat | Base | Cursed worst → best | Meca R1 → R8 |
+|---|---|---|---|---|
+| 3 | Damage | **10** | `11 → 21` | `11 → 21` |
+| 3 | Scaling Melee damage | 75% | 82% → 158% | 77% → 156% |
+| 3 | Scaling Engineering | 75% | 82% → 158% | 77% → 156% |
+| 3 | Scaling Lifesteal | 75% | 82% → 158% | 77% → 156% |
+| 3 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
+| 3 | Lifesteal | 15% | 17% → 32% | 15% → 31% |
+| 4 | Damage | **20** | `22 → 42` | `21 → 42` |
+| 4 | Scaling Melee damage | 100% | 110% → 210% | 103% → 208% |
+| 4 | Scaling Engineering | 100% | 110% → 210% | 103% → 208% |
+| 4 | Scaling Lifesteal | 100% | 110% → 210% | 103% → 208% |
+| 4 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
+| 4 | Lifesteal | 30% | 33% → 63% | 31% → 62% |
+
+**Max damage (tier 4):** cursed best `42` · meca R8 `42`. Meca has no cap: R10 (55 parts) `53`, R12 (78 parts) `67`.
+
+Cursed also adds a curse stat and boosts effects (see [[#Cursed]]). Meca adds +1 evolution and a picked stat per rank instead.

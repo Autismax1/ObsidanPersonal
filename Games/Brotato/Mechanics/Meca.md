@@ -67,3 +67,104 @@ chance = 81% × (1 − 1/(1 + evolution/70))     (evolution > 0)
 - About 10% at +10, 24% at +30, 40% at +70.
 - Arrives at rank 1. You pick its stat before buying.
 - With both DLCs, the higher of evolution and curse rolls first. An item can't be both. See [[Curse#Curse chance]].
+
+## Max damage per weapon
+Top tier, base damage before your stats. Cursed best = +110% roll. Meca R8 = 36 parts, R12 = 78 parts; meca power has no cap. Per-tier detail in each weapon's **Cursed vs Meca** section.
+
+| Weapon | Top tier | Base | Cursed best | Meca R8 | Meca R12 |
+|---|---|---|---|---|---|
+| [[Obliterator]] | 4 | 400 | 840 | **832** | 1336 |
+| [[War Hammer]] | 4 | 200 | 420 | **416** | 668 |
+| [[Excalibur]] | 4 | 200 | 420 | **416** | 668 |
+| [[Scythe]] | 4 | 150 | 315 | **312** | 501 |
+| [[Brick]] | 4 | 120 | 252 | **250** | 401 |
+| [[Hammer]] | 4 | 120 | 252 | **250** | 401 |
+| [[Plasma Sledgehammer]] | 4 | 120 | 252 | **250** | 401 |
+| [[Nuclear Launcher]] | 4 | 120 | 252 | **250** | 401 |
+| [[Particle Accelerator]] | 4 | 120 | 252 | **250** | 401 |
+| [[Tranq Rifle]] | 4 | 120 | 252 | **250** | 401 |
+| [[Anchor]] | 4 | 110 | 231 | **229** | 368 |
+| [[Mace]] | 4 | 100 | 210 | **208** | 334 |
+| [[Cestus]] | 4 | 100 | 210 | **208** | 334 |
+| [[Dextroyer]] | 4 | 100 | 210 | **208** | 334 |
+| [[Laser Gun]] | 4 | 100 | 210 | **208** | 334 |
+| [[Captains Sword]] | 4 | 80 | 168 | **167** | 268 |
+| [[Trident]] | 4 | 80 | 168 | **167** | 268 |
+| [[Flaming Brass Knuckles]] | 4 | 80 | 168 | **167** | 268 |
+| [[Power Fist]] | 4 | 80 | 168 | **167** | 268 |
+| [[Rocket Launcher]] | 4 | 80 | 168 | **167** | 268 |
+| [[Sniper Gun]] | 4 | 80 | 168 | **167** | 268 |
+| [[Meat Tenderizer]] | 4 | 75 | 158 | **156** | 251 |
+| [[Thunder Sword]] | 4 | 75 | 158 | **156** | 251 |
+| [[Blunderbuss]] | 4 | 70 | 147 | **146** | 234 |
+| [[Rock]] | 4 | 70 | 147 | **146** | 234 |
+| [[Shovel]] | 4 | 68 | 143 | **142** | 228 |
+| [[Sword]] | 4 | 65 | 137 | **136** | 218 |
+| [[Fist]] | 4 | 64 | 135 | **134** | 214 |
+| [[Cacti Club]] | 4 | 60 | 126 | **125** | 201 |
+| [[Spear]] | 4 | 60 | 126 | **125** | 201 |
+| [[Bloody Vorpal]] | 4 | 55 | 116 | **115** | 184 |
+| [[Jousting Lance]] | 4 | 50 | 105 | **104** | 167 |
+| [[Pistol]] | 4 | 50 | 105 | **104** | 167 |
+| [[Hatchet]] | 4 | 45 | 95 | **94** | 151 |
+| [[Ghost Axe]] | 4 | 40 | 84 | **84** | 134 |
+| [[Icicle]] | 4 | 40 | 84 | **84** | 134 |
+| [[Revolver]] | 4 | 40 | 84 | **84** | 134 |
+| [[Light Saber]] | 4 | 38 | 80 | **80** | 127 |
+| [[Rail Gun]] | 4 | 35 | 74 | **73** | 117 |
+| [[Sticky Grenade]] | 4 | 35 | 74 | **73** | 117 |
+| [[Boomerang]] | 4 | 34 | 72 | **71** | 114 |
+| [[Flail]] | 4 | 32 | 68 | **67** | 107 |
+| [[Hiking Stick]] | 4 | 30 | 63 | **63** | 101 |
+| [[Grenade Launcher]] | 4 | 30 | 63 | **63** | 101 |
+| [[Chopper]] | 4 | 30 | 63 | **63** | 101 |
+| [[Thief Dagger]] | 4 | 30 | 63 | **63** | 101 |
+| [[Fighting Stick]] | 4 | 30 | 63 | **63** | 101 |
+| [[Plank]] | 4 | 30 | 63 | **63** | 101 |
+| [[Spiky Shield]] | 4 | 30 | 63 | **63** | 101 |
+| [[Ghost Scepter]] | 4 | 30 | 63 | **63** | 101 |
+| [[Medical Gun]] | 4 | 30 | 63 | **63** | 101 |
+| [[Crowbar]] | 4 | 28 | 59 | **59** | 94 |
+| [[Spoon]] | 4 | 25 | 53 | **52** | 84 |
+| [[Awl]] | 4 | 25 | 53 | **52** | 84 |
+| [[Circular Saw]] | 4 | 25 | 53 | **52** | 84 |
+| [[Claw]] | 4 | 25 | 53 | **52** | 84 |
+| [[Knife]] | 4 | 25 | 53 | **52** | 84 |
+| [[Pruner]] | 4 | 25 | 53 | **52** | 84 |
+| [[Shredder]] | 4 | 25 | 53 | **52** | 84 |
+| [[Wrench]] | 4 | 24 | 51 | **50** | 81 |
+| [[Whip]] | 4 | 21 | 45 | **44** | 71 |
+| [[Chainsaw]] | 4 | 20 | 42 | **42** | 67 |
+| [[Harpoon Gun]] | 4 | 20 | 42 | **42** | 67 |
+| [[Javelin]] | 4 | 20 | 42 | **42** | 67 |
+| [[Ghost Flint]] | 4 | 20 | 42 | **42** | 67 |
+| [[Scissors]] | 4 | 20 | 42 | **42** | 67 |
+| [[Screwdriver]] | 4 | 20 | 42 | **42** | 67 |
+| [[Fireball]] | 4 | 20 | 42 | **42** | 67 |
+| [[Slingshot]] | 4 | 20 | 42 | **42** | 67 |
+| [[Carbon Bow]] | 4 | 18 | 38 | **38** | 61 |
+| [[Lute]] | 4 | 16 | 34 | **34** | 54 |
+| [[Sickle]] | 4 | 15 | 32 | **32** | 51 |
+| [[Flute]] | 4 | 15 | 32 | **32** | 51 |
+| [[Lightning Shiv]] | 4 | 15 | 32 | **32** | 51 |
+| [[Sharp Tooth]] | 4 | 15 | 32 | **32** | 51 |
+| [[Shuriken]] | 4 | 15 | 32 | **32** | 51 |
+| [[Taser]] | 4 | 14 | 30 | **30** | 47 |
+| [[Stick]] | 4 | 12 | 26 | **25** | 41 |
+| [[Molotov]] | 4 | 12 | 26 | **25** | 41 |
+| [[Blowgun]] | 4 | 11 | 24 | **23** | 37 |
+| [[Drill]] | 4 | 10 | 21 | **21** | 34 |
+| [[Combat Shotgun]] | 4 | 10 | 21 | **21** | 34 |
+| [[Crossbow]] | 1 | 10 | 21 | **21** | 34 |
+| [[Gatling Laser]] | 4 | 10 | 21 | **21** | 34 |
+| [[Potato Thrower]] | 4 | 10 | 21 | **21** | 34 |
+| [[Double Barrel Shotgun]] | 4 | 9 | 19 | **19** | 31 |
+| [[Smg]] | 4 | 8 | 17 | **17** | 27 |
+| [[Machinegun]] | 4 | 6 | 13 | **13** | 21 |
+| [[Pan Flute]] | 4 | 6 | 13 | **13** | 21 |
+| [[Minigun]] | 4 | 5 | 11 | **11** | 17 |
+| [[Chain Gun]] | 4 | 2 | 5 | **5** | 7 |
+| [[Hand]] | 4 | 1 | 3 | **3** | 4 |
+| [[Torch]] | 4 | 1 | 3 | **3** | 4 |
+| [[Flamethrower]] | 4 | 1 | 3 | **3** | 4 |
+| [[Wand]] | 4 | 1 | 3 | **3** | 4 |

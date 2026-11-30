@@ -54,3 +54,25 @@ Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 |---|---|---|---|
 | weapon · Piercing | `3 → 3` | `3 → 3` | `3 → 3` |
 | Reload when pickup gold | `2 → 3` | `2 → 3` | `2 → 3` |
+
+## Cursed vs Meca
+Weapon stats only. **Cursed** worst (+10%) → best (+110%) roll, see [[Curse#Curse strength]]. **Meca** rank 1 (power 1, how shop meca weapons arrive) → rank 8 (power 36, 36 parts total), see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
+
+| Tier | Stat | Base | Cursed worst → best | Meca R1 → R8 |
+|---|---|---|---|---|
+| 2 | Damage | **22** | `25 → 47` | `23 → 46` |
+| 2 | Scaling Ranged damage | 110% | 121% → 231% | 113% → 229% |
+| 2 | Crit damage | ×2 | ×2 → ×2.4 | ×2 → ×3.4 |
+| 2 | Piercing | 2 | 3 → 3 | 2 (no change) |
+| 3 | Damage | **45** | `50 → 95` | `47 → 94` |
+| 3 | Scaling Ranged damage | 135% | 149% → 284% | 139% → 281% |
+| 3 | Crit damage | ×2.2 | ×2.3 → ×2.7 | ×2.3 → ×3.9 |
+| 3 | Piercing | 2 | 3 → 3 | 2 (no change) |
+| 4 | Damage | **70** | `77 → 147` | `73 → 146` |
+| 4 | Scaling Ranged damage | 175% | 193% → 368% | 180% → 364% |
+| 4 | Crit damage | ×2.5 | ×2.5 → ×3 | ×2.5 → ×4.3 |
+| 4 | Piercing | 2 | 3 → 3 | 2 (no change) |
+
+**Max damage (tier 4):** cursed best `147` · meca R8 `146`. Meca has no cap: R10 (55 parts) `186`, R12 (78 parts) `234`.
+
+Cursed also adds a curse stat and boosts effects (see [[#Cursed]]). Meca adds +1 evolution and a picked stat per rank instead.

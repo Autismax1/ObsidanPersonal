@@ -54,3 +54,25 @@ Worst → best roll, see [[Curse#Curse strength]]. Each effect rolls on its own.
 | Effect | Tier 1 | Tier 2 | Tier 3 | Tier 4 |
 |---|---|---|---|---|
 | Bounce on crit | `2 → 3` | `3 → 5` | `4 → 7` | `5 → 9` |
+
+## Cursed vs Meca
+Weapon stats only. **Cursed** worst (+10%) → best (+110%) roll, see [[Curse#Curse strength]]. **Meca** rank 1 (power 1, how shop meca weapons arrive) → rank 8 (power 36, 36 parts total), see [[Meca#Meca power]]. A weapon is cursed **or** meca, never both.
+
+| Tier | Stat | Base | Cursed worst → best | Meca R1 → R8 |
+|---|---|---|---|---|
+| 1 | Damage | **7** | `8 → 15` | `8 → 15` |
+| 1 | Scaling Melee damage | 25% | 28% → 52% | 26% → 52% |
+| 1 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
+| 2 | Damage | **9** | `10 → 19` | `10 → 19` |
+| 2 | Scaling Melee damage | 34% | 37% → 71% | 35% → 71% |
+| 2 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
+| 3 | Damage | **11** | `13 → 24` | `12 → 23` |
+| 3 | Scaling Melee damage | 42% | 46% → 88% | 43% → 87% |
+| 3 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
+| 4 | Damage | **15** | `17 → 32` | `16 → 32` |
+| 4 | Scaling Melee damage | 50% | 55% → 105% | 52% → 104% |
+| 4 | Crit damage | ×1.5 | ×1.5 → ×1.8 | ×1.5 → ×2.6 |
+
+**Max damage (tier 4):** cursed best `32` · meca R8 `32`. Meca has no cap: R10 (55 parts) `40`, R12 (78 parts) `51`.
+
+Cursed also adds a curse stat and boosts effects (see [[#Cursed]]). Meca adds +1 evolution and a picked stat per rank instead.
