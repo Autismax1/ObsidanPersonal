@@ -48,5 +48,9 @@
 		{"id":"e_g_drops","fromNode":"hub","fromSide":"bottom","toNode":"g_drops","toSide":"top"},
 		{"id":"e_g_iw","fromNode":"hub","fromSide":"left","toNode":"g_iw","toSide":"left"},
 		{"id":"e_g_other","fromNode":"hub","fromSide":"right","toNode":"g_other","toSide":"left"}
-	]
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
 }
