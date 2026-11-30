@@ -28,10 +28,12 @@ added: 2026-11-30
 | 15 | `42` | `40 − 10 = 30` |
 | 20 | `53` | `50 − 12 = 38` |
 
-Before items price %, weapons price % and recycling gains %. Recycling gains lower the recycle route further.
+Before items price %, weapons price % and recycling gains %.
+
+- **Recycling gains** make both routes cheaper: they raise the recycle refund (up to `100%`) and lower the dismantle price ([[Prices and Rerolls#Dismantle (Primal Dread)]]). With [[Entrepreneur]] and [[Recycling Machine]] (`+60%`), a base-10 meca weapon at wave 20 costs `50 − 42 = 8` per part, a dismantle `21`.
 
 ## Good with
-- Recycling gains
+- [[Entrepreneur]], [[Recycling Machine]]
 - Positive evolution: meca weapons only appear in the shop then ([[Meca#Meca weapons in the shop]])
 
 ## Bad with

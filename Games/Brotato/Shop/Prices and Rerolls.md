@@ -21,6 +21,7 @@ tags:
 
 ## Reroll price
 - Reroll price % reduces it, down to 10% at most.
+- **Level-up rerolls** use the same formula with their own count, which runs over all level-ups of one end-of-wave screen. They don't raise the shop's reroll price.
 - **Empty shop:** when no item is left (bought, stolen, dismantled or banned), the next reroll is free and doesn't raise the reroll price. Locked items count as filled slots.
 
 ## Recycling
@@ -28,4 +29,10 @@ tags:
 - Selling a meca weapon also refunds every meca part spent on it. See [[Meca]].
 
 ## Dismantle (Primal Dread)
-- Pay gold (base 11, scales with wave) to turn a shop weapon into **1 meca part**. See [[Evolution Drops#Meca parts]].
+- Pay gold to turn a shop weapon into **1 meca part**. See [[Evolution Drops#Meca parts]].
+```
+price = max(1, round(price(11, wave) × (1 + dismantle price %) × (1 − recycling gains %)))
+```
+- `price(11, wave)` is the item price formula with base 11, so items price % and weapons price % apply too.
+- **Recycling gains also lower it:** [[Entrepreneur]] (`+25%`) and [[Recycling Machine]] (`+35%`) together give `×0.4`. [[Titanium Excess]] is `−25%` dismantle price each, max 3.
+- Wave 20: `53` base, `21` with both recycling gains, `13` with 3 Titanium Excess, `5` with all of them.

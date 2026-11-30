@@ -25,4 +25,4 @@ added: 2026-11-25
 
 ## Bad with
 - Recycling gains % (e.g. from [[Entrepreneur]]): recycling then pays `25% + gains`, so divide by that instead of multiplying by 4.
-- Endless mode: past the last wave, the recycle value ignores your items price %, so the ×4 no longer matches.
+- Endless mode: past the last wave, the recycle value ignores your items price % and the endless price factor `×(1 + f/5)`. Shop price is then about `4 × (1 + f/5) ×` recycle value: `×4.9` at wave 30, `×9` at wave 40, `×23` at wave 50 ([[Endless]]).

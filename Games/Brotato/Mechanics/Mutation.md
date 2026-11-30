@@ -32,7 +32,7 @@ tags:
 ## Step 3: remove or copy
 The game builds two lists:
 - **Removable:** negative effects on the picked item. Characters have none.
-- **Copyable:** positive effects on **all** your items, including your character, but not the Tumor.
+- **Copyable:** positive effects on **all** your items, including your character, but not the Tumor. Cursed items count too: a copy takes the effect's current value, curse boost included, before scaling down.
 
 If both lists have entries, it flips a **coin**:
 - **Remove:** one random downside is deleted and the item becomes mutant.
