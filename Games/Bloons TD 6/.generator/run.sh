@@ -1,7 +1,7 @@
 #!/bin/sh
 # Regenerate the Bloons TD 6 notes from the installed game.
 # usage: PY=<python with UnityPy capstone pefile> run.sh <game dir> <work dir> <vault "Bloons TD 6" folder> <game version>
-# <work dir>/out/meta_bundle.json must exist first (REA: inspect_il2cpp_metadata + export_evidence_bundle, see About these Notes).
+# <work dir>/out/meta_bundle.json must exist first (REA: inspect_il2cpp_metadata + export_evidence_bundle, see About Bloons TD 6).
 set -e
 PY=${PY:-python3}
 G=$(cd "$(dirname "$0")" && pwd)

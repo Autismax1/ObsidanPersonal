@@ -2,7 +2,7 @@
 tags:
   - brotato
 ---
-# About These Notes
+# About Brotato
 
 [[Brotato]] › About
 

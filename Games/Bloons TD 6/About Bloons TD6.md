@@ -2,7 +2,7 @@
 tags:
   - btd6
 ---
-# About theseNotes
+# About Bloons TD 6
 
 [[Bloons TD 6]] › About
 
