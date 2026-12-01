@@ -40,6 +40,7 @@ Stats read from the game's own data file (version 57.4): every tower, upgrade, h
 - Paragons: [[Aim paragons at a multiple of 20 degrees]] · [[Geraldo's totems are the cheapest paragon power]]
 - Support: [[One village covers every bloon type and camo]] · [[Embrittlement lets sharp towers pop camo leads]]
 - Bloons: [[Cheap towers that pop camo DDTs]]
+- Economy: [[Buy Geraldo's action figure as early as possible]] · [[Discounts and free upgrades don't raise sell value]]
 %% col-end %%
 
 %% col-start %%

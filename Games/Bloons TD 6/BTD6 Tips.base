@@ -44,7 +44,9 @@ views:
     name: Not tested in a game
     filters:
       and:
-        - verified == "data"
+        - or:
+            - verified == "data"
+            - verified == "code"
     order:
       - file.name
       - impact

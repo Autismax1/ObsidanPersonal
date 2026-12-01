@@ -12,7 +12,7 @@ These rules apply to every change in `Games/Bloons TD 6/`.
 
 ## Tips
 - Folder `Tips/`, template `_Templates/Games – BTD6 Tip.md`. Title and file in sentence case (first word and proper nouns only).
-- Frontmatter: `tags` (`btd6/tip`, `btd6/tip/<topic>`, `btd6/tip/exploit` for bug or reload tips), `topic`, `applies_to` (never empty), `verified` (`data` / `tested` / `community`), `impact` (`core` / `build` / `niche`), `added`.
+- Frontmatter: `tags` (`btd6/tip`, `btd6/tip/<topic>`, `btd6/tip/exploit` for bug or reload tips), `topic`, `applies_to` (never empty), `verified` (`data` / `code` / `tested` / `community`), `impact` (`core` / `build` / `niche`), `added`.
 - Only non-obvious, usable advice; basic mechanics belong in the reference notes. Every number must come from these notes (link them) or say where it comes from.
 - Style like Brotato tips: a short tip box, **Why** bullets with numbers and links, **Good with** / **Bad with** with links to towers, heroes and bloons. No filler, no questions.
 - New tips: add them to the Tips list in `Bloons TD 6.md` and `BTD6 Tips.md`.
