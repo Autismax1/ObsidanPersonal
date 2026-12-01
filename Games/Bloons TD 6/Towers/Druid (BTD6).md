@@ -1003,10 +1003,21 @@ What a crosspath adds compared with the same tier without it; x-2 includes x-1 (
 %% col-break:78 %%
 **Root of all Nature** · **$475,000** · E $403,750 · H $513,000 · I $570,000
 *That from which all life branches.*
-Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.
+Needs a 5xx, x5x and xx5 of this tower on the map. Degree 1–100 comes from what it absorbs: cash spent on other towers of this type, extra tier 5s, their damage and income, and Geraldo's Paragon Power Totems. How it works: [[Paragons]].
 %% col-break:22 %%
 ![[BTD6 Druid (BTD6) Paragon.png|180]]
 %% col-end %%
+
+**At key degrees** (main attack; cash = Medium price, via other absorbed towers / via the slider, capped at 80,000 power)
+
+| Degree | Power | Damage | Pierce | Cooldown | vs bosses | vs elite | Cash via towers / slider |
+|---|---|---|---|---|---|---|---|
+| **1** | 0 | 70 | 3 | 0.5s | ×1 | ×2 | — |
+| **20** | 11,032 | 84.3 | 4.9 | 0.3823s | ×1.25 | ×2.5 | $262,010 / $275,111 |
+| **40** | 31,360 | 100.3 | 7.9 | 0.3467s | ×1.5 | ×3 | $744,800 / $782,040 |
+| **60** | 66,387 | 116.3 | 9.9 | 0.324s | ×1.75 | ×3.5 | $1,576,691 / $1,655,526 |
+| **80** | 120,115 | 132.3 | 12.9 | 0.3071s | ×2 | ×4 | over the cash cap |
+| **100** | 200,000 | 150 | 16 | 0.2934s | ×2.25 | ×4.5 | over the cash cap |
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 50

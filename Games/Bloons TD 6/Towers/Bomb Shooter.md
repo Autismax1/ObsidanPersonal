@@ -779,10 +779,21 @@ What a crosspath adds compared with the same tier without it; x-2 includes x-1 (
 %% col-break:78 %%
 **Ballistic Obliteration Missile Bunker** · **$650,000** · E $552,500 · H $702,000 · I $780,000
 *Cluster explosions, anti-MOAB explosions, Bloon stunning explosions, knockback explosions. BOMB has it all!*
-Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.
+Needs a 5xx, x5x and xx5 of this tower on the map. Degree 1–100 comes from what it absorbs: cash spent on other towers of this type, extra tier 5s, their damage and income, and Geraldo's Paragon Power Totems. How it works: [[Paragons]].
 %% col-break:22 %%
 ![[BTD6 Bomb Shooter Paragon.png|180]]
 %% col-end %%
+
+**At key degrees** (main attack; cash = Medium price, via other absorbed towers / via the slider, capped at 80,000 power)
+
+| Degree | Power | Damage | Pierce | Cooldown | vs bosses | vs elite | Cash via towers / slider |
+|---|---|---|---|---|---|---|---|
+| **1** | 0 | 250 | 80 | 4.3s | ×1 | ×2 | — |
+| **20** | 11,032 | 298.5 | 96.9 | 3.288s | ×1.25 | ×2.5 | $358,540 / $376,467 |
+| **40** | 31,360 | 350.5 | 114.9 | 2.982s | ×1.5 | ×3 | $1,019,200 / $1,070,160 |
+| **60** | 66,387 | 402.5 | 132.9 | 2.787s | ×1.75 | ×3.5 | $2,157,578 / $2,265,456 |
+| **80** | 120,115 | 454.5 | 150.9 | 2.641s | ×2 | ×4 | over the cash cap |
+| **100** | 200,000 | 510 | 170 | 2.523s | ×2.25 | ×4.5 | over the cash cap |
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 68

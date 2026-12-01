@@ -1251,10 +1251,21 @@ What a crosspath adds compared with the same tier without it; x-2 includes x-1 (
 %% col-break:78 %%
 **Goliath Doomship** · **$900,000** · E $765,000 · H $972,000 · I $1,080,000
 *A flying shadow of darkness spells Bloon obliteration.*
-Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.
+Needs a 5xx, x5x and xx5 of this tower on the map. Degree 1–100 comes from what it absorbs: cash spent on other towers of this type, extra tier 5s, their damage and income, and Geraldo's Paragon Power Totems. How it works: [[Paragons]].
 %% col-break:22 %%
 ![[BTD6 Monkey Ace Paragon.png|180]]
 %% col-end %%
+
+**At key degrees** (main attack; cash = Medium price, via other absorbed towers / via the slider, capped at 80,000 power)
+
+| Degree | Power | Damage | Pierce | Cooldown | vs bosses | vs elite | Cash via towers / slider |
+|---|---|---|---|---|---|---|---|
+| **1** | 0 | 200 | 35 | 0.66s | ×1 | ×2 | — |
+| **20** | 11,032 | 239 | 42.9 | 0.5046s | ×1.25 | ×2.5 | $496,440 / $521,262 |
+| **40** | 31,360 | 281 | 51.9 | 0.4577s | ×1.5 | ×3 | $1,411,200 / $1,481,760 |
+| **60** | 66,387 | 323 | 60.9 | 0.4277s | ×1.75 | ×3.5 | $2,987,415 / $3,136,786 |
+| **80** | 120,115 | 365 | 69.9 | 0.4054s | ×2 | ×4 | over the cash cap |
+| **100** | 200,000 | 410 | 80 | 0.3873s | ×2.25 | ×4.5 | over the cash cap |
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 22

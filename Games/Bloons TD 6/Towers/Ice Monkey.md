@@ -1136,10 +1136,21 @@ What a crosspath adds compared with the same tier without it; x-2 includes x-1 (
 %% col-break:78 %%
 **Herald of Everfrost** · **$300,000** · E $255,000 · H $324,000 · I $360,000
 *As the eternal frost descends and cold reigns supreme, even the baddest of Bloons are helpless against its icy grasp.*
-Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.
+Needs a 5xx, x5x and xx5 of this tower on the map. Degree 1–100 comes from what it absorbs: cash spent on other towers of this type, extra tier 5s, their damage and income, and Geraldo's Paragon Power Totems. How it works: [[Paragons]].
 %% col-break:22 %%
 ![[BTD6 Ice Monkey Paragon.png|180]]
 %% col-end %%
+
+**At key degrees** (main attack; cash = Medium price, via other absorbed towers / via the slider, capped at 80,000 power)
+
+| Degree | Power | Damage | Pierce | Cooldown | vs bosses | vs elite | Cash via towers / slider |
+|---|---|---|---|---|---|---|---|
+| **1** | 0 | 600 | 500 | 4s | ×1 | ×2 | — |
+| **20** | 11,032 | 715 | 596.9 | 3.058s | ×1.25 | ×2.5 | $165,480 / $173,754 |
+| **40** | 31,360 | 837 | 698.9 | 2.774s | ×1.5 | ×3 | $470,400 / $493,920 |
+| **60** | 66,387 | 959 | 799.9 | 2.592s | ×1.75 | ×3.5 | $995,805 / $1,045,595 |
+| **80** | 120,115 | 1081 | 902.9 | 2.457s | ×2 | ×4 | over the cash cap |
+| **100** | 200,000 | 1210 | 1010 | 2.347s | ×2.25 | ×4.5 | over the cash cap |
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 46

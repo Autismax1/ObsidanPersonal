@@ -1048,10 +1048,21 @@ What a crosspath adds compared with the same tier without it; x-2 includes x-1 (
 %% col-break:78 %%
 **Magus Perfectus** · **$800,000** · E $680,000 · H $864,000 · I $960,000
 *Only the most perfect Wizard can channel the ancient powers of the beyond.*
-Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.
+Needs a 5xx, x5x and xx5 of this tower on the map. Degree 1–100 comes from what it absorbs: cash spent on other towers of this type, extra tier 5s, their damage and income, and Geraldo's Paragon Power Totems. How it works: [[Paragons]].
 %% col-break:22 %%
 ![[BTD6 Wizard Monkey Paragon.png|180]]
 %% col-end %%
+
+**At key degrees** (main attack; cash = Medium price, via other absorbed towers / via the slider, capped at 80,000 power)
+
+| Degree | Power | Damage | Pierce | Cooldown | vs bosses | vs elite | Cash via towers / slider |
+|---|---|---|---|---|---|---|---|
+| **1** | 0 | 150 | 50 | 0.275s | ×1 | ×2 | — |
+| **20** | 11,032 | 179.5 | 60.9 | 0.2102s | ×1.25 | ×2.5 | $441,280 / $463,344 |
+| **40** | 31,360 | 211.5 | 72.9 | 0.1907s | ×1.5 | ×3 | $1,254,400 / $1,317,120 |
+| **60** | 66,387 | 243.5 | 84.9 | 0.1782s | ×1.75 | ×3.5 | $2,655,480 / $2,788,254 |
+| **80** | 120,115 | 275.5 | 96.9 | 0.1689s | ×2 | ×4 | over the cash cap |
+| **100** | 200,000 | 310 | 110 | 0.1614s | ×2.25 | ×4.5 | over the cash cap |
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 80

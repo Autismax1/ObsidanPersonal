@@ -634,10 +634,21 @@ What a crosspath adds compared with the same tier without it; x-2 includes x-1 (
 %% col-break:78 %%
 **Glaive Dominus** · **$375,000** · E $318,750 · H $405,000 · I $450,000
 *The Bloons will look upon my Glaives, and they will know fear.*
-Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.
+Needs a 5xx, x5x and xx5 of this tower on the map. Degree 1–100 comes from what it absorbs: cash spent on other towers of this type, extra tier 5s, their damage and income, and Geraldo's Paragon Power Totems. How it works: [[Paragons]].
 %% col-break:22 %%
 ![[BTD6 Boomerang Monkey Paragon.png|180]]
 %% col-end %%
+
+**At key degrees** (main attack; cash = Medium price, via other absorbed towers / via the slider, capped at 80,000 power)
+
+| Degree | Power | Damage | Pierce | Cooldown | vs bosses | vs elite | Cash via towers / slider |
+|---|---|---|---|---|---|---|---|
+| **1** | 0 | 25 | 60 | 0.04s | ×1 | ×2 | — |
+| **20** | 11,032 | 30.75 | 72.9 | 0.0306s | ×1.25 | ×2.5 | $206,850 / $217,193 |
+| **40** | 31,360 | 37.75 | 86.9 | 0.0277s | ×1.5 | ×3 | $588,000 / $617,400 |
+| **60** | 66,387 | 44.75 | 100.9 | 0.0259s | ×1.75 | ×3.5 | $1,244,756 / $1,306,994 |
+| **80** | 120,115 | 51.75 | 114.9 | 0.0246s | ×2 | ×4 | over the cash cap |
+| **100** | 200,000 | 60 | 130 | 0.0235s | ×2.25 | ×4.5 | over the cash cap |
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 60

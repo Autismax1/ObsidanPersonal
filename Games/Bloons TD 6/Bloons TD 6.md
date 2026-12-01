@@ -38,6 +38,7 @@ Stats read from the game's own data file (version 57.4): every tower, upgrade, h
 ## Reference
 - [[Damage and Immunities]]: which bloons resist what, who pops what (towers × Lead/Black/White/Purple/Camo), and every effect that helps other towers pop them
 - [[Rounds]] · [[Alternate Bloons Rounds]]: rounds 1–100 with bloons, RBE, length, cash and the popping power each needs
+- [[Paragons]]: how the degree works, power sources, stats at degrees 20/40/60/80/100
 - [[Costs and XP]]: difficulty price formula, hero XP
 %% col-break:50,b:secondary,sb:1,bc:gray %%
 ## Other

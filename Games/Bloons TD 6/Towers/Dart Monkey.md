@@ -524,10 +524,21 @@ What a crosspath adds compared with the same tier without it; x-2 includes x-1 (
 %% col-break:78 %%
 **Apex Plasma Master** · **$150,000** · E $127,500 · H $162,000 · I $180,000
 *Fill the area with Bloon shredding plasma juggernaut balls, leaving nothing behind...*
-Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.
+Needs a 5xx, x5x and xx5 of this tower on the map. Degree 1–100 comes from what it absorbs: cash spent on other towers of this type, extra tier 5s, their damage and income, and Geraldo's Paragon Power Totems. How it works: [[Paragons]].
 %% col-break:22 %%
 ![[BTD6 Dart Monkey Paragon.png|180]]
 %% col-end %%
+
+**At key degrees** (main attack; cash = Medium price, via other absorbed towers / via the slider, capped at 80,000 power)
+
+| Degree | Power | Damage | Pierce | Cooldown | vs bosses | vs elite | Cash via towers / slider |
+|---|---|---|---|---|---|---|---|
+| **1** | 0 | 25 | 210 | 0.5s | ×1 | ×2 | — |
+| **20** | 11,032 | 30.75 | 250.9 | 0.3823s | ×1.25 | ×2.5 | $82,740 / $86,877 |
+| **40** | 31,360 | 37.75 | 294.9 | 0.3467s | ×1.5 | ×3 | $235,200 / $246,960 |
+| **60** | 66,387 | 44.75 | 338.9 | 0.324s | ×1.75 | ×3.5 | $497,902 / $522,798 |
+| **80** | 120,115 | 51.75 | 382.9 | 0.3071s | ×2 | ×4 | over the cash cap |
+| **100** | 200,000 | 60 | 430 | 0.2934s | ×2.25 | ×4.5 | over the cash cap |
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 85

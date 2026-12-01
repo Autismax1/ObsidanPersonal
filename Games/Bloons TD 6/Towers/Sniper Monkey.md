@@ -697,10 +697,21 @@ What a crosspath adds compared with the same tier without it; x-2 includes x-1 (
 %% col-break:78 %%
 **S.P.I.D.E.R. Monkey** · **$800,000** · E $680,000 · H $864,000 · I $960,000
 *Simia ex umbris*
-Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.
+Needs a 5xx, x5x and xx5 of this tower on the map. Degree 1–100 comes from what it absorbs: cash spent on other towers of this type, extra tier 5s, their damage and income, and Geraldo's Paragon Power Totems. How it works: [[Paragons]].
 %% col-break:22 %%
 ![[BTD6 Sniper Monkey Paragon.png|180]]
 %% col-end %%
+
+**At key degrees** (main attack; cash = Medium price, via other absorbed towers / via the slider, capped at 80,000 power)
+
+| Degree | Power | Damage | Pierce | Cooldown | vs bosses | vs elite | Cash via towers / slider |
+|---|---|---|---|---|---|---|---|
+| **1** | 0 | 5 | 1 | 7.5s | ×1 | ×2 | — |
+| **20** | 11,032 | 6.95 | 2.9 | 5.734s | ×1.25 | ×2.5 | $441,280 / $463,344 |
+| **40** | 31,360 | 9.95 | 4.9 | 5.201s | ×1.5 | ×3 | $1,254,400 / $1,317,120 |
+| **60** | 66,387 | 12.95 | 6.9 | 4.861s | ×1.75 | ×3.5 | $2,655,480 / $2,788,254 |
+| **80** | 120,115 | 15.95 | 8.9 | 4.607s | ×2 | ×4 | over the cash cap |
+| **100** | 200,000 | 20 | 12 | 4.401s | ×2.25 | ×4.5 | over the cash cap |
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 20

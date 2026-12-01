@@ -78,8 +78,8 @@ Needs **Lead + Black + Camo** in one damage source that can target camo. Cheapes
 **Help from other towers**
 
 - [[Admiral Brickell]] level 5: ability: towers pop every bloon type for 8s (only water-only towers (Subs, Buccaneers)) (covers Lead, Black)
-- [[Admiral Brickell]] level 8 (stronger at level 14): ability: towers see camo for 8s (only towers on water) (covers Camo)
 - [[Admiral Brickell]] level 8 (stronger at level 14): ability: towers pop every bloon type for 8s (only towers on water) (covers Lead, Black)
+- [[Admiral Brickell]] level 8 (stronger at level 14): ability: towers see camo for 8s (only towers on water) (covers Camo)
 - [[Admiral Brickell]] level 15: removes camo from bloons it hits (permanently) (covers Camo)
 - [[Alchemist]] 2-0-0 Acidic Mixture Dip: dips nearby towers: they can pop Lead for a few attacks (+1 damage vs Ceramic and MOAB-class) (covers Lead)
 - [[Alchemist]] 0-0-4 Rubber to Gold: bloons it hits lose Lead/Black/White/Purple immunity for 14s, so any tower can pop them (covers Lead, Black)

@@ -1262,10 +1262,21 @@ What a crosspath adds compared with the same tier without it; x-2 includes x-1 (
 %% col-break:78 %%
 **Navarch of the Seas** · **$550,000** · E $467,500 · H $594,000 · I $660,000
 *The greatest thing ever to float on water.*
-Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.
+Needs a 5xx, x5x and xx5 of this tower on the map. Degree 1–100 comes from what it absorbs: cash spent on other towers of this type, extra tier 5s, their damage and income, and Geraldo's Paragon Power Totems. How it works: [[Paragons]].
 %% col-break:22 %%
 ![[BTD6 Monkey Buccaneer Paragon.png|180]]
 %% col-end %%
+
+**At key degrees** (main attack; cash = Medium price, via other absorbed towers / via the slider, capped at 80,000 power)
+
+| Degree | Power | Damage | Pierce | Cooldown | vs bosses | vs elite | Cash via towers / slider |
+|---|---|---|---|---|---|---|---|
+| **1** | 0 | 60 | 28 | 0.25s | ×1 | ×2 | — |
+| **20** | 11,032 | 72.4 | 34.9 | 0.1911s | ×1.25 | ×2.5 | $303,380 / $318,549 |
+| **40** | 31,360 | 86.4 | 41.9 | 0.1734s | ×1.5 | ×3 | $862,400 / $905,520 |
+| **60** | 66,387 | 100.4 | 49.9 | 0.162s | ×1.75 | ×3.5 | $1,825,642 / $1,916,925 |
+| **80** | 120,115 | 114.4 | 57.9 | 0.1536s | ×2 | ×4 | over the cash cap |
+| **100** | 200,000 | 130 | 66 | 0.1467s | ×2.25 | ×4.5 | over the cash cap |
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 60

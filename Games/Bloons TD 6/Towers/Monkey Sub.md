@@ -1121,10 +1121,21 @@ What a crosspath adds compared with the same tier without it; x-2 includes x-1 (
 %% col-break:78 %%
 **Nautic Siege Core** · **$400,000** · E $340,000 · H $432,000 · I $480,000
 *Unfathomable range, power, and synergies with other Monkey Towers and Heroes put all Bloons under assault.*
-Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.
+Needs a 5xx, x5x and xx5 of this tower on the map. Degree 1–100 comes from what it absorbs: cash spent on other towers of this type, extra tier 5s, their damage and income, and Geraldo's Paragon Power Totems. How it works: [[Paragons]].
 %% col-break:22 %%
 ![[BTD6 Monkey Sub Paragon.png|180]]
 %% col-end %%
+
+**At key degrees** (main attack; cash = Medium price, via other absorbed towers / via the slider, capped at 80,000 power)
+
+| Degree | Power | Damage | Pierce | Cooldown | vs bosses | vs elite | Cash via towers / slider |
+|---|---|---|---|---|---|---|---|
+| **1** | 0 | 40 | 9 | 0.15s | ×1 | ×2 | — |
+| **20** | 11,032 | 48.6 | 11.9 | 0.1147s | ×1.25 | ×2.5 | $220,640 / $231,672 |
+| **40** | 31,360 | 58.6 | 15.9 | 0.104s | ×1.5 | ×3 | $627,200 / $658,560 |
+| **60** | 66,387 | 68.6 | 19.9 | 0.0972s | ×1.75 | ×3.5 | $1,327,740 / $1,394,127 |
+| **80** | 120,115 | 78.6 | 23.9 | 0.0921s | ×2 | ×4 | over the cash cap |
+| **100** | 200,000 | 90 | 28 | 0.088s | ×2.25 | ×4.5 | over the cash cap |
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 52
