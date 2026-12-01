@@ -249,6 +249,15 @@ function write(rel, text) {
 }
 const listNotes = dir => FileManager.local().listContents(abs(dir))
   .filter(n => n.endsWith(".md")).map(n => n.slice(0, -3)).sort((a, b) => a.localeCompare(b, "de"));
+// Modulnotizen liegen in Studium/SemesterXX/<Kürzel>/, darum auch Unterordner durchsuchen.
+function findNotes(dir) {
+  const f = FileManager.local();
+  return f.listContents(abs(dir)).flatMap(n => {
+    const rel = `${dir}/${n}`;
+    if (n.endsWith(".md")) return [{ name: n.slice(0, -3), path: rel }];
+    return f.isDirectory(abs(rel)) ? findNotes(rel) : [];
+  });
+}
 
 function ensureToday() {
   const path = dailyPath(dateStr());
@@ -532,7 +541,7 @@ async function wuerfeln() {
 
   let bezug = "", short = "", info = mutator ? `Wochen-Mutator: ${mutator}` : "";
   if (area === "Studium") {
-    const mods = listNotes("Studium").map(n => ({ name: n, t: read(`Studium/${n}.md`) }))
+    const mods = findNotes("Studium").map(n => ({ name: n.name, t: read(n.path) }))
       .filter(m => getProp(m.t, "kuerzel") && getProp(m.t, "status") === "offen")
       .map(m => ({ name: m.name, kuerzel: getProp(m.t, "kuerzel"), pruefung: getProp(m.t, "pruefung") }));
     const w = subjectWeights(mods, today), total = w.reduce((a, x) => a + x.w, 0);
@@ -654,4 +663,4 @@ async function run(fn) {
   Script.complete();
 }
 
-module.exports = { wuerfeln, beenden, getList, parseDice, rarity, draft, subjectWeights, weightedPick, isoWeek, rerollsUsed, minutesBetween, dailyPath, run, mahlzeit, zutat, check, widget, parseJsonVals, isBarcode, applyInfo, setImage, getProp, setProp, insertMeal, medal, streak, essenOk, lernenOk, diff, parseOff, dateStr, cleanName, packG, portionG, packInfo, packMeta };
+module.exports = { findNotes, wuerfeln, beenden, getList, parseDice, rarity, draft, subjectWeights, weightedPick, isoWeek, rerollsUsed, minutesBetween, dailyPath, run, mahlzeit, zutat, check, widget, parseJsonVals, isBarcode, applyInfo, setImage, getProp, setProp, insertMeal, medal, streak, essenOk, lernenOk, diff, parseOff, dateStr, cleanName, packG, portionG, packInfo, packMeta };
