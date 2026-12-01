@@ -20,11 +20,11 @@ status: offen
 - [ ] 
 
 ## 📎 Material
-Folien & Übungen in `Studium/ARBKVS/Folien/`, GoodNotes-Mitschriften in `Studium/ARBKVS/GoodNotes/`.
+Folien & Übungen in `Studium/Semester03/ARBKVS/Folien/`, GoodNotes-Mitschriften in `Studium/Semester03/ARBKVS/GoodNotes/`.
 ```base
 filters:
   and:
-    - file.inFolder("Studium/ARBKVS")
+    - file.inFolder("Studium/Semester03/ARBKVS")
     - file.ext == "pdf"
 properties:
   file.name:

@@ -20,11 +20,11 @@ status: offen
 - [ ] 
 
 ## 📎 Material
-Folien & Übungen in `Studium/SE/Folien/`, GoodNotes-Mitschriften in `Studium/SE/GoodNotes/`.
+Folien & Übungen in `Studium/Semester03/SE/Folien/`, GoodNotes-Mitschriften in `Studium/Semester03/SE/GoodNotes/`.
 ```base
 filters:
   and:
-    - file.inFolder("Studium/SE")
+    - file.inFolder("Studium/Semester03/SE")
     - file.ext == "pdf"
 properties:
   file.name:
