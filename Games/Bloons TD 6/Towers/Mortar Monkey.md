@@ -665,38 +665,35 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Bigger Blast → Bloon Buster → Shell Shock → The Big One → The Biggest One
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Faster Reload (x-1-0) | + Rapid Reload (x-2-0) | + Increased Accuracy (x-0-1) | + Burny Stuff (x-0-2) |
-|---|---|---|---|---|
-| **1** Bigger Blast | cooldown -25% (2→1.5s) | cooldown -46% (2→1.08s) | camo ✓<br>RandomTargetSpread: spread −10 (18→8) | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes<br>new FilterOutTag (Filters): tag Ddt · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim<br>new FilterOutTag (Filters) #2: tag Black · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim<br>*… +2 more, see below* |
-| **2** Bloon Buster | cooldown -25% (2→1.5s) | cooldown -46% (2→1.08s) | camo ✓<br>RandomTargetSpread: spread −10 (18→8) | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes<br>new FilterOutTag (Filters): tag Ddt · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim<br>new FilterOutTag (Filters) #2: tag Black · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim<br>*… +2 more, see below* |
-| **3** Shell Shock | cooldown -25% (2→1.5s) | cooldown -46% (2→1.08s) | camo ✓<br>RandomTargetSpread: spread −10 (18→8) | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes<br>new FilterOutTag (Filters): tag Ddt · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim<br>new FilterOutTag (Filters) #2: tag Black · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim<br>*… +2 more, see below* |
-| **4** The Big One | cooldown -25% (2→1.5s) | cooldown -46% (2→1.08s) | camo ✓<br>RandomTargetSpread: spread −10 (18→8) | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes<br>new Damage over time: damage 12 · pops all types · every 0.625 |
-| **5** The Biggest One | cooldown -25% (2→1.5s) | cooldown -46% (2→1.08s) | camo ✓<br>RandomTargetSpread: spread −10 (18→8) | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes<br>new Damage over time: damage 65 · pops all types · every 0.625 |
+> [!info]- + Faster Reload · x-1-0 · cooldown -25%
+> **Tiers 1–5** (Bigger Blast → The Biggest One)
+> - cooldown -25%
 
-> [!abstract]- All changes of the long crosspaths · path 1
-> **1-0-2** vs 1-0-0
+> [!info]- + Rapid Reload · x-2-0 · cooldown -46%
+> **Tiers 1–5** (Bigger Blast → The Biggest One)
+> - cooldown -46%
+
+> [!info]- + Increased Accuracy · x-0-1 · camo ✓; RandomTargetSpread: spread −10
+> **Tiers 1–5** (Bigger Blast → The Biggest One)
 > - camo ✓
-> - RandomTargetSpread: spread −10 (18→8)
+> - RandomTargetSpread: spread −10
+
+> [!info]- + Burny Stuff · x-0-2
+> **Tiers 1–2** (Bigger Blast → Bloon Buster)
+> - camo ✓
+> - RandomTargetSpread: spread −10
 > - new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes
 > - new FilterOutTag (Filters): tag Ddt · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim
 > - new FilterOutTag (Filters) #2: tag Black · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim
 > - new FilterOutTag (Filters) #3: tag Zebra · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim
 > - new Damage over time: damage 1 · can't damage Purple · every 1.25 · is Fire Based yes
->
-> **2-0-2** vs 2-0-0
-> - camo ✓
-> - RandomTargetSpread: spread −10 (18→8)
-> - new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes
-> - new FilterOutTag (Filters): tag Ddt · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim
-> - new FilterOutTag (Filters) #2: tag Black · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim
-> - new FilterOutTag (Filters) #3: tag Zebra · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim
-> - new Damage over time: damage 1 · can't damage Purple · every 1.25 · is Fire Based yes
->
-> **3-0-2** vs 3-0-0
+> **Tier 3** (Shell Shock)
 > - camo ✓
 > - RandomTargetSpread: spread −10 (18→8)
 > - new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes
@@ -704,37 +701,65 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new FilterOutTag (Filters) #2: tag Black · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim
 > - new FilterOutTag (Filters) #3: tag Zebra · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim
 > - new Damage over time: damage 2 · can't damage Purple · every 0.625 · is Fire Based yes
-
-### Path 2 · Faster Reload → Rapid Reload → Heavy Shells → Artillery Battery → Pop and Awe
-
-| Tier | + Bigger Blast (1-x-0) | + Bloon Buster (2-x-0) | + Increased Accuracy (0-x-1) | + Burny Stuff (0-x-2) |
-|---|---|---|---|---|
-| **1** Faster Reload | Projectile (Explosion): pierce +20 (25→45) | Projectile (Explosion): pierce +20 (25→45)<br>damage +1 (2→3) | camo ✓<br>RandomTargetSpread: spread −10 (18→8) | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes<br>new FilterOutTag (Filters): tag Ddt · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim<br>new FilterOutTag (Filters) #2: tag Black · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim<br>*… +2 more, see below* |
-| **2** Rapid Reload | Projectile (Explosion): pierce +20 (25→45) | Projectile (Explosion): pierce +20 (25→45)<br>damage +1 (2→3) | camo ✓<br>RandomTargetSpread: spread −10 (18→8) | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes<br>new FilterOutTag (Filters): tag Ddt · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim<br>new FilterOutTag (Filters) #2: tag Black · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim<br>*… +2 more, see below* |
-| **3** Heavy Shells | Projectile (Explosion): pierce +20 (25→45) | Projectile (Explosion): pierce +20 (25→45)<br>damage +1 (2→3) | camo ✓<br>RandomTargetSpread: spread −10 (18→8) | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes<br>new Damage over time: damage 4 · pops all types · every 1.25 |
-| **4** Artillery Battery | Projectile (Explosion): pierce +20 (25→45) | Projectile (Explosion): pierce +20 (25→45)<br>damage +1 (2→3) | camo ✓<br>RandomTargetSpread: spread −10 (18→8) | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes<br>new Damage over time: damage 6 · pops all types · every 1.25 |
-| **5** Pop and Awe | Projectile (Explosion): pierce +20 (25→45)<br>loses RemoveMutatorOnUpgrade #2 | Projectile (Explosion): pierce +20 (25→45)<br>damage +1 (2→3)<br>loses RemoveMutatorOnUpgrade #2 | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>loses RemoveMutatorOnUpgrade #2 | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 7.6s · apply Only If Damaged yes<br>new Damage over time: damage 20 · pops all types · every 1.25<br>new FilterOutTag (Filters): tag Ddt · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim<br>*… +4 more, see below* |
-
-> [!abstract]- All changes of the long crosspaths · path 2
-> **0-1-2** vs 0-1-0
+> **Tier 4** (The Big One)
 > - camo ✓
 > - RandomTargetSpread: spread −10 (18→8)
+> - new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes
+> - new Damage over time: damage 12 · pops all types · every 0.625
+> **Tier 5** (The Biggest One)
+> - camo ✓
+> - RandomTargetSpread: spread −10 (18→8)
+> - new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes
+> - new Damage over time: damage 65 · pops all types · every 0.625
+
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
+
+> [!info]- + Bigger Blast · 1-x-0
+> **Tiers 1–4** (Faster Reload → Artillery Battery)
+> - Projectile (Explosion): pierce +20
+> **Tier 5** (Pop and Awe)
+> - Projectile (Explosion): pierce +20 (25→45)
+> - loses RemoveMutatorOnUpgrade #2
+
+> [!info]- + Bloon Buster · 2-x-0
+> **Tiers 1–4** (Faster Reload → Artillery Battery)
+> - Projectile (Explosion): pierce +20
+> - damage +1
+> **Tier 5** (Pop and Awe)
+> - Projectile (Explosion): pierce +20 (25→45)
+> - damage +1 (2→3)
+> - loses RemoveMutatorOnUpgrade #2
+
+> [!info]- + Increased Accuracy · 0-x-1
+> **Tiers 1–4** (Faster Reload → Artillery Battery)
+> - camo ✓
+> - RandomTargetSpread: spread −10
+> **Tier 5** (Pop and Awe)
+> - camo ✓
+> - RandomTargetSpread: spread −10 (18→8)
+> - loses RemoveMutatorOnUpgrade #2
+
+> [!info]- + Burny Stuff · 0-x-2
+> **Tiers 1–2** (Faster Reload → Rapid Reload)
+> - camo ✓
+> - RandomTargetSpread: spread −10
 > - new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes
 > - new FilterOutTag (Filters): tag Ddt · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim
 > - new FilterOutTag (Filters) #2: tag Black · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim
 > - new FilterOutTag (Filters) #3: tag Zebra · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim
 > - new Damage over time: damage 1 · can't damage Purple · every 1.25 · is Fire Based yes
->
-> **0-2-2** vs 0-2-0
+> **Tier 3** (Heavy Shells)
 > - camo ✓
 > - RandomTargetSpread: spread −10 (18→8)
 > - new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes
-> - new FilterOutTag (Filters): tag Ddt · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim
-> - new FilterOutTag (Filters) #2: tag Black · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim
-> - new FilterOutTag (Filters) #3: tag Zebra · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim
-> - new Damage over time: damage 1 · can't damage Purple · every 1.25 · is Fire Based yes
->
-> **0-5-2** vs 0-5-0
+> - new Damage over time: damage 4 · pops all types · every 1.25
+> **Tier 4** (Artillery Battery)
+> - camo ✓
+> - RandomTargetSpread: spread −10 (18→8)
+> - new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes
+> - new Damage over time: damage 6 · pops all types · every 1.25
+> **Tier 5** (Pop and Awe)
 > - camo ✓
 > - RandomTargetSpread: spread −10 (18→8)
 > - new Applies to bloon: layers ∞ · lasts 7.6s · apply Only If Damaged yes
@@ -745,18 +770,37 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Damage over time: damage 36 · can't damage Purple · every 1.25 · is Fire Based yes
 > - loses RemoveMutatorOnUpgrade #2
 
-### Path 3 · Increased Accuracy → Burny Stuff → Signal Flare → Shattering Shells → Blooncineration
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
 
-| Tier | + Bigger Blast (1-0-x) | + Bloon Buster (2-0-x) | + Faster Reload (0-1-x) | + Rapid Reload (0-2-x) |
-|---|---|---|---|---|
-| **1** Increased Accuracy | Projectile (Explosion): pierce +20 (25→45) | Projectile (Explosion): pierce +20 (25→45)<br>damage +1 (2→3) | cooldown -25% (2→1.5s) | cooldown -46% (2→1.08s) |
-| **2** Burny Stuff | Projectile (Explosion): pierce +20 (25→45) | Projectile (Explosion): pierce +20 (25→45)<br>damage +1 (2→3) | cooldown -25% (2→1.5s) | cooldown -46% (2→1.08s) |
-| **3** Signal Flare | Projectile (CamoRemoval): pierce +40 (50→90)<br>Projectile (Explosion): pierce +20 (25→45) | Projectile (CamoRemoval): pierce +40 (50→90)<br>Projectile (Explosion): pierce +20 (25→45)<br>damage +1 (2→3) | cooldown -25% (2→1.5s) | cooldown -46% (2→1.08s) |
-| **4** Shattering Shells | Projectile (StripExplosion): pierce +20 (25→45)<br>Projectile (CamoRemoval): pierce +40 (50→90)<br>Projectile (Explosion): pierce +20 (25→45)<br>Projectile (MoabBurn): pierce +20 (25→45) | Projectile (StripExplosion): pierce +20 (25→45)<br>Projectile (CamoRemoval): pierce +40 (50→90)<br>Projectile (Explosion): pierce +20 (25→45)<br>Damage over time: damage +3 (5→8)<br>damage +1 (2→3)<br>*… +2 more, see below* | cooldown -25% (2→1.5s) | cooldown -46% (2→1.08s) |
-| **5** Blooncineration | Projectile (StripExplosion): pierce +20 (25→45)<br>Projectile (CamoRemoval): pierce +40 (50→90)<br>Projectile (Explosion): pierce +20 (25→45)<br>Projectile (NormalBurn): pierce +20 (25→45)<br>Projectile (MoabBurn): pierce +20 (25→45)<br>Projectile (WallOfFire): pierce +16 (20→36) | Projectile (StripExplosion): pierce +20 (25→45)<br>Projectile (CamoRemoval): pierce +40 (50→90)<br>Projectile (Explosion): pierce +20 (25→45)<br>damage +1 (2→3)<br>Projectile (NormalBurn): pierce +20 (25→45)<br>*… +5 more, see below* | cooldown -25% (2→1.5s) | cooldown -46% (2→1.08s) |
+> [!info]- + Bigger Blast · 1-0-x
+> **Tiers 1–2** (Increased Accuracy → Burny Stuff)
+> - Projectile (Explosion): pierce +20
+> **Tier 3** (Signal Flare)
+> - Projectile (CamoRemoval): pierce +40 (50→90)
+> - Projectile (Explosion): pierce +20 (25→45)
+> **Tier 4** (Shattering Shells)
+> - Projectile (StripExplosion): pierce +20 (25→45)
+> - Projectile (CamoRemoval): pierce +40 (50→90)
+> - Projectile (Explosion): pierce +20 (25→45)
+> - Projectile (MoabBurn): pierce +20 (25→45)
+> **Tier 5** (Blooncineration)
+> - Projectile (StripExplosion): pierce +20 (25→45)
+> - Projectile (CamoRemoval): pierce +40 (50→90)
+> - Projectile (Explosion): pierce +20 (25→45)
+> - Projectile (NormalBurn): pierce +20 (25→45)
+> - Projectile (MoabBurn): pierce +20 (25→45)
+> - Projectile (WallOfFire): pierce +16 (20→36)
 
-> [!abstract]- All changes of the long crosspaths · path 3
-> **2-0-4** vs 0-0-4
+> [!info]- + Bloon Buster · 2-0-x
+> **Tiers 1–2** (Increased Accuracy → Burny Stuff)
+> - Projectile (Explosion): pierce +20
+> - damage +1
+> **Tier 3** (Signal Flare)
+> - Projectile (CamoRemoval): pierce +40 (50→90)
+> - Projectile (Explosion): pierce +20 (25→45)
+> - damage +1 (2→3)
+> **Tier 4** (Shattering Shells)
 > - Projectile (StripExplosion): pierce +20 (25→45)
 > - Projectile (CamoRemoval): pierce +40 (50→90)
 > - Projectile (Explosion): pierce +20 (25→45)
@@ -764,8 +808,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - damage +1 (2→3)
 > - Projectile (MoabBurn): pierce +20 (25→45)
 > - Damage over time: damage +5 (20→25)
->
-> **2-0-5** vs 0-0-5
+> **Tier 5** (Blooncineration)
 > - Projectile (StripExplosion): pierce +20 (25→45)
 > - Projectile (CamoRemoval): pierce +40 (50→90)
 > - Projectile (Explosion): pierce +20 (25→45)
@@ -776,3 +819,13 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - Damage over time: damage +50 (100→150)
 > - Projectile (WallOfFire): pierce +16 (20→36)
 > - damage +2 (1→3)
+
+> [!info]- + Faster Reload · 0-1-x · cooldown -25%
+> **Tiers 1–5** (Increased Accuracy → Blooncineration)
+> - cooldown -25%
+
+> [!info]- + Rapid Reload · 0-2-x · cooldown -46%
+> **Tiers 1–5** (Increased Accuracy → Blooncineration)
+> - cooldown -46%
+
+%% col-end %%

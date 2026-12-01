@@ -44,6 +44,8 @@ Each card compares with the tier before; Elite 1 compares with normal tier 1.
 %% col-break:50,b:red-soft,sb:1,bc:red %%
 **Normal**
 
+![[BTD6 Phayze.png|100]]
+
 > [!info]- Tier 1 · 9,500 HP
 > > [!abstract]- Full behaviour tier 1
 > > - **Boss** max Health 9500 · layer Number 1 · speed 0.8
@@ -146,6 +148,8 @@ Each card compares with the tier before; Elite 1 compares with normal tier 1.
 
 %% col-break:50,b:purple-soft,sb:1,bc:purple %%
 **Elite**
+
+![[BTD6 Phayze Elite.png|100]]
 
 > [!info]- Elite 1 · 19,000 HP
 > **Changes**

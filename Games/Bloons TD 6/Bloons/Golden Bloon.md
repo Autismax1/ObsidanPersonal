@@ -21,7 +21,7 @@ leak_lives: 0
 > **Health** 8 · **RBE** 8 (health of it and everything inside) · **Speed** 30 (1.2× red)
 > **Pops into** —
 > **Immune to** nothing ([[Damage and Immunities]]) · **Leak** 0 lives
-> **Cash per pop** $0
+> **Cash per pop** $0 · **Rounds** not in standard rounds 1–100
 %% col-break:22 %%
 ![[BTD6 Golden Bloon.png|180]]
 %% col-end %%

@@ -473,43 +473,134 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Faster Shooting → Even Faster Shooting → Hot Shots → Ring of Fire → Inferno Ring
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Long Range Tacks (x-1-0) | + Super Range Tacks (x-2-0) | + More Tacks (x-0-1) | + Even More Tacks (x-0-2) |
-|---|---|---|---|---|
-| **1** Faster Shooting | range +3.91 (23→26.91)<br>speed +27.2 (160→187.2)<br>lifespan +0.034 (0.2→0.234) | range +7.82 (23→30.82)<br>pierce +3 (1→4)<br>speed +27.2 (160→187.2)<br>lifespan +0.0631 (0.2→0.2631) | Emission: count +2 (8→10) | Emission: count +4 (8→12) |
-| **2** Even Faster Shooting | range +3.91 (23→26.91)<br>speed +27.2 (160→187.2)<br>lifespan +0.034 (0.2→0.234) | range +7.82 (23→30.82)<br>pierce +3 (1→4)<br>speed +27.2 (160→187.2)<br>lifespan +0.0631 (0.2→0.2631) | Emission: count +2 (8→10) | Emission: count +4 (8→12) |
-| **3** Hot Shots | range +3.91 (23→26.91)<br>speed +27.2 (160→187.2)<br>lifespan +0.034 (0.2→0.234) | range +7.82 (23→30.82)<br>pierce +3 (1→4)<br>speed +27.2 (160→187.2)<br>lifespan +0.0631 (0.2→0.2631) | Emission: count +2 (8→10) | Emission: count +4 (8→12) |
-| **4** Ring of Fire | range +3.91 (23→26.91)<br>LinkProjectileRadiusToTowerRange: base Tower Range +3.91 (23→26.91) | range +7.82 (23→30.82)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7.82 (23→30.82)<br>pierce +15 (30→45) | damage +1 (5→6) | damage +2 (5→7) |
-| **5** Inferno Ring | range +3.91 (34.5→38.41)<br>LinkProjectileRadiusToTowerRange: base Tower Range +3.91 (34.5→38.41) | range +7.82 (34.5→42.32)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7.82 (34.5→42.32)<br>pierce +15 (45→60)<br>Projectile (FireballProjectile): pierce +1 (1→2) | damage +1 (8→9) | damage +2 (8→10)<br>damage +300 (700→1000) |
+> [!info]- + Long Range Tacks · x-1-0
+> **Tiers 1–3** (Faster Shooting → Hot Shots)
+> - range +3.91
+> - speed +27.2
+> - lifespan +0.034
+> **Tiers 4–5** (Ring of Fire → Inferno Ring)
+> - range +3.91
+> - LinkProjectileRadiusToTowerRange: base Tower Range +3.91
 
-### Path 2 · Long Range Tacks → Super Range Tacks → Blade Shooter → Blade Maelstrom → Super Maelstrom
+> [!info]- + Super Range Tacks · x-2-0
+> **Tiers 1–3** (Faster Shooting → Hot Shots)
+> - range +7.82
+> - pierce +3
+> - speed +27.2
+> - lifespan +0.0631
+> **Tier 4** (Ring of Fire)
+> - range +7.82 (23→30.82)
+> - LinkProjectileRadiusToTowerRange: base Tower Range +7.82 (23→30.82)
+> - pierce +15 (30→45)
+> **Tier 5** (Inferno Ring)
+> - range +7.82 (34.5→42.32)
+> - LinkProjectileRadiusToTowerRange: base Tower Range +7.82 (34.5→42.32)
+> - pierce +15 (45→60)
+> - Projectile (FireballProjectile): pierce +1 (1→2)
 
-| Tier | + Faster Shooting (1-x-0) | + Even Faster Shooting (2-x-0) | + More Tacks (0-x-1) | + Even More Tacks (0-x-2) |
-|---|---|---|---|---|
-| **1** Long Range Tacks | cooldown -25% (1.12→0.84s) | cooldown -44% (1.12→0.63s) | Emission: count +2 (8→10) | Emission: count +4 (8→12) |
-| **2** Super Range Tacks | cooldown -25% (1.12→0.84s) | cooldown -44% (1.12→0.63s) | Emission: count +2 (8→10) | Emission: count +4 (8→12) |
-| **3** Blade Shooter | cooldown -25% (1.12→0.84s) | cooldown -44% (1.12→0.63s) | Emission: count +2 (8→10) | Emission: count +4 (8→12) |
-| **4** Blade Maelstrom | cooldown -25% (1.12→0.84s)<br>cooldown -15% (0.045→0.0382s) | cooldown -44% (1.12→0.63s)<br>cooldown -28% (0.045→0.0325s) | Emission: count +2 (8→10)<br>Activates attack: lifespan +0.5 (3→3.5) | Emission: count +4 (8→12)<br>Activates attack: lifespan +1 (3→4) |
-| **5** Super Maelstrom | cooldown -25% (1.12→0.84s)<br>cooldown -15% (0.045→0.0382s) | cooldown -44% (1.12→0.63s)<br>cooldown -28% (0.045→0.0325s) | Emission: count +2 (8→10)<br>Activates attack: lifespan +1.5 (9→10.5) | Emission: count +4 (8→12)<br>Activates attack: lifespan +3 (9→12) |
+> [!info]- + More Tacks · x-0-1
+> **Tiers 1–3** (Faster Shooting → Hot Shots)
+> - Emission: count +2
+> **Tiers 4–5** (Ring of Fire → Inferno Ring)
+> - damage +1
 
-### Path 3 · More Tacks → Even More Tacks → Tack Sprayer → Overdrive → The Tack Zone
+> [!info]- + Even More Tacks · x-0-2
+> **Tiers 1–3** (Faster Shooting → Hot Shots)
+> - Emission: count +4
+> **Tier 4** (Ring of Fire)
+> - damage +2 (5→7)
+> **Tier 5** (Inferno Ring)
+> - damage +2 (8→10)
+> - damage +300 (700→1000)
 
-| Tier | + Faster Shooting (1-0-x) | + Even Faster Shooting (2-0-x) | + Long Range Tacks (0-1-x) | + Super Range Tacks (0-2-x) |
-|---|---|---|---|---|
-| **1** More Tacks | cooldown -25% (1.12→0.84s) | cooldown -44% (1.12→0.63s) | range +3.91 (23→26.91)<br>speed +27.2 (160→187.2)<br>lifespan +0.034 (0.2→0.234) | range +7.82 (23→30.82)<br>pierce +3 (1→4)<br>speed +27.2 (160→187.2)<br>lifespan +0.0631 (0.2→0.2631) |
-| **2** Even More Tacks | cooldown -25% (1.12→0.84s) | cooldown -44% (1.12→0.63s) | range +3.91 (23→26.91)<br>speed +27.2 (160→187.2)<br>lifespan +0.034 (0.2→0.234) | range +7.82 (23→30.82)<br>pierce +3 (1→4)<br>speed +27.2 (160→187.2)<br>lifespan +0.0631 (0.2→0.2631) |
-| **3** Tack Sprayer | cooldown -25% (1.12→0.84s) | cooldown -44% (1.12→0.63s) | range +3.91 (23→26.91)<br>speed +27.2 (160→187.2)<br>lifespan +0.034 (0.2→0.234) | range +7.82 (23→30.82)<br>pierce +3 (2→5)<br>speed +27.2 (160→187.2)<br>lifespan +0.0631 (0.2→0.2631) |
-| **4** Overdrive | cooldown -25% (0.3733→0.28s) | cooldown -44% (0.3733→0.21s) | range +3.91 (23→26.91)<br>speed +27.2 (160→187.2)<br>lifespan +0.034 (0.2→0.234) | range +7.82 (23→30.82)<br>pierce +3 (2→5)<br>speed +27.2 (160→187.2)<br>lifespan +0.0631 (0.2→0.2631) |
-| **5** The Tack Zone | cooldown -25% (0.224→0.168s) | cooldown -44% (0.224→0.126s) | range +3.91 (30→33.91)<br>speed +27.2 (240→267.2)<br>lifespan +0.0238 (0.2→0.2238) | range +20 (30→50)<br>pierce +8 (2→10)<br>speed +27.2 (240→267.2)<br>lifespan +0.0442 (0.2→0.2442) |
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
+
+> [!info]- + Faster Shooting · 1-x-0
+> **Tiers 1–3** (Long Range Tacks → Blade Shooter)
+> - cooldown -25%
+> **Tiers 4–5** (Blade Maelstrom → Super Maelstrom)
+> - cooldown -25%
+> - cooldown -15%
+
+> [!info]- + Even Faster Shooting · 2-x-0
+> **Tiers 1–3** (Long Range Tacks → Blade Shooter)
+> - cooldown -44%
+> **Tiers 4–5** (Blade Maelstrom → Super Maelstrom)
+> - cooldown -44%
+> - cooldown -28%
+
+> [!info]- + More Tacks · 0-x-1
+> **Tiers 1–3** (Long Range Tacks → Blade Shooter)
+> - Emission: count +2
+> **Tier 4** (Blade Maelstrom)
+> - Emission: count +2 (8→10)
+> - Activates attack: lifespan +0.5 (3→3.5)
+> **Tier 5** (Super Maelstrom)
+> - Emission: count +2 (8→10)
+> - Activates attack: lifespan +1.5 (9→10.5)
+
+> [!info]- + Even More Tacks · 0-x-2
+> **Tiers 1–3** (Long Range Tacks → Blade Shooter)
+> - Emission: count +4
+> **Tier 4** (Blade Maelstrom)
+> - Emission: count +4 (8→12)
+> - Activates attack: lifespan +1 (3→4)
+> **Tier 5** (Super Maelstrom)
+> - Emission: count +4 (8→12)
+> - Activates attack: lifespan +3 (9→12)
+
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
+
+> [!info]- + Faster Shooting · 1-0-x · cooldown -25%
+> **Tiers 1–5** (More Tacks → The Tack Zone)
+> - cooldown -25%
+
+> [!info]- + Even Faster Shooting · 2-0-x · cooldown -44%
+> **Tiers 1–5** (More Tacks → The Tack Zone)
+> - cooldown -44%
+
+> [!info]- + Long Range Tacks · 0-1-x
+> **Tiers 1–4** (More Tacks → Overdrive)
+> - range +3.91
+> - speed +27.2
+> - lifespan +0.034
+> **Tier 5** (The Tack Zone)
+> - range +3.91 (30→33.91)
+> - speed +27.2 (240→267.2)
+> - lifespan +0.0238 (0.2→0.2238)
+
+> [!info]- + Super Range Tacks · 0-2-x
+> **Tiers 1–4** (More Tacks → Overdrive)
+> - range +7.82
+> - pierce +3
+> - speed +27.2
+> - lifespan +0.0631
+> **Tier 5** (The Tack Zone)
+> - range +20 (30→50)
+> - pierce +8 (2→10)
+> - speed +27.2 (240→267.2)
+> - lifespan +0.0442 (0.2→0.2442)
+
+%% col-end %%
 
 ## Paragon
 
+%% col-start %%
+%% col-break:78 %%
 **Crucible of Steel and Flame** · **$200,000** · E $170,000 · H $216,000 · I $240,000
 *Spinning blades of Bloon immolation!*
 Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.
+%% col-break:22 %%
+![[BTD6 Tack Shooter Paragon.png|180]]
+%% col-end %%
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 42.32

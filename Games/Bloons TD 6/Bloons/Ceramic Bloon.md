@@ -23,7 +23,7 @@ leak_lives: 104
 > **Health** 10 · **RBE** 104 (health of it and everything inside) · **Speed** 62.5 (2.5× red)
 > **Pops into** 2× [[Rainbow Bloon]]
 > **Immune to** nothing ([[Damage and Immunities]]) · **Leak** 104 lives
-> **Cash per pop** $1
+> **Cash per pop** $1 · **First seen** [[Rounds#Rounds 21–40|round 38]] · camo 51 · regrow 59 · fortified 46
 %% col-break:22 %%
 ![[BTD6 Ceramic Bloon.png|180]]
 %% col-end %%

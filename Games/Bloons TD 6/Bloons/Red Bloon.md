@@ -21,7 +21,7 @@ leak_lives: 1
 > **Health** 1 · **RBE** 1 (health of it and everything inside) · **Speed** 25 (1× red)
 > **Pops into** —
 > **Immune to** nothing ([[Damage and Immunities]]) · **Leak** 1 lives
-> **Cash per pop** $1
+> **Cash per pop** $1 · **First seen** [[Rounds#Rounds 1–20|round 1]] · camo 33
 %% col-break:22 %%
 ![[BTD6 Red Bloon.png|180]]
 %% col-end %%

@@ -428,34 +428,90 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Increased Production → Greater Production → Banana Plantation → Banana Research Facility → Banana Central
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Long Life Bananas (x-1-0) | + Valuable Bananas (x-2-0) | + EZ Collect (x-0-1) | + Banana Salvage (x-0-2) |
-|---|---|---|---|---|
-| **1** Increased Production | Lifetime: lifespan +15 (15→30) | Cash: bonus Multiplier 0.25<br>Lifetime: lifespan +15 (15→30) | Pickup: collect Radius +25 (50→75)<br>Cash: salvage 0.5 | Pickup: collect Radius +25 (50→75)<br>Cash: salvage 0.85 |
-| **2** Greater Production | Lifetime: lifespan +15 (15→30) | Cash: bonus Multiplier 0.25<br>Lifetime: lifespan +15 (15→30) | Pickup: collect Radius +25 (50→75)<br>Cash: salvage 0.5 | Pickup: collect Radius +25 (50→75)<br>Cash: salvage 0.85 |
-| **3** Banana Plantation | Lifetime: lifespan +15 (15→30) | Cash: bonus Multiplier 0.25<br>Lifetime: lifespan +15 (15→30) | Pickup: collect Radius +25 (50→75)<br>Cash: salvage 0.5 | Pickup: collect Radius +25 (50→75)<br>Cash: salvage 0.85 |
-| **4** Banana Research Facility | Lifetime: lifespan +15 (15→30) | Cash: bonus Multiplier 0.25<br>Lifetime: lifespan +15 (15→30) | Pickup: collect Radius +25 (50→75)<br>Cash: salvage 0.5 | Pickup: collect Radius +25 (50→75)<br>Cash: salvage 0.85 |
-| **5** Banana Central | Lifetime: lifespan +15 (15→30) | Cash: bonus Multiplier 0.25<br>Lifetime: lifespan +15 (15→30) | Pickup: collect Radius +25 (50→75)<br>Cash: salvage 0.5 | Pickup: collect Radius +25 (50→75)<br>Cash: salvage 0.85 |
+> [!info]- + Long Life Bananas · x-1-0 · Lifetime: lifespan +15
+> **Tiers 1–5** (Increased Production → Banana Central)
+> - Lifetime: lifespan +15
 
-### Path 2 · Long Life Bananas → Valuable Bananas → Monkey Bank → IMF Loan → Monkey-Nomics
+> [!info]- + Valuable Bananas · x-2-0 · Cash: bonus Multiplier 0.25; Lifetime: lifespan +15
+> **Tiers 1–5** (Increased Production → Banana Central)
+> - Cash: bonus Multiplier 0.25
+> - Lifetime: lifespan +15
 
-| Tier | + Increased Production (1-x-0) | + Greater Production (2-x-0) | + EZ Collect (0-x-1) | + Banana Salvage (0-x-2) |
-|---|---|---|---|---|
-| **1** Long Life Bananas | Per round: count +2 (4→6) | Per round: count +4 (4→8) | Pickup: collect Radius +25 (50→75)<br>Cash: salvage 0.5 | Pickup: collect Radius +25 (50→75)<br>Cash: salvage 0.85 |
-| **2** Valuable Bananas | Per round: count +2 (4→6) | Per round: count +4 (4→8) | Pickup: collect Radius +25 (50→75)<br>Cash: salvage 0.5 | Pickup: collect Radius +25 (50→75)<br>Cash: salvage 0.85 |
-| **3** Monkey Bank | Cash: minimum −8.333 (45→36.67)<br>Cash: maximum −8.333 (45→36.67)<br>Per round: count +2 (4→6) | Cash: minimum −12.5 (45→32.5)<br>Cash: maximum −12.5 (45→32.5)<br>Per round: count +4 (4→8) | Cash: salvage 0.5 | Bank: auto Collect yes<br>Cash: salvage 0.85 |
-| **4** IMF Loan | Cash: minimum −8.333 (45→36.67)<br>Cash: maximum −8.333 (45→36.67)<br>Per round: count +2 (4→6) | Cash: minimum −12.5 (45→32.5)<br>Cash: maximum −12.5 (45→32.5)<br>Per round: count +4 (4→8) | Cash: salvage 0.5 | Bank: auto Collect yes<br>Cash: salvage 0.85 |
-| **5** Monkey-Nomics | Cash: minimum −8.333 (45→36.67)<br>Cash: maximum −8.333 (45→36.67)<br>Per round: count +2 (4→6) | Cash: minimum −12.5 (45→32.5)<br>Cash: maximum −12.5 (45→32.5)<br>Per round: count +4 (4→8) | Cash: salvage 0.5 | Bank: auto Collect yes<br>Cash: salvage 0.85 |
+> [!info]- + EZ Collect · x-0-1 · Pickup: collect Radius +25; Cash: salvage 0.5
+> **Tiers 1–5** (Increased Production → Banana Central)
+> - Pickup: collect Radius +25
+> - Cash: salvage 0.5
 
-### Path 3 · EZ Collect → Banana Salvage → Marketplace → Central Market → Monkey Wall Street
+> [!info]- + Banana Salvage · x-0-2 · Pickup: collect Radius +25; Cash: salvage 0.85
+> **Tiers 1–5** (Increased Production → Banana Central)
+> - Pickup: collect Radius +25
+> - Cash: salvage 0.85
 
-| Tier | + Increased Production (1-0-x) | + Greater Production (2-0-x) | + Long Life Bananas (0-1-x) | + Valuable Bananas (0-2-x) |
-|---|---|---|---|---|
-| **1** EZ Collect | Per round: count +2 (4→6) | Per round: count +4 (4→8) | Lifetime: lifespan +15 (15→30) | Cash: bonus Multiplier 0.25<br>Lifetime: lifespan +15 (15→30) |
-| **2** Banana Salvage | Per round: count +2 (4→6) | Per round: count +4 (4→8) | Lifetime: lifespan +15 (15→30) | Cash: bonus Multiplier 0.25<br>Lifetime: lifespan +15 (15→30) |
-| **3** Marketplace | Per round: count +2 (16→18) | Per round: count +4 (16→20) | — | Cash: bonus Multiplier 0.25 |
-| **4** Central Market | Per round: count +2 (16→18) | Per round: count +4 (16→20) | — | Cash: bonus Multiplier 0.25 |
-| **5** Monkey Wall Street | new CollectCashZone #2: attract Range 75 · collect Range 10 · lerp Multiplier 0.25 · use Tower Range yes<br>Per round: count +2 (16→18) | Per round: count +4 (16→20) | — | Cash: bonus Multiplier 0.25 |
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
+
+> [!info]- + Increased Production · 1-x-0
+> **Tiers 1–2** (Long Life Bananas → Valuable Bananas)
+> - Per round: count +2
+> **Tiers 3–5** (Monkey Bank → Monkey-Nomics)
+> - Cash: minimum −8.333
+> - Cash: maximum −8.333
+> - Per round: count +2
+
+> [!info]- + Greater Production · 2-x-0
+> **Tiers 1–2** (Long Life Bananas → Valuable Bananas)
+> - Per round: count +4
+> **Tiers 3–5** (Monkey Bank → Monkey-Nomics)
+> - Cash: minimum −12.5
+> - Cash: maximum −12.5
+> - Per round: count +4
+
+> [!info]- + EZ Collect · 0-x-1
+> **Tiers 1–2** (Long Life Bananas → Valuable Bananas)
+> - Pickup: collect Radius +25
+> - Cash: salvage 0.5
+> **Tiers 3–5** (Monkey Bank → Monkey-Nomics)
+> - Cash: salvage 0.5
+
+> [!info]- + Banana Salvage · 0-x-2
+> **Tiers 1–2** (Long Life Bananas → Valuable Bananas)
+> - Pickup: collect Radius +25
+> - Cash: salvage 0.85
+> **Tiers 3–5** (Monkey Bank → Monkey-Nomics)
+> - Bank: auto Collect yes
+> - Cash: salvage 0.85
+
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
+
+> [!info]- + Increased Production · 1-0-x
+> **Tiers 1–4** (EZ Collect → Central Market)
+> - Per round: count +2
+> **Tier 5** (Monkey Wall Street)
+> - new CollectCashZone #2: attract Range 75 · collect Range 10 · lerp Multiplier 0.25 · use Tower Range yes
+> - Per round: count +2 (16→18)
+
+> [!info]- + Greater Production · 2-0-x · Per round: count +4
+> **Tiers 1–5** (EZ Collect → Monkey Wall Street)
+> - Per round: count +4
+
+> [!info]- + Long Life Bananas · 0-1-x
+> **Tiers 1–2** (EZ Collect → Banana Salvage)
+> - Lifetime: lifespan +15
+> **Tiers 3–5** (Marketplace → Monkey Wall Street)
+> - no change
+
+> [!info]- + Valuable Bananas · 0-2-x
+> **Tiers 1–2** (EZ Collect → Banana Salvage)
+> - Cash: bonus Multiplier 0.25
+> - Lifetime: lifespan +15
+> **Tiers 3–5** (Marketplace → Monkey Wall Street)
+> - Cash: bonus Multiplier 0.25
+
+%% col-end %%

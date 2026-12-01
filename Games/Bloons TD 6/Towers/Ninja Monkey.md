@@ -588,119 +588,63 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Ninja Discipline → Sharp Shurikens → Double Shot → Bloonjitsu → Grandmaster Ninja
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Distraction (x-1-0) | + Counter-Espionage (x-2-0) | + Seeking Shuriken (x-0-1) | + Caltrops (x-0-2) |
-|---|---|---|---|---|
-| **1** Ninja Discipline | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1 | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes<br>Bonus damage (Camo): +2 damage vs Camo | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48 | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48<br>new Attack (Caltrops): camo ✓<br>new Weapon: cooldown 2.73s<br>new Projectile: pierce 6<br>*… +5 more, see below* |
-| **2** Sharp Shurikens | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1 | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes<br>Bonus damage (Camo): +2 damage vs Camo | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48 | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48<br>new Attack (Caltrops): camo ✓<br>new Weapon: cooldown 2.73s<br>new Projectile: pierce 6<br>*… +5 more, see below* |
-| **3** Double Shot | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1 | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes<br>Bonus damage (Camo): +2 damage vs Camo | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48 | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48<br>new Attack (Caltrops): camo ✓<br>new Weapon: cooldown 2.73s<br>new Projectile: pierce 6<br>*… +5 more, see below* |
-| **4** Bloonjitsu | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1 | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes<br>Bonus damage (Camo): +2 damage vs Camo | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48 | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48<br>new Attack (Caltrops): camo ✓<br>new Weapon: cooldown 2.73s<br>new Projectile: pierce 6<br>*… +5 more, see below* |
-| **5** Grandmaster Ninja | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1 | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes<br>Bonus damage (Camo): +4 damage vs Camo | range +7 (50→57)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48 | range +7 (50→57)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48<br>new Attack (Caltrops): camo ✓<br>new Weapon: cooldown 2.73s<br>new Projectile: pierce 6<br>*… +5 more, see below* |
+> [!info]- + Distraction · x-1-0 · new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> **Tiers 1–5** (Ninja Discipline → Grandmaster Ninja)
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
 
-> [!abstract]- All changes of the long crosspaths · path 1
-> **1-0-2** vs 1-0-0
-> - range +7 (40→47)
-> - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
-> - new Attack (Caltrops): camo ✓
-> - new Weapon: cooldown 2.73s
-> - new Projectile: pierce 6
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Lifetime: use Round Time yes · lasts 35s
-> - new ClearHitBloons: every 0.001
-> - new ArriveAtTarget: time To Take 0.6
-> - new TargetTrack: max Offset 2
->
-> **2-0-2** vs 2-0-0
-> - range +7 (40→47)
-> - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
-> - new Attack (Caltrops): camo ✓
-> - new Weapon: cooldown 2.73s
-> - new Projectile: pierce 6
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Lifetime: use Round Time yes · lasts 35s
-> - new ClearHitBloons: every 0.001
-> - new ArriveAtTarget: time To Take 0.6
-> - new TargetTrack: max Offset 2
->
-> **3-0-2** vs 3-0-0
-> - range +7 (40→47)
-> - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
-> - new Attack (Caltrops): camo ✓
-> - new Weapon: cooldown 2.73s
-> - new Projectile: pierce 6
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Lifetime: use Round Time yes · lasts 35s
-> - new ClearHitBloons: every 0.001
-> - new ArriveAtTarget: time To Take 0.6
-> - new TargetTrack: max Offset 2
->
-> **4-0-2** vs 4-0-0
-> - range +7 (40→47)
-> - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
-> - new Attack (Caltrops): camo ✓
-> - new Weapon: cooldown 2.73s
-> - new Projectile: pierce 6
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Lifetime: use Round Time yes · lasts 35s
-> - new ClearHitBloons: every 0.001
-> - new ArriveAtTarget: time To Take 0.6
-> - new TargetTrack: max Offset 2
->
-> **5-0-2** vs 5-0-0
-> - range +7 (50→57)
-> - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
-> - new Attack (Caltrops): camo ✓
-> - new Weapon: cooldown 2.73s
-> - new Projectile: pierce 6
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Lifetime: use Round Time yes · lasts 35s
-> - new ClearHitBloons: every 0.001
-> - new ArriveAtTarget: time To Take 0.6
-> - new TargetTrack: max Offset 2
-
-### Path 2 · Distraction → Counter-Espionage → Shinobi Tactics → Bloon Sabotage → Grand Saboteur
-
-| Tier | + Ninja Discipline (1-x-0) | + Sharp Shurikens (2-x-0) | + Seeking Shuriken (0-x-1) | + Caltrops (0-x-2) |
-|---|---|---|---|---|
-| **1** Distraction | cooldown -30% (0.62→0.434s) | cooldown -30% (0.62→0.434s)<br>pierce +2 (2→4) | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48 | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48<br>new Attack (Caltrops): camo ✓<br>new Weapon: cooldown 3.9s<br>new Projectile: pierce 6<br>*… +6 more, see below* |
-| **2** Counter-Espionage | cooldown -30% (0.62→0.434s) | cooldown -30% (0.62→0.434s)<br>pierce +2 (2→4) | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48 | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48<br>new Attack (Caltrops): camo ✓<br>new Weapon: cooldown 3.9s<br>new Projectile: pierce 6<br>*… +8 more, see below* |
-| **3** Shinobi Tactics | cooldown -30% (0.62→0.434s) | cooldown -30% (0.62→0.434s)<br>pierce +2 (2→4) | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48 | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48<br>new Attack (Caltrops): camo ✓<br>new Weapon: cooldown 3.9s<br>new Projectile: pierce 6<br>*… +8 more, see below* |
-| **4** Bloon Sabotage | cooldown -30% (0.62→0.434s) | cooldown -30% (0.62→0.434s)<br>pierce +2 (2→4) | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48 | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48<br>new Attack (Caltrops): camo ✓<br>new Weapon: cooldown 3.9s<br>new Projectile: pierce 6<br>*… +8 more, see below* |
-| **5** Grand Saboteur | cooldown -30% (0.62→0.434s) | cooldown -30% (0.62→0.434s)<br>pierce +2 (2→4) | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48 | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48<br>new Attack (Caltrops): camo ✓<br>new Weapon: cooldown 3.9s<br>new Projectile: pierce 6<br>*… +8 more, see below* |
-
-> [!abstract]- All changes of the long crosspaths · path 2
-> **0-1-2** vs 0-1-0
-> - range +7 (40→47)
-> - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
-> - new Attack (Caltrops): camo ✓
-> - new Weapon: cooldown 3.9s
-> - new Projectile: pierce 6
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Lifetime: use Round Time yes · lasts 35s
-> - new ClearHitBloons: every 0.001
-> - new ArriveAtTarget: time To Take 0.6
-> - new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
-> - new TargetTrack: max Offset 2
->
-> **0-2-2** vs 0-2-0
-> - range +7 (40→47)
-> - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
-> - new Attack (Caltrops): camo ✓
-> - new Weapon: cooldown 3.9s
-> - new Projectile: pierce 6
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Lifetime: use Round Time yes · lasts 35s
-> - new ClearHitBloons: every 0.001
+> [!info]- + Counter-Espionage · x-2-0
+> **Tiers 1–4** (Ninja Discipline → Bloonjitsu)
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
 > - new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes
+> - Bonus damage (Camo): +2 damage vs Camo
+> **Tier 5** (Grandmaster Ninja)
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> - new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes
+> - Bonus damage (Camo): +4 damage vs Camo
+
+> [!info]- + Seeking Shuriken · x-0-1 · range +7; new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
+> **Tiers 1–5** (Ninja Discipline → Grandmaster Ninja)
+> - range +7
+> - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
+
+> [!info]- + Caltrops · x-0-2
+> **Tiers 1–5** (Ninja Discipline → Grandmaster Ninja)
+> - range +7
+> - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
+> - new Attack (Caltrops): camo ✓
+> - new Weapon: cooldown 2.73s
+> - new Projectile: pierce 6
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Lifetime: use Round Time yes · lasts 35s
+> - new ClearHitBloons: every 0.001
 > - new ArriveAtTarget: time To Take 0.6
-> - new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
-> - new Bonus damage (Camo): +2 damage vs Camo
 > - new TargetTrack: max Offset 2
->
-> **0-3-2** vs 0-3-0
+
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
+
+> [!info]- + Ninja Discipline · 1-x-0 · cooldown -30%
+> **Tiers 1–5** (Distraction → Grand Saboteur)
+> - cooldown -30%
+
+> [!info]- + Sharp Shurikens · 2-x-0 · cooldown -30%; pierce +2
+> **Tiers 1–5** (Distraction → Grand Saboteur)
+> - cooldown -30%
+> - pierce +2
+
+> [!info]- + Seeking Shuriken · 0-x-1 · range +7; new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
+> **Tiers 1–5** (Distraction → Grand Saboteur)
+> - range +7
+> - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
+
+> [!info]- + Caltrops · 0-x-2
+> **Tier 1** (Distraction)
 > - range +7 (40→47)
 > - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
 > - new Attack (Caltrops): camo ✓
@@ -709,29 +653,11 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Damage: damage 1 · can't damage Lead, Frozen
 > - new Lifetime: use Round Time yes · lasts 35s
 > - new ClearHitBloons: every 0.001
-> - new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes
 > - new ArriveAtTarget: time To Take 0.6
 > - new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
-> - new Bonus damage (Camo): +2 damage vs Camo
 > - new TargetTrack: max Offset 2
->
-> **0-4-2** vs 0-4-0
-> - range +7 (40→47)
-> - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
-> - new Attack (Caltrops): camo ✓
-> - new Weapon: cooldown 3.9s
-> - new Projectile: pierce 6
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Lifetime: use Round Time yes · lasts 35s
-> - new ClearHitBloons: every 0.001
-> - new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes
-> - new ArriveAtTarget: time To Take 0.6
-> - new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
-> - new Bonus damage (Camo): +2 damage vs Camo
-> - new TargetTrack: max Offset 2
->
-> **0-5-2** vs 0-5-0
-> - range +7 (40→47)
+> **Tiers 2–5** (Counter-Espionage → Grand Saboteur)
+> - range +7
 > - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
 > - new Attack (Caltrops): camo ✓
 > - new Weapon: cooldown 3.9s
@@ -745,18 +671,68 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Bonus damage (Camo): +2 damage vs Camo
 > - new TargetTrack: max Offset 2
 
-### Path 3 · Seeking Shuriken → Caltrops → Flash Bomb → Sticky Bomb → Master Bomber
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
 
-| Tier | + Ninja Discipline (1-0-x) | + Sharp Shurikens (2-0-x) | + Distraction (0-1-x) | + Counter-Espionage (0-2-x) |
-|---|---|---|---|---|
-| **1** Seeking Shuriken | cooldown -30% (0.62→0.434s) | cooldown -30% (0.62→0.434s)<br>pierce +2 (2→4) | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1 | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes<br>Bonus damage (Camo): +2 damage vs Camo |
-| **2** Caltrops | cooldown -30% (0.62→0.434s)<br>cooldown -30% (3.9→2.73s) | cooldown -30% (0.62→0.434s)<br>pierce +2 (2→4)<br>cooldown -30% (3.9→2.73s) | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1 | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes<br>Bonus damage (Camo): +2 damage vs Camo<br>new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1 |
-| **3** Flash Bomb | cooldown -30% (0.62→0.434s)<br>cooldown -30% (3.9→2.73s) | cooldown -30% (0.62→0.434s)<br>pierce +2 (4→6)<br>cooldown -30% (3.9→2.73s) | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new Wind: distance Min 100 · distance Max 150 · chance 0.3 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1 | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes<br>Bonus damage (Camo): +2 damage vs Camo<br>new Wind: distance Min 100 · distance Max 150 · chance 0.3 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>Bonus damage (Camo): +4 damage vs Camo<br>new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1 |
-| **4** Sticky Bomb | cooldown -30% (0.62→0.434s)<br>cooldown -30% (3.9→2.73s)<br>cooldown -30% (4.5→3.15s) | cooldown -30% (0.62→0.434s)<br>pierce +2 (4→6)<br>cooldown -30% (3.9→2.73s)<br>cooldown -30% (4.5→3.15s) | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new Wind: distance Min 100 · distance Max 150 · chance 0.3 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new Wind: distance Min 100 · distance Max 150 · chance 0.15 · speed Multiplier 1 | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes<br>Bonus damage (Camo): +2 damage vs Camo<br>new Wind: distance Min 100 · distance Max 150 · chance 0.3 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>Bonus damage (Camo): +4 damage vs Camo<br>*… +2 more, see below* |
-| **5** Master Bomber | cooldown -30% (0.62→0.434s)<br>cooldown -30% (3.9→2.73s)<br>cooldown -30% (2.25→1.575s) | cooldown -30% (0.62→0.434s)<br>pierce +2 (4→6)<br>cooldown -30% (3.9→2.73s)<br>cooldown -30% (2.25→1.575s) | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new Wind: distance Min 100 · distance Max 150 · chance 0.3 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new Wind: distance Min 100 · distance Max 150 · chance 0.15 · speed Multiplier 1 | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes<br>Bonus damage (Camo): +2 damage vs Camo<br>new Wind: distance Min 100 · distance Max 150 · chance 0.3 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>Bonus damage (Camo): +4 damage vs Camo<br>*… +2 more, see below* |
+> [!info]- + Ninja Discipline · 1-0-x
+> **Tier 1** (Seeking Shuriken)
+> - cooldown -30% (0.62→0.434s)
+> **Tiers 2–3** (Caltrops → Flash Bomb)
+> - cooldown -30%
+> - cooldown -30%
+> **Tiers 4–5** (Sticky Bomb → Master Bomber)
+> - cooldown -30%
+> - cooldown -30%
+> - cooldown -30%
 
-> [!abstract]- All changes of the long crosspaths · path 3
-> **0-2-4** vs 0-0-4
+> [!info]- + Sharp Shurikens · 2-0-x
+> **Tier 1** (Seeking Shuriken)
+> - cooldown -30% (0.62→0.434s)
+> - pierce +2 (2→4)
+> **Tiers 2–3** (Caltrops → Flash Bomb)
+> - cooldown -30%
+> - pierce +2
+> - cooldown -30%
+> **Tiers 4–5** (Sticky Bomb → Master Bomber)
+> - cooldown -30%
+> - pierce +2
+> - cooldown -30%
+> - cooldown -30%
+
+> [!info]- + Distraction · 0-1-x
+> **Tier 1** (Seeking Shuriken)
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> **Tier 2** (Caltrops)
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> **Tier 3** (Flash Bomb)
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.3 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> **Tiers 4–5** (Sticky Bomb → Master Bomber)
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.3 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.15 · speed Multiplier 1
+
+> [!info]- + Counter-Espionage · 0-2-x
+> **Tier 1** (Seeking Shuriken)
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> - new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes
+> - Bonus damage (Camo): +2 damage vs Camo
+> **Tier 2** (Caltrops)
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> - new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes
+> - Bonus damage (Camo): +2 damage vs Camo
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> **Tier 3** (Flash Bomb)
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> - new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes
+> - Bonus damage (Camo): +2 damage vs Camo
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.3 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> - Bonus damage (Camo): +4 damage vs Camo
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> **Tiers 4–5** (Sticky Bomb → Master Bomber)
 > - new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
 > - new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes
 > - Bonus damage (Camo): +2 damage vs Camo
@@ -764,21 +740,19 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - Bonus damage (Camo): +4 damage vs Camo
 > - new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
 > - new Wind: distance Min 100 · distance Max 150 · chance 0.15 · speed Multiplier 1
->
-> **0-2-5** vs 0-0-5
-> - new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
-> - new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes
-> - Bonus damage (Camo): +2 damage vs Camo
-> - new Wind: distance Min 100 · distance Max 150 · chance 0.3 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
-> - Bonus damage (Camo): +4 damage vs Camo
-> - new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
-> - new Wind: distance Min 100 · distance Max 150 · chance 0.15 · speed Multiplier 1
+
+%% col-end %%
 
 ## Paragon
 
+%% col-start %%
+%% col-break:78 %%
 **Ascended Shadow** · **$500,000** · E $425,000 · H $540,000 · I $600,000
 *The complete assassin package for dealing with any Bloon threat.*
 Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.
+%% col-break:22 %%
+![[BTD6 Ninja Monkey Paragon.png|180]]
+%% col-end %%
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 70

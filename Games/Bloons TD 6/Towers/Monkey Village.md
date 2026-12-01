@@ -421,34 +421,90 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Bigger Radius → Jungle Drums → Primary Training → Primary Mentoring → Primary Expertise
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Grow Blocker (x-1-0) | + Radar Scanner (x-2-0) | + Monkey Business (x-0-1) | + Monkey Commerce (x-0-2) |
-|---|---|---|---|---|
-| **1** Bigger Radius | new AddBehaviorToBloonInZone: zone Radius 48<br>new FilterWithTag: tag Grow | Attack (SharedAttack): camo ✓<br>new AddBehaviorToBloonInZone: zone Radius 48<br>new FilterWithTag: tag Grow | new Discount: max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3 | new Discount (DiscountZoneMajor): max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3<br>new Discount (DiscountZoneMinor): max Stack Size 3 · discount Multiplier 0.05 · stack Limit 3 · stack Name DiscountZoneMinor · tier Cap 3 |
-| **2** Jungle Drums | new AddBehaviorToBloonInZone: zone Radius 48<br>new FilterWithTag: tag Grow | Attack (SharedAttack): camo ✓<br>new AddBehaviorToBloonInZone: zone Radius 48<br>new FilterWithTag: tag Grow | new Discount: max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3 | new Discount (DiscountZoneMajor): max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3<br>new Discount (DiscountZoneMinor): max Stack Size 3 · discount Multiplier 0.05 · stack Limit 3 · stack Name DiscountZoneMinor · tier Cap 3 |
-| **3** Primary Training | new AddBehaviorToBloonInZone: zone Radius 48<br>new FilterWithTag: tag Grow | Attack (SharedAttack): camo ✓<br>new AddBehaviorToBloonInZone: zone Radius 48<br>new FilterWithTag: tag Grow | new Discount: max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3 | new Discount (DiscountZoneMajor): max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3<br>new Discount (DiscountZoneMinor): max Stack Size 3 · discount Multiplier 0.05 · stack Limit 3 · stack Name DiscountZoneMinor · tier Cap 3 |
-| **4** Primary Mentoring | new AddBehaviorToBloonInZone: zone Radius 55<br>new FilterWithTag: tag Grow | Attack (SharedAttack): camo ✓<br>new AddBehaviorToBloonInZone: zone Radius 55<br>new FilterWithTag: tag Grow | new Discount: max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3 | new Discount (DiscountZoneMajor): max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3<br>new Discount (DiscountZoneMinor): max Stack Size 3 · discount Multiplier 0.05 · stack Limit 3 · stack Name DiscountZoneMinor · tier Cap 3 |
-| **5** Primary Expertise | new AddBehaviorToBloonInZone: zone Radius 55<br>new FilterWithTag: tag Grow | Attack (SharedAttack): camo ✓<br>new AddBehaviorToBloonInZone: zone Radius 55<br>new FilterWithTag: tag Grow | new Discount: max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3 | new Discount (DiscountZoneMajor): max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3<br>new Discount (DiscountZoneMinor): max Stack Size 3 · discount Multiplier 0.05 · stack Limit 3 · stack Name DiscountZoneMinor · tier Cap 3 |
+> [!info]- + Grow Blocker · x-1-0
+> **Tiers 1–3** (Bigger Radius → Primary Training)
+> - new AddBehaviorToBloonInZone: zone Radius 48
+> - new FilterWithTag: tag Grow
+> **Tiers 4–5** (Primary Mentoring → Primary Expertise)
+> - new AddBehaviorToBloonInZone: zone Radius 55
+> - new FilterWithTag: tag Grow
 
-### Path 2 · Grow Blocker → Radar Scanner → Monkey Intelligence Bureau → Call to Arms → Homeland Defense
+> [!info]- + Radar Scanner · x-2-0
+> **Tiers 1–3** (Bigger Radius → Primary Training)
+> - Attack (SharedAttack): camo ✓
+> - new AddBehaviorToBloonInZone: zone Radius 48
+> - new FilterWithTag: tag Grow
+> **Tiers 4–5** (Primary Mentoring → Primary Expertise)
+> - Attack (SharedAttack): camo ✓
+> - new AddBehaviorToBloonInZone: zone Radius 55
+> - new FilterWithTag: tag Grow
 
-| Tier | + Bigger Radius (1-x-0) | + Jungle Drums (2-x-0) | + Monkey Business (0-x-1) | + Monkey Commerce (0-x-2) |
-|---|---|---|---|---|
-| **1** Grow Blocker | range +8 (40→48)<br>AddBehaviorToBloonInZone: zone Radius +8 (40→48) | range +8 (40→48)<br>new Attack speed buff: multiplier 0.85<br>AddBehaviorToBloonInZone: zone Radius +8 (40→48) | new Discount: max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3 | new Discount (DiscountZoneMajor): max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3<br>new Discount (DiscountZoneMinor): max Stack Size 3 · discount Multiplier 0.05 · stack Limit 3 · stack Name DiscountZoneMinor · tier Cap 3 |
-| **2** Radar Scanner | range +8 (40→48)<br>AddBehaviorToBloonInZone: zone Radius +8 (40→48) | range +8 (40→48)<br>new Attack speed buff: multiplier 0.85<br>AddBehaviorToBloonInZone: zone Radius +8 (40→48) | new Discount: max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3 | new Discount (DiscountZoneMajor): max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3<br>new Discount (DiscountZoneMinor): max Stack Size 3 · discount Multiplier 0.05 · stack Limit 3 · stack Name DiscountZoneMinor · tier Cap 3 |
-| **3** Monkey Intelligence Bureau | range +8 (40→48)<br>AddBehaviorToBloonInZone: zone Radius +8 (40→48) | range +8 (40→48)<br>new Attack speed buff: multiplier 0.85<br>AddBehaviorToBloonInZone: zone Radius +8 (40→48) | new Discount: max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3 | new Discount (DiscountZoneMajor): max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3<br>new Discount (DiscountZoneMinor): max Stack Size 3 · discount Multiplier 0.05 · stack Limit 3 · stack Name DiscountZoneMinor · tier Cap 3 |
-| **4** Call to Arms | range +8 (40→48)<br>AddBehaviorToBloonInZone: zone Radius +8 (40→48) | range +8 (40→48)<br>new Attack speed buff: multiplier 0.85<br>AddBehaviorToBloonInZone: zone Radius +8 (40→48) | new Discount: max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3 | new Discount (DiscountZoneMajor): max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3<br>new Discount (DiscountZoneMinor): max Stack Size 3 · discount Multiplier 0.05 · stack Limit 3 · stack Name DiscountZoneMinor · tier Cap 3 |
-| **5** Homeland Defense | range +8 (40→48)<br>AddBehaviorToBloonInZone: zone Radius +8 (40→48) | range +8 (40→48)<br>new Attack speed buff: multiplier 0.85<br>AddBehaviorToBloonInZone: zone Radius +8 (40→48) | new Discount: max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3 | new Discount (DiscountZoneMajor): max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3<br>new Discount (DiscountZoneMinor): max Stack Size 3 · discount Multiplier 0.05 · stack Limit 3 · stack Name DiscountZoneMinor · tier Cap 3 |
+> [!info]- + Monkey Business · x-0-1 · new Discount: max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3
+> **Tiers 1–5** (Bigger Radius → Primary Expertise)
+> - new Discount: max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3
 
-### Path 3 · Monkey Business → Monkey Commerce → Monkey Town → Monkey City → Monkeyopolis
+> [!info]- + Monkey Commerce · x-0-2 · new Discount (DiscountZoneMajor): max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3; new Discount (DiscountZoneMinor): max Stack Size 3 · discount Multiplier 0.05 · stack Limit 3 · stack Name DiscountZoneMinor · tier Cap 3
+> **Tiers 1–5** (Bigger Radius → Primary Expertise)
+> - new Discount (DiscountZoneMajor): max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3
+> - new Discount (DiscountZoneMinor): max Stack Size 3 · discount Multiplier 0.05 · stack Limit 3 · stack Name DiscountZoneMinor · tier Cap 3
 
-| Tier | + Bigger Radius (1-0-x) | + Jungle Drums (2-0-x) | + Grow Blocker (0-1-x) | + Radar Scanner (0-2-x) |
-|---|---|---|---|---|
-| **1** Monkey Business | range +8 (40→48) | range +8 (40→48)<br>new Attack speed buff: multiplier 0.85 | new AddBehaviorToBloonInZone: zone Radius 40<br>new FilterWithTag: tag Grow | Attack (SharedAttack): camo ✓<br>new AddBehaviorToBloonInZone: zone Radius 40<br>new FilterWithTag: tag Grow |
-| **2** Monkey Commerce | range +8 (40→48) | range +8 (40→48)<br>new Attack speed buff: multiplier 0.85 | new AddBehaviorToBloonInZone: zone Radius 40<br>new FilterWithTag: tag Grow | Attack (SharedAttack): camo ✓<br>new AddBehaviorToBloonInZone: zone Radius 40<br>new FilterWithTag: tag Grow |
-| **3** Monkey Town | range +8 (40→48) | range +8 (40→48)<br>new Attack speed buff: multiplier 0.85 | new AddBehaviorToBloonInZone: zone Radius 40<br>new FilterWithTag: tag Grow | Attack (SharedAttack): camo ✓<br>new AddBehaviorToBloonInZone: zone Radius 40<br>new FilterWithTag: tag Grow |
-| **4** Monkey City | range +8 (50→58) | range +8 (50→58)<br>new Attack speed buff: multiplier 0.85 | new AddBehaviorToBloonInZone: zone Radius 50<br>new FilterWithTag: tag Grow | Attack (SharedAttack): camo ✓<br>new AddBehaviorToBloonInZone: zone Radius 50<br>new FilterWithTag: tag Grow |
-| **5** Monkeyopolis | range +8 (50→58) | range +8 (50→58)<br>new Attack speed buff: multiplier 0.85 | new AddBehaviorToBloonInZone: zone Radius 50<br>new FilterWithTag: tag Grow | Attack (SharedAttack): camo ✓<br>new AddBehaviorToBloonInZone: zone Radius 50<br>new FilterWithTag: tag Grow |
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
+
+> [!info]- + Bigger Radius · 1-x-0 · range +8; AddBehaviorToBloonInZone: zone Radius +8
+> **Tiers 1–5** (Grow Blocker → Homeland Defense)
+> - range +8
+> - AddBehaviorToBloonInZone: zone Radius +8
+
+> [!info]- + Jungle Drums · 2-x-0
+> **Tiers 1–5** (Grow Blocker → Homeland Defense)
+> - range +8
+> - new Attack speed buff: multiplier 0.85
+> - AddBehaviorToBloonInZone: zone Radius +8
+
+> [!info]- + Monkey Business · 0-x-1 · new Discount: max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3
+> **Tiers 1–5** (Grow Blocker → Homeland Defense)
+> - new Discount: max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3
+
+> [!info]- + Monkey Commerce · 0-x-2 · new Discount (DiscountZoneMajor): max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3; new Discount (DiscountZoneMinor): max Stack Size 3 · discount Multiplier 0.05 · stack Limit 3 · stack Name DiscountZoneMinor · tier Cap 3
+> **Tiers 1–5** (Grow Blocker → Homeland Defense)
+> - new Discount (DiscountZoneMajor): max Stack Size 1 · discount Multiplier 0.1 · stack Limit 1 · stack Name DiscountZoneMajor · tier Cap 3
+> - new Discount (DiscountZoneMinor): max Stack Size 3 · discount Multiplier 0.05 · stack Limit 3 · stack Name DiscountZoneMinor · tier Cap 3
+
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
+
+> [!info]- + Bigger Radius · 1-0-x · range +8
+> **Tiers 1–5** (Monkey Business → Monkeyopolis)
+> - range +8
+
+> [!info]- + Jungle Drums · 2-0-x · range +8; new Attack speed buff: multiplier 0.85
+> **Tiers 1–5** (Monkey Business → Monkeyopolis)
+> - range +8
+> - new Attack speed buff: multiplier 0.85
+
+> [!info]- + Grow Blocker · 0-1-x
+> **Tiers 1–3** (Monkey Business → Monkey Town)
+> - new AddBehaviorToBloonInZone: zone Radius 40
+> - new FilterWithTag: tag Grow
+> **Tiers 4–5** (Monkey City → Monkeyopolis)
+> - new AddBehaviorToBloonInZone: zone Radius 50
+> - new FilterWithTag: tag Grow
+
+> [!info]- + Radar Scanner · 0-2-x
+> **Tiers 1–3** (Monkey Business → Monkey Town)
+> - Attack (SharedAttack): camo ✓
+> - new AddBehaviorToBloonInZone: zone Radius 40
+> - new FilterWithTag: tag Grow
+> **Tiers 4–5** (Monkey City → Monkeyopolis)
+> - Attack (SharedAttack): camo ✓
+> - new AddBehaviorToBloonInZone: zone Radius 50
+> - new FilterWithTag: tag Grow
+
+%% col-end %%

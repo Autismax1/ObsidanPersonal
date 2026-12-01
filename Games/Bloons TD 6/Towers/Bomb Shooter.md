@@ -601,20 +601,28 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Bigger Bombs → Heavy Bombs → Really Big Bombs → Bloon Impact → Bloon Crush
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Faster Reload (x-1-0) | + Missile Launcher (x-2-0) | + Extra Range (x-0-1) | + Frag Bombs (x-0-2) |
-|---|---|---|---|---|
-| **1** Bigger Bombs | cooldown -25% (1.5→1.125s) | range +4 (40→44)<br>cooldown -45% (1.5→0.825s)<br>speed +90 (180→270) | range +12 (40→52) | range +14 (40→54)<br>new On hit (frag): pass On Collided With yes<br>new Projectile (Frag): pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 300 · lasts 0.1667s<br>*… +2 more, see below* |
-| **2** Heavy Bombs | cooldown -25% (1.5→1.125s) | range +4 (40→44)<br>cooldown -45% (1.5→0.825s)<br>speed +90 (180→270) | range +12 (40→52) | range +14 (40→54)<br>new On hit (frag): pass On Collided With yes<br>new Projectile (Frag): pierce 2<br>new Damage: damage 2 · can't damage Lead, Frozen<br>new Travel: speed 300 · lasts 0.1667s<br>*… +2 more, see below* |
-| **3** Really Big Bombs | cooldown -25% (1.5→1.125s) | range +4 (40→44)<br>cooldown -45% (1.5→0.825s)<br>speed +90 (180→270) | range +12 (40→52) | range +14 (40→54)<br>new On hit (frag): pass On Collided With yes<br>new Projectile (Frag): pierce 3<br>new Damage: damage 6 · can't damage Lead, Frozen<br>new Travel: speed 300 · lasts 0.2233s<br>*… +2 more, see below* |
-| **4** Bloon Impact | cooldown -25% (1.5→1.125s) | range +4 (43→47)<br>cooldown -45% (1.5→0.825s)<br>speed +90 (180→270) | range +12 (43→55) | range +14 (43→57)<br>new On hit (frag): pass On Collided With yes<br>new Projectile (Frag): pierce 4<br>new Damage: damage 6 · can't damage Lead, Frozen<br>new Travel: speed 300 · lasts 0.28s<br>*… +2 more, see below* |
-| **5** Bloon Crush | cooldown -25% (1.5→1.125s) | range +4 (43→47)<br>cooldown -45% (1.5→0.825s)<br>speed +90 (180→270) | range +12 (43→55) | range +14 (43→57)<br>new On hit (frag): pass On Collided With yes<br>new Projectile (Frag): pierce 21<br>new Damage: damage 36 · can't damage Lead, Frozen<br>new Travel: speed 300 · lasts 0.28s<br>*… +2 more, see below* |
+> [!info]- + Faster Reload · x-1-0 · cooldown -25%
+> **Tiers 1–5** (Bigger Bombs → Bloon Crush)
+> - cooldown -25%
 
-> [!abstract]- All changes of the long crosspaths · path 1
-> **1-0-2** vs 1-0-0
+> [!info]- + Missile Launcher · x-2-0
+> **Tiers 1–5** (Bigger Bombs → Bloon Crush)
+> - range +4
+> - cooldown -45%
+> - speed +90
+
+> [!info]- + Extra Range · x-0-1 · range +12
+> **Tiers 1–5** (Bigger Bombs → Bloon Crush)
+> - range +12
+
+> [!info]- + Frag Bombs · x-0-2
+> **Tier 1** (Bigger Bombs)
 > - range +14 (40→54)
 > - new On hit (frag): pass On Collided With yes
 > - new Projectile (Frag): pierce 2
@@ -622,8 +630,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Travel: speed 300 · lasts 0.1667s
 > - new CollideExtraPierceReduction: extra Amount 1 · destroy Projectile If Pierce Not Enough yes
 > - new Emission: spread 360° · count 8
->
-> **2-0-2** vs 2-0-0
+> **Tier 2** (Heavy Bombs)
 > - range +14 (40→54)
 > - new On hit (frag): pass On Collided With yes
 > - new Projectile (Frag): pierce 2
@@ -631,8 +638,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Travel: speed 300 · lasts 0.1667s
 > - new CollideExtraPierceReduction: extra Amount 1 · destroy Projectile If Pierce Not Enough yes
 > - new Emission: spread 360° · count 8
->
-> **3-0-2** vs 3-0-0
+> **Tier 3** (Really Big Bombs)
 > - range +14 (40→54)
 > - new On hit (frag): pass On Collided With yes
 > - new Projectile (Frag): pierce 3
@@ -640,8 +646,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Travel: speed 300 · lasts 0.2233s
 > - new CollideExtraPierceReduction: destroy Projectile If Pierce Not Enough yes
 > - new Emission: spread 360° · count 12
->
-> **4-0-2** vs 4-0-0
+> **Tier 4** (Bloon Impact)
 > - range +14 (43→57)
 > - new On hit (frag): pass On Collided With yes
 > - new Projectile (Frag): pierce 4
@@ -649,8 +654,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Travel: speed 300 · lasts 0.28s
 > - new CollideExtraPierceReduction: destroy Projectile If Pierce Not Enough yes
 > - new Emission: spread 360° · count 16
->
-> **5-0-2** vs 5-0-0
+> **Tier 5** (Bloon Crush)
 > - range +14 (43→57)
 > - new On hit (frag): pass On Collided With yes
 > - new Projectile (Frag): pierce 21
@@ -659,36 +663,32 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new CollideExtraPierceReduction: destroy Projectile If Pierce Not Enough yes
 > - new Emission: spread 360° · count 16
 
-### Path 2 · Faster Reload → Missile Launcher → MOAB Mauler → MOAB Assassin → MOAB Eliminator
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
 
-| Tier | + Bigger Bombs (1-x-0) | + Heavy Bombs (2-x-0) | + Extra Range (0-x-1) | + Frag Bombs (0-x-2) |
-|---|---|---|---|---|
-| **1** Faster Reload | Projectile (Explosion): pierce +6 (22→28) | Projectile (Explosion): pierce +16 (22→38)<br>damage +1 (1→2) | range +12 (40→52) | range +14 (40→54)<br>new On hit (frag): pass On Collided With yes<br>new Projectile (Frag): pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 300 · lasts 0.1667s<br>*… +2 more, see below* |
-| **2** Missile Launcher | Projectile (Explosion): pierce +6 (22→28) | Projectile (Explosion): pierce +16 (22→38)<br>damage +1 (1→2) | range +12 (44→56) | range +14 (44→58)<br>new On hit (frag): pass On Collided With yes<br>new Projectile (Frag): pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 300 · lasts 0.1667s<br>*… +2 more, see below* |
-| **3** MOAB Mauler | Projectile (Explosion): pierce +6 (22→28) | Projectile (Explosion): pierce +16 (22→38)<br>damage +1 (1→2) | range +12 (49→61) | range +14 (49→63)<br>new On hit (frag): pass On Collided With yes<br>new Projectile (Frag): pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 300 · lasts 0.1667s<br>*… +3 more, see below* |
-| **4** MOAB Assassin | Projectile (Explosion): pierce +6 (22→28) | Projectile (Explosion): pierce +16 (22→38)<br>damage +1 (1→2) | range +12 (54→66) | range +14 (54→68)<br>new On hit (frag): pass On Collided With yes<br>new Projectile (Frag): pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 300 · lasts 0.1667s<br>*… +4 more, see below* |
-| **5** MOAB Eliminator | Projectile (Explosion): pierce +6 (22→28) | Projectile (Explosion): pierce +16 (22→38)<br>damage +1 (1→2) | range +12 (54→66) | range +14 (54→68)<br>new On hit (frag): pass On Collided With yes<br>new Projectile (Frag): pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 300 · lasts 0.1667s<br>*… +4 more, see below* |
+> [!info]- + Bigger Bombs · 1-x-0 · Projectile (Explosion): pierce +6
+> **Tiers 1–5** (Faster Reload → MOAB Eliminator)
+> - Projectile (Explosion): pierce +6
 
-> [!abstract]- All changes of the long crosspaths · path 2
-> **0-1-2** vs 0-1-0
-> - range +14 (40→54)
+> [!info]- + Heavy Bombs · 2-x-0 · Projectile (Explosion): pierce +16; damage +1
+> **Tiers 1–5** (Faster Reload → MOAB Eliminator)
+> - Projectile (Explosion): pierce +16
+> - damage +1
+
+> [!info]- + Extra Range · 0-x-1 · range +12
+> **Tiers 1–5** (Faster Reload → MOAB Eliminator)
+> - range +12
+
+> [!info]- + Frag Bombs · 0-x-2
+> **Tiers 1–2** (Faster Reload → Missile Launcher)
+> - range +14
 > - new On hit (frag): pass On Collided With yes
 > - new Projectile (Frag): pierce 2
 > - new Damage: damage 1 · can't damage Lead, Frozen
 > - new Travel: speed 300 · lasts 0.1667s
 > - new CollideExtraPierceReduction: extra Amount 1 · destroy Projectile If Pierce Not Enough yes
 > - new Emission: spread 360° · count 8
->
-> **0-2-2** vs 0-2-0
-> - range +14 (44→58)
-> - new On hit (frag): pass On Collided With yes
-> - new Projectile (Frag): pierce 2
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Travel: speed 300 · lasts 0.1667s
-> - new CollideExtraPierceReduction: extra Amount 1 · destroy Projectile If Pierce Not Enough yes
-> - new Emission: spread 360° · count 8
->
-> **0-3-2** vs 0-3-0
+> **Tier 3** (MOAB Mauler)
 > - range +14 (49→63)
 > - new On hit (frag): pass On Collided With yes
 > - new Projectile (Frag): pierce 2
@@ -697,8 +697,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Bonus damage (Moabs): +4 damage vs Moabs
 > - new CollideExtraPierceReduction: extra Amount 1 · destroy Projectile If Pierce Not Enough yes
 > - new Emission: spread 360° · count 8
->
-> **0-4-2** vs 0-4-0
+> **Tier 4** (MOAB Assassin)
 > - range +14 (54→68)
 > - new On hit (frag): pass On Collided With yes
 > - new Projectile (Frag): pierce 2
@@ -708,8 +707,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new CollideExtraPierceReduction: extra Amount 1 · destroy Projectile If Pierce Not Enough yes
 > - new Emission: spread 360° · count 8
 > - new Projectile (Frag): pierce 3
->
-> **0-5-2** vs 0-5-0
+> **Tier 5** (MOAB Eliminator)
 > - range +14 (54→68)
 > - new On hit (frag): pass On Collided With yes
 > - new Projectile (Frag): pierce 2
@@ -720,40 +718,71 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Emission: spread 360° · count 8
 > - new Projectile (Frag): pierce 3
 
-### Path 3 · Extra Range → Frag Bombs → Cluster Bombs → Recursive Cluster → Bomb Blitz
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
 
-| Tier | + Bigger Bombs (1-0-x) | + Heavy Bombs (2-0-x) | + Faster Reload (0-1-x) | + Missile Launcher (0-2-x) |
-|---|---|---|---|---|
-| **1** Extra Range | Projectile (Explosion): pierce +6 (22→28) | Projectile (Explosion): pierce +16 (22→38)<br>damage +1 (1→2) | cooldown -25% (1.5→1.125s) | range +4 (52→56)<br>cooldown -45% (1.5→0.825s)<br>speed +90 (180→270) |
-| **2** Frag Bombs | Projectile (Explosion): pierce +6 (22→28) | Projectile (Explosion): pierce +16 (22→38)<br>damage +1 (1→2) | cooldown -25% (1.5→1.125s) | range +4 (54→58)<br>cooldown -45% (1.5→0.825s)<br>speed +90 (180→270) |
-| **3** Cluster Bombs | Projectile (Explosion): pierce +6 (22→28)<br>Projectile (Explosion): pierce +6 (8→14) | Projectile (Explosion): pierce +16 (22→38)<br>damage +1 (1→2)<br>Projectile (Explosion): pierce +16 (8→24) | cooldown -25% (1.5→1.125s) | range +4 (54→58)<br>cooldown -45% (1.5→0.825s)<br>speed +90 (180→270) |
-| **4** Recursive Cluster | Projectile (Explosion): pierce +6 (22→28)<br>Projectile (Explosion): pierce +6 (8→14)<br>Projectile (Explosion): pierce +18 (24→42) | Projectile (Explosion): pierce +16 (22→38)<br>damage +1 (2→3)<br>Projectile (Explosion): pierce +16 (8→24)<br>Projectile (Explosion): pierce +48 (24→72) | cooldown -25% (1.5→1.125s) | range +4 (54→58)<br>cooldown -45% (1.5→0.825s)<br>speed +90 (180→270)<br>lifespan −0.2 (0.6→0.4)<br>RandomRangeTravelStrait: min Range +10 (20→30)<br>*… +2 more, see below* |
-| **5** Bomb Blitz | Projectile (Explosion): pierce +6 (8→14)<br>Projectile (Explosion): pierce +18 (24→42) | damage +1 (5→6)<br>Projectile (Explosion): pierce +16 (8→24)<br>Projectile (Explosion): pierce +48 (24→72) | cooldown -25% (0.9→0.675s) | range +4 (54→58)<br>cooldown -45% (0.9→0.495s)<br>speed +90 (180→270)<br>lifespan −0.2 (0.6→0.4)<br>RandomRangeTravelStrait: min Range +10 (20→30)<br>*… +2 more, see below* |
+> [!info]- + Bigger Bombs · 1-0-x
+> **Tiers 1–2** (Extra Range → Frag Bombs)
+> - Projectile (Explosion): pierce +6
+> **Tier 3** (Cluster Bombs)
+> - Projectile (Explosion): pierce +6 (22→28)
+> - Projectile (Explosion): pierce +6 (8→14)
+> **Tier 4** (Recursive Cluster)
+> - Projectile (Explosion): pierce +6 (22→28)
+> - Projectile (Explosion): pierce +6 (8→14)
+> - Projectile (Explosion): pierce +18 (24→42)
+> **Tier 5** (Bomb Blitz)
+> - Projectile (Explosion): pierce +6 (8→14)
+> - Projectile (Explosion): pierce +18 (24→42)
 
-> [!abstract]- All changes of the long crosspaths · path 3
-> **0-2-4** vs 0-0-4
-> - range +4 (54→58)
-> - cooldown -45% (1.5→0.825s)
-> - speed +90 (180→270)
-> - lifespan −0.2 (0.6→0.4)
-> - RandomRangeTravelStrait: min Range +10 (20→30)
-> - RandomRangeTravelStrait: max Range +15 (30→45)
-> - RandomRangeTravelStrait: speed +90 (130→220)
->
-> **0-2-5** vs 0-0-5
-> - range +4 (54→58)
-> - cooldown -45% (0.9→0.495s)
-> - speed +90 (180→270)
-> - lifespan −0.2 (0.6→0.4)
-> - RandomRangeTravelStrait: min Range +10 (20→30)
-> - RandomRangeTravelStrait: max Range +15 (30→45)
-> - RandomRangeTravelStrait: speed +90 (130→220)
+> [!info]- + Heavy Bombs · 2-0-x
+> **Tiers 1–2** (Extra Range → Frag Bombs)
+> - Projectile (Explosion): pierce +16
+> - damage +1
+> **Tier 3** (Cluster Bombs)
+> - Projectile (Explosion): pierce +16 (22→38)
+> - damage +1 (1→2)
+> - Projectile (Explosion): pierce +16 (8→24)
+> **Tier 4** (Recursive Cluster)
+> - Projectile (Explosion): pierce +16 (22→38)
+> - damage +1 (2→3)
+> - Projectile (Explosion): pierce +16 (8→24)
+> - Projectile (Explosion): pierce +48 (24→72)
+> **Tier 5** (Bomb Blitz)
+> - damage +1 (5→6)
+> - Projectile (Explosion): pierce +16 (8→24)
+> - Projectile (Explosion): pierce +48 (24→72)
+
+> [!info]- + Faster Reload · 0-1-x · cooldown -25%
+> **Tiers 1–5** (Extra Range → Bomb Blitz)
+> - cooldown -25%
+
+> [!info]- + Missile Launcher · 0-2-x
+> **Tiers 1–3** (Extra Range → Cluster Bombs)
+> - range +4
+> - cooldown -45%
+> - speed +90
+> **Tiers 4–5** (Recursive Cluster → Bomb Blitz)
+> - range +4
+> - cooldown -45%
+> - speed +90
+> - lifespan −0.2
+> - RandomRangeTravelStrait: min Range +10
+> - RandomRangeTravelStrait: max Range +15
+> - RandomRangeTravelStrait: speed +90
+
+%% col-end %%
 
 ## Paragon
 
+%% col-start %%
+%% col-break:78 %%
 **Ballistic Obliteration Missile Bunker** · **$650,000** · E $552,500 · H $702,000 · I $780,000
 *Cluster explosions, anti-MOAB explosions, Bloon stunning explosions, knockback explosions. BOMB has it all!*
 Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.
+%% col-break:22 %%
+![[BTD6 Bomb Shooter Paragon.png|180]]
+%% col-end %%
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 68

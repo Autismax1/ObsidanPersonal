@@ -19,7 +19,7 @@ Stats read from the game's own data file (version 57.4): every tower, upgrade, h
 %% col-break:33,b:blue-soft,sb:1,bc:blue %%
 ## Towers
 - [[Towers]]: all 26, sortable table plus one note each
-- Each note: a stats-by-tier table, the three paths side by side as cards (price on all difficulties, XP, changes, full stats), a crosspath table per path, paragon
+- Each note: a stats-by-tier table, the three paths side by side as cards (price on all difficulties, XP, changes, full stats), crosspath cards per path, paragon
 - [[Reading Stat Blocks]]: what the terms in the stat lists mean
 %% col-break:33,b:green-soft,sb:1,bc:green %%
 ## Heroes
@@ -36,6 +36,7 @@ Stats read from the game's own data file (version 57.4): every tower, upgrade, h
 %% col-break:50,b:yellow-soft,sb:1,bc:yellow %%
 ## Reference
 - [[Damage and Immunities]]: which bloons resist what, who pops what (towers × Lead/Black/White/Purple/Camo), and every effect that helps other towers pop them
+- [[Rounds]]: rounds 1–100 with bloons, RBE, length and the popping power each needs
 - [[Costs and XP]]: difficulty price formula, hero XP
 %% col-break:50,b:secondary,sb:1,bc:gray %%
 ## Other

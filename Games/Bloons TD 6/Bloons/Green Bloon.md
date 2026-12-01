@@ -22,7 +22,7 @@ leak_lives: 3
 > **Health** 1 · **RBE** 3 (health of it and everything inside) · **Speed** 45 (1.8× red)
 > **Pops into** 1× [[Blue Bloon]]
 > **Immune to** nothing ([[Damage and Immunities]]) · **Leak** 3 lives
-> **Cash per pop** $1
+> **Cash per pop** $1 · **First seen** [[Rounds#Rounds 1–20|round 6]] · camo 24 · regrow 36
 %% col-break:22 %%
 ![[BTD6 Green Bloon.png|180]]
 %% col-end %%

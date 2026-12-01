@@ -105,4 +105,13 @@ for r in idx['towers']:
         extra += 1
     else:
         missing.append(r['id'] + ' paragon')
-print('images missing:', missing or 'none', '· tier/level/paragon portraits:', extra)
+for r in idx['bosses']:  # elite bosses have their own portrait
+    objs = sprites.get(f'{r["id"]}PortraitElite'.lower())
+    img = best(objs) if objs else None
+    if img:
+        img.thumbnail((256, 256))
+        img.save(os.path.join(OUT, 'Images', f'BTD6 {r["file"]} Elite.png'), optimize=True)
+        extra += 1
+    else:
+        missing.append(r['id'] + ' elite')
+print('images missing:', missing or 'none', '· tier/level/paragon/elite portraits:', extra)

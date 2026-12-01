@@ -25,7 +25,7 @@ leak_lives: 616
 > **Health** 200 · **RBE** 616 (health of it and everything inside) · **Speed** 25 (1× red)
 > **Pops into** 4× [[Ceramic Bloon]]
 > **Immune to** nothing ([[Damage and Immunities]]) · **Leak** 616 lives
-> **Cash per pop** $1
+> **Cash per pop** $1 · **First seen** [[Rounds#Rounds 21–40|round 40]] · fortified 62
 %% col-break:22 %%
 ![[BTD6 MOAB.png|180]]
 %% col-end %%

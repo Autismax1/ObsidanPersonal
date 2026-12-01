@@ -31,6 +31,11 @@ def text_asset(bundle_glob, name):
 open('out/sim_model.bin', 'wb').write(text_asset('game_model_assets_all_*.bundle', 'sim_model'))
 open('out/english.txt', 'wb').write(text_asset('localization_assets_all_*.bundle', 'English'))
 
+# round sets are ScriptableObjects with a type tree; keep the standard one
+for o in UnityPy.load(glob.glob(os.path.join(AA, 'game_data_assets_all_*.bundle'))[0]).objects:
+    if o.type.name == 'MonoBehaviour' and o.peek_name() == 'DefaultRoundSet':
+        json.dump(o.read_typetree()['rounds'], open('out/rounds.json', 'w'))
+
 b = json.load(open('out/meta_bundle.json'))
 r = next(x for x in b['records'] if x['normalized_result'] and 'types' in x['normalized_result'])['normalized_result']
 pickle.dump({k: r[k] for k in ['types', 'methods', 'method_addresses', 'fields', 'field_types']}, open('out/meta.pkl', 'wb'))

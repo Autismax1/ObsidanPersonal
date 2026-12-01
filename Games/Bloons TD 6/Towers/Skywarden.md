@@ -1095,102 +1095,93 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Aerial Attunement → Zephyr Sense → Wind Weaver → Galesage → Farwind Seer
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Storm's Pulse (x-1-0) | + Thundering Arc (x-2-0) | + Shatterpoint (x-0-1) | + Icebore (x-0-2) |
-|---|---|---|---|---|
-| **1** Aerial Attunement | can't damage Lead, Purple<br>TravelStraitSlowdown: speed +225 (450→675)<br>TravelStraitSlowdown: lifespan −0.0644 (0.1933→0.1289)<br>speed +225 (450→675)<br>lifespan −0.0644 (0.1933→0.1289)<br>DamageBasedAttackSpeed: max Stacks +10 (10→20) | Attack (Attack_SkywardenAttack): attack Through Walls yes<br>new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes<br>new RandomArcEmission: spread 12° · count 1<br>new Projectile: max pierce 1 · pierce 4<br>new DamageImmunityBypass: properties None<br>*… +20 more, see below* | RandomArcEmission: spread −9 (12→3)<br>pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>Projectile (LongProjectile): pierce +2 (4→6) | RandomArcEmission: spread −9 (12→3)<br>pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 1 · apply Over Max Damage yes<br>*… +3 more, see below* |
-| **2** Zephyr Sense | can't damage Lead, Purple<br>TravelStraitSlowdown: speed +225 (450→675)<br>TravelStraitSlowdown: lifespan −0.0644 (0.1933→0.1289)<br>speed +225 (450→675)<br>lifespan −0.0644 (0.1933→0.1289)<br>DamageBasedAttackSpeed: max Stacks +10 (10→20) | Attack (Attack_SkywardenAttack): attack Through Walls yes<br>new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes<br>new RandomArcEmission: spread 12° · count 1<br>new Projectile: max pierce 1 · pierce 4<br>new DamageImmunityBypass: properties None<br>*… +19 more, see below* | RandomArcEmission: spread −9 (12→3)<br>pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>Projectile (LongProjectile): pierce +2 (4→6) | RandomArcEmission: spread −9 (12→3)<br>pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 1 · apply Over Max Damage yes<br>*… +2 more, see below* |
-| **3** Wind Weaver | can't damage Lead, Purple<br>TravelStraitSlowdown: speed +225 (450→675)<br>TravelStraitSlowdown: lifespan −0.0644 (0.1933→0.1289)<br>TravelStraitSlowdown: lifespan −0.043 (0.1289→0.0859)<br>TravelStraitSlowdown: max Distance −3.75 (60→56.25)<br>*… +3 more, see below* | Attack (Attack_SkywardenAttack): attack Through Walls yes<br>new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes<br>new RandomArcEmission: spread 12° · count 1<br>new EmissionRotationOffProjectileDirection: starting Offset 45 · angle In Between -45 · always Centre yes<br>new Projectile: max pierce 1 · pierce 4<br>*… +39 more, see below* | RandomArcEmission: spread −9 (12→3)<br>pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>Projectile (WindlashArrow): pierce +2 (4→6)<br>*… +2 more, see below* | RandomArcEmission: spread −9 (12→3)<br>pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 1 · apply Over Max Damage yes<br>*… +4 more, see below* |
-| **4** Galesage | can't damage Lead, Purple<br>TravelStraitSlowdown: speed +225 (450→675)<br>TravelStraitSlowdown: lifespan −0.0644 (0.1933→0.1289)<br>TravelStraitSlowdown: lifespan −0.043 (0.1289→0.0859)<br>TravelStraitSlowdown: max Distance −3.75 (60→56.25)<br>*… +3 more, see below* | Attack (Attack_SkywardenAttack): attack Through Walls yes<br>new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes<br>new RandomArcEmission: spread 12° · count 1<br>new EmissionRotationOffProjectileDirection: starting Offset 45 · angle In Between -45 · always Centre yes<br>new Projectile: max pierce 1 · pierce 4<br>*… +41 more, see below* | pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>Projectile (WindlashArrow): pierce +2 (4→6)<br>Projectile (WindVacuum): pierce +2 (4→6)<br>*… +2 more, see below* | pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 2 · apply Over Max Damage yes<br>Projectile (WindlashArrow): pierce +2 (4→6)<br>*… +4 more, see below* |
-| **5** Farwind Seer | can't damage Lead, Purple<br>TravelStraitSlowdown: speed +225 (450→675)<br>TravelStraitSlowdown: lifespan −0.0644 (0.1933→0.1289)<br>TravelStraitSlowdown: lifespan −0.043 (0.1289→0.0859)<br>TravelStraitSlowdown: max Distance −3.75 (60→56.25)<br>*… +4 more, see below* | Attack (Attack_SkywardenAttack): attack Through Walls yes<br>new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes<br>new RandomArcEmission: spread 12° · count 1<br>new EmissionRotationOffProjectileDirection: starting Offset 45 · angle In Between -45 · always Centre yes<br>new Projectile: max pierce 1 · pierce 4<br>*… +39 more, see below* | pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>Projectile (WindlashArrow): pierce +2 (4→6)<br>Projectile (WindVacuum): pierce +2 (4→6)<br>*… +3 more, see below* | pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 5 · apply Over Max Damage yes<br>Projectile (WindlashArrow): pierce +2 (4→6)<br>*… +5 more, see below* |
-
-> [!abstract]- All changes of the long crosspaths · path 1
-> **1-2-0** vs 1-0-0
-> - Attack (Attack_SkywardenAttack): attack Through Walls yes
-> - new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes
-> - new RandomArcEmission: spread 12° · count 1
-> - new Projectile: max pierce 1 · pierce 4
-> - new DamageImmunityBypass: properties None
-> - new CreateDistanceProjectileOnExhaustFraction: fraction 1 · distance Interval 10 · pierce Per Interval 1 · radius Per Interval 1
-> - new Projectile (Explosion): pierce 4
-> - new Damage: damage 1 · max damage -1 · can't damage Purple
-> - new Lifetime: lasts 0.05s
-> - new DamageModifierForBloonStateAndType: bloon States Freeze · bloon Types Blue, Green, Yellow, Pink · damage Multiplier 1 · apply Over Max Damage yes
-> - new CollideReducePierceForBloonState: bloon States Freeze · extra Pierce 1 · percent Chance Of Pierce Reduce 50
-> - DamageBasedAttackSpeed: max Stacks +10 (10→20)
-> - FilterHighestTowerTier: max Tier +1 (2→3)
-> - loses Weapon (MainWeapon)
-> - loses RandomArcEmission
-> - loses Projectile
-> - loses Damage
-> - loses TravelStraitSlowdown
-> - loses DamageModifierForBloonStateAndType
-> - loses DamageImmunityBypass
-> - loses CollideReducePierceForBloonState
-> - loses Weapon (LongWeapon)
-> - loses Projectile (LongProjectile)
-> - loses Travel
-> - loses Seeking
->
-> **1-0-2** vs 1-0-0
-> - RandomArcEmission: spread −9 (12→3)
-> - pierce +2 (4→6)
-> - DamageModifierForBloonStateAndType: damage Additive 7
-> - DamageImmunityBypass: properties None → Frozen
-> - new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 1 · apply Over Max Damage yes
-> - Projectile (LongProjectile): pierce +2 (4→6)
-> - new StatePoppedBasedPierce: bloon States Freeze · buff Duration 1 · pierce Multiplier 1.5
-> - FilterHighestTowerTier: max Tier +1 (2→3)
->
-> **2-2-0** vs 2-0-0
-> - Attack (Attack_SkywardenAttack): attack Through Walls yes
-> - new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes
-> - new RandomArcEmission: spread 12° · count 1
-> - new Projectile: max pierce 1 · pierce 4
-> - new DamageImmunityBypass: properties None
-> - new CreateDistanceProjectileOnExhaustFraction: fraction 1 · distance Interval 10 · pierce Per Interval 1 · radius Per Interval 1
-> - new Projectile (Explosion): pierce 4
-> - new Damage: damage 1 · max damage -1 · can't damage Purple
-> - new Lifetime: lasts 0.05s
-> - new DamageModifierForBloonStateAndType: bloon States Freeze · bloon Types Blue, Green, Yellow, Pink · damage Multiplier 1 · apply Over Max Damage yes
-> - new CollideReducePierceForBloonState: bloon States Freeze · extra Pierce 1 · percent Chance Of Pierce Reduce 50
-> - DamageBasedAttackSpeed: max Stacks +10 (10→20)
-> - loses Weapon (MainWeapon)
-> - loses RandomArcEmission
-> - loses Projectile
-> - loses Damage
-> - loses TravelStraitSlowdown
-> - loses DamageModifierForBloonStateAndType
-> - loses DamageImmunityBypass
-> - loses CollideReducePierceForBloonState
-> - loses Weapon (LongWeapon)
-> - loses Projectile (LongProjectile)
-> - loses Travel
-> - loses Seeking
->
-> **2-0-2** vs 2-0-0
-> - RandomArcEmission: spread −9 (12→3)
-> - pierce +2 (4→6)
-> - DamageModifierForBloonStateAndType: damage Additive 7
-> - DamageImmunityBypass: properties None → Frozen
-> - new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 1 · apply Over Max Damage yes
-> - Projectile (LongProjectile): pierce +2 (4→6)
-> - new StatePoppedBasedPierce: bloon States Freeze · buff Duration 1 · pierce Multiplier 1.5
->
-> **3-1-0** vs 3-0-0
+> [!info]- + Storm's Pulse · x-1-0
+> **Tiers 1–2** (Aerial Attunement → Zephyr Sense)
+> - can't damage Lead, Purple
+> - TravelStraitSlowdown: speed +225
+> - TravelStraitSlowdown: lifespan −0.0644
+> - speed +225
+> - lifespan −0.0644
+> - DamageBasedAttackSpeed: max Stacks +10
+> **Tiers 3–4** (Wind Weaver → Galesage)
+> - can't damage Lead, Purple
+> - TravelStraitSlowdown: speed +225
+> - TravelStraitSlowdown: lifespan −0.0644
+> - TravelStraitSlowdown: lifespan −0.043
+> - TravelStraitSlowdown: max Distance −3.75
+> - speed +225
+> - lifespan −0.0644
+> - DamageBasedAttackSpeed: max Stacks +10
+> **Tier 5** (Farwind Seer)
 > - can't damage Lead, Purple
 > - TravelStraitSlowdown: speed +225 (450→675)
 > - TravelStraitSlowdown: lifespan −0.0644 (0.1933→0.1289)
 > - TravelStraitSlowdown: lifespan −0.043 (0.1289→0.0859)
 > - TravelStraitSlowdown: max Distance −3.75 (60→56.25)
+> - ~~angle Increases 35, 45, 55~~
 > - speed +225 (450→675)
 > - lifespan −0.0644 (0.1933→0.1289)
 > - DamageBasedAttackSpeed: max Stacks +10 (10→20)
->
-> **3-2-0** vs 3-0-0
+
+> [!info]- + Thundering Arc · x-2-0
+> **Tier 1** (Aerial Attunement)
+> - Attack (Attack_SkywardenAttack): attack Through Walls yes
+> - new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes
+> - new RandomArcEmission: spread 12° · count 1
+> - new Projectile: max pierce 1 · pierce 4
+> - new DamageImmunityBypass: properties None
+> - new CreateDistanceProjectileOnExhaustFraction: fraction 1 · distance Interval 10 · pierce Per Interval 1 · radius Per Interval 1
+> - new Projectile (Explosion): pierce 4
+> - new Damage: damage 1 · max damage -1 · can't damage Purple
+> - new Lifetime: lasts 0.05s
+> - new DamageModifierForBloonStateAndType: bloon States Freeze · bloon Types Blue, Green, Yellow, Pink · damage Multiplier 1 · apply Over Max Damage yes
+> - new CollideReducePierceForBloonState: bloon States Freeze · extra Pierce 1 · percent Chance Of Pierce Reduce 50
+> - DamageBasedAttackSpeed: max Stacks +10 (10→20)
+> - FilterHighestTowerTier: max Tier +1 (2→3)
+> - loses Weapon (MainWeapon)
+> - loses RandomArcEmission
+> - loses Projectile
+> - loses Damage
+> - loses TravelStraitSlowdown
+> - loses DamageModifierForBloonStateAndType
+> - loses DamageImmunityBypass
+> - loses CollideReducePierceForBloonState
+> - loses Weapon (LongWeapon)
+> - loses Projectile (LongProjectile)
+> - loses Travel
+> - loses Seeking
+> **Tier 2** (Zephyr Sense)
+> - Attack (Attack_SkywardenAttack): attack Through Walls yes
+> - new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes
+> - new RandomArcEmission: spread 12° · count 1
+> - new Projectile: max pierce 1 · pierce 4
+> - new DamageImmunityBypass: properties None
+> - new CreateDistanceProjectileOnExhaustFraction: fraction 1 · distance Interval 10 · pierce Per Interval 1 · radius Per Interval 1
+> - new Projectile (Explosion): pierce 4
+> - new Damage: damage 1 · max damage -1 · can't damage Purple
+> - new Lifetime: lasts 0.05s
+> - new DamageModifierForBloonStateAndType: bloon States Freeze · bloon Types Blue, Green, Yellow, Pink · damage Multiplier 1 · apply Over Max Damage yes
+> - new CollideReducePierceForBloonState: bloon States Freeze · extra Pierce 1 · percent Chance Of Pierce Reduce 50
+> - DamageBasedAttackSpeed: max Stacks +10 (10→20)
+> - loses Weapon (MainWeapon)
+> - loses RandomArcEmission
+> - loses Projectile
+> - loses Damage
+> - loses TravelStraitSlowdown
+> - loses DamageModifierForBloonStateAndType
+> - loses DamageImmunityBypass
+> - loses CollideReducePierceForBloonState
+> - loses Weapon (LongWeapon)
+> - loses Projectile (LongProjectile)
+> - loses Travel
+> - loses Seeking
+> **Tier 3** (Wind Weaver)
 > - Attack (Attack_SkywardenAttack): attack Through Walls yes
 > - new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes
 > - new RandomArcEmission: spread 12° · count 1
@@ -1235,38 +1226,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses Projectile (LongProjectile)
 > - loses Travel
 > - loses Seeking
->
-> **3-0-1** vs 3-0-0
-> - RandomArcEmission: spread −9 (12→3)
-> - pierce +2 (4→6)
-> - DamageModifierForBloonStateAndType: damage Additive 7
-> - DamageImmunityBypass: properties None → Frozen
-> - Projectile (WindlashArrow): pierce +2 (4→6)
-> - Projectile (WindVacuum): pierce +2 (4→6)
-> - Projectile (LongProjectile): pierce +2 (4→6)
->
-> **3-0-2** vs 3-0-0
-> - RandomArcEmission: spread −9 (12→3)
-> - pierce +2 (4→6)
-> - DamageModifierForBloonStateAndType: damage Additive 7
-> - DamageImmunityBypass: properties None → Frozen
-> - new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 1 · apply Over Max Damage yes
-> - Projectile (WindlashArrow): pierce +2 (4→6)
-> - Projectile (WindVacuum): pierce +2 (4→6)
-> - Projectile (LongProjectile): pierce +2 (4→6)
-> - new StatePoppedBasedPierce: bloon States Freeze · buff Duration 1 · pierce Multiplier 1.5
->
-> **4-1-0** vs 4-0-0
-> - can't damage Lead, Purple
-> - TravelStraitSlowdown: speed +225 (450→675)
-> - TravelStraitSlowdown: lifespan −0.0644 (0.1933→0.1289)
-> - TravelStraitSlowdown: lifespan −0.043 (0.1289→0.0859)
-> - TravelStraitSlowdown: max Distance −3.75 (60→56.25)
-> - speed +225 (450→675)
-> - lifespan −0.0644 (0.1933→0.1289)
-> - DamageBasedAttackSpeed: max Stacks +10 (10→20)
->
-> **4-2-0** vs 4-0-0
+> **Tier 4** (Galesage)
 > - Attack (Attack_SkywardenAttack): attack Through Walls yes
 > - new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes
 > - new RandomArcEmission: spread 12° · count 1
@@ -1313,39 +1273,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses Projectile (LongProjectile)
 > - loses Travel
 > - loses Seeking
->
-> **4-0-1** vs 4-0-0
-> - pierce +2 (4→6)
-> - DamageModifierForBloonStateAndType: damage Additive 7
-> - DamageImmunityBypass: properties None → Frozen
-> - Projectile (WindlashArrow): pierce +2 (4→6)
-> - Projectile (WindVacuum): pierce +2 (4→6)
-> - RandomArcEmission: spread −9 (12→3)
-> - Projectile (LongProjectile): pierce +2 (4→6)
->
-> **4-0-2** vs 4-0-0
-> - pierce +2 (4→6)
-> - DamageModifierForBloonStateAndType: damage Additive 7
-> - DamageImmunityBypass: properties None → Frozen
-> - new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 2 · apply Over Max Damage yes
-> - Projectile (WindlashArrow): pierce +2 (4→6)
-> - Projectile (WindVacuum): pierce +2 (4→6)
-> - RandomArcEmission: spread −9 (12→3)
-> - Projectile (LongProjectile): pierce +2 (4→6)
-> - new StatePoppedBasedPierce: bloon States Freeze · buff Duration 1 · pierce Multiplier 1.5
->
-> **5-1-0** vs 5-0-0
-> - can't damage Lead, Purple
-> - TravelStraitSlowdown: speed +225 (450→675)
-> - TravelStraitSlowdown: lifespan −0.0644 (0.1933→0.1289)
-> - TravelStraitSlowdown: lifespan −0.043 (0.1289→0.0859)
-> - TravelStraitSlowdown: max Distance −3.75 (60→56.25)
-> - ~~angle Increases 35, 45, 55~~
-> - speed +225 (450→675)
-> - lifespan −0.0644 (0.1933→0.1289)
-> - DamageBasedAttackSpeed: max Stacks +10 (10→20)
->
-> **5-2-0** vs 5-0-0
+> **Tier 5** (Farwind Seer)
 > - Attack (Attack_SkywardenAttack): attack Through Walls yes
 > - new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes
 > - new RandomArcEmission: spread 12° · count 1
@@ -1390,8 +1318,31 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses Projectile (LongProjectile)
 > - loses Travel
 > - loses Seeking
->
-> **5-0-1** vs 5-0-0
+
+> [!info]- + Shatterpoint · x-0-1
+> **Tiers 1–2** (Aerial Attunement → Zephyr Sense)
+> - RandomArcEmission: spread −9
+> - pierce +2
+> - DamageModifierForBloonStateAndType: damage Additive 7
+> - DamageImmunityBypass: properties None → Frozen
+> - Projectile (LongProjectile): pierce +2
+> **Tier 3** (Wind Weaver)
+> - RandomArcEmission: spread −9 (12→3)
+> - pierce +2 (4→6)
+> - DamageModifierForBloonStateAndType: damage Additive 7
+> - DamageImmunityBypass: properties None → Frozen
+> - Projectile (WindlashArrow): pierce +2 (4→6)
+> - Projectile (WindVacuum): pierce +2 (4→6)
+> - Projectile (LongProjectile): pierce +2 (4→6)
+> **Tier 4** (Galesage)
+> - pierce +2 (4→6)
+> - DamageModifierForBloonStateAndType: damage Additive 7
+> - DamageImmunityBypass: properties None → Frozen
+> - Projectile (WindlashArrow): pierce +2 (4→6)
+> - Projectile (WindVacuum): pierce +2 (4→6)
+> - RandomArcEmission: spread −9 (12→3)
+> - Projectile (LongProjectile): pierce +2 (4→6)
+> **Tier 5** (Farwind Seer)
 > - pierce +2 (4→6)
 > - DamageModifierForBloonStateAndType: damage Additive 7
 > - DamageImmunityBypass: properties None → Frozen
@@ -1400,8 +1351,46 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - ~~angle Increases 35, 45, 55~~
 > - RandomArcEmission: spread −9 (12→3)
 > - Projectile (LongProjectile): pierce +2 (4→6)
->
-> **5-0-2** vs 5-0-0
+
+> [!info]- + Icebore · x-0-2
+> **Tier 1** (Aerial Attunement)
+> - RandomArcEmission: spread −9 (12→3)
+> - pierce +2 (4→6)
+> - DamageModifierForBloonStateAndType: damage Additive 7
+> - DamageImmunityBypass: properties None → Frozen
+> - new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 1 · apply Over Max Damage yes
+> - Projectile (LongProjectile): pierce +2 (4→6)
+> - new StatePoppedBasedPierce: bloon States Freeze · buff Duration 1 · pierce Multiplier 1.5
+> - FilterHighestTowerTier: max Tier +1 (2→3)
+> **Tier 2** (Zephyr Sense)
+> - RandomArcEmission: spread −9 (12→3)
+> - pierce +2 (4→6)
+> - DamageModifierForBloonStateAndType: damage Additive 7
+> - DamageImmunityBypass: properties None → Frozen
+> - new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 1 · apply Over Max Damage yes
+> - Projectile (LongProjectile): pierce +2 (4→6)
+> - new StatePoppedBasedPierce: bloon States Freeze · buff Duration 1 · pierce Multiplier 1.5
+> **Tier 3** (Wind Weaver)
+> - RandomArcEmission: spread −9 (12→3)
+> - pierce +2 (4→6)
+> - DamageModifierForBloonStateAndType: damage Additive 7
+> - DamageImmunityBypass: properties None → Frozen
+> - new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 1 · apply Over Max Damage yes
+> - Projectile (WindlashArrow): pierce +2 (4→6)
+> - Projectile (WindVacuum): pierce +2 (4→6)
+> - Projectile (LongProjectile): pierce +2 (4→6)
+> - new StatePoppedBasedPierce: bloon States Freeze · buff Duration 1 · pierce Multiplier 1.5
+> **Tier 4** (Galesage)
+> - pierce +2 (4→6)
+> - DamageModifierForBloonStateAndType: damage Additive 7
+> - DamageImmunityBypass: properties None → Frozen
+> - new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 2 · apply Over Max Damage yes
+> - Projectile (WindlashArrow): pierce +2 (4→6)
+> - Projectile (WindVacuum): pierce +2 (4→6)
+> - RandomArcEmission: spread −9 (12→3)
+> - Projectile (LongProjectile): pierce +2 (4→6)
+> - new StatePoppedBasedPierce: bloon States Freeze · buff Duration 1 · pierce Multiplier 1.5
+> **Tier 5** (Farwind Seer)
 > - pierce +2 (4→6)
 > - DamageModifierForBloonStateAndType: damage Additive 7
 > - DamageImmunityBypass: properties None → Frozen
@@ -1413,18 +1402,53 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - Projectile (LongProjectile): pierce +2 (4→6)
 > - new StatePoppedBasedPierce: bloon States Freeze · buff Duration 1 · pierce Multiplier 1.5
 
-### Path 2 · Storm's Pulse → Thundering Arc → Galvanic Conduit → Thunder's Decree → Stormwrath Archon
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
 
-| Tier | + Aerial Attunement (1-x-0) | + Zephyr Sense (2-x-0) | + Shatterpoint (0-x-1) | + Icebore (0-x-2) |
-|---|---|---|---|---|
-| **1** Storm's Pulse | range +10 (48→58)<br>TravelStraitSlowdown: lifespan +0.0222 (0.1067→0.1289)<br>TravelStraitSlowdown: max Distance +22.5 (67.5→90)<br>lifespan +0.0222 (0.1067→0.1289)<br>new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes<br>new FilterHighestTowerTier: max Tier 2 | range +10 (48→58)<br>Attack (Attack_SkywardenAttack): camo ✓<br>TravelStraitSlowdown: lifespan +0.0222 (0.1067→0.1289)<br>TravelStraitSlowdown: max Distance +22.5 (67.5→90)<br>lifespan +0.0222 (0.1067→0.1289)<br>*… +2 more, see below* | pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>Projectile (LongProjectile): pierce +2 (4→6) | pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 1 · apply Over Max Damage yes<br>Projectile (LongProjectile): pierce +2 (4→6)<br>new StatePoppedBasedPierce: bloon States Freeze · buff Duration 1 · pierce Multiplier 1.5 |
-| **2** Thundering Arc | range +10 (48→58)<br>new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes<br>new FilterHighestTowerTier: max Tier 3<br>loses Weapon (LongWeapon)<br>loses RandomArcEmission<br>*… +7 more, see below* | range +10 (48→58)<br>Attack (Attack_SkywardenAttack): camo ✓<br>new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes<br>new FilterHighestTowerTier: max Tier 3<br>loses Weapon (LongWeapon)<br>*… +8 more, see below* | pierce +2 (4→6)<br>DamageImmunityBypass: properties None → Frozen<br>Projectile (Explosion): pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>loses Weapon (LongWeapon)<br>*… +8 more, see below* | pierce +2 (4→6)<br>DamageImmunityBypass: properties None → Frozen<br>Projectile (Explosion): pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 1 · apply Over Max Damage yes<br>*… +10 more, see below* |
-| **3** Galvanic Conduit | range +10 (48→58)<br>new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes<br>new FilterHighestTowerTier: max Tier 4 | range +10 (48→58)<br>Attack (Attack_SkywardenAttack): camo ✓<br>new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes<br>new FilterHighestTowerTier: max Tier 4 | pierce +2 (4→6)<br>DamageImmunityBypass: properties None → Frozen<br>Projectile (Explosion): pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>Projectile (GalvanizedProjectile): pierce +2 (4→6) | pierce +2 (4→6)<br>DamageImmunityBypass: properties None → Frozen<br>Projectile (Explosion): pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 4 · apply Over Max Damage yes<br>*… +2 more, see below* |
-| **4** Thunder's Decree | range +10 (48→58)<br>new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes<br>new FilterHighestTowerTier: max Tier 5<br>ActivateProjectileSpeedSupportZone: range +10 (48→58)<br>ActivateRicochetSupportZone: range +10 (48→58)<br>ActivateDamageBypassSupportZone: range +10 (48→58) | range +10 (48→58)<br>Attack (Attack_SkywardenAttack): camo ✓<br>new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes<br>new FilterHighestTowerTier: max Tier 5<br>ActivateProjectileSpeedSupportZone: range +10 (48→58)<br>*… +2 more, see below* | pierce +2 (4→6)<br>DamageImmunityBypass: properties None → Frozen<br>Projectile (Explosion): pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>Projectile (GalvanizedProjectile): pierce +2 (4→6) | pierce +2 (4→6)<br>DamageImmunityBypass: properties None → Frozen<br>Projectile (Explosion): pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 4 · apply Over Max Damage yes<br>*… +2 more, see below* |
-| **5** Stormwrath Archon | range +10 (48→58)<br>LightningRod: tower Base Radius +10 (48→58)<br>Lightning: split Range +10 (48→58)<br>new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes<br>new FilterHighestTowerTier: max Tier 5<br>*… +3 more, see below* | range +10 (48→58)<br>Attack (Attack_SkywardenAttack): camo ✓<br>LightningRod: tower Base Radius +10 (48→58)<br>Lightning: split Range +10 (48→58)<br>new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes<br>*… +4 more, see below* | pierce +2 (4→6)<br>DamageImmunityBypass: properties None → Frozen<br>Projectile (Explosion): pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>Projectile (GalvanizedProjectile): pierce +2 (4→6) | pierce +2 (4→6)<br>DamageImmunityBypass: properties None → Frozen<br>Projectile (Explosion): pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 10 · apply Over Max Damage yes<br>*… +2 more, see below* |
+> [!info]- + Aerial Attunement · 1-x-0
+> **Tier 1** (Storm's Pulse)
+> - range +10 (48→58)
+> - TravelStraitSlowdown: lifespan +0.0222 (0.1067→0.1289)
+> - TravelStraitSlowdown: max Distance +22.5 (67.5→90)
+> - lifespan +0.0222 (0.1067→0.1289)
+> - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
+> - new FilterHighestTowerTier: max Tier 2
+> **Tier 2** (Thundering Arc)
+> - range +10 (48→58)
+> - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
+> - new FilterHighestTowerTier: max Tier 3
+> - loses Weapon (LongWeapon)
+> - loses RandomArcEmission
+> - loses Projectile (LongProjectile)
+> - loses Damage
+> - loses Travel
+> - loses Seeking
+> - loses DamageModifierForBloonStateAndType
+> - loses DamageImmunityBypass
+> - loses CollideReducePierceForBloonState
+> **Tier 3** (Galvanic Conduit)
+> - range +10 (48→58)
+> - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
+> - new FilterHighestTowerTier: max Tier 4
+> **Tier 4** (Thunder's Decree)
+> - range +10 (48→58)
+> - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
+> - new FilterHighestTowerTier: max Tier 5
+> - ActivateProjectileSpeedSupportZone: range +10 (48→58)
+> - ActivateRicochetSupportZone: range +10 (48→58)
+> - ActivateDamageBypassSupportZone: range +10 (48→58)
+> **Tier 5** (Stormwrath Archon)
+> - range +10 (48→58)
+> - LightningRod: tower Base Radius +10 (48→58)
+> - Lightning: split Range +10 (48→58)
+> - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
+> - new FilterHighestTowerTier: max Tier 5
+> - ActivateProjectileSpeedSupportZone: range +10 (48→58)
+> - ActivateRicochetSupportZone: range +10 (48→58)
+> - ActivateDamageBypassSupportZone: range +10 (48→58)
 
-> [!abstract]- All changes of the long crosspaths · path 2
-> **2-1-0** vs 0-1-0
+> [!info]- + Zephyr Sense · 2-x-0
+> **Tier 1** (Storm's Pulse)
 > - range +10 (48→58)
 > - Attack (Attack_SkywardenAttack): camo ✓
 > - TravelStraitSlowdown: lifespan +0.0222 (0.1067→0.1289)
@@ -1432,22 +1456,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - lifespan +0.0222 (0.1067→0.1289)
 > - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
 > - new FilterHighestTowerTier: max Tier 3
->
-> **1-2-0** vs 0-2-0
-> - range +10 (48→58)
-> - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
-> - new FilterHighestTowerTier: max Tier 3
-> - loses Weapon (LongWeapon)
-> - loses RandomArcEmission
-> - loses Projectile (LongProjectile)
-> - loses Damage
-> - loses Travel
-> - loses Seeking
-> - loses DamageModifierForBloonStateAndType
-> - loses DamageImmunityBypass
-> - loses CollideReducePierceForBloonState
->
-> **2-2-0** vs 0-2-0
+> **Tier 2** (Thundering Arc)
 > - range +10 (48→58)
 > - Attack (Attack_SkywardenAttack): camo ✓
 > - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
@@ -1461,8 +1470,37 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses DamageModifierForBloonStateAndType
 > - loses DamageImmunityBypass
 > - loses CollideReducePierceForBloonState
->
-> **0-2-1** vs 0-2-0
+> **Tier 3** (Galvanic Conduit)
+> - range +10 (48→58)
+> - Attack (Attack_SkywardenAttack): camo ✓
+> - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
+> - new FilterHighestTowerTier: max Tier 4
+> **Tier 4** (Thunder's Decree)
+> - range +10 (48→58)
+> - Attack (Attack_SkywardenAttack): camo ✓
+> - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
+> - new FilterHighestTowerTier: max Tier 5
+> - ActivateProjectileSpeedSupportZone: range +10 (48→58)
+> - ActivateRicochetSupportZone: range +10 (48→58)
+> - ActivateDamageBypassSupportZone: range +10 (48→58)
+> **Tier 5** (Stormwrath Archon)
+> - range +10 (48→58)
+> - Attack (Attack_SkywardenAttack): camo ✓
+> - LightningRod: tower Base Radius +10 (48→58)
+> - Lightning: split Range +10 (48→58)
+> - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
+> - new FilterHighestTowerTier: max Tier 5
+> - ActivateProjectileSpeedSupportZone: range +10 (48→58)
+> - ActivateRicochetSupportZone: range +10 (48→58)
+> - ActivateDamageBypassSupportZone: range +10 (48→58)
+
+> [!info]- + Shatterpoint · 0-x-1
+> **Tier 1** (Storm's Pulse)
+> - pierce +2 (4→6)
+> - DamageModifierForBloonStateAndType: damage Additive 7
+> - DamageImmunityBypass: properties None → Frozen
+> - Projectile (LongProjectile): pierce +2 (4→6)
+> **Tier 2** (Thundering Arc)
 > - pierce +2 (4→6)
 > - DamageImmunityBypass: properties None → Frozen
 > - Projectile (Explosion): pierce +2 (4→6)
@@ -1476,8 +1514,22 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses DamageModifierForBloonStateAndType
 > - loses DamageImmunityBypass
 > - loses CollideReducePierceForBloonState
->
-> **0-2-2** vs 0-2-0
+> **Tiers 3–5** (Galvanic Conduit → Stormwrath Archon)
+> - pierce +2
+> - DamageImmunityBypass: properties None → Frozen
+> - Projectile (Explosion): pierce +2
+> - DamageModifierForBloonStateAndType: damage Additive 7
+> - Projectile (GalvanizedProjectile): pierce +2
+
+> [!info]- + Icebore · 0-x-2
+> **Tier 1** (Storm's Pulse)
+> - pierce +2 (4→6)
+> - DamageModifierForBloonStateAndType: damage Additive 7
+> - DamageImmunityBypass: properties None → Frozen
+> - new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 1 · apply Over Max Damage yes
+> - Projectile (LongProjectile): pierce +2 (4→6)
+> - new StatePoppedBasedPierce: bloon States Freeze · buff Duration 1 · pierce Multiplier 1.5
+> **Tier 2** (Thundering Arc)
 > - pierce +2 (4→6)
 > - DamageImmunityBypass: properties None → Frozen
 > - Projectile (Explosion): pierce +2 (4→6)
@@ -1493,56 +1545,15 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses DamageModifierForBloonStateAndType
 > - loses DamageImmunityBypass
 > - loses CollideReducePierceForBloonState
->
-> **0-3-2** vs 0-3-0
-> - pierce +2 (4→6)
+> **Tiers 3–4** (Galvanic Conduit → Thunder's Decree)
+> - pierce +2
 > - DamageImmunityBypass: properties None → Frozen
-> - Projectile (Explosion): pierce +2 (4→6)
+> - Projectile (Explosion): pierce +2
 > - DamageModifierForBloonStateAndType: damage Additive 7
 > - new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 4 · apply Over Max Damage yes
-> - Projectile (GalvanizedProjectile): pierce +2 (4→6)
+> - Projectile (GalvanizedProjectile): pierce +2
 > - new StatePoppedBasedPierce: bloon States Freeze · buff Duration 1 · pierce Multiplier 1.5
->
-> **2-4-0** vs 0-4-0
-> - range +10 (48→58)
-> - Attack (Attack_SkywardenAttack): camo ✓
-> - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
-> - new FilterHighestTowerTier: max Tier 5
-> - ActivateProjectileSpeedSupportZone: range +10 (48→58)
-> - ActivateRicochetSupportZone: range +10 (48→58)
-> - ActivateDamageBypassSupportZone: range +10 (48→58)
->
-> **0-4-2** vs 0-4-0
-> - pierce +2 (4→6)
-> - DamageImmunityBypass: properties None → Frozen
-> - Projectile (Explosion): pierce +2 (4→6)
-> - DamageModifierForBloonStateAndType: damage Additive 7
-> - new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 4 · apply Over Max Damage yes
-> - Projectile (GalvanizedProjectile): pierce +2 (4→6)
-> - new StatePoppedBasedPierce: bloon States Freeze · buff Duration 1 · pierce Multiplier 1.5
->
-> **1-5-0** vs 0-5-0
-> - range +10 (48→58)
-> - LightningRod: tower Base Radius +10 (48→58)
-> - Lightning: split Range +10 (48→58)
-> - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
-> - new FilterHighestTowerTier: max Tier 5
-> - ActivateProjectileSpeedSupportZone: range +10 (48→58)
-> - ActivateRicochetSupportZone: range +10 (48→58)
-> - ActivateDamageBypassSupportZone: range +10 (48→58)
->
-> **2-5-0** vs 0-5-0
-> - range +10 (48→58)
-> - Attack (Attack_SkywardenAttack): camo ✓
-> - LightningRod: tower Base Radius +10 (48→58)
-> - Lightning: split Range +10 (48→58)
-> - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
-> - new FilterHighestTowerTier: max Tier 5
-> - ActivateProjectileSpeedSupportZone: range +10 (48→58)
-> - ActivateRicochetSupportZone: range +10 (48→58)
-> - ActivateDamageBypassSupportZone: range +10 (48→58)
->
-> **0-5-2** vs 0-5-0
+> **Tier 5** (Stormwrath Archon)
 > - pierce +2 (4→6)
 > - DamageImmunityBypass: properties None → Frozen
 > - Projectile (Explosion): pierce +2 (4→6)
@@ -1551,37 +1562,88 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - Projectile (GalvanizedProjectile): pierce +2 (4→6)
 > - new StatePoppedBasedPierce: bloon States Freeze · buff Duration 1 · pierce Multiplier 1.5
 
-### Path 3 · Shatterpoint → Icebore → Coldchain → Frozen Verdict → Winter's Mercy
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
 
-| Tier | + Aerial Attunement (1-0-x) | + Zephyr Sense (2-0-x) | + Storm's Pulse (0-1-x) | + Thundering Arc (0-2-x) |
-|---|---|---|---|---|
-| **1** Shatterpoint | range +10 (48→58)<br>TravelStraitSlowdown: lifespan +0.0333 (0.16→0.1933)<br>TravelStraitSlowdown: max Distance +15 (75→90)<br>lifespan +0.0333 (0.16→0.1933)<br>new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes<br>new FilterHighestTowerTier: max Tier 2 | range +10 (48→58)<br>Attack (Attack_SkywardenAttack): camo ✓<br>TravelStraitSlowdown: lifespan +0.0333 (0.16→0.1933)<br>TravelStraitSlowdown: max Distance +15 (75→90)<br>lifespan +0.0333 (0.16→0.1933)<br>*… +2 more, see below* | RandomArcEmission: spread +9 (3→12)<br>can't damage Lead, Purple<br>TravelStraitSlowdown: speed +225 (450→675)<br>TravelStraitSlowdown: lifespan −0.0533 (0.16→0.1067)<br>TravelStraitSlowdown: max Distance −7.5 (75→67.5)<br>*… +3 more, see below* | Attack (Attack_SkywardenAttack): attack Through Walls yes<br>new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes<br>new RandomArcEmission: spread 12° · count 1<br>new Projectile: max pierce 1 · pierce 6<br>new DamageImmunityBypass: properties Frozen<br>*… +19 more, see below* |
-| **2** Icebore | range +10 (48→58)<br>TravelStraitSlowdown: lifespan +0.0333 (0.16→0.1933)<br>TravelStraitSlowdown: max Distance +15 (75→90)<br>lifespan +0.0333 (0.16→0.1933)<br>new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes<br>new FilterHighestTowerTier: max Tier 3 | range +10 (48→58)<br>Attack (Attack_SkywardenAttack): camo ✓<br>TravelStraitSlowdown: lifespan +0.0333 (0.16→0.1933)<br>TravelStraitSlowdown: max Distance +15 (75→90)<br>lifespan +0.0333 (0.16→0.1933)<br>*… +2 more, see below* | RandomArcEmission: spread +9 (3→12)<br>can't damage Lead, Purple<br>TravelStraitSlowdown: speed +225 (450→675)<br>TravelStraitSlowdown: lifespan −0.0533 (0.16→0.1067)<br>TravelStraitSlowdown: max Distance −7.5 (75→67.5)<br>*… +3 more, see below* | Attack (Attack_SkywardenAttack): attack Through Walls yes<br>new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes<br>new RandomArcEmission: spread 12° · count 1<br>new Projectile: max pierce 1 · pierce 6<br>new DamageImmunityBypass: properties Frozen<br>*… +21 more, see below* |
-| **3** Coldchain | range +10 (48→58)<br>TravelStraitSlowdown: lifespan +0.0333 (0.16→0.1933)<br>TravelStraitSlowdown: max Distance +15 (75→90)<br>Projectile (LongProjectile): pierce +2 (6→8)<br>lifespan +0.0333 (0.16→0.1933)<br>*… +2 more, see below* | range +10 (48→58)<br>Attack (Attack_SkywardenAttack): camo ✓<br>TravelStraitSlowdown: lifespan +0.0333 (0.16→0.1933)<br>TravelStraitSlowdown: max Distance +15 (75→90)<br>Projectile (LongProjectile): pierce +5 (6→11)<br>*… +3 more, see below* | can't damage Lead, Purple<br>TravelStraitSlowdown: speed +225 (450→675)<br>TravelStraitSlowdown: lifespan −0.0533 (0.16→0.1067)<br>TravelStraitSlowdown: max Distance −7.5 (75→67.5)<br>speed +225 (450→675)<br>*… +2 more, see below* | Attack (Attack_SkywardenAttack): attack Through Walls yes<br>new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes<br>new RandomArcEmission: spread 3° · count 1<br>new Projectile: max pierce 1 · pierce 6<br>new DamageImmunityBypass: properties Frozen<br>*… +32 more, see below* |
-| **4** Frozen Verdict | range +10 (48→58)<br>TravelStraitSlowdown: lifespan +0.0333 (0.16→0.1933)<br>TravelStraitSlowdown: max Distance +15 (75→90)<br>lifespan +0.0333 (0.16→0.1933)<br>new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes<br>new FilterHighestTowerTier: max Tier 5 | range +10 (48→58)<br>Attack (Attack_SkywardenAttack): camo ✓<br>TravelStraitSlowdown: lifespan +0.0333 (0.16→0.1933)<br>TravelStraitSlowdown: max Distance +15 (75→90)<br>lifespan +0.0333 (0.16→0.1933)<br>*… +2 more, see below* | can't damage Lead, Purple<br>TravelStraitSlowdown: speed +225 (450→675)<br>TravelStraitSlowdown: lifespan −0.0533 (0.16→0.1067)<br>TravelStraitSlowdown: max Distance −7.5 (75→67.5)<br>speed +225 (450→675)<br>*… +2 more, see below* | Attack (Attack_SkywardenAttack): attack Through Walls yes<br>new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes<br>new RandomArcEmission: spread 3° · count 1<br>new Projectile: max pierce 1 · pierce 6<br>new DamageImmunityBypass: properties Frozen<br>*… +49 more, see below* |
-| **5** Winter's Mercy | range +10 (48→58)<br>TravelStraitSlowdown: lifespan +0.0333 (0.16→0.1933)<br>TravelStraitSlowdown: max Distance +15 (75→90)<br>lifespan +0.0333 (0.16→0.1933)<br>new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes<br>new FilterHighestTowerTier: max Tier 5 | range +10 (48→58)<br>Attack (Attack_SkywardenAttack): camo ✓<br>TravelStraitSlowdown: lifespan +0.0333 (0.16→0.1933)<br>TravelStraitSlowdown: max Distance +15 (75→90)<br>lifespan +0.0333 (0.16→0.1933)<br>*… +2 more, see below* | can't damage Lead, Purple<br>TravelStraitSlowdown: speed +225 (450→675)<br>TravelStraitSlowdown: lifespan −0.0533 (0.16→0.1067)<br>TravelStraitSlowdown: max Distance −7.5 (75→67.5)<br>speed +225 (450→675)<br>*… +2 more, see below* | Attack (Attack_SkywardenAttack): attack Through Walls yes<br>new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes<br>new RandomArcEmission: spread 3° · count 1<br>new Projectile: max pierce 1 · pierce 6<br>new DamageImmunityBypass: properties Frozen<br>*… +62 more, see below* |
-
-> [!abstract]- All changes of the long crosspaths · path 3
-> **2-0-1** vs 0-0-1
+> [!info]- + Aerial Attunement · 1-0-x
+> **Tier 1** (Shatterpoint)
 > - range +10 (48→58)
-> - Attack (Attack_SkywardenAttack): camo ✓
+> - TravelStraitSlowdown: lifespan +0.0333 (0.16→0.1933)
+> - TravelStraitSlowdown: max Distance +15 (75→90)
+> - lifespan +0.0333 (0.16→0.1933)
+> - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
+> - new FilterHighestTowerTier: max Tier 2
+> **Tier 2** (Icebore)
+> - range +10 (48→58)
 > - TravelStraitSlowdown: lifespan +0.0333 (0.16→0.1933)
 > - TravelStraitSlowdown: max Distance +15 (75→90)
 > - lifespan +0.0333 (0.16→0.1933)
 > - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
 > - new FilterHighestTowerTier: max Tier 3
->
-> **0-1-1** vs 0-0-1
-> - RandomArcEmission: spread +9 (3→12)
+> **Tier 3** (Coldchain)
+> - range +10 (48→58)
+> - TravelStraitSlowdown: lifespan +0.0333 (0.16→0.1933)
+> - TravelStraitSlowdown: max Distance +15 (75→90)
+> - Projectile (LongProjectile): pierce +2 (6→8)
+> - lifespan +0.0333 (0.16→0.1933)
+> - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
+> - new FilterHighestTowerTier: max Tier 4
+> **Tiers 4–5** (Frozen Verdict → Winter's Mercy)
+> - range +10
+> - TravelStraitSlowdown: lifespan +0.0333
+> - TravelStraitSlowdown: max Distance +15
+> - lifespan +0.0333
+> - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
+> - new FilterHighestTowerTier: max Tier 5
+
+> [!info]- + Zephyr Sense · 2-0-x
+> **Tiers 1–2** (Shatterpoint → Icebore)
+> - range +10
+> - Attack (Attack_SkywardenAttack): camo ✓
+> - TravelStraitSlowdown: lifespan +0.0333
+> - TravelStraitSlowdown: max Distance +15
+> - lifespan +0.0333
+> - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
+> - new FilterHighestTowerTier: max Tier 3
+> **Tier 3** (Coldchain)
+> - range +10 (48→58)
+> - Attack (Attack_SkywardenAttack): camo ✓
+> - TravelStraitSlowdown: lifespan +0.0333 (0.16→0.1933)
+> - TravelStraitSlowdown: max Distance +15 (75→90)
+> - Projectile (LongProjectile): pierce +5 (6→11)
+> - lifespan +0.0333 (0.16→0.1933)
+> - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
+> - new FilterHighestTowerTier: max Tier 4
+> **Tiers 4–5** (Frozen Verdict → Winter's Mercy)
+> - range +10
+> - Attack (Attack_SkywardenAttack): camo ✓
+> - TravelStraitSlowdown: lifespan +0.0333
+> - TravelStraitSlowdown: max Distance +15
+> - lifespan +0.0333
+> - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
+> - new FilterHighestTowerTier: max Tier 5
+
+> [!info]- + Storm's Pulse · 0-1-x
+> **Tiers 1–2** (Shatterpoint → Icebore)
+> - RandomArcEmission: spread +9
 > - can't damage Lead, Purple
-> - TravelStraitSlowdown: speed +225 (450→675)
-> - TravelStraitSlowdown: lifespan −0.0533 (0.16→0.1067)
-> - TravelStraitSlowdown: max Distance −7.5 (75→67.5)
-> - speed +225 (450→675)
-> - lifespan −0.0533 (0.16→0.1067)
-> - DamageBasedAttackSpeed: max Stacks +10 (10→20)
->
-> **0-2-1** vs 0-0-1
+> - TravelStraitSlowdown: speed +225
+> - TravelStraitSlowdown: lifespan −0.0533
+> - TravelStraitSlowdown: max Distance −7.5
+> - speed +225
+> - lifespan −0.0533
+> - DamageBasedAttackSpeed: max Stacks +10
+> **Tiers 3–5** (Coldchain → Winter's Mercy)
+> - can't damage Lead, Purple
+> - TravelStraitSlowdown: speed +225
+> - TravelStraitSlowdown: lifespan −0.0533
+> - TravelStraitSlowdown: max Distance −7.5
+> - speed +225
+> - lifespan −0.0533
+> - DamageBasedAttackSpeed: max Stacks +10
+
+> [!info]- + Thundering Arc · 0-2-x
+> **Tier 1** (Shatterpoint)
 > - Attack (Attack_SkywardenAttack): attack Through Walls yes
 > - new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes
 > - new RandomArcEmission: spread 12° · count 1
@@ -1606,27 +1668,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses Projectile (LongProjectile)
 > - loses Travel
 > - loses Seeking
->
-> **2-0-2** vs 0-0-2
-> - range +10 (48→58)
-> - Attack (Attack_SkywardenAttack): camo ✓
-> - TravelStraitSlowdown: lifespan +0.0333 (0.16→0.1933)
-> - TravelStraitSlowdown: max Distance +15 (75→90)
-> - lifespan +0.0333 (0.16→0.1933)
-> - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
-> - new FilterHighestTowerTier: max Tier 3
->
-> **0-1-2** vs 0-0-2
-> - RandomArcEmission: spread +9 (3→12)
-> - can't damage Lead, Purple
-> - TravelStraitSlowdown: speed +225 (450→675)
-> - TravelStraitSlowdown: lifespan −0.0533 (0.16→0.1067)
-> - TravelStraitSlowdown: max Distance −7.5 (75→67.5)
-> - speed +225 (450→675)
-> - lifespan −0.0533 (0.16→0.1067)
-> - DamageBasedAttackSpeed: max Stacks +10 (10→20)
->
-> **0-2-2** vs 0-0-2
+> **Tier 2** (Icebore)
 > - Attack (Attack_SkywardenAttack): attack Through Walls yes
 > - new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes
 > - new RandomArcEmission: spread 12° · count 1
@@ -1653,36 +1695,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses Projectile (LongProjectile)
 > - loses Travel
 > - loses Seeking
->
-> **1-0-3** vs 0-0-3
-> - range +10 (48→58)
-> - TravelStraitSlowdown: lifespan +0.0333 (0.16→0.1933)
-> - TravelStraitSlowdown: max Distance +15 (75→90)
-> - Projectile (LongProjectile): pierce +2 (6→8)
-> - lifespan +0.0333 (0.16→0.1933)
-> - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
-> - new FilterHighestTowerTier: max Tier 4
->
-> **2-0-3** vs 0-0-3
-> - range +10 (48→58)
-> - Attack (Attack_SkywardenAttack): camo ✓
-> - TravelStraitSlowdown: lifespan +0.0333 (0.16→0.1933)
-> - TravelStraitSlowdown: max Distance +15 (75→90)
-> - Projectile (LongProjectile): pierce +5 (6→11)
-> - lifespan +0.0333 (0.16→0.1933)
-> - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
-> - new FilterHighestTowerTier: max Tier 4
->
-> **0-1-3** vs 0-0-3
-> - can't damage Lead, Purple
-> - TravelStraitSlowdown: speed +225 (450→675)
-> - TravelStraitSlowdown: lifespan −0.0533 (0.16→0.1067)
-> - TravelStraitSlowdown: max Distance −7.5 (75→67.5)
-> - speed +225 (450→675)
-> - lifespan −0.0533 (0.16→0.1067)
-> - DamageBasedAttackSpeed: max Stacks +10 (10→20)
->
-> **0-2-3** vs 0-0-3
+> **Tier 3** (Coldchain)
 > - Attack (Attack_SkywardenAttack): attack Through Walls yes
 > - new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes
 > - new RandomArcEmission: spread 3° · count 1
@@ -1720,26 +1733,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses Weapon (LongWeapon)
 > - loses Projectile (LongProjectile)
 > - loses Seeking
->
-> **2-0-4** vs 0-0-4
-> - range +10 (48→58)
-> - Attack (Attack_SkywardenAttack): camo ✓
-> - TravelStraitSlowdown: lifespan +0.0333 (0.16→0.1933)
-> - TravelStraitSlowdown: max Distance +15 (75→90)
-> - lifespan +0.0333 (0.16→0.1933)
-> - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
-> - new FilterHighestTowerTier: max Tier 5
->
-> **0-1-4** vs 0-0-4
-> - can't damage Lead, Purple
-> - TravelStraitSlowdown: speed +225 (450→675)
-> - TravelStraitSlowdown: lifespan −0.0533 (0.16→0.1067)
-> - TravelStraitSlowdown: max Distance −7.5 (75→67.5)
-> - speed +225 (450→675)
-> - lifespan −0.0533 (0.16→0.1067)
-> - DamageBasedAttackSpeed: max Stacks +10 (10→20)
->
-> **0-2-4** vs 0-0-4
+> **Tier 4** (Frozen Verdict)
 > - Attack (Attack_SkywardenAttack): attack Through Walls yes
 > - new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes
 > - new RandomArcEmission: spread 3° · count 1
@@ -1794,26 +1788,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses Weapon (LongWeapon)
 > - loses Projectile (LongProjectile)
 > - loses Seeking
->
-> **2-0-5** vs 0-0-5
-> - range +10 (48→58)
-> - Attack (Attack_SkywardenAttack): camo ✓
-> - TravelStraitSlowdown: lifespan +0.0333 (0.16→0.1933)
-> - TravelStraitSlowdown: max Distance +15 (75→90)
-> - lifespan +0.0333 (0.16→0.1933)
-> - new Range buff: max Stack Size 3 · additive 3 · max Stacks 3 · exclude Add To Subtower yes
-> - new FilterHighestTowerTier: max Tier 5
->
-> **0-1-5** vs 0-0-5
-> - can't damage Lead, Purple
-> - TravelStraitSlowdown: speed +225 (450→675)
-> - TravelStraitSlowdown: lifespan −0.0533 (0.16→0.1067)
-> - TravelStraitSlowdown: max Distance −7.5 (75→67.5)
-> - speed +225 (450→675)
-> - lifespan −0.0533 (0.16→0.1067)
-> - DamageBasedAttackSpeed: max Stacks +10 (10→20)
->
-> **0-2-5** vs 0-0-5
+> **Tier 5** (Winter's Mercy)
 > - Attack (Attack_SkywardenAttack): attack Through Walls yes
 > - new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes
 > - new RandomArcEmission: spread 3° · count 1
@@ -1881,3 +1856,5 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses Weapon (LongWeapon)
 > - loses Projectile (LongProjectile)
 > - loses Seeking
+
+%% col-end %%

@@ -23,7 +23,7 @@ leak_lives: 47
 > **Health** 1 · **RBE** 47 (health of it and everything inside) · **Speed** 55 (2.2× red)
 > **Pops into** 2× [[Zebra Bloon]]
 > **Immune to** nothing ([[Damage and Immunities]]) · **Leak** 47 lives
-> **Cash per pop** $1
+> **Cash per pop** $1 · **First seen** [[Rounds#Rounds 21–40|round 35]] · camo 42 · regrow 39
 %% col-break:22 %%
 ![[BTD6 Rainbow Bloon.png|180]]
 %% col-end %%

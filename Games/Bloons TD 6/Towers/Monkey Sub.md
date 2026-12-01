@@ -731,52 +731,22 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Longer Range → Advanced Intel → Submerge and Support → Bloontonium Reactor → Energizer
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Barbed Darts (x-1-0) | + Heat-tipped Darts (x-2-0) | + Twin Guns (x-0-1) | + Airburst Darts (x-0-2) |
-|---|---|---|---|---|
-| **1** Longer Range | pierce +3 (2→5) | pierce +3 (2→5)<br>now pops all types | cooldown -50% (0.75→0.375s) | cooldown -50% (0.75→0.375s)<br>new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25<br>max pierce 1<br>new Splits into: fraction 1<br>new Projectile (AirburstSplit): pierce 2<br>*… +3 more, see below* |
-| **2** Advanced Intel | pierce +3 (2→5)<br>lifespan −1.441 (2.941→1.5) | pierce +3 (2→5)<br>lifespan −1.441 (2.941→1.5)<br>now pops all types | cooldown -50% (0.75→0.375s) | cooldown -50% (0.75→0.375s)<br>new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25<br>max pierce 1<br>new Splits into: fraction 1<br>new Projectile (AirburstSplit): pierce 2<br>*… +3 more, see below* |
-| **3** Submerge and Support | Projectile (Pulse): pierce +50 (100→150)<br>pierce +3 (2→5) | Projectile (Pulse): pierce +50 (100→150)<br>pierce +3 (2→5)<br>now pops all types | cooldown -30% (1.35→0.945s)<br>WeaponRateMin: min −0.405 (1.35→0.945)<br>cooldown -50% (0.75→0.375s) | cooldown -30% (1.35→0.945s)<br>WeaponRateMin: min −0.405 (1.35→0.945)<br>cooldown -50% (0.75→0.375s)<br>new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25<br>max pierce 1<br>*… +5 more, see below* |
-| **4** Bloontonium Reactor | Projectile (Pulse): pierce +50 (100→150)<br>Projectile (Pulse): pierce +50 (50→100)<br>new LinkProjectileRadiusToTowerRange (MonkeySub-410): base Tower Range 52 · display Radius 50<br>new Projectile (Pulse): pierce 150<br>new Lifetime: rounds 1 · lasts 0.1s<br>*… +17 more, see below* | Projectile (Pulse): pierce +50 (100→150)<br>Projectile (Pulse): pierce +50 (50→100)<br>now pops all types<br>new Bonus damage (Lead, Ddt): +1 damage vs Lead, Ddt<br>new LinkProjectileRadiusToTowerRange (MonkeySub-420): base Tower Range 52 · display Radius 50<br>*… +19 more, see below* | cooldown -30% (0.28→0.196s)<br>WeaponRateMin: min −0.084 (0.28→0.196)<br>Weapon (WeaponDamage): cooldown -30% (0.28→0.196s)<br>AddTagToBloon: lifespan −0.084 (0.28→0.196)<br>new LinkProjectileRadiusToTowerRange (MonkeySub-401): base Tower Range 52 · display Radius 50<br>*… +19 more, see below* | cooldown -30% (0.28→0.196s)<br>WeaponRateMin: min −0.084 (0.28→0.196)<br>Weapon (WeaponDamage): cooldown -30% (0.28→0.196s)<br>AddTagToBloon: lifespan −0.084 (0.28→0.196)<br>new LinkProjectileRadiusToTowerRange (MonkeySub-402): base Tower Range 52 · display Radius 50<br>*… +26 more, see below* |
-| **5** Energizer | Projectile (Pulse): pierce +50 (1000→1050)<br>new LinkProjectileRadiusToTowerRange (MonkeySub-510): base Tower Range 52 · display Radius 50<br>new Projectile (Pulse): pierce 1050<br>new Lifetime: rounds 1 · lasts 0.1s<br>new RemoveBloonModifiers: cleanse Camo yes<br>*… +17 more, see below* | Projectile (Pulse): pierce +50 (1000→1050)<br>now pops all types<br>new Bonus damage (Lead, Ddt): +5 damage vs Lead, Ddt<br>new LinkProjectileRadiusToTowerRange (MonkeySub-520): base Tower Range 52 · display Radius 50<br>new Projectile (Pulse): pierce 1050<br>*… +19 more, see below* | cooldown -30% (0.28→0.196s)<br>WeaponRateMin: min −0.084 (0.28→0.196)<br>Weapon (WeaponDamage): cooldown -30% (0.28→0.196s)<br>AddTagToBloon: lifespan −0.084 (0.28→0.196)<br>new LinkProjectileRadiusToTowerRange (MonkeySub-501): base Tower Range 52 · display Radius 50<br>*… +20 more, see below* | cooldown -30% (0.28→0.196s)<br>WeaponRateMin: min −0.084 (0.28→0.196)<br>Weapon (WeaponDamage): cooldown -30% (0.28→0.196s)<br>AddTagToBloon: lifespan −0.084 (0.28→0.196)<br>new LinkProjectileRadiusToTowerRange (MonkeySub-502): base Tower Range 52 · display Radius 50<br>*… +27 more, see below* |
-
-> [!abstract]- All changes of the long crosspaths · path 1
-> **1-0-2** vs 1-0-0
-> - cooldown -50% (0.75→0.375s)
-> - new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25
-> - max pierce 1
-> - new Splits into: fraction 1
-> - new Projectile (AirburstSplit): pierce 2
-> - new Travel: speed 340 · lasts 0.2794s
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Emission: count 3
->
-> **2-0-2** vs 2-0-0
-> - cooldown -50% (0.75→0.375s)
-> - new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25
-> - max pierce 1
-> - new Splits into: fraction 1
-> - new Projectile (AirburstSplit): pierce 2
-> - new Travel: speed 340 · lasts 0.2794s
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Emission: count 3
->
-> **3-0-2** vs 3-0-0
-> - cooldown -30% (1.35→0.945s)
-> - WeaponRateMin: min −0.405 (1.35→0.945)
-> - cooldown -50% (0.75→0.375s)
-> - new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25
-> - max pierce 1
-> - new Splits into: fraction 1
-> - new Projectile (AirburstSplit): pierce 2
-> - new Travel: speed 340 · lasts 0.2794s
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Emission: count 3
->
-> **4-1-0** vs 4-0-0
+> [!info]- + Barbed Darts · x-1-0
+> **Tier 1** (Longer Range)
+> - pierce +3 (2→5)
+> **Tier 2** (Advanced Intel)
+> - pierce +3 (2→5)
+> - lifespan −1.441 (2.941→1.5)
+> **Tier 3** (Submerge and Support)
+> - Projectile (Pulse): pierce +50 (100→150)
+> - pierce +3 (2→5)
+> **Tier 4** (Bloontonium Reactor)
 > - Projectile (Pulse): pierce +50 (100→150)
 > - Projectile (Pulse): pierce +50 (50→100)
 > - new LinkProjectileRadiusToTowerRange (MonkeySub-410): base Tower Range 52 · display Radius 50
@@ -799,8 +769,43 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses FilterBloonIfDamageType
 > - loses Damage
 > - loses AddTagToBloon
->
-> **4-2-0** vs 4-0-0
+> **Tier 5** (Energizer)
+> - Projectile (Pulse): pierce +50 (1000→1050)
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-510): base Tower Range 52 · display Radius 50
+> - new Projectile (Pulse): pierce 1050
+> - new Lifetime: rounds 1 · lasts 0.1s
+> - new RemoveBloonModifiers: cleanse Camo yes
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-510) #2: base Tower Range 52 · display Radius 50
+> - new FilterOutTag: tag ReactorDamage
+> - new FilterBloonIfDamageType: if Cant Hit Bloon Properties 1
+> - new Damage: damage 5 · can't damage Lead
+> - new Bonus damage (Ceramic): +5 damage vs Ceramic
+> - new AddTagToBloon: bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
+> - pierce +3 (2→5)
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-500)
+> - loses Projectile (Pulse)
+> - loses Lifetime
+> - loses RemoveBloonModifiers
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-500) #2
+> - loses FilterOutTag
+> - loses FilterBloonIfDamageType
+> - loses Damage
+> - loses Bonus damage (Ceramic)
+> - loses AddTagToBloon
+
+> [!info]- + Heat-tipped Darts · x-2-0
+> **Tier 1** (Longer Range)
+> - pierce +3 (2→5)
+> - now pops all types
+> **Tier 2** (Advanced Intel)
+> - pierce +3 (2→5)
+> - lifespan −1.441 (2.941→1.5)
+> - now pops all types
+> **Tier 3** (Submerge and Support)
+> - Projectile (Pulse): pierce +50 (100→150)
+> - pierce +3 (2→5)
+> - now pops all types
+> **Tier 4** (Bloontonium Reactor)
 > - Projectile (Pulse): pierce +50 (100→150)
 > - Projectile (Pulse): pierce +50 (50→100)
 > - now pops all types
@@ -825,8 +830,40 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses FilterBloonIfDamageType
 > - loses Damage
 > - loses AddTagToBloon
->
-> **4-0-1** vs 4-0-0
+> **Tier 5** (Energizer)
+> - Projectile (Pulse): pierce +50 (1000→1050)
+> - now pops all types
+> - new Bonus damage (Lead, Ddt): +5 damage vs Lead, Ddt
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-520): base Tower Range 52 · display Radius 50
+> - new Projectile (Pulse): pierce 1050
+> - new Lifetime: rounds 1 · lasts 0.1s
+> - new RemoveBloonModifiers: cleanse Camo yes
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-520) #2: base Tower Range 52 · display Radius 50
+> - new FilterOutTag: tag ReactorDamage
+> - new FilterBloonIfDamageType: if Cant Hit Bloon Properties 1
+> - new Damage: damage 5 · pops all types
+> - new Bonus damage (Ceramic): +5 damage vs Ceramic
+> - new AddTagToBloon: bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
+> - pierce +3 (2→5)
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-500)
+> - loses Projectile (Pulse)
+> - loses Lifetime
+> - loses RemoveBloonModifiers
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-500) #2
+> - loses FilterOutTag
+> - loses FilterBloonIfDamageType
+> - loses Damage
+> - loses Bonus damage (Ceramic)
+> - loses AddTagToBloon
+
+> [!info]- + Twin Guns · x-0-1
+> **Tiers 1–2** (Longer Range → Advanced Intel)
+> - cooldown -50%
+> **Tier 3** (Submerge and Support)
+> - cooldown -30% (1.35→0.945s)
+> - WeaponRateMin: min −0.405 (1.35→0.945)
+> - cooldown -50% (0.75→0.375s)
+> **Tier 4** (Bloontonium Reactor)
 > - cooldown -30% (0.28→0.196s)
 > - WeaponRateMin: min −0.084 (0.28→0.196)
 > - Weapon (WeaponDamage): cooldown -30% (0.28→0.196s)
@@ -851,8 +888,55 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses FilterBloonIfDamageType
 > - loses Damage
 > - loses AddTagToBloon
->
-> **4-0-2** vs 4-0-0
+> **Tier 5** (Energizer)
+> - cooldown -30% (0.28→0.196s)
+> - WeaponRateMin: min −0.084 (0.28→0.196)
+> - Weapon (WeaponDamage): cooldown -30% (0.28→0.196s)
+> - AddTagToBloon: lifespan −0.084 (0.28→0.196)
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-501): base Tower Range 52 · display Radius 50
+> - new Projectile (Pulse): pierce 1000
+> - new Lifetime: rounds 1 · lasts 0.1s
+> - new RemoveBloonModifiers: cleanse Camo yes
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-501) #2: base Tower Range 52 · display Radius 50
+> - new FilterOutTag: tag ReactorDamage
+> - new FilterBloonIfDamageType: if Cant Hit Bloon Properties 1
+> - new Damage: damage 5 · can't damage Lead
+> - new Bonus damage (Ceramic): +5 damage vs Ceramic
+> - new AddTagToBloon: bloon Tag ReactorDamage · layers ∞ · lasts 0.196s
+> - cooldown -50% (0.75→0.375s)
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-500)
+> - loses Projectile (Pulse)
+> - loses Lifetime
+> - loses RemoveBloonModifiers
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-500) #2
+> - loses FilterOutTag
+> - loses FilterBloonIfDamageType
+> - loses Damage
+> - loses Bonus damage (Ceramic)
+> - loses AddTagToBloon
+
+> [!info]- + Airburst Darts · x-0-2
+> **Tiers 1–2** (Longer Range → Advanced Intel)
+> - cooldown -50%
+> - new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25
+> - max pierce 1
+> - new Splits into: fraction 1
+> - new Projectile (AirburstSplit): pierce 2
+> - new Travel: speed 340 · lasts 0.2794s
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Emission: count 3
+> **Tier 3** (Submerge and Support)
+> - cooldown -30% (1.35→0.945s)
+> - WeaponRateMin: min −0.405 (1.35→0.945)
+> - cooldown -50% (0.75→0.375s)
+> - new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25
+> - max pierce 1
+> - new Splits into: fraction 1
+> - new Projectile (AirburstSplit): pierce 2
+> - new Travel: speed 340 · lasts 0.2794s
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Emission: count 3
+> **Tier 4** (Bloontonium Reactor)
 > - cooldown -30% (0.28→0.196s)
 > - WeaponRateMin: min −0.084 (0.28→0.196)
 > - Weapon (WeaponDamage): cooldown -30% (0.28→0.196s)
@@ -884,85 +968,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses FilterBloonIfDamageType
 > - loses Damage
 > - loses AddTagToBloon
->
-> **5-1-0** vs 5-0-0
-> - Projectile (Pulse): pierce +50 (1000→1050)
-> - new LinkProjectileRadiusToTowerRange (MonkeySub-510): base Tower Range 52 · display Radius 50
-> - new Projectile (Pulse): pierce 1050
-> - new Lifetime: rounds 1 · lasts 0.1s
-> - new RemoveBloonModifiers: cleanse Camo yes
-> - new LinkProjectileRadiusToTowerRange (MonkeySub-510) #2: base Tower Range 52 · display Radius 50
-> - new FilterOutTag: tag ReactorDamage
-> - new FilterBloonIfDamageType: if Cant Hit Bloon Properties 1
-> - new Damage: damage 5 · can't damage Lead
-> - new Bonus damage (Ceramic): +5 damage vs Ceramic
-> - new AddTagToBloon: bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
-> - pierce +3 (2→5)
-> - loses LinkProjectileRadiusToTowerRange (MonkeySub-500)
-> - loses Projectile (Pulse)
-> - loses Lifetime
-> - loses RemoveBloonModifiers
-> - loses LinkProjectileRadiusToTowerRange (MonkeySub-500) #2
-> - loses FilterOutTag
-> - loses FilterBloonIfDamageType
-> - loses Damage
-> - loses Bonus damage (Ceramic)
-> - loses AddTagToBloon
->
-> **5-2-0** vs 5-0-0
-> - Projectile (Pulse): pierce +50 (1000→1050)
-> - now pops all types
-> - new Bonus damage (Lead, Ddt): +5 damage vs Lead, Ddt
-> - new LinkProjectileRadiusToTowerRange (MonkeySub-520): base Tower Range 52 · display Radius 50
-> - new Projectile (Pulse): pierce 1050
-> - new Lifetime: rounds 1 · lasts 0.1s
-> - new RemoveBloonModifiers: cleanse Camo yes
-> - new LinkProjectileRadiusToTowerRange (MonkeySub-520) #2: base Tower Range 52 · display Radius 50
-> - new FilterOutTag: tag ReactorDamage
-> - new FilterBloonIfDamageType: if Cant Hit Bloon Properties 1
-> - new Damage: damage 5 · pops all types
-> - new Bonus damage (Ceramic): +5 damage vs Ceramic
-> - new AddTagToBloon: bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
-> - pierce +3 (2→5)
-> - loses LinkProjectileRadiusToTowerRange (MonkeySub-500)
-> - loses Projectile (Pulse)
-> - loses Lifetime
-> - loses RemoveBloonModifiers
-> - loses LinkProjectileRadiusToTowerRange (MonkeySub-500) #2
-> - loses FilterOutTag
-> - loses FilterBloonIfDamageType
-> - loses Damage
-> - loses Bonus damage (Ceramic)
-> - loses AddTagToBloon
->
-> **5-0-1** vs 5-0-0
-> - cooldown -30% (0.28→0.196s)
-> - WeaponRateMin: min −0.084 (0.28→0.196)
-> - Weapon (WeaponDamage): cooldown -30% (0.28→0.196s)
-> - AddTagToBloon: lifespan −0.084 (0.28→0.196)
-> - new LinkProjectileRadiusToTowerRange (MonkeySub-501): base Tower Range 52 · display Radius 50
-> - new Projectile (Pulse): pierce 1000
-> - new Lifetime: rounds 1 · lasts 0.1s
-> - new RemoveBloonModifiers: cleanse Camo yes
-> - new LinkProjectileRadiusToTowerRange (MonkeySub-501) #2: base Tower Range 52 · display Radius 50
-> - new FilterOutTag: tag ReactorDamage
-> - new FilterBloonIfDamageType: if Cant Hit Bloon Properties 1
-> - new Damage: damage 5 · can't damage Lead
-> - new Bonus damage (Ceramic): +5 damage vs Ceramic
-> - new AddTagToBloon: bloon Tag ReactorDamage · layers ∞ · lasts 0.196s
-> - cooldown -50% (0.75→0.375s)
-> - loses LinkProjectileRadiusToTowerRange (MonkeySub-500)
-> - loses Projectile (Pulse)
-> - loses Lifetime
-> - loses RemoveBloonModifiers
-> - loses LinkProjectileRadiusToTowerRange (MonkeySub-500) #2
-> - loses FilterOutTag
-> - loses FilterBloonIfDamageType
-> - loses Damage
-> - loses Bonus damage (Ceramic)
-> - loses AddTagToBloon
->
-> **5-0-2** vs 5-0-0
+> **Tier 5** (Energizer)
 > - cooldown -30% (0.28→0.196s)
 > - WeaponRateMin: min −0.084 (0.28→0.196)
 > - Weapon (WeaponDamage): cooldown -30% (0.28→0.196s)
@@ -996,18 +1002,30 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses Bonus damage (Ceramic)
 > - loses AddTagToBloon
 
-### Path 2 · Barbed Darts → Heat-tipped Darts → Ballistic Missile → First Strike Capability → Pre-emptive Strike
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
 
-| Tier | + Longer Range (1-x-0) | + Advanced Intel (2-x-0) | + Twin Guns (0-x-1) | + Airburst Darts (0-x-2) |
-|---|---|---|---|---|
-| **1** Barbed Darts | range +10 (42→52) | range +10 (42→52) | cooldown -50% (0.75→0.375s) | cooldown -50% (0.75→0.375s)<br>new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25<br>max pierce 1<br>new Splits into: fraction 1<br>new Projectile (AirburstSplit): pierce 5<br>*… +3 more, see below* |
-| **2** Heat-tipped Darts | range +10 (42→52) | range +10 (42→52) | cooldown -50% (0.75→0.375s) | cooldown -50% (0.75→0.375s)<br>new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25<br>max pierce 1<br>new Splits into: fraction 1<br>new Projectile (AirburstSplit): pierce 5<br>*… +3 more, see below* |
-| **3** Ballistic Missile | range +10 (50→60) | range +10 (50→60) | cooldown -50% (0.75→0.375s)<br>cooldown -12% (1→0.875s) | cooldown -50% (0.75→0.375s)<br>new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25<br>max pierce 1<br>new Splits into: fraction 1<br>new Projectile (AirburstSplit): pierce 5<br>*… +4 more, see below* |
-| **4** First Strike Capability | range +10 (50→60) | range +10 (50→60) | cooldown -50% (0.75→0.375s)<br>cooldown -12% (1→0.875s) | cooldown -50% (0.75→0.375s)<br>new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25<br>max pierce 1<br>new Splits into: fraction 1<br>new Projectile (AirburstSplit): pierce 5<br>*… +4 more, see below* |
-| **5** Pre-emptive Strike | range +10 (50→60) | range +10 (50→60) | PreEmptiveStrikeLauncher: animation State +2 (2→4)<br>cooldown -50% (0.75→0.375s)<br>cooldown -12% (0.5→0.4375s) | PreEmptiveStrikeLauncher: animation State +2 (2→4)<br>cooldown -50% (0.75→0.375s)<br>new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25<br>max pierce 1<br>new Splits into: fraction 1<br>*… +5 more, see below* |
+> [!info]- + Longer Range · 1-x-0 · range +10
+> **Tiers 1–5** (Barbed Darts → Pre-emptive Strike)
+> - range +10
 
-> [!abstract]- All changes of the long crosspaths · path 2
-> **0-1-2** vs 0-1-0
+> [!info]- + Advanced Intel · 2-x-0 · range +10
+> **Tiers 1–5** (Barbed Darts → Pre-emptive Strike)
+> - range +10
+
+> [!info]- + Twin Guns · 0-x-1
+> **Tiers 1–2** (Barbed Darts → Heat-tipped Darts)
+> - cooldown -50%
+> **Tiers 3–4** (Ballistic Missile → First Strike Capability)
+> - cooldown -50%
+> - cooldown -12%
+> **Tier 5** (Pre-emptive Strike)
+> - PreEmptiveStrikeLauncher: animation State +2 (2→4)
+> - cooldown -50% (0.75→0.375s)
+> - cooldown -12% (0.5→0.4375s)
+
+> [!info]- + Airburst Darts · 0-x-2
+> **Tier 1** (Barbed Darts)
 > - cooldown -50% (0.75→0.375s)
 > - new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25
 > - max pierce 1
@@ -1016,8 +1034,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Travel: speed 340 · lasts 0.2794s
 > - new Damage: damage 1 · can't damage Lead, Frozen
 > - new Emission: count 3
->
-> **0-2-2** vs 0-2-0
+> **Tier 2** (Heat-tipped Darts)
 > - cooldown -50% (0.75→0.375s)
 > - new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25
 > - max pierce 1
@@ -1026,9 +1043,8 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Travel: speed 340 · lasts 0.2794s
 > - new Damage: damage 1 · pops all types
 > - new Emission: count 3
->
-> **0-3-2** vs 0-3-0
-> - cooldown -50% (0.75→0.375s)
+> **Tiers 3–4** (Ballistic Missile → First Strike Capability)
+> - cooldown -50%
 > - new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25
 > - max pierce 1
 > - new Splits into: fraction 1
@@ -1036,20 +1052,8 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Travel: speed 340 · lasts 0.2794s
 > - new Damage: damage 1 · pops all types
 > - new Emission: count 3
-> - cooldown -12% (1→0.875s)
->
-> **0-4-2** vs 0-4-0
-> - cooldown -50% (0.75→0.375s)
-> - new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25
-> - max pierce 1
-> - new Splits into: fraction 1
-> - new Projectile (AirburstSplit): pierce 5
-> - new Travel: speed 340 · lasts 0.2794s
-> - new Damage: damage 1 · pops all types
-> - new Emission: count 3
-> - cooldown -12% (1→0.875s)
->
-> **0-5-2** vs 0-5-0
+> - cooldown -12%
+> **Tier 5** (Pre-emptive Strike)
 > - PreEmptiveStrikeLauncher: animation State +2 (2→4)
 > - cooldown -50% (0.75→0.375s)
 > - new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25
@@ -1061,21 +1065,66 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Emission: count 3
 > - cooldown -12% (0.5→0.4375s)
 
-### Path 3 · Twin Guns → Airburst Darts → Triple Guns → Armor Piercing Darts → Sub Commander
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
 
-| Tier | + Longer Range (1-0-x) | + Advanced Intel (2-0-x) | + Barbed Darts (0-1-x) | + Heat-tipped Darts (0-2-x) |
-|---|---|---|---|---|
-| **1** Twin Guns | range +10 (42→52) | range +10 (42→52)<br>lifespan +1.441 (1.5→2.941) | pierce +3 (2→5) | pierce +3 (2→5)<br>now pops all types |
-| **2** Airburst Darts | range +10 (42→52)<br>~~always Centre yes~~ | range +10 (42→52)<br>~~always Centre yes~~<br>lifespan +1.441 (1.5→2.941) | ~~always Centre yes~~<br>pierce +3 (2→5)<br>Projectile (AirburstSplit): pierce +3 (2→5) | ~~always Centre yes~~<br>pierce +3 (2→5)<br>Projectile (AirburstSplit): pierce +3 (2→5)<br>now pops all types |
-| **3** Triple Guns | range +10 (42→52) | range +10 (42→52) | pierce +3 (2→5)<br>Projectile (AirburstSplit): pierce +3 (2→5) | pierce +3 (2→5)<br>Projectile (AirburstSplit): pierce +3 (2→5)<br>now pops all types |
-| **4** Armor Piercing Darts | range +10 (42→52) | range +10 (42→52) | pierce +3 (2→5)<br>Projectile (AirburstSplit): pierce +3 (5→8) | pierce +3 (2→5)<br>Projectile (AirburstSplit): pierce +3 (5→8)<br>now pops all types |
-| **5** Sub Commander | range +10 (42→52) | range +10 (42→52) | pierce +3 (2→5)<br>Projectile (AirburstSplit): pierce +3 (5→8) | pierce +3 (2→5)<br>Projectile (AirburstSplit): pierce +3 (5→8)<br>now pops all types |
+> [!info]- + Longer Range · 1-0-x
+> **Tier 1** (Twin Guns)
+> - range +10 (42→52)
+> **Tier 2** (Airburst Darts)
+> - range +10 (42→52)
+> - ~~always Centre yes~~
+> **Tiers 3–5** (Triple Guns → Sub Commander)
+> - range +10
+
+> [!info]- + Advanced Intel · 2-0-x
+> **Tier 1** (Twin Guns)
+> - range +10 (42→52)
+> - lifespan +1.441 (1.5→2.941)
+> **Tier 2** (Airburst Darts)
+> - range +10 (42→52)
+> - ~~always Centre yes~~
+> - lifespan +1.441 (1.5→2.941)
+> **Tiers 3–5** (Triple Guns → Sub Commander)
+> - range +10
+
+> [!info]- + Barbed Darts · 0-1-x
+> **Tier 1** (Twin Guns)
+> - pierce +3 (2→5)
+> **Tier 2** (Airburst Darts)
+> - ~~always Centre yes~~
+> - pierce +3 (2→5)
+> - Projectile (AirburstSplit): pierce +3 (2→5)
+> **Tiers 3–5** (Triple Guns → Sub Commander)
+> - pierce +3
+> - Projectile (AirburstSplit): pierce +3
+
+> [!info]- + Heat-tipped Darts · 0-2-x
+> **Tier 1** (Twin Guns)
+> - pierce +3 (2→5)
+> - now pops all types
+> **Tier 2** (Airburst Darts)
+> - ~~always Centre yes~~
+> - pierce +3 (2→5)
+> - Projectile (AirburstSplit): pierce +3 (2→5)
+> - now pops all types
+> **Tiers 3–5** (Triple Guns → Sub Commander)
+> - pierce +3
+> - Projectile (AirburstSplit): pierce +3
+> - now pops all types
+
+%% col-end %%
 
 ## Paragon
 
+%% col-start %%
+%% col-break:78 %%
 **Nautic Siege Core** · **$400,000** · E $340,000 · H $432,000 · I $480,000
 *Unfathomable range, power, and synergies with other Monkey Towers and Heroes put all Bloons under assault.*
 Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.
+%% col-break:22 %%
+![[BTD6 Monkey Sub Paragon.png|180]]
+%% col-end %%
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 52

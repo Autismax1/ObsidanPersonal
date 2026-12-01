@@ -45,6 +45,8 @@ Each card compares with the tier before; Elite 1 compares with normal tier 1.
 %% col-break:50,b:red-soft,sb:1,bc:red %%
 **Normal**
 
+![[BTD6 Lych.png|100]]
+
 > [!info]- Tier 1 · 14,000 HP
 > > [!abstract]- Full behaviour tier 1
 > > - **Boss** max Health 14,000 · layer Number 1 · speed 2
@@ -170,6 +172,8 @@ Each card compares with the tier before; Elite 1 compares with normal tier 1.
 
 %% col-break:50,b:purple-soft,sb:1,bc:purple %%
 **Elite**
+
+![[BTD6 Lych Elite.png|100]]
 
 > [!info]- Elite 1 · 30,000 HP
 > **Changes**

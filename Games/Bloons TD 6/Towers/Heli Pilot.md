@@ -783,38 +783,38 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Quad Darts → Pursuit → Razor Rotors → Apache Dartship → Apache Prime
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Bigger Jets (x-1-0) | + IFR (x-2-0) | + Faster Darts (x-0-1) | + Faster Firing (x-0-2) |
-|---|---|---|---|---|
-| **1** Quad Darts | HeliMovement: max Speed +30 (40→70)<br>HeliMovement: movement Force Start +200 (266.7→466.7)<br>HeliMovement: movement Force End +100 (133.3→233.3)<br>HeliMovement: movement Force End Squared +3.667e+04 (1.778e+04→5.444e+04)<br>HeliMovement: brake Force +133.3 (177.8→311.1)<br>HeliMovement: other Heli Repulson Force +200 (266.7→466.7) | camo ✓<br>HeliMovement: max Speed +30 (40→70)<br>HeliMovement: movement Force Start +200 (266.7→466.7)<br>HeliMovement: movement Force End +100 (133.3→233.3)<br>HeliMovement: movement Force End Squared +3.667e+04 (1.778e+04→5.444e+04)<br>*… +2 more, see below* | range +12.6 (42→54.6)<br>speed +156 (260→416) | range +12.6 (42→54.6)<br>Weapon (WeaponPrimaryDarts): cooldown -20% (0.57→0.456s)<br>speed +156 (260→416)<br>Weapon (WeaponSecondaryDarts): cooldown -20% (0.57→0.456s) |
-| **2** Pursuit | HeliMovement: max Speed +30 (40→70)<br>HeliMovement: movement Force Start +200 (266.7→466.7)<br>HeliMovement: movement Force End +100 (133.3→233.3)<br>HeliMovement: movement Force End Squared +3.667e+04 (1.778e+04→5.444e+04)<br>HeliMovement: brake Force +133.3 (177.8→311.1)<br>HeliMovement: other Heli Repulson Force +200 (266.7→466.7) | camo ✓<br>HeliMovement: max Speed +30 (40→70)<br>HeliMovement: movement Force Start +200 (266.7→466.7)<br>HeliMovement: movement Force End +100 (133.3→233.3)<br>HeliMovement: movement Force End Squared +3.667e+04 (1.778e+04→5.444e+04)<br>*… +2 more, see below* | range +12.6 (42→54.6)<br>speed +156 (260→416)<br>PursuitSetting: pursuit Distance +12.6 (32→44.6) | range +12.6 (42→54.6)<br>Weapon (WeaponPrimaryDarts): cooldown -20% (0.57→0.456s)<br>speed +156 (260→416)<br>Weapon (WeaponSecondaryDarts): cooldown -20% (0.57→0.456s)<br>PursuitSetting: pursuit Distance +12.6 (32→44.6) |
-| **3** Razor Rotors | HeliMovement: max Speed +30 (40→70)<br>HeliMovement: movement Force Start +200 (266.7→466.7)<br>HeliMovement: movement Force End +100 (133.3→233.3)<br>HeliMovement: movement Force End Squared +3.667e+04 (1.778e+04→5.444e+04)<br>HeliMovement: brake Force +133.3 (177.8→311.1)<br>HeliMovement: other Heli Repulson Force +200 (266.7→466.7) | camo ✓<br>Attack (Rotor Blades_RotorBlades): camo ✓<br>HeliMovement: max Speed +30 (40→70)<br>HeliMovement: movement Force Start +200 (266.7→466.7)<br>HeliMovement: movement Force End +100 (133.3→233.3)<br>*… +3 more, see below* | range +12.6 (42→54.6)<br>speed +156 (260→416) | range +12.6 (42→54.6)<br>Weapon (WeaponPrimaryDarts): cooldown -20% (0.57→0.456s)<br>speed +156 (260→416)<br>Weapon (WeaponSecondaryDarts): cooldown -20% (0.57→0.456s)<br>Weapon (WeaponRotorBlades): cooldown -20% (0.45→0.36s) |
-| **4** Apache Dartship | HeliMovement: max Speed +30 (50→80)<br>HeliMovement: movement Force Start +200 (333.3→533.3)<br>HeliMovement: movement Force End +100 (166.7→266.7)<br>HeliMovement: movement Force End Squared +4.333e+04 (2.778e+04→7.111e+04)<br>HeliMovement: brake Force +133.3 (222.2→355.6)<br>HeliMovement: other Heli Repulson Force +200 (333.3→533.3) | camo ✓<br>Attack (Missiles_MissileArrayFirst): camo ✓<br>Attack (Rotor Blades_RotorBlades): camo ✓<br>HeliMovement: max Speed +30 (50→80)<br>HeliMovement: movement Force Start +200 (333.3→533.3)<br>*… +4 more, see below* | range +12.6 (42→54.6)<br>speed +156 (260→416) | range +12.6 (42→54.6)<br>Weapon (WeaponPrimaryDarts): cooldown -20% (0.4275→0.342s)<br>speed +156 (260→416)<br>Weapon (WeaponSecondaryDarts): cooldown -20% (0.4275→0.342s)<br>Weapon (MachineGun): cooldown -20% (0.05→0.04s)<br>*… +2 more, see below* |
-| **5** Apache Prime | HeliMovement: max Speed +30 (50→80)<br>HeliMovement: movement Force Start +200 (333.3→533.3)<br>HeliMovement: movement Force End +100 (166.7→266.7)<br>HeliMovement: movement Force End Squared +4.333e+04 (2.778e+04→7.111e+04)<br>HeliMovement: brake Force +133.3 (222.2→355.6)<br>HeliMovement: other Heli Repulson Force +200 (333.3→533.3) | camo ✓<br>Attack (Missiles_MissileArrayFirst): camo ✓<br>Attack (Rotor Blades_RotorBlades): camo ✓<br>HeliMovement: max Speed +30 (50→80)<br>HeliMovement: movement Force Start +200 (333.3→533.3)<br>*… +4 more, see below* | range +12.6 (42→54.6)<br>speed +156 (260→416) | range +12.6 (42→54.6)<br>Weapon (WeaponPrimaryDarts): cooldown -20% (0.4275→0.342s)<br>speed +156 (260→416)<br>Weapon (WeaponSecondaryDarts): cooldown -20% (0.4275→0.342s)<br>Weapon (MachineGun): cooldown -20% (0.05→0.04s)<br>*… +2 more, see below* |
+> [!info]- + Bigger Jets · x-1-0
+> **Tiers 1–3** (Quad Darts → Razor Rotors)
+> - HeliMovement: max Speed +30
+> - HeliMovement: movement Force Start +200
+> - HeliMovement: movement Force End +100
+> - HeliMovement: movement Force End Squared +3.667e+04
+> - HeliMovement: brake Force +133.3
+> - HeliMovement: other Heli Repulson Force +200
+> **Tiers 4–5** (Apache Dartship → Apache Prime)
+> - HeliMovement: max Speed +30
+> - HeliMovement: movement Force Start +200
+> - HeliMovement: movement Force End +100
+> - HeliMovement: movement Force End Squared +4.333e+04
+> - HeliMovement: brake Force +133.3
+> - HeliMovement: other Heli Repulson Force +200
 
-> [!abstract]- All changes of the long crosspaths · path 1
-> **1-2-0** vs 1-0-0
+> [!info]- + IFR · x-2-0
+> **Tiers 1–2** (Quad Darts → Pursuit)
 > - camo ✓
-> - HeliMovement: max Speed +30 (40→70)
-> - HeliMovement: movement Force Start +200 (266.7→466.7)
-> - HeliMovement: movement Force End +100 (133.3→233.3)
-> - HeliMovement: movement Force End Squared +3.667e+04 (1.778e+04→5.444e+04)
-> - HeliMovement: brake Force +133.3 (177.8→311.1)
-> - HeliMovement: other Heli Repulson Force +200 (266.7→466.7)
->
-> **2-2-0** vs 2-0-0
-> - camo ✓
-> - HeliMovement: max Speed +30 (40→70)
-> - HeliMovement: movement Force Start +200 (266.7→466.7)
-> - HeliMovement: movement Force End +100 (133.3→233.3)
-> - HeliMovement: movement Force End Squared +3.667e+04 (1.778e+04→5.444e+04)
-> - HeliMovement: brake Force +133.3 (177.8→311.1)
-> - HeliMovement: other Heli Repulson Force +200 (266.7→466.7)
->
-> **3-2-0** vs 3-0-0
+> - HeliMovement: max Speed +30
+> - HeliMovement: movement Force Start +200
+> - HeliMovement: movement Force End +100
+> - HeliMovement: movement Force End Squared +3.667e+04
+> - HeliMovement: brake Force +133.3
+> - HeliMovement: other Heli Repulson Force +200
+> **Tier 3** (Razor Rotors)
 > - camo ✓
 > - Attack (Rotor Blades_RotorBlades): camo ✓
 > - HeliMovement: max Speed +30 (40→70)
@@ -823,59 +823,61 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - HeliMovement: movement Force End Squared +3.667e+04 (1.778e+04→5.444e+04)
 > - HeliMovement: brake Force +133.3 (177.8→311.1)
 > - HeliMovement: other Heli Repulson Force +200 (266.7→466.7)
->
-> **4-2-0** vs 4-0-0
+> **Tiers 4–5** (Apache Dartship → Apache Prime)
 > - camo ✓
 > - Attack (Missiles_MissileArrayFirst): camo ✓
 > - Attack (Rotor Blades_RotorBlades): camo ✓
-> - HeliMovement: max Speed +30 (50→80)
-> - HeliMovement: movement Force Start +200 (333.3→533.3)
-> - HeliMovement: movement Force End +100 (166.7→266.7)
-> - HeliMovement: movement Force End Squared +4.333e+04 (2.778e+04→7.111e+04)
-> - HeliMovement: brake Force +133.3 (222.2→355.6)
-> - HeliMovement: other Heli Repulson Force +200 (333.3→533.3)
->
-> **4-0-2** vs 4-0-0
+> - HeliMovement: max Speed +30
+> - HeliMovement: movement Force Start +200
+> - HeliMovement: movement Force End +100
+> - HeliMovement: movement Force End Squared +4.333e+04
+> - HeliMovement: brake Force +133.3
+> - HeliMovement: other Heli Repulson Force +200
+
+> [!info]- + Faster Darts · x-0-1
+> **Tier 1** (Quad Darts)
 > - range +12.6 (42→54.6)
-> - Weapon (WeaponPrimaryDarts): cooldown -20% (0.4275→0.342s)
 > - speed +156 (260→416)
-> - Weapon (WeaponSecondaryDarts): cooldown -20% (0.4275→0.342s)
-> - Weapon (MachineGun): cooldown -20% (0.05→0.04s)
-> - cooldown -20% (1→0.8s)
-> - Weapon (WeaponRotorBlades): cooldown -20% (0.45→0.36s)
->
-> **5-2-0** vs 5-0-0
-> - camo ✓
-> - Attack (Missiles_MissileArrayFirst): camo ✓
-> - Attack (Rotor Blades_RotorBlades): camo ✓
-> - HeliMovement: max Speed +30 (50→80)
-> - HeliMovement: movement Force Start +200 (333.3→533.3)
-> - HeliMovement: movement Force End +100 (166.7→266.7)
-> - HeliMovement: movement Force End Squared +4.333e+04 (2.778e+04→7.111e+04)
-> - HeliMovement: brake Force +133.3 (222.2→355.6)
-> - HeliMovement: other Heli Repulson Force +200 (333.3→533.3)
->
-> **5-0-2** vs 5-0-0
+> **Tier 2** (Pursuit)
 > - range +12.6 (42→54.6)
-> - Weapon (WeaponPrimaryDarts): cooldown -20% (0.4275→0.342s)
 > - speed +156 (260→416)
-> - Weapon (WeaponSecondaryDarts): cooldown -20% (0.4275→0.342s)
-> - Weapon (MachineGun): cooldown -20% (0.05→0.04s)
-> - cooldown -20% (1→0.8s)
+> - PursuitSetting: pursuit Distance +12.6 (32→44.6)
+> **Tiers 3–5** (Razor Rotors → Apache Prime)
+> - range +12.6
+> - speed +156
+
+> [!info]- + Faster Firing · x-0-2
+> **Tier 1** (Quad Darts)
+> - range +12.6 (42→54.6)
+> - Weapon (WeaponPrimaryDarts): cooldown -20% (0.57→0.456s)
+> - speed +156 (260→416)
+> - Weapon (WeaponSecondaryDarts): cooldown -20% (0.57→0.456s)
+> **Tier 2** (Pursuit)
+> - range +12.6 (42→54.6)
+> - Weapon (WeaponPrimaryDarts): cooldown -20% (0.57→0.456s)
+> - speed +156 (260→416)
+> - Weapon (WeaponSecondaryDarts): cooldown -20% (0.57→0.456s)
+> - PursuitSetting: pursuit Distance +12.6 (32→44.6)
+> **Tier 3** (Razor Rotors)
+> - range +12.6 (42→54.6)
+> - Weapon (WeaponPrimaryDarts): cooldown -20% (0.57→0.456s)
+> - speed +156 (260→416)
+> - Weapon (WeaponSecondaryDarts): cooldown -20% (0.57→0.456s)
 > - Weapon (WeaponRotorBlades): cooldown -20% (0.45→0.36s)
+> **Tiers 4–5** (Apache Dartship → Apache Prime)
+> - range +12.6
+> - Weapon (WeaponPrimaryDarts): cooldown -20%
+> - speed +156
+> - Weapon (WeaponSecondaryDarts): cooldown -20%
+> - Weapon (MachineGun): cooldown -20%
+> - cooldown -20%
+> - Weapon (WeaponRotorBlades): cooldown -20%
 
-### Path 2 · Bigger Jets → IFR → Downdraft → Support Chinook → Special Poperations
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
 
-| Tier | + Quad Darts (1-x-0) | + Pursuit (2-x-0) | + Faster Darts (0-x-1) | + Faster Firing (0-x-2) |
-|---|---|---|---|---|
-| **1** Bigger Jets | new Weapon (WeaponSecondaryDarts): cooldown 0.57s<br>new Emission: projectile Count 2 · spread Projectiles Across Markers yes<br>new Projectile: pierce 3<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 260 · lasts 1s<br>*… +2 more, see below* | new Weapon (WeaponSecondaryDarts): cooldown 0.57s<br>new Emission: projectile Count 2 · spread Projectiles Across Markers yes<br>new Projectile: pierce 3<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 260 · lasts 1s<br>*… +3 more, see below* | range +12.6 (42→54.6)<br>speed +156 (260→416) | range +12.6 (42→54.6)<br>Weapon (WeaponPrimaryDarts): cooldown -20% (0.57→0.456s)<br>speed +156 (260→416) |
-| **2** IFR | new Weapon (WeaponSecondaryDarts): cooldown 0.57s<br>new Emission: projectile Count 2 · spread Projectiles Across Markers yes<br>new Projectile: pierce 3<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 260 · lasts 1s<br>*… +2 more, see below* | new Weapon (WeaponSecondaryDarts): cooldown 0.57s<br>new Emission: projectile Count 2 · spread Projectiles Across Markers yes<br>new Projectile: pierce 3<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 260 · lasts 1s<br>*… +3 more, see below* | range +12.6 (42→54.6)<br>speed +156 (260→416) | range +12.6 (42→54.6)<br>Weapon (WeaponPrimaryDarts): cooldown -20% (0.57→0.456s)<br>speed +156 (260→416) |
-| **3** Downdraft | new Weapon (WeaponSecondaryDarts): cooldown 0.57s<br>new Emission: projectile Count 2 · spread Projectiles Across Markers yes<br>new Projectile: pierce 3<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 260 · lasts 1s<br>*… +2 more, see below* | new Weapon (WeaponSecondaryDarts): cooldown 0.57s<br>new Emission: projectile Count 2 · spread Projectiles Across Markers yes<br>new Projectile: pierce 3<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 260 · lasts 1s<br>*… +3 more, see below* | range +12.6 (42→54.6)<br>speed +156 (260→416) | range +12.6 (42→54.6)<br>Weapon (WeaponPrimaryDarts): cooldown -20% (0.57→0.456s)<br>speed +156 (260→416)<br>cooldown -20% (0.18→0.144s) |
-| **4** Support Chinook | new Weapon (WeaponSecondaryDarts): cooldown 0.57s<br>new Emission: projectile Count 2 · spread Projectiles Across Markers yes<br>new Projectile: pierce 3<br>new Damage: damage 2 · can't damage Lead, Frozen<br>new Travel: speed 260 · lasts 1s<br>*… +2 more, see below* | new Weapon (WeaponSecondaryDarts): cooldown 0.57s<br>new Emission: projectile Count 2 · spread Projectiles Across Markers yes<br>new Projectile: pierce 3<br>new Damage: damage 2 · can't damage Lead, Frozen<br>new Travel: speed 260 · lasts 1s<br>*… +3 more, see below* | range +12.6 (42→54.6)<br>speed +156 (260→416)<br>Attack (AttackCash): range +12.6 (42→54.6)<br>Attack (AttackLives): range +12.6 (42→54.6) | range +12.6 (42→54.6)<br>Weapon (WeaponPrimaryDarts): cooldown -20% (0.57→0.456s)<br>speed +156 (260→416)<br>cooldown -20% (0.15→0.12s)<br>Attack (AttackCash): range +12.6 (42→54.6)<br>Attack (AttackLives): range +12.6 (42→54.6) |
-| **5** Special Poperations | new Weapon (WeaponSecondaryDarts): cooldown 0.57s<br>new Emission: projectile Count 2 · spread Projectiles Across Markers yes<br>new Projectile: pierce 3<br>new Damage: damage 2 · can't damage Lead, Frozen<br>new Travel: speed 260 · lasts 1s<br>*… +2 more, see below* | new Weapon (WeaponSecondaryDarts): cooldown 0.57s<br>new Emission: projectile Count 2 · spread Projectiles Across Markers yes<br>new Projectile: pierce 3<br>new Damage: damage 2 · can't damage Lead, Frozen<br>new Travel: speed 260 · lasts 1s<br>*… +3 more, see below* | range +12.6 (42→54.6)<br>speed +156 (260→416)<br>Attack (AttackCash): range +12.6 (42→54.6)<br>Attack (AttackLives): range +12.6 (42→54.6) | range +12.6 (42→54.6)<br>Weapon (WeaponPrimaryDarts): cooldown -20% (0.57→0.456s)<br>speed +156 (260→416)<br>cooldown -20% (0.075→0.06s)<br>Attack (AttackCash): range +12.6 (42→54.6)<br>Attack (AttackLives): range +12.6 (42→54.6) |
-
-> [!abstract]- All changes of the long crosspaths · path 2
-> **1-1-0** vs 0-1-0
+> [!info]- + Quad Darts · 1-x-0
+> **Tiers 1–3** (Bigger Jets → Downdraft)
 > - new Weapon (WeaponSecondaryDarts): cooldown 0.57s
 > - new Emission: projectile Count 2 · spread Projectiles Across Markers yes
 > - new Projectile: pierce 3
@@ -883,56 +885,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Travel: speed 260 · lasts 1s
 > - new Weapon (WeaponPrimaryDarts): cooldown 0.57s
 > - new AnimateAirUnitOnFire: animation State 1
->
-> **2-1-0** vs 0-1-0
-> - new Weapon (WeaponSecondaryDarts): cooldown 0.57s
-> - new Emission: projectile Count 2 · spread Projectiles Across Markers yes
-> - new Projectile: pierce 3
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Travel: speed 260 · lasts 1s
-> - new Weapon (WeaponPrimaryDarts): cooldown 0.57s
-> - new AnimateAirUnitOnFire: animation State 1
-> - new PursuitSetting: pursuit Distance 32
->
-> **1-2-0** vs 0-2-0
-> - new Weapon (WeaponSecondaryDarts): cooldown 0.57s
-> - new Emission: projectile Count 2 · spread Projectiles Across Markers yes
-> - new Projectile: pierce 3
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Travel: speed 260 · lasts 1s
-> - new Weapon (WeaponPrimaryDarts): cooldown 0.57s
-> - new AnimateAirUnitOnFire: animation State 1
->
-> **2-2-0** vs 0-2-0
-> - new Weapon (WeaponSecondaryDarts): cooldown 0.57s
-> - new Emission: projectile Count 2 · spread Projectiles Across Markers yes
-> - new Projectile: pierce 3
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Travel: speed 260 · lasts 1s
-> - new Weapon (WeaponPrimaryDarts): cooldown 0.57s
-> - new AnimateAirUnitOnFire: animation State 1
-> - new PursuitSetting: pursuit Distance 32
->
-> **1-3-0** vs 0-3-0
-> - new Weapon (WeaponSecondaryDarts): cooldown 0.57s
-> - new Emission: projectile Count 2 · spread Projectiles Across Markers yes
-> - new Projectile: pierce 3
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Travel: speed 260 · lasts 1s
-> - new Weapon (WeaponPrimaryDarts): cooldown 0.57s
-> - new AnimateAirUnitOnFire: animation State 1
->
-> **2-3-0** vs 0-3-0
-> - new Weapon (WeaponSecondaryDarts): cooldown 0.57s
-> - new Emission: projectile Count 2 · spread Projectiles Across Markers yes
-> - new Projectile: pierce 3
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Travel: speed 260 · lasts 1s
-> - new Weapon (WeaponPrimaryDarts): cooldown 0.57s
-> - new AnimateAirUnitOnFire: animation State 1
-> - new PursuitSetting: pursuit Distance 32
->
-> **1-4-0** vs 0-4-0
+> **Tiers 4–5** (Support Chinook → Special Poperations)
 > - new Weapon (WeaponSecondaryDarts): cooldown 0.57s
 > - new Emission: projectile Count 2 · spread Projectiles Across Markers yes
 > - new Projectile: pierce 3
@@ -940,27 +893,18 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Travel: speed 260 · lasts 1s
 > - new Weapon (WeaponPrimaryDarts): cooldown 0.57s
 > - new AnimateAirUnitOnFire: animation State 1
->
-> **2-4-0** vs 0-4-0
+
+> [!info]- + Pursuit · 2-x-0
+> **Tiers 1–3** (Bigger Jets → Downdraft)
 > - new Weapon (WeaponSecondaryDarts): cooldown 0.57s
 > - new Emission: projectile Count 2 · spread Projectiles Across Markers yes
 > - new Projectile: pierce 3
-> - new Damage: damage 2 · can't damage Lead, Frozen
+> - new Damage: damage 1 · can't damage Lead, Frozen
 > - new Travel: speed 260 · lasts 1s
 > - new Weapon (WeaponPrimaryDarts): cooldown 0.57s
 > - new AnimateAirUnitOnFire: animation State 1
 > - new PursuitSetting: pursuit Distance 32
->
-> **1-5-0** vs 0-5-0
-> - new Weapon (WeaponSecondaryDarts): cooldown 0.57s
-> - new Emission: projectile Count 2 · spread Projectiles Across Markers yes
-> - new Projectile: pierce 3
-> - new Damage: damage 2 · can't damage Lead, Frozen
-> - new Travel: speed 260 · lasts 1s
-> - new Weapon (WeaponPrimaryDarts): cooldown 0.57s
-> - new AnimateAirUnitOnFire: animation State 1
->
-> **2-5-0** vs 0-5-0
+> **Tiers 4–5** (Support Chinook → Special Poperations)
 > - new Weapon (WeaponSecondaryDarts): cooldown 0.57s
 > - new Emission: projectile Count 2 · spread Projectiles Across Markers yes
 > - new Projectile: pierce 3
@@ -970,18 +914,39 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new AnimateAirUnitOnFire: animation State 1
 > - new PursuitSetting: pursuit Distance 32
 
-### Path 3 · Faster Darts → Faster Firing → MOAB Shove → Comanche Defense → Comanche Commander
+> [!info]- + Faster Darts · 0-x-1
+> **Tiers 1–3** (Bigger Jets → Downdraft)
+> - range +12.6
+> - speed +156
+> **Tiers 4–5** (Support Chinook → Special Poperations)
+> - range +12.6
+> - speed +156
+> - Attack (AttackCash): range +12.6
+> - Attack (AttackLives): range +12.6
 
-| Tier | + Quad Darts (1-0-x) | + Pursuit (2-0-x) | + Bigger Jets (0-1-x) | + IFR (0-2-x) |
-|---|---|---|---|---|
-| **1** Faster Darts | new Weapon (WeaponSecondaryDarts): cooldown 0.57s<br>new Emission: projectile Count 2 · spread Projectiles Across Markers yes<br>new Projectile: pierce 3<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 416 · lasts 1s<br>*… +2 more, see below* | new Weapon (WeaponSecondaryDarts): cooldown 0.57s<br>new Emission: projectile Count 2 · spread Projectiles Across Markers yes<br>new Projectile: pierce 3<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 416 · lasts 1s<br>*… +3 more, see below* | HeliMovement: max Speed +30 (40→70)<br>HeliMovement: movement Force Start +200 (266.7→466.7)<br>HeliMovement: movement Force End +100 (133.3→233.3)<br>HeliMovement: movement Force End Squared +3.667e+04 (1.778e+04→5.444e+04)<br>HeliMovement: brake Force +133.3 (177.8→311.1)<br>HeliMovement: other Heli Repulson Force +200 (266.7→466.7) | camo ✓<br>HeliMovement: max Speed +30 (40→70)<br>HeliMovement: movement Force Start +200 (266.7→466.7)<br>HeliMovement: movement Force End +100 (133.3→233.3)<br>HeliMovement: movement Force End Squared +3.667e+04 (1.778e+04→5.444e+04)<br>*… +2 more, see below* |
-| **2** Faster Firing | new Weapon (WeaponSecondaryDarts): cooldown 0.456s<br>new Emission: projectile Count 2 · spread Projectiles Across Markers yes<br>new Projectile: pierce 3<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 416 · lasts 1s<br>*… +2 more, see below* | new Weapon (WeaponSecondaryDarts): cooldown 0.456s<br>new Emission: projectile Count 2 · spread Projectiles Across Markers yes<br>new Projectile: pierce 3<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 416 · lasts 1s<br>*… +3 more, see below* | HeliMovement: max Speed +30 (40→70)<br>HeliMovement: movement Force Start +200 (266.7→466.7)<br>HeliMovement: movement Force End +100 (133.3→233.3)<br>HeliMovement: movement Force End Squared +3.667e+04 (1.778e+04→5.444e+04)<br>HeliMovement: brake Force +133.3 (177.8→311.1)<br>HeliMovement: other Heli Repulson Force +200 (266.7→466.7) | camo ✓<br>HeliMovement: max Speed +30 (40→70)<br>HeliMovement: movement Force Start +200 (266.7→466.7)<br>HeliMovement: movement Force End +100 (133.3→233.3)<br>HeliMovement: movement Force End Squared +3.667e+04 (1.778e+04→5.444e+04)<br>*… +2 more, see below* |
-| **3** MOAB Shove | new Weapon (WeaponSecondaryDarts): cooldown 0.456s<br>new Emission: projectile Count 2 · spread Projectiles Across Markers yes<br>new Projectile: pierce 3<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 416 · lasts 1s<br>*… +2 more, see below* | new Weapon (WeaponSecondaryDarts): cooldown 0.456s<br>new Emission: projectile Count 2 · spread Projectiles Across Markers yes<br>new Projectile: pierce 3<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 416 · lasts 1s<br>*… +3 more, see below* | MoabShoveZone: moab Push Speed Scale Cap −0.11 (-0.3→-0.41)<br>MoabShoveZone: bfb Push Speed Scale Cap −0.11 (0.16→0.05)<br>MoabShoveZone: zomg Push Speed Scale Cap −0.11 (0.75→0.64)<br>HeliMovement: max Speed +30 (40→70)<br>HeliMovement: movement Force Start +200 (266.7→466.7)<br>*… +4 more, see below* | camo ✓<br>AttackAirUnit: camo ✓<br>MoabShoveZone: moab Push Speed Scale Cap −0.11 (-0.3→-0.41)<br>MoabShoveZone: bfb Push Speed Scale Cap −0.11 (0.16→0.05)<br>MoabShoveZone: zomg Push Speed Scale Cap −0.11 (0.75→0.64)<br>*… +6 more, see below* |
-| **4** Comanche Defense | new Weapon (WeaponSecondaryDarts): cooldown 0.456s<br>new Emission: projectile Count 2 · spread Projectiles Across Markers yes<br>new Projectile: pierce 3<br>new Damage: damage 2 · can't damage Lead, Frozen<br>new Travel: speed 416 · lasts 1s<br>*… +5 more, see below* | new Weapon (WeaponSecondaryDarts): cooldown 0.456s<br>new Emission: projectile Count 2 · spread Projectiles Across Markers yes<br>new Projectile: pierce 3<br>new Damage: damage 2 · can't damage Lead, Frozen<br>new Travel: speed 416 · lasts 1s<br>*… +6 more, see below* | MoabShoveZone: moab Push Speed Scale Cap −0.11 (-0.4→-0.51)<br>MoabShoveZone: bfb Push Speed Scale Cap -0.11<br>MoabShoveZone: zomg Push Speed Scale Cap −0.11 (0.2→0.09)<br>HeliMovement: max Speed +30 (40→70)<br>HeliMovement: movement Force Start +200 (266.7→466.7)<br>*… +4 more, see below* | camo ✓<br>AttackAirUnit: camo ✓<br>MoabShoveZone: moab Push Speed Scale Cap −0.11 (-0.4→-0.51)<br>MoabShoveZone: bfb Push Speed Scale Cap -0.11<br>MoabShoveZone: zomg Push Speed Scale Cap −0.11 (0.2→0.09)<br>*… +6 more, see below* |
-| **5** Comanche Commander | new Weapon (WeaponSecondaryDarts): cooldown 0.456s<br>new Emission: projectile Count 2 · spread Projectiles Across Markers yes<br>new Projectile: pierce 3<br>new Damage: damage 3 · can't damage Lead, Frozen<br>new Travel: speed 416 · lasts 1s<br>*… +4 more, see below* | new Weapon (WeaponSecondaryDarts): cooldown 0.456s<br>new Emission: projectile Count 2 · spread Projectiles Across Markers yes<br>new Projectile: pierce 3<br>new Damage: damage 3 · can't damage Lead, Frozen<br>new Travel: speed 416 · lasts 1s<br>*… +5 more, see below* | MoabShoveZone: moab Push Speed Scale Cap −0.11 (-0.4→-0.51)<br>MoabShoveZone: bfb Push Speed Scale Cap -0.11<br>MoabShoveZone: zomg Push Speed Scale Cap −0.11 (0.2→0.09)<br>HeliMovement: max Speed +30 (50→80)<br>HeliMovement: movement Force Start +200 (333.3→533.3)<br>*… +4 more, see below* | camo ✓<br>AttackAirUnit: camo ✓<br>MoabShoveZone: moab Push Speed Scale Cap −0.11 (-0.4→-0.51)<br>MoabShoveZone: bfb Push Speed Scale Cap -0.11<br>MoabShoveZone: zomg Push Speed Scale Cap −0.11 (0.2→0.09)<br>*… +6 more, see below* |
+> [!info]- + Faster Firing · 0-x-2
+> **Tiers 1–2** (Bigger Jets → IFR)
+> - range +12.6
+> - Weapon (WeaponPrimaryDarts): cooldown -20%
+> - speed +156
+> **Tier 3** (Downdraft)
+> - range +12.6 (42→54.6)
+> - Weapon (WeaponPrimaryDarts): cooldown -20% (0.57→0.456s)
+> - speed +156 (260→416)
+> - cooldown -20% (0.18→0.144s)
+> **Tiers 4–5** (Support Chinook → Special Poperations)
+> - range +12.6
+> - Weapon (WeaponPrimaryDarts): cooldown -20%
+> - speed +156
+> - cooldown -20%
+> - Attack (AttackCash): range +12.6
+> - Attack (AttackLives): range +12.6
 
-> [!abstract]- All changes of the long crosspaths · path 3
-> **1-0-1** vs 0-0-1
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
+
+> [!info]- + Quad Darts · 1-0-x
+> **Tier 1** (Faster Darts)
 > - new Weapon (WeaponSecondaryDarts): cooldown 0.57s
 > - new Emission: projectile Count 2 · spread Projectiles Across Markers yes
 > - new Projectile: pierce 3
@@ -989,27 +954,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Travel: speed 416 · lasts 1s
 > - new Weapon (WeaponPrimaryDarts): cooldown 0.57s
 > - new AnimateAirUnitOnFire: animation State 1
->
-> **2-0-1** vs 0-0-1
-> - new Weapon (WeaponSecondaryDarts): cooldown 0.57s
-> - new Emission: projectile Count 2 · spread Projectiles Across Markers yes
-> - new Projectile: pierce 3
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Travel: speed 416 · lasts 1s
-> - new Weapon (WeaponPrimaryDarts): cooldown 0.57s
-> - new AnimateAirUnitOnFire: animation State 1
-> - new PursuitSetting: pursuit Distance 44.6
->
-> **0-2-1** vs 0-0-1
-> - camo ✓
-> - HeliMovement: max Speed +30 (40→70)
-> - HeliMovement: movement Force Start +200 (266.7→466.7)
-> - HeliMovement: movement Force End +100 (133.3→233.3)
-> - HeliMovement: movement Force End Squared +3.667e+04 (1.778e+04→5.444e+04)
-> - HeliMovement: brake Force +133.3 (177.8→311.1)
-> - HeliMovement: other Heli Repulson Force +200 (266.7→466.7)
->
-> **1-0-2** vs 0-0-2
+> **Tiers 2–3** (Faster Firing → MOAB Shove)
 > - new Weapon (WeaponSecondaryDarts): cooldown 0.456s
 > - new Emission: projectile Count 2 · spread Projectiles Across Markers yes
 > - new Projectile: pierce 3
@@ -1017,70 +962,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Travel: speed 416 · lasts 1s
 > - new Weapon (WeaponPrimaryDarts): cooldown 0.456s
 > - new AnimateAirUnitOnFire: animation State 1
->
-> **2-0-2** vs 0-0-2
-> - new Weapon (WeaponSecondaryDarts): cooldown 0.456s
-> - new Emission: projectile Count 2 · spread Projectiles Across Markers yes
-> - new Projectile: pierce 3
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Travel: speed 416 · lasts 1s
-> - new Weapon (WeaponPrimaryDarts): cooldown 0.456s
-> - new AnimateAirUnitOnFire: animation State 1
-> - new PursuitSetting: pursuit Distance 44.6
->
-> **0-2-2** vs 0-0-2
-> - camo ✓
-> - HeliMovement: max Speed +30 (40→70)
-> - HeliMovement: movement Force Start +200 (266.7→466.7)
-> - HeliMovement: movement Force End +100 (133.3→233.3)
-> - HeliMovement: movement Force End Squared +3.667e+04 (1.778e+04→5.444e+04)
-> - HeliMovement: brake Force +133.3 (177.8→311.1)
-> - HeliMovement: other Heli Repulson Force +200 (266.7→466.7)
->
-> **1-0-3** vs 0-0-3
-> - new Weapon (WeaponSecondaryDarts): cooldown 0.456s
-> - new Emission: projectile Count 2 · spread Projectiles Across Markers yes
-> - new Projectile: pierce 3
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Travel: speed 416 · lasts 1s
-> - new Weapon (WeaponPrimaryDarts): cooldown 0.456s
-> - new AnimateAirUnitOnFire: animation State 1
->
-> **2-0-3** vs 0-0-3
-> - new Weapon (WeaponSecondaryDarts): cooldown 0.456s
-> - new Emission: projectile Count 2 · spread Projectiles Across Markers yes
-> - new Projectile: pierce 3
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Travel: speed 416 · lasts 1s
-> - new Weapon (WeaponPrimaryDarts): cooldown 0.456s
-> - new AnimateAirUnitOnFire: animation State 1
-> - new PursuitSetting: pursuit Distance 44.6
->
-> **0-1-3** vs 0-0-3
-> - MoabShoveZone: moab Push Speed Scale Cap −0.11 (-0.3→-0.41)
-> - MoabShoveZone: bfb Push Speed Scale Cap −0.11 (0.16→0.05)
-> - MoabShoveZone: zomg Push Speed Scale Cap −0.11 (0.75→0.64)
-> - HeliMovement: max Speed +30 (40→70)
-> - HeliMovement: movement Force Start +200 (266.7→466.7)
-> - HeliMovement: movement Force End +100 (133.3→233.3)
-> - HeliMovement: movement Force End Squared +3.667e+04 (1.778e+04→5.444e+04)
-> - HeliMovement: brake Force +133.3 (177.8→311.1)
-> - HeliMovement: other Heli Repulson Force +200 (266.7→466.7)
->
-> **0-2-3** vs 0-0-3
-> - camo ✓
-> - AttackAirUnit: camo ✓
-> - MoabShoveZone: moab Push Speed Scale Cap −0.11 (-0.3→-0.41)
-> - MoabShoveZone: bfb Push Speed Scale Cap −0.11 (0.16→0.05)
-> - MoabShoveZone: zomg Push Speed Scale Cap −0.11 (0.75→0.64)
-> - HeliMovement: max Speed +30 (40→70)
-> - HeliMovement: movement Force Start +200 (266.7→466.7)
-> - HeliMovement: movement Force End +100 (133.3→233.3)
-> - HeliMovement: movement Force End Squared +3.667e+04 (1.778e+04→5.444e+04)
-> - HeliMovement: brake Force +133.3 (177.8→311.1)
-> - HeliMovement: other Heli Repulson Force +200 (266.7→466.7)
->
-> **1-0-4** vs 0-0-4
+> **Tier 4** (Comanche Defense)
 > - new Weapon (WeaponSecondaryDarts): cooldown 0.456s
 > - new Emission: projectile Count 2 · spread Projectiles Across Markers yes
 > - new Projectile: pierce 3
@@ -1091,45 +973,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Projectile: pierce 4
 > - new Damage: damage 1 · can't damage Lead, Frozen
 > - new AnimateAirUnitOnFire: animation State 1
->
-> **2-0-4** vs 0-0-4
-> - new Weapon (WeaponSecondaryDarts): cooldown 0.456s
-> - new Emission: projectile Count 2 · spread Projectiles Across Markers yes
-> - new Projectile: pierce 3
-> - new Damage: damage 2 · can't damage Lead, Frozen
-> - new Travel: speed 416 · lasts 1s
-> - new Weapon (WeaponPrimaryDarts): cooldown 0.228s
-> - new Emission: projectile Count 3 · spread Projectiles Across Markers yes
-> - new Projectile: pierce 4
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new AnimateAirUnitOnFire: animation State 1
-> - new PursuitSetting: pursuit Distance 44.6
->
-> **0-1-4** vs 0-0-4
-> - MoabShoveZone: moab Push Speed Scale Cap −0.11 (-0.4→-0.51)
-> - MoabShoveZone: bfb Push Speed Scale Cap -0.11
-> - MoabShoveZone: zomg Push Speed Scale Cap −0.11 (0.2→0.09)
-> - HeliMovement: max Speed +30 (40→70)
-> - HeliMovement: movement Force Start +200 (266.7→466.7)
-> - HeliMovement: movement Force End +100 (133.3→233.3)
-> - HeliMovement: movement Force End Squared +3.667e+04 (1.778e+04→5.444e+04)
-> - HeliMovement: brake Force +133.3 (177.8→311.1)
-> - HeliMovement: other Heli Repulson Force +200 (266.7→466.7)
->
-> **0-2-4** vs 0-0-4
-> - camo ✓
-> - AttackAirUnit: camo ✓
-> - MoabShoveZone: moab Push Speed Scale Cap −0.11 (-0.4→-0.51)
-> - MoabShoveZone: bfb Push Speed Scale Cap -0.11
-> - MoabShoveZone: zomg Push Speed Scale Cap −0.11 (0.2→0.09)
-> - HeliMovement: max Speed +30 (40→70)
-> - HeliMovement: movement Force Start +200 (266.7→466.7)
-> - HeliMovement: movement Force End +100 (133.3→233.3)
-> - HeliMovement: movement Force End Squared +3.667e+04 (1.778e+04→5.444e+04)
-> - HeliMovement: brake Force +133.3 (177.8→311.1)
-> - HeliMovement: other Heli Repulson Force +200 (266.7→466.7)
->
-> **1-0-5** vs 0-0-5
+> **Tier 5** (Comanche Commander)
 > - new Weapon (WeaponSecondaryDarts): cooldown 0.456s
 > - new Emission: projectile Count 2 · spread Projectiles Across Markers yes
 > - new Projectile: pierce 3
@@ -1139,8 +983,39 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Emission: projectile Count 3 · spread Projectiles Across Markers yes
 > - new Projectile: pierce 4
 > - new AnimateAirUnitOnFire: animation State 1
->
-> **2-0-5** vs 0-0-5
+
+> [!info]- + Pursuit · 2-0-x
+> **Tier 1** (Faster Darts)
+> - new Weapon (WeaponSecondaryDarts): cooldown 0.57s
+> - new Emission: projectile Count 2 · spread Projectiles Across Markers yes
+> - new Projectile: pierce 3
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Travel: speed 416 · lasts 1s
+> - new Weapon (WeaponPrimaryDarts): cooldown 0.57s
+> - new AnimateAirUnitOnFire: animation State 1
+> - new PursuitSetting: pursuit Distance 44.6
+> **Tiers 2–3** (Faster Firing → MOAB Shove)
+> - new Weapon (WeaponSecondaryDarts): cooldown 0.456s
+> - new Emission: projectile Count 2 · spread Projectiles Across Markers yes
+> - new Projectile: pierce 3
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Travel: speed 416 · lasts 1s
+> - new Weapon (WeaponPrimaryDarts): cooldown 0.456s
+> - new AnimateAirUnitOnFire: animation State 1
+> - new PursuitSetting: pursuit Distance 44.6
+> **Tier 4** (Comanche Defense)
+> - new Weapon (WeaponSecondaryDarts): cooldown 0.456s
+> - new Emission: projectile Count 2 · spread Projectiles Across Markers yes
+> - new Projectile: pierce 3
+> - new Damage: damage 2 · can't damage Lead, Frozen
+> - new Travel: speed 416 · lasts 1s
+> - new Weapon (WeaponPrimaryDarts): cooldown 0.228s
+> - new Emission: projectile Count 3 · spread Projectiles Across Markers yes
+> - new Projectile: pierce 4
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new AnimateAirUnitOnFire: animation State 1
+> - new PursuitSetting: pursuit Distance 44.6
+> **Tier 5** (Comanche Commander)
 > - new Weapon (WeaponSecondaryDarts): cooldown 0.456s
 > - new Emission: projectile Count 2 · spread Projectiles Across Markers yes
 > - new Projectile: pierce 3
@@ -1151,8 +1026,36 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Projectile: pierce 4
 > - new AnimateAirUnitOnFire: animation State 1
 > - new PursuitSetting: pursuit Distance 44.6
->
-> **0-1-5** vs 0-0-5
+
+> [!info]- + Bigger Jets · 0-1-x
+> **Tiers 1–2** (Faster Darts → Faster Firing)
+> - HeliMovement: max Speed +30
+> - HeliMovement: movement Force Start +200
+> - HeliMovement: movement Force End +100
+> - HeliMovement: movement Force End Squared +3.667e+04
+> - HeliMovement: brake Force +133.3
+> - HeliMovement: other Heli Repulson Force +200
+> **Tier 3** (MOAB Shove)
+> - MoabShoveZone: moab Push Speed Scale Cap −0.11 (-0.3→-0.41)
+> - MoabShoveZone: bfb Push Speed Scale Cap −0.11 (0.16→0.05)
+> - MoabShoveZone: zomg Push Speed Scale Cap −0.11 (0.75→0.64)
+> - HeliMovement: max Speed +30 (40→70)
+> - HeliMovement: movement Force Start +200 (266.7→466.7)
+> - HeliMovement: movement Force End +100 (133.3→233.3)
+> - HeliMovement: movement Force End Squared +3.667e+04 (1.778e+04→5.444e+04)
+> - HeliMovement: brake Force +133.3 (177.8→311.1)
+> - HeliMovement: other Heli Repulson Force +200 (266.7→466.7)
+> **Tier 4** (Comanche Defense)
+> - MoabShoveZone: moab Push Speed Scale Cap −0.11 (-0.4→-0.51)
+> - MoabShoveZone: bfb Push Speed Scale Cap -0.11
+> - MoabShoveZone: zomg Push Speed Scale Cap −0.11 (0.2→0.09)
+> - HeliMovement: max Speed +30 (40→70)
+> - HeliMovement: movement Force Start +200 (266.7→466.7)
+> - HeliMovement: movement Force End +100 (133.3→233.3)
+> - HeliMovement: movement Force End Squared +3.667e+04 (1.778e+04→5.444e+04)
+> - HeliMovement: brake Force +133.3 (177.8→311.1)
+> - HeliMovement: other Heli Repulson Force +200 (266.7→466.7)
+> **Tier 5** (Comanche Commander)
 > - MoabShoveZone: moab Push Speed Scale Cap −0.11 (-0.4→-0.51)
 > - MoabShoveZone: bfb Push Speed Scale Cap -0.11
 > - MoabShoveZone: zomg Push Speed Scale Cap −0.11 (0.2→0.09)
@@ -1162,8 +1065,41 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - HeliMovement: movement Force End Squared +4.333e+04 (2.778e+04→7.111e+04)
 > - HeliMovement: brake Force +133.3 (222.2→355.6)
 > - HeliMovement: other Heli Repulson Force +200 (333.3→533.3)
->
-> **0-2-5** vs 0-0-5
+
+> [!info]- + IFR · 0-2-x
+> **Tiers 1–2** (Faster Darts → Faster Firing)
+> - camo ✓
+> - HeliMovement: max Speed +30
+> - HeliMovement: movement Force Start +200
+> - HeliMovement: movement Force End +100
+> - HeliMovement: movement Force End Squared +3.667e+04
+> - HeliMovement: brake Force +133.3
+> - HeliMovement: other Heli Repulson Force +200
+> **Tier 3** (MOAB Shove)
+> - camo ✓
+> - AttackAirUnit: camo ✓
+> - MoabShoveZone: moab Push Speed Scale Cap −0.11 (-0.3→-0.41)
+> - MoabShoveZone: bfb Push Speed Scale Cap −0.11 (0.16→0.05)
+> - MoabShoveZone: zomg Push Speed Scale Cap −0.11 (0.75→0.64)
+> - HeliMovement: max Speed +30 (40→70)
+> - HeliMovement: movement Force Start +200 (266.7→466.7)
+> - HeliMovement: movement Force End +100 (133.3→233.3)
+> - HeliMovement: movement Force End Squared +3.667e+04 (1.778e+04→5.444e+04)
+> - HeliMovement: brake Force +133.3 (177.8→311.1)
+> - HeliMovement: other Heli Repulson Force +200 (266.7→466.7)
+> **Tier 4** (Comanche Defense)
+> - camo ✓
+> - AttackAirUnit: camo ✓
+> - MoabShoveZone: moab Push Speed Scale Cap −0.11 (-0.4→-0.51)
+> - MoabShoveZone: bfb Push Speed Scale Cap -0.11
+> - MoabShoveZone: zomg Push Speed Scale Cap −0.11 (0.2→0.09)
+> - HeliMovement: max Speed +30 (40→70)
+> - HeliMovement: movement Force Start +200 (266.7→466.7)
+> - HeliMovement: movement Force End +100 (133.3→233.3)
+> - HeliMovement: movement Force End Squared +3.667e+04 (1.778e+04→5.444e+04)
+> - HeliMovement: brake Force +133.3 (177.8→311.1)
+> - HeliMovement: other Heli Repulson Force +200 (266.7→466.7)
+> **Tier 5** (Comanche Commander)
 > - camo ✓
 > - AttackAirUnit: camo ✓
 > - MoabShoveZone: moab Push Speed Scale Cap −0.11 (-0.4→-0.51)
@@ -1175,3 +1111,5 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - HeliMovement: movement Force End Squared +4.333e+04 (2.778e+04→7.111e+04)
 > - HeliMovement: brake Force +133.3 (222.2→355.6)
 > - HeliMovement: other Heli Repulson Force +200 (333.3→533.3)
+
+%% col-end %%

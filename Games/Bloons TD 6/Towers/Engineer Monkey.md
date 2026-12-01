@@ -557,30 +557,42 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Sentry Gun → Faster Engineering → Sprockets → Sentry Expert → Sentry Champion
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Larger Service Area (x-1-0) | + Deconstruction (x-2-0) | + Oversize Nails (x-0-1) | + Pin (x-0-2) |
-|---|---|---|---|---|
-| **1** Sentry Gun | range +20 (40→60)<br>RandomPosition: max Distance +20 (40→60)<br>RandomPosition: ideal Distance Within Track +3.2 (36→39.2) | range +20 (40→60)<br>new Bonus damage (Fortified): +1 damage vs Fortified<br>new Bonus damage (Moabs): +1 damage vs Moabs<br>RandomPosition: max Distance +20 (40→60)<br>RandomPosition: ideal Distance Within Track +3.2 (36→39.2) | pierce +5 (3→8)<br>can't damage Lead | pierce +5 (3→8)<br>can't damage Lead<br>new SlowOnPop: layers 1 · match Layers With Damage yes · lasts 1s |
-| **2** Faster Engineering | range +20 (40→60)<br>RandomPosition: max Distance +20 (40→60)<br>RandomPosition: ideal Distance Within Track +3.2 (36→39.2) | range +20 (40→60)<br>new Bonus damage (Fortified): +1 damage vs Fortified<br>new Bonus damage (Moabs): +1 damage vs Moabs<br>RandomPosition: max Distance +20 (40→60)<br>RandomPosition: ideal Distance Within Track +3.2 (36→39.2) | pierce +5 (3→8)<br>can't damage Lead | pierce +5 (3→8)<br>can't damage Lead<br>new SlowOnPop: layers 1 · match Layers With Damage yes · lasts 1s |
-| **3** Sprockets | range +20 (40→60)<br>RandomPosition: max Distance +20 (40→60)<br>RandomPosition: ideal Distance Within Track +3.2 (36→39.2) | range +20 (40→60)<br>new Bonus damage (Fortified): +1 damage vs Fortified<br>new Bonus damage (Moabs): +1 damage vs Moabs<br>RandomPosition: max Distance +20 (40→60)<br>RandomPosition: ideal Distance Within Track +3.2 (36→39.2) | pierce +5 (3→8)<br>can't damage Lead | pierce +5 (3→8)<br>can't damage Lead<br>new SlowOnPop: layers 1 · match Layers With Damage yes · lasts 1s |
-| **4** Sentry Expert | range +20 (40→60)<br>RandomPosition: max Distance +20 (40→60)<br>RandomPosition: ideal Distance Within Track +3.2 (40→43.2) | range +20 (40→60)<br>new Bonus damage (Fortified): +1 damage vs Fortified<br>new Bonus damage (Moabs): +1 damage vs Moabs<br>RandomPosition: max Distance +20 (40→60)<br>RandomPosition: ideal Distance Within Track +3.2 (40→43.2) | pierce +5 (3→8)<br>can't damage Lead | pierce +5 (3→8)<br>can't damage Lead<br>new SlowOnPop: layers 1 · match Layers With Damage yes · lasts 1s |
-| **5** Sentry Champion | range +20 (40→60)<br>RandomPosition: max Distance +20 (40→60)<br>RandomPosition: ideal Distance Within Track +3.2 (40→43.2) | range +20 (40→60)<br>new Bonus damage (Fortified): +1 damage vs Fortified<br>new Bonus damage (Moabs): +1 damage vs Moabs<br>RandomPosition: max Distance +20 (40→60)<br>RandomPosition: ideal Distance Within Track +3.2 (40→43.2) | pierce +5 (3→8)<br>can't damage Lead | pierce +5 (3→8)<br>can't damage Lead<br>new SlowOnPop: layers 1 · match Layers With Damage yes · lasts 1s |
+> [!info]- + Larger Service Area · x-1-0
+> **Tiers 1–5** (Sentry Gun → Sentry Champion)
+> - range +20
+> - RandomPosition: max Distance +20
+> - RandomPosition: ideal Distance Within Track +3.2
 
-### Path 2 · Larger Service Area → Deconstruction → Cleansing Foam → Overclock → Ultraboost
+> [!info]- + Deconstruction · x-2-0
+> **Tiers 1–5** (Sentry Gun → Sentry Champion)
+> - range +20
+> - new Bonus damage (Fortified): +1 damage vs Fortified
+> - new Bonus damage (Moabs): +1 damage vs Moabs
+> - RandomPosition: max Distance +20
+> - RandomPosition: ideal Distance Within Track +3.2
 
-| Tier | + Sentry Gun (1-x-0) | + Faster Engineering (2-x-0) | + Oversize Nails (0-x-1) | + Pin (0-x-2) |
-|---|---|---|---|---|
-| **1** Larger Service Area | new Attack (Spawner): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 10s<br>new Projectile: pierce 1<br>new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes<br>new Tower (Sentry): tower Sentry<br>*… +2 more, see below* | new Attack (Spawner): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 5s<br>new Projectile: pierce 1<br>new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes<br>new Tower (Sentry): tower Sentry<br>*… +2 more, see below* | pierce +5 (3→8)<br>can't damage Lead | pierce +5 (3→8)<br>can't damage Lead<br>new SlowOnPop: layers 1 · match Layers With Damage yes · lasts 1s |
-| **2** Deconstruction | new Attack (Spawner): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 10s<br>new Projectile: pierce 1<br>new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes<br>new Tower (Sentry): tower Sentry<br>*… +2 more, see below* | new Attack (Spawner): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 5s<br>new Projectile: pierce 1<br>new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes<br>new Tower (Sentry): tower Sentry<br>*… +2 more, see below* | pierce +5 (3→8)<br>can't damage Lead | pierce +5 (3→8)<br>can't damage Lead<br>new SlowOnPop: layers 1 · match Layers With Damage yes · lasts 1s |
-| **3** Cleansing Foam | new Attack (Spawner): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 10s<br>new Projectile: pierce 1<br>new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes<br>new Tower (Sentry): tower Sentry<br>*… +3 more, see below* | new Attack (Spawner): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 5s<br>new Projectile: pierce 1<br>new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes<br>new Tower (Sentry): tower Sentry<br>*… +4 more, see below* | pierce +5 (3→8)<br>can't damage Lead<br>Projectile (Splat): pierce +5 (10→15)<br>loses RandomTargetSpread | pierce +5 (3→8)<br>can't damage Lead<br>new SlowOnPop: layers 1 · match Layers With Damage yes · lasts 1s<br>Projectile (Splat): pierce +5 (10→15)<br>new Slow: lasts 2s · multiplier 0.5<br>*… +2 more, see below* |
-| **4** Overclock | new Attack (Spawner): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 10s<br>new Projectile: pierce 1<br>new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes<br>new Tower (Sentry): tower Sentry<br>*… +2 more, see below* | new Attack (Spawner): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 5s<br>new Projectile: pierce 1<br>new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes<br>new Tower (Sentry): tower Sentry<br>*… +3 more, see below* | pierce +5 (15→20)<br>can't damage Lead<br>Projectile (Splat): pierce +7 (14→21) | pierce +5 (15→20)<br>can't damage Lead<br>new SlowOnPop: layers 1 · match Layers With Damage yes · lasts 1s<br>Projectile (Splat): pierce +7 (14→21)<br>new Slow: lasts 2s · multiplier 0.5<br>new SlowModifierForTag: tag Moabs · slow Id Slow · slow Multiplier 1 · prevent Mutation yes |
-| **5** Ultraboost | new Attack (Spawner): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 10s<br>new Projectile: pierce 1<br>new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes<br>new Tower (Sentry): tower Sentry<br>*… +2 more, see below* | new Attack (Spawner): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 5s<br>new Projectile: pierce 1<br>new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes<br>new Tower (Sentry): tower Sentry<br>*… +3 more, see below* | pierce +5 (30→35)<br>can't damage Lead<br>Projectile (Splat): pierce +12 (24→36) | pierce +5 (30→35)<br>can't damage Lead<br>new SlowOnPop: layers 1 · match Layers With Damage yes · lasts 1s<br>Projectile (Splat): pierce +12 (24→36)<br>new Slow: lasts 2s · multiplier 0.5<br>new SlowModifierForTag: tag Moabs · slow Id Slow · slow Multiplier 1 · prevent Mutation yes |
+> [!info]- + Oversize Nails · x-0-1 · pierce +5; can't damage Lead
+> **Tiers 1–5** (Sentry Gun → Sentry Champion)
+> - pierce +5
+> - can't damage Lead
 
-> [!abstract]- All changes of the long crosspaths · path 2
-> **1-1-0** vs 0-1-0
+> [!info]- + Pin · x-0-2
+> **Tiers 1–5** (Sentry Gun → Sentry Champion)
+> - pierce +5
+> - can't damage Lead
+> - new SlowOnPop: layers 1 · match Layers With Damage yes · lasts 1s
+
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
+
+> [!info]- + Sentry Gun · 1-x-0
+> **Tiers 1–2** (Larger Service Area → Deconstruction)
 > - new Attack (Spawner): camo ✓ · attack Through Walls yes
 > - new Weapon: cooldown 10s
 > - new Projectile: pierce 1
@@ -588,35 +600,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Tower (Sentry): tower Sentry
 > - new Lifetime: lasts 5s
 > - new RandomPosition: min Distance 8 · max Distance 60 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 39.2
->
-> **2-1-0** vs 0-1-0
-> - new Attack (Spawner): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 5s
-> - new Projectile: pierce 1
-> - new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes
-> - new Tower (Sentry): tower Sentry
-> - new Lifetime: lasts 5s
-> - new RandomPosition: min Distance 8 · max Distance 60 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 39.2
->
-> **1-2-0** vs 0-2-0
-> - new Attack (Spawner): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 10s
-> - new Projectile: pierce 1
-> - new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes
-> - new Tower (Sentry): tower Sentry
-> - new Lifetime: lasts 5s
-> - new RandomPosition: min Distance 8 · max Distance 60 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 39.2
->
-> **2-2-0** vs 0-2-0
-> - new Attack (Spawner): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 5s
-> - new Projectile: pierce 1
-> - new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes
-> - new Tower (Sentry): tower Sentry
-> - new Lifetime: lasts 5s
-> - new RandomPosition: min Distance 8 · max Distance 60 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 39.2
->
-> **1-3-0** vs 0-3-0
+> **Tier 3** (Cleansing Foam)
 > - new Attack (Spawner): camo ✓ · attack Through Walls yes
 > - new Weapon: cooldown 10s
 > - new Projectile: pierce 1
@@ -625,8 +609,25 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Lifetime: lasts 5s
 > - new RandomPosition: min Distance 8 · max Distance 60 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 39.2
 > - loses RandomTargetSpread
->
-> **2-3-0** vs 0-3-0
+> **Tiers 4–5** (Overclock → Ultraboost)
+> - new Attack (Spawner): camo ✓ · attack Through Walls yes
+> - new Weapon: cooldown 10s
+> - new Projectile: pierce 1
+> - new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes
+> - new Tower (Sentry): tower Sentry
+> - new Lifetime: lasts 5s
+> - new RandomPosition: min Distance 8 · max Distance 60 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 39.2
+
+> [!info]- + Faster Engineering · 2-x-0
+> **Tiers 1–2** (Larger Service Area → Deconstruction)
+> - new Attack (Spawner): camo ✓ · attack Through Walls yes
+> - new Weapon: cooldown 5s
+> - new Projectile: pierce 1
+> - new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes
+> - new Tower (Sentry): tower Sentry
+> - new Lifetime: lasts 5s
+> - new RandomPosition: min Distance 8 · max Distance 60 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 39.2
+> **Tier 3** (Cleansing Foam)
 > - new Attack (Spawner): camo ✓ · attack Through Walls yes
 > - new Weapon: cooldown 5s
 > - new Projectile: pierce 1
@@ -636,8 +637,40 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new RandomPosition: min Distance 8 · max Distance 60 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 39.2
 > - cooldown -50% (2→1s)
 > - loses RandomTargetSpread
->
-> **0-3-2** vs 0-3-0
+> **Tiers 4–5** (Overclock → Ultraboost)
+> - new Attack (Spawner): camo ✓ · attack Through Walls yes
+> - new Weapon: cooldown 5s
+> - new Projectile: pierce 1
+> - new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes
+> - new Tower (Sentry): tower Sentry
+> - new Lifetime: lasts 5s
+> - new RandomPosition: min Distance 8 · max Distance 60 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 39.2
+> - cooldown -50%
+
+> [!info]- + Oversize Nails · 0-x-1
+> **Tiers 1–2** (Larger Service Area → Deconstruction)
+> - pierce +5
+> - can't damage Lead
+> **Tier 3** (Cleansing Foam)
+> - pierce +5 (3→8)
+> - can't damage Lead
+> - Projectile (Splat): pierce +5 (10→15)
+> - loses RandomTargetSpread
+> **Tier 4** (Overclock)
+> - pierce +5 (15→20)
+> - can't damage Lead
+> - Projectile (Splat): pierce +7 (14→21)
+> **Tier 5** (Ultraboost)
+> - pierce +5 (30→35)
+> - can't damage Lead
+> - Projectile (Splat): pierce +12 (24→36)
+
+> [!info]- + Pin · 0-x-2
+> **Tiers 1–2** (Larger Service Area → Deconstruction)
+> - pierce +5
+> - can't damage Lead
+> - new SlowOnPop: layers 1 · match Layers With Damage yes · lasts 1s
+> **Tier 3** (Cleansing Foam)
 > - pierce +5 (3→8)
 > - can't damage Lead
 > - new SlowOnPop: layers 1 · match Layers With Damage yes · lasts 1s
@@ -645,66 +678,36 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Slow: lasts 2s · multiplier 0.5
 > - new SlowModifierForTag: tag Moabs · slow Id Slow · slow Multiplier 1 · prevent Mutation yes
 > - loses RandomTargetSpread
->
-> **1-4-0** vs 0-4-0
-> - new Attack (Spawner): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 10s
-> - new Projectile: pierce 1
-> - new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes
-> - new Tower (Sentry): tower Sentry
-> - new Lifetime: lasts 5s
-> - new RandomPosition: min Distance 8 · max Distance 60 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 39.2
->
-> **2-4-0** vs 0-4-0
-> - new Attack (Spawner): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 5s
-> - new Projectile: pierce 1
-> - new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes
-> - new Tower (Sentry): tower Sentry
-> - new Lifetime: lasts 5s
-> - new RandomPosition: min Distance 8 · max Distance 60 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 39.2
-> - cooldown -50% (2→1s)
->
-> **1-5-0** vs 0-5-0
-> - new Attack (Spawner): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 10s
-> - new Projectile: pierce 1
-> - new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes
-> - new Tower (Sentry): tower Sentry
-> - new Lifetime: lasts 5s
-> - new RandomPosition: min Distance 8 · max Distance 60 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 39.2
->
-> **2-5-0** vs 0-5-0
-> - new Attack (Spawner): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 5s
-> - new Projectile: pierce 1
-> - new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes
-> - new Tower (Sentry): tower Sentry
-> - new Lifetime: lasts 5s
-> - new RandomPosition: min Distance 8 · max Distance 60 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 39.2
-> - cooldown -50% (2→1s)
+> **Tier 4** (Overclock)
+> - pierce +5 (15→20)
+> - can't damage Lead
+> - new SlowOnPop: layers 1 · match Layers With Damage yes · lasts 1s
+> - Projectile (Splat): pierce +7 (14→21)
+> - new Slow: lasts 2s · multiplier 0.5
+> - new SlowModifierForTag: tag Moabs · slow Id Slow · slow Multiplier 1 · prevent Mutation yes
+> **Tier 5** (Ultraboost)
+> - pierce +5 (30→35)
+> - can't damage Lead
+> - new SlowOnPop: layers 1 · match Layers With Damage yes · lasts 1s
+> - Projectile (Splat): pierce +12 (24→36)
+> - new Slow: lasts 2s · multiplier 0.5
+> - new SlowModifierForTag: tag Moabs · slow Id Slow · slow Multiplier 1 · prevent Mutation yes
 
-### Path 3 · Oversize Nails → Pin → Double Gun → Bloon Trap → XXXL Trap
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
 
-| Tier | + Sentry Gun (1-0-x) | + Faster Engineering (2-0-x) | + Larger Service Area (0-1-x) | + Deconstruction (0-2-x) |
-|---|---|---|---|---|
-| **1** Oversize Nails | new Attack (Spawner): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 10s<br>new Projectile: pierce 1<br>new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes<br>new Tower (Sentry): tower Sentry<br>*… +2 more, see below* | new Attack (Spawner): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 5s<br>new Projectile: pierce 1<br>new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes<br>new Tower (Sentry): tower Sentry<br>*… +2 more, see below* | range +20 (40→60) | range +20 (40→60)<br>new Bonus damage (Fortified): +1 damage vs Fortified<br>new Bonus damage (Moabs): +1 damage vs Moabs |
-| **2** Pin | new Attack (Spawner): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 10s<br>new Projectile: pierce 1<br>new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes<br>new Tower (Sentry): tower Sentry<br>*… +2 more, see below* | new Attack (Spawner): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 5s<br>new Projectile: pierce 1<br>new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes<br>new Tower (Sentry): tower Sentry<br>*… +2 more, see below* | range +20 (40→60) | range +20 (40→60)<br>new Bonus damage (Fortified): +1 damage vs Fortified<br>new Bonus damage (Moabs): +1 damage vs Moabs |
-| **3** Double Gun | new Attack (Spawner): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 10s<br>new Projectile: pierce 1<br>new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes<br>new Tower (Sentry): tower Sentry<br>*… +2 more, see below* | new Attack (Spawner): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 5s<br>new Projectile: pierce 1<br>new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes<br>new Tower (Sentry): tower Sentry<br>*… +2 more, see below* | range +20 (40→60) | range +20 (40→60)<br>new Bonus damage (Fortified): +1 damage vs Fortified<br>new Bonus damage (Moabs): +1 damage vs Moabs |
-| **4** Bloon Trap | new Attack (Spawner): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 10s<br>new Projectile: pierce 1<br>new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes<br>new Tower (Sentry): tower Sentry<br>*… +2 more, see below* | new Attack (Spawner): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 5s<br>new Projectile: pierce 1<br>new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes<br>new Tower (Sentry): tower Sentry<br>*… +4 more, see below* | range +20 (40→60)<br>loses CloseTargetTrack | range +20 (40→60)<br>new Bonus damage (Fortified): +1 damage vs Fortified<br>new Bonus damage (Moabs): +1 damage vs Moabs<br>RemoveBloonModifiers: cleanse Fortified yes<br>loses CloseTargetTrack |
-| **5** XXXL Trap | new Attack (Spawner): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 10s<br>new Projectile: pierce 1<br>new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes<br>new Tower (Sentry): tower Sentry<br>*… +2 more, see below* | new Attack (Spawner): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 5s<br>new Projectile: pierce 1<br>new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes<br>new Tower (Sentry): tower Sentry<br>*… +4 more, see below* | range +20 (40→60)<br>loses CloseTargetTrack | range +20 (40→60)<br>new Bonus damage (Fortified): +1 damage vs Fortified<br>new Bonus damage (Moabs): +1 damage vs Moabs<br>RemoveBloonModifiers: cleanse Fortified yes<br>loses CloseTargetTrack |
+> [!info]- + Sentry Gun · 1-0-x
+> **Tiers 1–5** (Oversize Nails → XXXL Trap)
+> - new Attack (Spawner): camo ✓ · attack Through Walls yes
+> - new Weapon: cooldown 10s
+> - new Projectile: pierce 1
+> - new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes
+> - new Tower (Sentry): tower Sentry
+> - new Lifetime: lasts 5s
+> - new RandomPosition: min Distance 8 · max Distance 40 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 36
 
-> [!abstract]- All changes of the long crosspaths · path 3
-> **1-0-1** vs 0-0-1
-> - new Attack (Spawner): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 10s
-> - new Projectile: pierce 1
-> - new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes
-> - new Tower (Sentry): tower Sentry
-> - new Lifetime: lasts 5s
-> - new RandomPosition: min Distance 8 · max Distance 40 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 36
->
-> **2-0-1** vs 0-0-1
+> [!info]- + Faster Engineering · 2-0-x
+> **Tiers 1–3** (Oversize Nails → Double Gun)
 > - new Attack (Spawner): camo ✓ · attack Through Walls yes
 > - new Weapon: cooldown 5s
 > - new Projectile: pierce 1
@@ -712,17 +715,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Tower (Sentry): tower Sentry
 > - new Lifetime: lasts 5s
 > - new RandomPosition: min Distance 8 · max Distance 40 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 36
->
-> **1-0-2** vs 0-0-2
-> - new Attack (Spawner): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 10s
-> - new Projectile: pierce 1
-> - new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes
-> - new Tower (Sentry): tower Sentry
-> - new Lifetime: lasts 5s
-> - new RandomPosition: min Distance 8 · max Distance 40 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 36
->
-> **2-0-2** vs 0-0-2
+> **Tiers 4–5** (Bloon Trap → XXXL Trap)
 > - new Attack (Spawner): camo ✓ · attack Through Walls yes
 > - new Weapon: cooldown 5s
 > - new Projectile: pierce 1
@@ -730,70 +723,40 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Tower (Sentry): tower Sentry
 > - new Lifetime: lasts 5s
 > - new RandomPosition: min Distance 8 · max Distance 40 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 36
->
-> **1-0-3** vs 0-0-3
-> - new Attack (Spawner): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 10s
-> - new Projectile: pierce 1
-> - new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes
-> - new Tower (Sentry): tower Sentry
-> - new Lifetime: lasts 5s
-> - new RandomPosition: min Distance 8 · max Distance 40 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 36
->
-> **2-0-3** vs 0-0-3
-> - new Attack (Spawner): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 5s
-> - new Projectile: pierce 1
-> - new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes
-> - new Tower (Sentry): tower Sentry
-> - new Lifetime: lasts 5s
-> - new RandomPosition: min Distance 8 · max Distance 40 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 36
->
-> **1-0-4** vs 0-0-4
-> - new Attack (Spawner): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 10s
-> - new Projectile: pierce 1
-> - new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes
-> - new Tower (Sentry): tower Sentry
-> - new Lifetime: lasts 5s
-> - new RandomPosition: min Distance 8 · max Distance 40 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 36
->
-> **2-0-4** vs 0-0-4
-> - new Attack (Spawner): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 5s
-> - new Projectile: pierce 1
-> - new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes
-> - new Tower (Sentry): tower Sentry
-> - new Lifetime: lasts 5s
-> - new RandomPosition: min Distance 8 · max Distance 40 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 36
-> - cooldown -50% (12→6s)
-> - LimitProjectile: delay In Frames −42 (167→125)
->
-> **1-0-5** vs 0-0-5
-> - new Attack (Spawner): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 10s
-> - new Projectile: pierce 1
-> - new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes
-> - new Tower (Sentry): tower Sentry
-> - new Lifetime: lasts 5s
-> - new RandomPosition: min Distance 8 · max Distance 40 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 36
->
-> **2-0-5** vs 0-0-5
-> - new Attack (Spawner): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 5s
-> - new Projectile: pierce 1
-> - new CreateTower: position At Target yes · use Projectile Rotation yes · use Parent Target Priority yes
-> - new Tower (Sentry): tower Sentry
-> - new Lifetime: lasts 5s
-> - new RandomPosition: min Distance 8 · max Distance 40 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 36
-> - cooldown -50% (4.6→2.3s)
-> - LimitProjectile: delay In Frames −42 (125→83)
+> - cooldown -50%
+> - LimitProjectile: delay In Frames −42
+
+> [!info]- + Larger Service Area · 0-1-x
+> **Tiers 1–3** (Oversize Nails → Double Gun)
+> - range +20
+> **Tiers 4–5** (Bloon Trap → XXXL Trap)
+> - range +20
+> - loses CloseTargetTrack
+
+> [!info]- + Deconstruction · 0-2-x
+> **Tiers 1–3** (Oversize Nails → Double Gun)
+> - range +20
+> - new Bonus damage (Fortified): +1 damage vs Fortified
+> - new Bonus damage (Moabs): +1 damage vs Moabs
+> **Tiers 4–5** (Bloon Trap → XXXL Trap)
+> - range +20
+> - new Bonus damage (Fortified): +1 damage vs Fortified
+> - new Bonus damage (Moabs): +1 damage vs Moabs
+> - RemoveBloonModifiers: cleanse Fortified yes
+> - loses CloseTargetTrack
+
+%% col-end %%
 
 ## Paragon
 
+%% col-start %%
+%% col-break:78 %%
 **Master Builder** · **$600,000** · E $510,000 · H $648,000 · I $720,000
 *Monkey engineering developed to perfection. Can Overclock other Paragons, and creates three Mega Sentries that can build their own sentries.*
 Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.
+%% col-break:22 %%
+![[BTD6 Engineer Monkey Paragon.png|180]]
+%% col-end %%
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 60

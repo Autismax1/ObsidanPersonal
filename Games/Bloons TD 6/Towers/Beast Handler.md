@@ -486,34 +486,132 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Piranha → Barracuda → Great White → Orca → Megalodon
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Microraptor (x-1-0) | + Adasaurus (x-2-0) | + Gyrfalcon (x-0-1) | + Horned Owl (x-0-2) |
-|---|---|---|---|---|
-| **1** Piranha | new Tower (Microraptor): tower Microraptor<br>new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14 | new Tower (Microraptor): tower Microraptor<br>new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14 | new Tower (Gyrfalcon): tower Gyrfalcon<br>new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes | new Tower (Gyrfalcon): tower Gyrfalcon<br>new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes<br>BeastHandlerPet: base Power +2 (1→3)<br>BeastHandlerPet: max Power +5 (1→6) |
-| **2** Barracuda | new Tower (Microraptor): tower Microraptor<br>new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14 | new Tower (Microraptor): tower Microraptor<br>new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14 | new Tower (Gyrfalcon): tower Gyrfalcon<br>new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes | new Tower (Gyrfalcon): tower Gyrfalcon<br>new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes<br>BeastHandlerPet: base Power +2 (1→3)<br>BeastHandlerPet: max Power +5 (1→6) |
-| **3** Great White | new Tower (Microraptor): tower Microraptor<br>new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14 | new Tower (Microraptor): tower Microraptor<br>new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14 | new Tower (Gyrfalcon): tower Gyrfalcon<br>new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes | new Tower (Gyrfalcon): tower Gyrfalcon<br>new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes<br>BeastHandlerPet: base Power +2 (1→3)<br>BeastHandlerPet: max Power +5 (1→6) |
-| **4** Orca | new Tower (Microraptor): tower Microraptor<br>new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14 | new Tower (Microraptor): tower Microraptor<br>new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14 | new Tower (Gyrfalcon): tower Gyrfalcon<br>new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes | new Tower (Gyrfalcon): tower Gyrfalcon<br>new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes<br>BeastHandlerPet: base Power +2 (1→3)<br>BeastHandlerPet: max Power +5 (1→6) |
-| **5** Megalodon | new Tower (Microraptor): tower Microraptor<br>new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14 | new Tower (Microraptor): tower Microraptor<br>new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14 | new Tower (Gyrfalcon): tower Gyrfalcon<br>new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes | new Tower (Gyrfalcon): tower Gyrfalcon<br>new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes<br>BeastHandlerPet: base Power +2 (1→3)<br>BeastHandlerPet: max Power +5 (1→6) |
+> [!info]- + Microraptor · x-1-0
+> **Tiers 1–5** (Piranha → Megalodon)
+> - new Tower (Microraptor): tower Microraptor
+> - new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes
+> - new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
 
-### Path 2 · Microraptor → Adasaurus → Velociraptor → Tyrannosaurus Rex → Giganotosaurus
+> [!info]- + Adasaurus · x-2-0
+> **Tiers 1–5** (Piranha → Megalodon)
+> - new Tower (Microraptor): tower Microraptor
+> - new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes
+> - new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
 
-| Tier | + Piranha (1-x-0) | + Barracuda (2-x-0) | + Gyrfalcon (0-x-1) | + Horned Owl (0-x-2) |
-|---|---|---|---|---|
-| **1** Microraptor | new Tower (Piranha): tower Piranha<br>new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24 | new Tower (Piranha): tower Piranha<br>new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 28<br>RandomPosition: ideal Distance Within Track +4 (24→28) | new Tower (Gyrfalcon): tower Gyrfalcon<br>new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes | new Tower (Gyrfalcon): tower Gyrfalcon<br>new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes<br>BeastHandlerPet: base Power +2 (1→3)<br>BeastHandlerPet: max Power +5 (1→6) |
-| **2** Adasaurus | new Tower (Piranha): tower Piranha<br>new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24 | new Tower (Piranha): tower Piranha<br>new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 28<br>RandomPosition: ideal Distance Within Track +4 (24→28) | new Tower (Gyrfalcon): tower Gyrfalcon<br>new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes | new Tower (Gyrfalcon): tower Gyrfalcon<br>new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes<br>BeastHandlerPet: base Power +2 (1→3)<br>BeastHandlerPet: max Power +5 (1→6) |
-| **3** Velociraptor | new Tower (Piranha): tower Piranha<br>new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24 | new Tower (Piranha): tower Piranha<br>new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 28<br>RandomPosition: ideal Distance Within Track +4 (24→28) | new Tower (Gyrfalcon): tower Gyrfalcon<br>new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes | new Tower (Gyrfalcon): tower Gyrfalcon<br>new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes<br>BeastHandlerPet: base Power +2 (1→3)<br>BeastHandlerPet: max Power +5 (1→6) |
-| **4** Tyrannosaurus Rex | new Tower (Piranha): tower Piranha<br>new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24 | new Tower (Piranha): tower Piranha<br>new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 28<br>RandomPosition: ideal Distance Within Track +4 (24→28) | new Tower (Gyrfalcon): tower Gyrfalcon<br>new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes | new Tower (Gyrfalcon): tower Gyrfalcon<br>new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes<br>BeastHandlerPet: base Power +2 (1→3)<br>BeastHandlerPet: max Power +5 (1→6) |
-| **5** Giganotosaurus | new Tower (Piranha): tower Piranha<br>new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24 | new Tower (Piranha): tower Piranha<br>new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 28<br>RandomPosition: ideal Distance Within Track +4 (24→28) | new Tower (Gyrfalcon): tower Gyrfalcon<br>new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes | new Tower (Gyrfalcon): tower Gyrfalcon<br>new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes<br>BeastHandlerPet: base Power +2 (1→3)<br>BeastHandlerPet: max Power +5 (1→6) |
+> [!info]- + Gyrfalcon · x-0-1 · new Tower (Gyrfalcon): tower Gyrfalcon; new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes
+> **Tiers 1–5** (Piranha → Megalodon)
+> - new Tower (Gyrfalcon): tower Gyrfalcon
+> - new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes
 
-### Path 3 · Gyrfalcon → Horned Owl → Golden Eagle → Giant Condor → Pouākai
+> [!info]- + Horned Owl · x-0-2
+> **Tiers 1–5** (Piranha → Megalodon)
+> - new Tower (Gyrfalcon): tower Gyrfalcon
+> - new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes
+> - BeastHandlerPet: base Power +2
+> - BeastHandlerPet: max Power +5
 
-| Tier | + Piranha (1-0-x) | + Barracuda (2-0-x) | + Microraptor (0-1-x) | + Adasaurus (0-2-x) |
-|---|---|---|---|---|
-| **1** Gyrfalcon | new Tower (Piranha): tower Piranha<br>new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24 | new Tower (Piranha): tower Piranha<br>new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 28<br>RandomPosition: ideal Distance Within Track +4 (24→28) | new Tower (Microraptor): tower Microraptor<br>new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14 | new Tower (Microraptor): tower Microraptor<br>new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14 |
-| **2** Horned Owl | new Tower (Piranha): tower Piranha<br>new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24<br>BeastHandlerPet: pierce Range −6 (12→6)<br>camo ✗ | new Tower (Piranha): tower Piranha<br>new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 28<br>BeastHandlerPet: pierce Range −6 (12→6)<br>camo ✗<br>RandomPosition: ideal Distance Within Track +4 (24→28) | new Tower (Microraptor): tower Microraptor<br>new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14<br>BeastHandlerPet: pierce Range −6 (12→6)<br>camo ✗ | new Tower (Microraptor): tower Microraptor<br>new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14<br>BeastHandlerPet: pierce Range −6 (12→6)<br>camo ✗ |
-| **3** Golden Eagle | new Tower (Piranha): tower Piranha<br>new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24 | new Tower (Piranha): tower Piranha<br>new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 28<br>RandomPosition: ideal Distance Within Track +4 (24→28) | new Tower (Microraptor): tower Microraptor<br>new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14 | new Tower (Microraptor): tower Microraptor<br>new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14 |
-| **4** Giant Condor | new Tower (Piranha): tower Piranha<br>new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24 | new Tower (Piranha): tower Piranha<br>new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 28<br>RandomPosition: ideal Distance Within Track +4 (24→28) | new Tower (Microraptor): tower Microraptor<br>new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14 | new Tower (Microraptor): tower Microraptor<br>new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14 |
-| **5** Pouākai | new Tower (Piranha): tower Piranha<br>new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24 | new Tower (Piranha): tower Piranha<br>new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 28<br>RandomPosition: ideal Distance Within Track +4 (24→28) | new Tower (Microraptor): tower Microraptor<br>new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14 | new Tower (Microraptor): tower Microraptor<br>new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes<br>new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14 |
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
+
+> [!info]- + Piranha · 1-x-0
+> **Tiers 1–5** (Microraptor → Giganotosaurus)
+> - new Tower (Piranha): tower Piranha
+> - new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes
+> - new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24
+
+> [!info]- + Barracuda · 2-x-0
+> **Tiers 1–5** (Microraptor → Giganotosaurus)
+> - new Tower (Piranha): tower Piranha
+> - new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes
+> - new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 28
+> - RandomPosition: ideal Distance Within Track +4
+
+> [!info]- + Gyrfalcon · 0-x-1 · new Tower (Gyrfalcon): tower Gyrfalcon; new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes
+> **Tiers 1–5** (Microraptor → Giganotosaurus)
+> - new Tower (Gyrfalcon): tower Gyrfalcon
+> - new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes
+
+> [!info]- + Horned Owl · 0-x-2
+> **Tiers 1–5** (Microraptor → Giganotosaurus)
+> - new Tower (Gyrfalcon): tower Gyrfalcon
+> - new Attack (PetSpawnerAttackGyrfalcon): camo ✓ · range 60 · attack Through Walls yes
+> - BeastHandlerPet: base Power +2
+> - BeastHandlerPet: max Power +5
+
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
+
+> [!info]- + Piranha · 1-0-x
+> **Tier 1** (Gyrfalcon)
+> - new Tower (Piranha): tower Piranha
+> - new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes
+> - new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24
+> **Tier 2** (Horned Owl)
+> - new Tower (Piranha): tower Piranha
+> - new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes
+> - new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24
+> - BeastHandlerPet: pierce Range −6 (12→6)
+> - camo ✗
+> **Tiers 3–5** (Golden Eagle → Pouākai)
+> - new Tower (Piranha): tower Piranha
+> - new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes
+> - new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24
+
+> [!info]- + Barracuda · 2-0-x
+> **Tier 1** (Gyrfalcon)
+> - new Tower (Piranha): tower Piranha
+> - new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes
+> - new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 28
+> - RandomPosition: ideal Distance Within Track +4 (24→28)
+> **Tier 2** (Horned Owl)
+> - new Tower (Piranha): tower Piranha
+> - new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes
+> - new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 28
+> - BeastHandlerPet: pierce Range −6 (12→6)
+> - camo ✗
+> - RandomPosition: ideal Distance Within Track +4 (24→28)
+> **Tiers 3–5** (Golden Eagle → Pouākai)
+> - new Tower (Piranha): tower Piranha
+> - new Attack (PetSpawnerAttackPiranha): camo ✓ · range 60 · attack Through Walls yes
+> - new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 28
+> - RandomPosition: ideal Distance Within Track +4
+
+> [!info]- + Microraptor · 0-1-x
+> **Tier 1** (Gyrfalcon)
+> - new Tower (Microraptor): tower Microraptor
+> - new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes
+> - new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
+> **Tier 2** (Horned Owl)
+> - new Tower (Microraptor): tower Microraptor
+> - new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes
+> - new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
+> - BeastHandlerPet: pierce Range −6 (12→6)
+> - camo ✗
+> **Tiers 3–5** (Golden Eagle → Pouākai)
+> - new Tower (Microraptor): tower Microraptor
+> - new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes
+> - new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
+
+> [!info]- + Adasaurus · 0-2-x
+> **Tier 1** (Gyrfalcon)
+> - new Tower (Microraptor): tower Microraptor
+> - new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes
+> - new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
+> **Tier 2** (Horned Owl)
+> - new Tower (Microraptor): tower Microraptor
+> - new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes
+> - new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
+> - BeastHandlerPet: pierce Range −6 (12→6)
+> - camo ✗
+> **Tiers 3–5** (Golden Eagle → Pouākai)
+> - new Tower (Microraptor): tower Microraptor
+> - new Attack (PetSpawnerAttackMicroraptor): camo ✓ · range 60 · attack Through Walls yes
+> - new RandomPosition: min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
+
+%% col-end %%

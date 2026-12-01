@@ -43,6 +43,8 @@ Each card compares with the tier before; Elite 1 compares with normal tier 1.
 %% col-break:50,b:red-soft,sb:1,bc:red %%
 **Normal**
 
+![[BTD6 Blastapopoulos.png|100]]
+
 > [!info]- Tier 1 · 17,500 HP
 > > [!abstract]- Full behaviour tier 1
 > > - **Boss** bloon Properties 8 · max Health 17,500 · layer Number 1 · speed 1
@@ -158,6 +160,8 @@ Each card compares with the tier before; Elite 1 compares with normal tier 1.
 
 %% col-break:50,b:purple-soft,sb:1,bc:purple %%
 **Elite**
+
+![[BTD6 Blastapopoulos Elite.png|100]]
 
 > [!info]- Elite 1 · 43,000 HP
 > **Changes**

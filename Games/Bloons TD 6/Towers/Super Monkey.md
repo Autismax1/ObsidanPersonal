@@ -1437,40 +1437,83 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Laser Blasts → Plasma Blasts → Sun Avatar → Sun Temple → True Sun God
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Super Range (x-1-0) | + Epic Range (x-2-0) | + Knockback (x-0-1) | + Ultravision (x-0-2) |
-|---|---|---|---|---|
-| **1** Laser Blasts | range +10 (50→60)<br>pierce +1 (2→3) | range +22 (50→72)<br>pierce +3 (2→5)<br>speed +100 (250→350) | new Knockback: moab Multiplier 0.3 · lasts 0.5s | range +3 (50→53)<br>new OverrideCamoDetection: detect Camo yes<br>camo ✓<br>new Knockback: moab Multiplier 0.3 · lasts 0.5s<br>Bonus damage (Camo): +1 damage vs Camo |
-| **2** Plasma Blasts | range +10 (50→60)<br>pierce +1 (2→3) | range +22 (50→72)<br>pierce +3 (2→5)<br>speed +100 (250→350) | new Knockback: moab Multiplier 0.3 · lasts 0.5s | range +3 (50→53)<br>new OverrideCamoDetection: detect Camo yes<br>camo ✓<br>new Knockback: moab Multiplier 0.3 · lasts 0.5s<br>Bonus damage (Camo): +1 damage vs Camo |
-| **3** Sun Avatar | range +10 (50→60)<br>pierce +1 (6→7) | range +22 (50→72)<br>pierce +3 (6→9)<br>speed +200 (500→700) | new Knockback: moab Multiplier 0.3 · lasts 0.5s | range +3 (50→53)<br>new OverrideCamoDetection: detect Camo yes<br>camo ✓<br>new Knockback: moab Multiplier 0.3 · lasts 0.5s<br>Bonus damage (Camo): +1 damage vs Camo |
-| **4** Sun Temple | range +10 (65→75)<br>pierce +1 (20→21)<br>lifespan −NaN (NaN→NaN) | range +22 (65→87)<br>pierce +3 (20→23)<br>speed +200 (500→700)<br>lifespan −NaN (NaN→NaN) | new Knockback: moab Multiplier 0.3 · lasts 0.5s<br>lifespan −NaN (NaN→NaN) | range +3 (65→68)<br>new OverrideCamoDetection: detect Camo yes<br>camo ✓<br>new Knockback: moab Multiplier 0.3 · lasts 0.5s<br>Bonus damage (Camo): +1 damage vs Camo<br>lifespan −NaN (NaN→NaN) |
-| **5** True Sun God | range +10 (65→75)<br>pierce +1 (20→21)<br>lifespan −NaN (NaN→NaN) | range +22 (65→87)<br>pierce +3 (20→23)<br>speed +200 (500→700)<br>lifespan −0.0857 (0.3→0.2143)<br>lifespan −NaN (NaN→NaN) | new Knockback: moab Multiplier 0.3 · lasts 0.5s<br>lifespan −NaN (NaN→NaN) | range +3 (65→68)<br>new OverrideCamoDetection: detect Camo yes<br>camo ✓<br>new Knockback: moab Multiplier 0.3 · lasts 0.5s<br>Bonus damage (Camo): +1 damage vs Camo<br>lifespan −NaN (NaN→NaN) |
+> [!info]- + Super Range · x-1-0
+> **Tiers 1–3** (Laser Blasts → Sun Avatar)
+> - range +10
+> - pierce +1
+> **Tiers 4–5** (Sun Temple → True Sun God)
+> - range +10
+> - pierce +1
+> - lifespan −NaN
 
-### Path 2 · Super Range → Epic Range → Robo Monkey → Tech Terror → The Anti-Bloon
+> [!info]- + Epic Range · x-2-0
+> **Tiers 1–2** (Laser Blasts → Plasma Blasts)
+> - range +22
+> - pierce +3
+> - speed +100
+> **Tier 3** (Sun Avatar)
+> - range +22 (50→72)
+> - pierce +3 (6→9)
+> - speed +200 (500→700)
+> **Tier 4** (Sun Temple)
+> - range +22 (65→87)
+> - pierce +3 (20→23)
+> - speed +200 (500→700)
+> - lifespan −NaN (NaN→NaN)
+> **Tier 5** (True Sun God)
+> - range +22 (65→87)
+> - pierce +3 (20→23)
+> - speed +200 (500→700)
+> - lifespan −0.0857 (0.3→0.2143)
+> - lifespan −NaN (NaN→NaN)
 
-| Tier | + Laser Blasts (1-x-0) | + Plasma Blasts (2-x-0) | + Knockback (0-x-1) | + Ultravision (0-x-2) |
-|---|---|---|---|---|
-| **1** Super Range | pierce +1 (2→3)<br>can't damage Lead, Purple | cooldown -33% (0.045→0.03s)<br>pierce +1 (2→3)<br>can't damage Purple | new Knockback: moab Multiplier 0.3 · lasts 0.5s | range +3 (60→63)<br>new OverrideCamoDetection: detect Camo yes<br>camo ✓<br>new Knockback: moab Multiplier 0.3 · lasts 0.5s<br>Bonus damage (Camo): +1 damage vs Camo |
-| **2** Epic Range | pierce +1 (4→5)<br>can't damage Lead, Purple | cooldown -33% (0.045→0.03s)<br>pierce +1 (4→5)<br>can't damage Purple | new Knockback: moab Multiplier 0.3 · lasts 0.5s | range +3 (72→75)<br>new OverrideCamoDetection: detect Camo yes<br>camo ✓<br>new Knockback: moab Multiplier 0.3 · lasts 0.5s<br>Bonus damage (Camo): +1 damage vs Camo |
-| **3** Robo Monkey | pierce +1 (5→6)<br>can't damage Lead, Purple | cooldown -33% (0.045→0.03s)<br>pierce +1 (5→6)<br>can't damage Purple | new Knockback: moab Multiplier 0.3 · lasts 0.5s | range +3 (72→75)<br>new OverrideCamoDetection: detect Camo yes<br>camo ✓<br>new Knockback: moab Multiplier 0.3 · lasts 0.5s<br>Bonus damage (Camo): +1 damage vs Camo<br>Attack (OffHandAttack): camo ✓ |
-| **4** Tech Terror | pierce +1 (7→8) | cooldown -33% (0.045→0.03s)<br>pierce +1 (7→8) | new Knockback: moab Multiplier 0.3 · lasts 0.5s<br>new Knockback: moab Multiplier 25 · lasts 0.2s | range +3 (72→75)<br>new OverrideCamoDetection: detect Camo yes<br>camo ✓<br>new Knockback: moab Multiplier 0.3 · lasts 0.5s<br>Bonus damage (Camo): +1 damage vs Camo<br>*… +3 more, see below* |
-| **5** The Anti-Bloon | pierce +1 (12→13) | cooldown -33% (0.045→0.03s)<br>pierce +1 (12→13)<br>new Ability: cooldown 30s<br>new Attack (TechTerror): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 99,999s<br>*… +13 more, see below* | new Knockback: moab Multiplier 0.3 · lasts 0.5s<br>new Knockback: moab Multiplier 25 · lasts 0.2s | range +3 (82→85)<br>new OverrideCamoDetection: detect Camo yes<br>camo ✓<br>new Knockback: moab Multiplier 0.3 · lasts 0.5s<br>Bonus damage (Camo): +1 damage vs Camo<br>*… +18 more, see below* |
+> [!info]- + Knockback · x-0-1
+> **Tiers 1–3** (Laser Blasts → Sun Avatar)
+> - new Knockback: moab Multiplier 0.3 · lasts 0.5s
+> **Tiers 4–5** (Sun Temple → True Sun God)
+> - new Knockback: moab Multiplier 0.3 · lasts 0.5s
+> - lifespan −NaN
 
-> [!abstract]- All changes of the long crosspaths · path 2
-> **0-4-2** vs 0-4-0
-> - range +3 (72→75)
+> [!info]- + Ultravision · x-0-2
+> **Tiers 1–3** (Laser Blasts → Sun Avatar)
+> - range +3
 > - new OverrideCamoDetection: detect Camo yes
 > - camo ✓
 > - new Knockback: moab Multiplier 0.3 · lasts 0.5s
 > - Bonus damage (Camo): +1 damage vs Camo
-> - Attack (OffHandAttack): camo ✓
-> - Attack (TechTerror): camo ✓
-> - new Knockback: moab Multiplier 25 · lasts 0.2s
->
-> **2-5-0** vs 0-5-0
+> **Tiers 4–5** (Sun Temple → True Sun God)
+> - range +3
+> - new OverrideCamoDetection: detect Camo yes
+> - camo ✓
+> - new Knockback: moab Multiplier 0.3 · lasts 0.5s
+> - Bonus damage (Camo): +1 damage vs Camo
+> - lifespan −NaN
+
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
+
+> [!info]- + Laser Blasts · 1-x-0
+> **Tiers 1–3** (Super Range → Robo Monkey)
+> - pierce +1
+> - can't damage Lead, Purple
+> **Tiers 4–5** (Tech Terror → The Anti-Bloon)
+> - pierce +1
+
+> [!info]- + Plasma Blasts · 2-x-0
+> **Tiers 1–3** (Super Range → Robo Monkey)
+> - cooldown -33%
+> - pierce +1
+> - can't damage Purple
+> **Tier 4** (Tech Terror)
+> - cooldown -33% (0.045→0.03s)
+> - pierce +1 (7→8)
+> **Tier 5** (The Anti-Bloon)
 > - cooldown -33% (0.045→0.03s)
 > - pierce +1 (12→13)
 > - new Ability: cooldown 30s
@@ -1489,8 +1532,38 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses Lifetime
 > - loses DistributeToChildrenBloonModifier
 > - loses CritMultiplier
->
-> **0-5-2** vs 0-5-0
+
+> [!info]- + Knockback · 0-x-1
+> **Tiers 1–3** (Super Range → Robo Monkey)
+> - new Knockback: moab Multiplier 0.3 · lasts 0.5s
+> **Tiers 4–5** (Tech Terror → The Anti-Bloon)
+> - new Knockback: moab Multiplier 0.3 · lasts 0.5s
+> - new Knockback: moab Multiplier 25 · lasts 0.2s
+
+> [!info]- + Ultravision · 0-x-2
+> **Tiers 1–2** (Super Range → Epic Range)
+> - range +3
+> - new OverrideCamoDetection: detect Camo yes
+> - camo ✓
+> - new Knockback: moab Multiplier 0.3 · lasts 0.5s
+> - Bonus damage (Camo): +1 damage vs Camo
+> **Tier 3** (Robo Monkey)
+> - range +3 (72→75)
+> - new OverrideCamoDetection: detect Camo yes
+> - camo ✓
+> - new Knockback: moab Multiplier 0.3 · lasts 0.5s
+> - Bonus damage (Camo): +1 damage vs Camo
+> - Attack (OffHandAttack): camo ✓
+> **Tier 4** (Tech Terror)
+> - range +3 (72→75)
+> - new OverrideCamoDetection: detect Camo yes
+> - camo ✓
+> - new Knockback: moab Multiplier 0.3 · lasts 0.5s
+> - Bonus damage (Camo): +1 damage vs Camo
+> - Attack (OffHandAttack): camo ✓
+> - Attack (TechTerror): camo ✓
+> - new Knockback: moab Multiplier 25 · lasts 0.2s
+> **Tier 5** (The Anti-Bloon)
 > - range +3 (82→85)
 > - new OverrideCamoDetection: detect Camo yes
 > - camo ✓
@@ -1515,12 +1588,47 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses DistributeToChildrenBloonModifier
 > - loses CritMultiplier
 
-### Path 3 · Knockback → Ultravision → Dark Knight → Dark Champion → Legend of the Night
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
 
-| Tier | + Laser Blasts (1-0-x) | + Plasma Blasts (2-0-x) | + Super Range (0-1-x) | + Epic Range (0-2-x) |
-|---|---|---|---|---|
-| **1** Knockback | pierce +1 (1→2)<br>can't damage Lead, Purple | cooldown -33% (0.045→0.03s)<br>pierce +1 (1→2)<br>can't damage Purple | range +10 (50→60)<br>pierce +1 (1→2) | range +22 (50→72)<br>pierce +3 (1→4)<br>speed +100 (250→350) |
-| **2** Ultravision | pierce +1 (1→2)<br>can't damage Lead, Purple | cooldown -33% (0.045→0.03s)<br>pierce +1 (1→2)<br>can't damage Purple | range +10 (53→63)<br>pierce +1 (1→2) | range +22 (53→75)<br>pierce +3 (1→4)<br>speed +100 (250→350) |
-| **3** Dark Knight | pierce +1 (4→5)<br>can't damage Lead, Purple | cooldown -33% (0.045→0.03s)<br>pierce +1 (4→5)<br>can't damage Purple | range +10 (53→63)<br>pierce +1 (4→5) | range +22 (53→75)<br>pierce +3 (4→7)<br>speed +100 (250→350) |
-| **4** Dark Champion | pierce +1 (8→9)<br>Bounces to new target: max Bounces +1 (8→9) | cooldown -33% (0.0225→0.015s)<br>pierce +1 (8→9)<br>Bounces to new target: max Bounces +1 (8→9) | range +10 (57→67)<br>pierce +1 (8→9)<br>Bounces to new target: distance +10 (57→67)<br>Bounces to new target: max Bounces +1 (8→9) | range +22 (57→79)<br>pierce +3 (8→11)<br>speed +100 (250→350)<br>Bounces to new target: distance +22 (57→79)<br>Bounces to new target: max Bounces +3 (8→11) |
-| **5** Legend of the Night | pierce +1 (16→17)<br>Bounces to new target: max Bounces +1 (16→17) | cooldown -33% (0.0225→0.015s)<br>pierce +1 (16→17)<br>Bounces to new target: max Bounces +1 (16→17) | range +10 (57→67)<br>pierce +1 (16→17)<br>Bounces to new target: distance +10 (57→67)<br>Bounces to new target: max Bounces +1 (16→17) | range +22 (57→79)<br>pierce +3 (16→19)<br>speed +100 (250→350)<br>Bounces to new target: distance +22 (57→79)<br>Bounces to new target: max Bounces +3 (16→19) |
+> [!info]- + Laser Blasts · 1-0-x
+> **Tiers 1–3** (Knockback → Dark Knight)
+> - pierce +1
+> - can't damage Lead, Purple
+> **Tiers 4–5** (Dark Champion → Legend of the Night)
+> - pierce +1
+> - Bounces to new target: max Bounces +1
+
+> [!info]- + Plasma Blasts · 2-0-x
+> **Tiers 1–3** (Knockback → Dark Knight)
+> - cooldown -33%
+> - pierce +1
+> - can't damage Purple
+> **Tiers 4–5** (Dark Champion → Legend of the Night)
+> - cooldown -33%
+> - pierce +1
+> - Bounces to new target: max Bounces +1
+
+> [!info]- + Super Range · 0-1-x
+> **Tiers 1–3** (Knockback → Dark Knight)
+> - range +10
+> - pierce +1
+> **Tiers 4–5** (Dark Champion → Legend of the Night)
+> - range +10
+> - pierce +1
+> - Bounces to new target: distance +10
+> - Bounces to new target: max Bounces +1
+
+> [!info]- + Epic Range · 0-2-x
+> **Tiers 1–3** (Knockback → Dark Knight)
+> - range +22
+> - pierce +3
+> - speed +100
+> **Tiers 4–5** (Dark Champion → Legend of the Night)
+> - range +22
+> - pierce +3
+> - speed +100
+> - Bounces to new target: distance +22
+> - Bounces to new target: max Bounces +3
+
+%% col-end %%

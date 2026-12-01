@@ -1030,20 +1030,42 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Trident Efficiency → Trident Swiftness → Abyss Dweller → Abyssal Warrior → Lord of the Abyss
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Sharper Prongs (x-1-0) | + Tidal Chill (x-2-0) | + Echosense Precision (x-0-1) | + Echosense Network (x-0-2) |
-|---|---|---|---|---|
-| **1** Trident Efficiency | pierce +1 (2→3)<br>Projectile (TridentAOE): max pierce +3 (3→6)<br>Projectile (TridentAOE): pierce +3 (3→6) | pierce +1 (2→3)<br>Projectile (TridentAOE): max pierce +3 (3→6)<br>Projectile (TridentAOE): pierce +3 (3→6)<br>new Freeze: layers 4 · apply After Damage yes · lasts 0.5s<br>new Damage: damage 2 · can't damage Lead | camo ✓<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 260 | camo ✓<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 260<br>new SupportStackingRange: max Stack Size 10 · max Stacks 10 · range Multiplier 0.075<br>new FilterInBaseTowerId: base Ids Mermonkey<br>new FilterInTowerTiers: path1 Max Tier ∞ · path2 Max Tier ∞ · path3 Min Tier 2 · path3 Max Tier ∞ |
-| **2** Trident Swiftness | pierce +1 (2→3)<br>Projectile (TridentAOE): max pierce +3 (3→6)<br>Projectile (TridentAOE): pierce +3 (3→6) | pierce +1 (2→3)<br>Projectile (TridentAOE): max pierce +3 (3→6)<br>Projectile (TridentAOE): pierce +3 (3→6)<br>new Freeze: layers 4 · apply After Damage yes · lasts 0.5s<br>new Damage: damage 2 · can't damage Lead | camo ✓<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 390 | camo ✓<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 390<br>new SupportStackingRange: max Stack Size 10 · max Stacks 10 · range Multiplier 0.075<br>new FilterInBaseTowerId: base Ids Mermonkey<br>new FilterInTowerTiers: path1 Max Tier ∞ · path2 Max Tier ∞ · path3 Min Tier 2 · path3 Max Tier ∞ |
-| **3** Abyss Dweller | pierce +1 (2→3)<br>Projectile (TridentAOE): max pierce +3 (3→6)<br>Projectile (TridentAOE): pierce +3 (3→6)<br>Projectile (Explosion): pierce +5.25 (15→20.25)<br>new Bonus damage (): damage Multiplier 1 | pierce +1 (2→3)<br>Projectile (TridentAOE): max pierce +3 (3→6)<br>Projectile (TridentAOE): pierce +3 (3→6)<br>new Freeze: layers 4 · apply After Damage yes · lasts 0.5s<br>new Damage: damage 4 · can't damage Lead<br>*… +2 more, see below* | camo ✓<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 390<br>Attack (AttackTentacle1): camo ✓<br>Attack (AttackTentacle2): camo ✓<br>Attack (AttackTentacle3): camo ✓<br>*… +5 more, see below* | camo ✓<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 390<br>Attack (AttackTentacle1): camo ✓<br>Attack (AttackTentacle2): camo ✓<br>Attack (AttackTentacle3): camo ✓<br>*… +8 more, see below* |
-| **4** Abyssal Warrior | pierce +1 (2→3)<br>Projectile (TridentAOE): max pierce +3 (3→6)<br>Projectile (TridentAOE): pierce +3 (3→6)<br>Projectile (Explosion): pierce +8.75 (25→33.75) | pierce +1 (2→3)<br>Projectile (TridentAOE): max pierce +3 (3→6)<br>Projectile (TridentAOE): pierce +3 (3→6)<br>new Freeze: layers 4 · apply After Damage yes · lasts 0.5s<br>new Damage: damage 8 · can't damage Lead<br>Projectile (Explosion): pierce +8.75 (25→33.75) | camo ✓<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 390<br>Attack (AttackTentacle1): camo ✓<br>Attack (AttackTentacle2): camo ✓<br>Attack (AttackTentacle3): camo ✓<br>*… +5 more, see below* | camo ✓<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 390<br>Attack (AttackTentacle1): camo ✓<br>Attack (AttackTentacle2): camo ✓<br>Attack (AttackTentacle3): camo ✓<br>*… +8 more, see below* |
-| **5** Lord of the Abyss | pierce +1 (9→10)<br>Projectile (TridentAOE): max pierce +3 (3→6)<br>Projectile (TridentAOE): pierce +3 (3→6)<br>Projectile (Explosion): pierce +17.5 (50→67.5) | pierce +1 (9→10)<br>Projectile (TridentAOE): max pierce +3 (3→6)<br>Projectile (TridentAOE): pierce +3 (3→6)<br>new Freeze: layers 4 · apply After Damage yes · lasts 0.5s<br>new Damage: damage 10 · can't damage Lead<br>Projectile (Explosion): pierce +17.5 (50→67.5) | camo ✓<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 390<br>Attack (AttackTentacle1): camo ✓<br>Attack (AttackTentacle2): camo ✓<br>Attack (AttackTentacle3): camo ✓<br>*… +5 more, see below* | camo ✓<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 390<br>Attack (AttackTentacle1): camo ✓<br>Attack (AttackTentacle2): camo ✓<br>Attack (AttackTentacle3): camo ✓<br>*… +8 more, see below* |
+> [!info]- + Sharper Prongs · x-1-0
+> **Tiers 1–2** (Trident Efficiency → Trident Swiftness)
+> - pierce +1
+> - Projectile (TridentAOE): max pierce +3
+> - Projectile (TridentAOE): pierce +3
+> **Tier 3** (Abyss Dweller)
+> - pierce +1 (2→3)
+> - Projectile (TridentAOE): max pierce +3 (3→6)
+> - Projectile (TridentAOE): pierce +3 (3→6)
+> - Projectile (Explosion): pierce +5.25 (15→20.25)
+> - new Bonus damage (): damage Multiplier 1
+> **Tier 4** (Abyssal Warrior)
+> - pierce +1 (2→3)
+> - Projectile (TridentAOE): max pierce +3 (3→6)
+> - Projectile (TridentAOE): pierce +3 (3→6)
+> - Projectile (Explosion): pierce +8.75 (25→33.75)
+> **Tier 5** (Lord of the Abyss)
+> - pierce +1 (9→10)
+> - Projectile (TridentAOE): max pierce +3 (3→6)
+> - Projectile (TridentAOE): pierce +3 (3→6)
+> - Projectile (Explosion): pierce +17.5 (50→67.5)
 
-> [!abstract]- All changes of the long crosspaths · path 1
-> **3-2-0** vs 3-0-0
+> [!info]- + Tidal Chill · x-2-0
+> **Tiers 1–2** (Trident Efficiency → Trident Swiftness)
+> - pierce +1
+> - Projectile (TridentAOE): max pierce +3
+> - Projectile (TridentAOE): pierce +3
+> - new Freeze: layers 4 · apply After Damage yes · lasts 0.5s
+> - new Damage: damage 2 · can't damage Lead
+> **Tier 3** (Abyss Dweller)
 > - pierce +1 (2→3)
 > - Projectile (TridentAOE): max pierce +3 (3→6)
 > - Projectile (TridentAOE): pierce +3 (3→6)
@@ -1051,8 +1073,29 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Damage: damage 4 · can't damage Lead
 > - Projectile (Explosion): pierce +5.25 (15→20.25)
 > - new Bonus damage (): damage Multiplier 1
->
-> **3-0-1** vs 3-0-0
+> **Tier 4** (Abyssal Warrior)
+> - pierce +1 (2→3)
+> - Projectile (TridentAOE): max pierce +3 (3→6)
+> - Projectile (TridentAOE): pierce +3 (3→6)
+> - new Freeze: layers 4 · apply After Damage yes · lasts 0.5s
+> - new Damage: damage 8 · can't damage Lead
+> - Projectile (Explosion): pierce +8.75 (25→33.75)
+> **Tier 5** (Lord of the Abyss)
+> - pierce +1 (9→10)
+> - Projectile (TridentAOE): max pierce +3 (3→6)
+> - Projectile (TridentAOE): pierce +3 (3→6)
+> - new Freeze: layers 4 · apply After Damage yes · lasts 0.5s
+> - new Damage: damage 10 · can't damage Lead
+> - Projectile (Explosion): pierce +17.5 (50→67.5)
+
+> [!info]- + Echosense Precision · x-0-1
+> **Tier 1** (Trident Efficiency)
+> - camo ✓
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 260
+> **Tier 2** (Trident Swiftness)
+> - camo ✓
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 390
+> **Tiers 3–5** (Abyss Dweller → Lord of the Abyss)
 > - camo ✓
 > - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 390
 > - Attack (AttackTentacle1): camo ✓
@@ -1063,62 +1106,21 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - Attack (AttackTentacle6): camo ✓
 > - Attack (AttackTentacle7): camo ✓
 > - Attack (AttackTentacle8): camo ✓
->
-> **3-0-2** vs 3-0-0
+
+> [!info]- + Echosense Network · x-0-2
+> **Tier 1** (Trident Efficiency)
 > - camo ✓
-> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 390
-> - Attack (AttackTentacle1): camo ✓
-> - Attack (AttackTentacle2): camo ✓
-> - Attack (AttackTentacle3): camo ✓
-> - Attack (AttackTentacle4): camo ✓
-> - Attack (AttackTentacle5): camo ✓
-> - Attack (AttackTentacle6): camo ✓
-> - Attack (AttackTentacle7): camo ✓
-> - Attack (AttackTentacle8): camo ✓
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 260
 > - new SupportStackingRange: max Stack Size 10 · max Stacks 10 · range Multiplier 0.075
 > - new FilterInBaseTowerId: base Ids Mermonkey
 > - new FilterInTowerTiers: path1 Max Tier ∞ · path2 Max Tier ∞ · path3 Min Tier 2 · path3 Max Tier ∞
->
-> **4-0-1** vs 4-0-0
+> **Tier 2** (Trident Swiftness)
 > - camo ✓
 > - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 390
-> - Attack (AttackTentacle1): camo ✓
-> - Attack (AttackTentacle2): camo ✓
-> - Attack (AttackTentacle3): camo ✓
-> - Attack (AttackTentacle4): camo ✓
-> - Attack (AttackTentacle5): camo ✓
-> - Attack (AttackTentacle6): camo ✓
-> - Attack (AttackTentacle7): camo ✓
-> - Attack (AttackTentacle8): camo ✓
->
-> **4-0-2** vs 4-0-0
-> - camo ✓
-> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 390
-> - Attack (AttackTentacle1): camo ✓
-> - Attack (AttackTentacle2): camo ✓
-> - Attack (AttackTentacle3): camo ✓
-> - Attack (AttackTentacle4): camo ✓
-> - Attack (AttackTentacle5): camo ✓
-> - Attack (AttackTentacle6): camo ✓
-> - Attack (AttackTentacle7): camo ✓
-> - Attack (AttackTentacle8): camo ✓
 > - new SupportStackingRange: max Stack Size 10 · max Stacks 10 · range Multiplier 0.075
 > - new FilterInBaseTowerId: base Ids Mermonkey
 > - new FilterInTowerTiers: path1 Max Tier ∞ · path2 Max Tier ∞ · path3 Min Tier 2 · path3 Max Tier ∞
->
-> **5-0-1** vs 5-0-0
-> - camo ✓
-> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 390
-> - Attack (AttackTentacle1): camo ✓
-> - Attack (AttackTentacle2): camo ✓
-> - Attack (AttackTentacle3): camo ✓
-> - Attack (AttackTentacle4): camo ✓
-> - Attack (AttackTentacle5): camo ✓
-> - Attack (AttackTentacle6): camo ✓
-> - Attack (AttackTentacle7): camo ✓
-> - Attack (AttackTentacle8): camo ✓
->
-> **5-0-2** vs 5-0-0
+> **Tiers 3–5** (Abyss Dweller → Lord of the Abyss)
 > - camo ✓
 > - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 390
 > - Attack (AttackTentacle1): camo ✓
@@ -1133,18 +1135,35 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new FilterInBaseTowerId: base Ids Mermonkey
 > - new FilterInTowerTiers: path1 Max Tier ∞ · path2 Max Tier ∞ · path3 Min Tier 2 · path3 Max Tier ∞
 
-### Path 2 · Sharper Prongs → Tidal Chill → Riptide Champion → Arctic Knight → Popseidon
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
 
-| Tier | + Trident Efficiency (1-x-0) | + Trident Swiftness (2-x-0) | + Echosense Precision (0-x-1) | + Echosense Network (0-x-2) |
-|---|---|---|---|---|
-| **1** Sharper Prongs | cooldown -20% (1.2→0.96s) | cooldown -45% (1.2→0.66s)<br>speed +100 (200→300)<br>lifespan −0.3333 (1→0.6667) | camo ✓<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 260 | camo ✓<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 260<br>new SupportStackingRange: max Stack Size 10 · max Stacks 10 · range Multiplier 0.075<br>new FilterInBaseTowerId: base Ids Mermonkey<br>new FilterInTowerTiers: path1 Max Tier ∞ · path2 Max Tier ∞ · path3 Min Tier 2 · path3 Max Tier ∞ |
-| **2** Tidal Chill | cooldown -20% (1.2→0.96s) | cooldown -45% (1.2→0.66s)<br>speed +100 (200→300)<br>lifespan −0.3333 (1→0.6667) | camo ✓<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 260 | camo ✓<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 260<br>new SupportStackingRange: max Stack Size 10 · max Stacks 10 · range Multiplier 0.075<br>new FilterInBaseTowerId: base Ids Mermonkey<br>new FilterInTowerTiers: path1 Max Tier ∞ · path2 Max Tier ∞ · path3 Min Tier 2 · path3 Max Tier ∞ |
-| **3** Riptide Champion | cooldown -20% (1.5→1.2s) | cooldown -45% (1.5→0.825s)<br>speed +65 (130→195)<br>lifespan −0.5128 (1.538→1.026)<br>ScaleDamageWithTime: scale Per Second +0.25 (0.5→0.75)<br>ScaleProjectileOverTime: scale Per Second +5 (10→15) | camo ✓<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 169 | camo ✓<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 169<br>new SupportStackingRange: max Stack Size 10 · max Stacks 10 · range Multiplier 0.075<br>new FilterInBaseTowerId: base Ids Mermonkey<br>new FilterInTowerTiers: path1 Max Tier ∞ · path2 Max Tier ∞ · path3 Min Tier 2 · path3 Max Tier ∞ |
-| **4** Arctic Knight | cooldown -20% (1.5→1.2s) | cooldown -45% (1.5→0.825s)<br>speed +65 (130→195)<br>lifespan −0.5128 (1.538→1.026)<br>ScaleDamageWithTime: scale Per Second +0.375 (0.75→1.125)<br>ScaleProjectileOverTime: scale Per Second +5 (10→15)<br>speed +130 (260→390) | camo ✓<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 169<br>Emission: spread −20 (30→10) | camo ✓<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 169<br>new SupportStackingRange: max Stack Size 10 · max Stacks 10 · range Multiplier 0.075<br>new FilterInBaseTowerId: base Ids Mermonkey<br>new FilterInTowerTiers: path1 Max Tier ∞ · path2 Max Tier ∞ · path3 Min Tier 2 · path3 Max Tier ∞<br>Emission: spread −20 (30→10) |
-| **5** Popseidon | cooldown -20% (0.75→0.6s)<br>Weapon (Weapon2): cooldown -20% (0.75→0.6s) | cooldown -45% (0.75→0.4125s)<br>speed +65 (130→195)<br>lifespan −0.5128 (1.538→1.026)<br>ScaleDamageWithTime: scale Per Second +0.375 (0.75→1.125)<br>ScaleProjectileOverTime: scale Per Second +5 (10→15)<br>*… +2 more, see below* | camo ✓<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 169<br>Emission: spread +15 (45→60) | camo ✓<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 169<br>Emission: spread +15 (45→60)<br>new SupportStackingRange: max Stack Size 10 · max Stacks 10 · range Multiplier 0.075<br>new FilterInBaseTowerId: base Ids Mermonkey<br>new FilterInTowerTiers: path1 Max Tier ∞ · path2 Max Tier ∞ · path3 Min Tier 2 · path3 Max Tier ∞ |
+> [!info]- + Trident Efficiency · 1-x-0
+> **Tiers 1–4** (Sharper Prongs → Arctic Knight)
+> - cooldown -20%
+> **Tier 5** (Popseidon)
+> - cooldown -20% (0.75→0.6s)
+> - Weapon (Weapon2): cooldown -20% (0.75→0.6s)
 
-> [!abstract]- All changes of the long crosspaths · path 2
-> **2-5-0** vs 0-5-0
+> [!info]- + Trident Swiftness · 2-x-0
+> **Tiers 1–2** (Sharper Prongs → Tidal Chill)
+> - cooldown -45%
+> - speed +100
+> - lifespan −0.3333
+> **Tier 3** (Riptide Champion)
+> - cooldown -45% (1.5→0.825s)
+> - speed +65 (130→195)
+> - lifespan −0.5128 (1.538→1.026)
+> - ScaleDamageWithTime: scale Per Second +0.25 (0.5→0.75)
+> - ScaleProjectileOverTime: scale Per Second +5 (10→15)
+> **Tier 4** (Arctic Knight)
+> - cooldown -45% (1.5→0.825s)
+> - speed +65 (130→195)
+> - lifespan −0.5128 (1.538→1.026)
+> - ScaleDamageWithTime: scale Per Second +0.375 (0.75→1.125)
+> - ScaleProjectileOverTime: scale Per Second +5 (10→15)
+> - speed +130 (260→390)
+> **Tier 5** (Popseidon)
 > - cooldown -45% (0.75→0.4125s)
 > - speed +65 (130→195)
 > - lifespan −0.5128 (1.538→1.026)
@@ -1153,18 +1172,73 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - Weapon (Weapon2): cooldown -45% (0.75→0.4125s)
 > - speed +130 (260→390)
 
-### Path 3 · Echosense Precision → Echosense Network → Alluring Melody → Symphonic Resonance → The Final Harmonic
+> [!info]- + Echosense Precision · 0-x-1
+> **Tiers 1–2** (Sharper Prongs → Tidal Chill)
+> - camo ✓
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 260
+> **Tier 3** (Riptide Champion)
+> - camo ✓
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 169
+> **Tier 4** (Arctic Knight)
+> - camo ✓
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 169
+> - Emission: spread −20 (30→10)
+> **Tier 5** (Popseidon)
+> - camo ✓
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 169
+> - Emission: spread +15 (45→60)
 
-| Tier | + Trident Efficiency (1-0-x) | + Trident Swiftness (2-0-x) | + Sharper Prongs (0-1-x) | + Tidal Chill (0-2-x) |
-|---|---|---|---|---|
-| **1** Echosense Precision | cooldown -20% (1.2→0.96s) | cooldown -45% (1.2→0.66s)<br>speed +100 (200→300)<br>lifespan −0.3333 (1→0.6667)<br>Seeking: turn Rate +130 (260→390) | pierce +1 (2→3)<br>Projectile (TridentAOE): max pierce +3 (3→6)<br>Projectile (TridentAOE): pierce +3 (3→6) | pierce +1 (2→3)<br>Projectile (TridentAOE): max pierce +3 (3→6)<br>Projectile (TridentAOE): pierce +3 (3→6)<br>new Freeze: layers 4 · apply After Damage yes · lasts 0.5s<br>new Damage: damage 2 · can't damage Lead |
-| **2** Echosense Network | cooldown -20% (1.2→0.96s) | cooldown -45% (1.2→0.66s)<br>speed +100 (200→300)<br>lifespan −0.3333 (1→0.6667)<br>Seeking: turn Rate +130 (260→390) | pierce +1 (2→3)<br>Projectile (TridentAOE): max pierce +3 (3→6)<br>Projectile (TridentAOE): pierce +3 (3→6) | pierce +1 (2→3)<br>Projectile (TridentAOE): max pierce +3 (3→6)<br>Projectile (TridentAOE): pierce +3 (3→6)<br>new Freeze: layers 4 · apply After Damage yes · lasts 0.5s<br>new Damage: damage 2 · can't damage Lead |
-| **3** Alluring Melody | RefreshPierce: interval -10% (0.3→0.27s)<br>ClearHitBloons: interval -10% (0.3→0.27s)<br>cooldown -20% (1.2→0.96s)<br>PauseOtherAttacks: duration −0.24 (1.2→0.96)<br>PauseOtherAttacks: duration Frames −15 (72→57)<br>loses FilterMutatedTarget | TranceBloon: speed Multiplier +1.5 (3→4.5)<br>TranceBloon: moab Orbit Speed +0.5 (1→1.5)<br>RefreshPierce: interval -22% (0.3→0.234s)<br>ClearHitBloons: interval -22% (0.3→0.234s)<br>cooldown -45% (1.2→0.66s)<br>*… +6 more, see below* | pierce +2 (6→8)<br>pierce +1 (2→3)<br>Projectile (TridentAOE): max pierce +3 (9→12)<br>Projectile (TridentAOE): pierce +3 (9→12)<br>loses FilterMutatedTarget | pierce +2 (6→8)<br>pierce +1 (2→3)<br>Projectile (TridentAOE): max pierce +3 (9→12)<br>Projectile (TridentAOE): pierce +3 (9→12)<br>new Freeze: layers 4 · apply After Damage yes · lasts 0.5s<br>*… +2 more, see below* |
-| **4** Symphonic Resonance | cooldown -20% (1.2→0.96s) | cooldown -45% (1.2→0.66s)<br>speed +100 (200→300)<br>lifespan −0.3333 (1→0.6667)<br>Seeking: turn Rate +130 (260→390) | pierce +1 (2→3)<br>Projectile (TridentAOE): max pierce +3 (9→12)<br>Projectile (TridentAOE): pierce +3 (9→12) | pierce +1 (2→3)<br>Projectile (TridentAOE): max pierce +3 (9→12)<br>Projectile (TridentAOE): pierce +3 (9→12)<br>new Freeze: layers 4 · apply After Damage yes · lasts 0.5s<br>new Damage: damage 2 · can't damage Lead |
-| **5** The Final Harmonic | cooldown -20% (1.2→0.96s) | cooldown -45% (1.2→0.66s)<br>speed +100 (200→300)<br>lifespan −0.3333 (1→0.6667)<br>Seeking: turn Rate +130 (260→390) | pierce +1 (2→3)<br>Projectile (TridentAOE): max pierce +3 (18→21)<br>Projectile (TridentAOE): pierce +3 (18→21) | pierce +1 (2→3)<br>Projectile (TridentAOE): max pierce +3 (18→21)<br>Projectile (TridentAOE): pierce +3 (18→21)<br>new Freeze: layers 4 · apply After Damage yes · lasts 0.5s<br>new Damage: damage 2 · can't damage Lead |
+> [!info]- + Echosense Network · 0-x-2
+> **Tiers 1–2** (Sharper Prongs → Tidal Chill)
+> - camo ✓
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 260
+> - new SupportStackingRange: max Stack Size 10 · max Stacks 10 · range Multiplier 0.075
+> - new FilterInBaseTowerId: base Ids Mermonkey
+> - new FilterInTowerTiers: path1 Max Tier ∞ · path2 Max Tier ∞ · path3 Min Tier 2 · path3 Max Tier ∞
+> **Tier 3** (Riptide Champion)
+> - camo ✓
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 169
+> - new SupportStackingRange: max Stack Size 10 · max Stacks 10 · range Multiplier 0.075
+> - new FilterInBaseTowerId: base Ids Mermonkey
+> - new FilterInTowerTiers: path1 Max Tier ∞ · path2 Max Tier ∞ · path3 Min Tier 2 · path3 Max Tier ∞
+> **Tier 4** (Arctic Knight)
+> - camo ✓
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 169
+> - new SupportStackingRange: max Stack Size 10 · max Stacks 10 · range Multiplier 0.075
+> - new FilterInBaseTowerId: base Ids Mermonkey
+> - new FilterInTowerTiers: path1 Max Tier ∞ · path2 Max Tier ∞ · path3 Min Tier 2 · path3 Max Tier ∞
+> - Emission: spread −20 (30→10)
+> **Tier 5** (Popseidon)
+> - camo ✓
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 169
+> - Emission: spread +15 (45→60)
+> - new SupportStackingRange: max Stack Size 10 · max Stacks 10 · range Multiplier 0.075
+> - new FilterInBaseTowerId: base Ids Mermonkey
+> - new FilterInTowerTiers: path1 Max Tier ∞ · path2 Max Tier ∞ · path3 Min Tier 2 · path3 Max Tier ∞
 
-> [!abstract]- All changes of the long crosspaths · path 3
-> **2-0-3** vs 0-0-3
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
+
+> [!info]- + Trident Efficiency · 1-0-x
+> **Tiers 1–2** (Echosense Precision → Echosense Network)
+> - cooldown -20%
+> **Tier 3** (Alluring Melody)
+> - RefreshPierce: interval -10% (0.3→0.27s)
+> - ClearHitBloons: interval -10% (0.3→0.27s)
+> - cooldown -20% (1.2→0.96s)
+> - PauseOtherAttacks: duration −0.24 (1.2→0.96)
+> - PauseOtherAttacks: duration Frames −15 (72→57)
+> - loses FilterMutatedTarget
+> **Tiers 4–5** (Symphonic Resonance → The Final Harmonic)
+> - cooldown -20%
+
+> [!info]- + Trident Swiftness · 2-0-x
+> **Tiers 1–2** (Echosense Precision → Echosense Network)
+> - cooldown -45%
+> - speed +100
+> - lifespan −0.3333
+> - Seeking: turn Rate +130
+> **Tier 3** (Alluring Melody)
 > - TranceBloon: speed Multiplier +1.5 (3→4.5)
 > - TranceBloon: moab Orbit Speed +0.5 (1→1.5)
 > - RefreshPierce: interval -22% (0.3→0.234s)
@@ -1176,8 +1250,36 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - PauseOtherAttacks: duration −0.54 (1.2→0.66)
 > - PauseOtherAttacks: duration Frames −33 (72→39)
 > - loses FilterMutatedTarget
->
-> **0-2-3** vs 0-0-3
+> **Tiers 4–5** (Symphonic Resonance → The Final Harmonic)
+> - cooldown -45%
+> - speed +100
+> - lifespan −0.3333
+> - Seeking: turn Rate +130
+
+> [!info]- + Sharper Prongs · 0-1-x
+> **Tiers 1–2** (Echosense Precision → Echosense Network)
+> - pierce +1
+> - Projectile (TridentAOE): max pierce +3
+> - Projectile (TridentAOE): pierce +3
+> **Tier 3** (Alluring Melody)
+> - pierce +2 (6→8)
+> - pierce +1 (2→3)
+> - Projectile (TridentAOE): max pierce +3 (9→12)
+> - Projectile (TridentAOE): pierce +3 (9→12)
+> - loses FilterMutatedTarget
+> **Tiers 4–5** (Symphonic Resonance → The Final Harmonic)
+> - pierce +1
+> - Projectile (TridentAOE): max pierce +3
+> - Projectile (TridentAOE): pierce +3
+
+> [!info]- + Tidal Chill · 0-2-x
+> **Tiers 1–2** (Echosense Precision → Echosense Network)
+> - pierce +1
+> - Projectile (TridentAOE): max pierce +3
+> - Projectile (TridentAOE): pierce +3
+> - new Freeze: layers 4 · apply After Damage yes · lasts 0.5s
+> - new Damage: damage 2 · can't damage Lead
+> **Tier 3** (Alluring Melody)
 > - pierce +2 (6→8)
 > - pierce +1 (2→3)
 > - Projectile (TridentAOE): max pierce +3 (9→12)
@@ -1185,3 +1287,11 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Freeze: layers 4 · apply After Damage yes · lasts 0.5s
 > - new Damage: damage 2 · can't damage Lead
 > - loses FilterMutatedTarget
+> **Tiers 4–5** (Symphonic Resonance → The Final Harmonic)
+> - pierce +1
+> - Projectile (TridentAOE): max pierce +3
+> - Projectile (TridentAOE): pierce +3
+> - new Freeze: layers 4 · apply After Damage yes · lasts 0.5s
+> - new Damage: damage 2 · can't damage Lead
+
+%% col-end %%

@@ -528,20 +528,40 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Full Metal Jacket → Large Caliber → Deadly Precision → Maim MOAB → Cripple MOAB
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Night Vision Goggles (x-1-0) | + Shrapnel Shot (x-2-0) | + Fast Firing (x-0-1) | + Even Faster Firing (x-0-2) |
-|---|---|---|---|---|
-| **1** Full Metal Jacket | camo ✓<br>new Bonus damage (Camo): +2 damage vs Camo | camo ✓<br>new Projectile (Shrapnel): pierce 2<br>new Damage: damage 2 · pops all types<br>new Travel: speed 160 · lasts 0.2s<br>new Bonus damage (Camo): +2 damage vs Camo<br>new Emission: spread 45° · use Projectile Rotation yes · count 5 | cooldown -30% (1.59→1.113s) | cooldown -51% (1.59→0.7791s) |
-| **2** Large Caliber | camo ✓<br>new Bonus damage (Camo): +2 damage vs Camo | camo ✓<br>new Projectile (Shrapnel): pierce 2<br>new Damage: damage 3 · pops all types<br>new Travel: speed 160 · lasts 0.2s<br>new Bonus damage (Camo): +2 damage vs Camo<br>new Emission: spread 45° · use Projectile Rotation yes · count 5 | cooldown -30% (1.59→1.113s) | cooldown -51% (1.59→0.7791s) |
-| **3** Deadly Precision | camo ✓<br>new Bonus damage (Camo): +2 damage vs Camo | camo ✓<br>new Projectile (Shrapnel): pierce 2<br>new Damage: damage 4 · pops all types<br>new Travel: speed 160 · lasts 0.2s<br>new Bonus damage (Camo): +2 damage vs Camo<br>new Emission: spread 45° · use Projectile Rotation yes · count 5 | cooldown -30% (1.59→1.113s) | cooldown -51% (1.59→0.7791s) |
-| **4** Maim MOAB | camo ✓<br>new Bonus damage (Camo): +2 damage vs Camo | camo ✓<br>new Projectile (Shrapnel): pierce 2<br>new Damage: damage 6 · pops all types<br>new Travel: speed 160 · lasts 0.2s<br>new Bonus damage (Camo): +2 damage vs Camo<br>*… +2 more, see below* | cooldown -30% (1.59→1.113s) | cooldown -51% (1.59→0.7791s) |
-| **5** Cripple MOAB | camo ✓<br>new Bonus damage (Camo): +2 damage vs Camo | camo ✓<br>new Projectile (Shrapnel): pierce 6<br>new Damage: damage 12 · pops all types<br>new Travel: speed 320 · lasts 0.25s<br>new Bonus damage (Camo): +2 damage vs Camo<br>*… +2 more, see below* | cooldown -30% (1.59→1.113s) | cooldown -51% (1.59→0.7791s) |
+> [!info]- + Night Vision Goggles · x-1-0 · camo ✓; new Bonus damage (Camo): +2 damage vs Camo
+> **Tiers 1–5** (Full Metal Jacket → Cripple MOAB)
+> - camo ✓
+> - new Bonus damage (Camo): +2 damage vs Camo
 
-> [!abstract]- All changes of the long crosspaths · path 1
-> **4-2-0** vs 4-0-0
+> [!info]- + Shrapnel Shot · x-2-0
+> **Tier 1** (Full Metal Jacket)
+> - camo ✓
+> - new Projectile (Shrapnel): pierce 2
+> - new Damage: damage 2 · pops all types
+> - new Travel: speed 160 · lasts 0.2s
+> - new Bonus damage (Camo): +2 damage vs Camo
+> - new Emission: spread 45° · use Projectile Rotation yes · count 5
+> **Tier 2** (Large Caliber)
+> - camo ✓
+> - new Projectile (Shrapnel): pierce 2
+> - new Damage: damage 3 · pops all types
+> - new Travel: speed 160 · lasts 0.2s
+> - new Bonus damage (Camo): +2 damage vs Camo
+> - new Emission: spread 45° · use Projectile Rotation yes · count 5
+> **Tier 3** (Deadly Precision)
+> - camo ✓
+> - new Projectile (Shrapnel): pierce 2
+> - new Damage: damage 4 · pops all types
+> - new Travel: speed 160 · lasts 0.2s
+> - new Bonus damage (Camo): +2 damage vs Camo
+> - new Emission: spread 45° · use Projectile Rotation yes · count 5
+> **Tier 4** (Maim MOAB)
 > - camo ✓
 > - new Projectile (Shrapnel): pierce 2
 > - new Damage: damage 6 · pops all types
@@ -549,8 +569,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Bonus damage (Camo): +2 damage vs Camo
 > - new SlowMaimMoab: moab Duration 2 · bfb Duration 1 · zomg Duration 0.5 · ddt Duration 0.5
 > - new Emission: spread 45° · use Projectile Rotation yes · count 5
->
-> **5-2-0** vs 5-0-0
+> **Tier 5** (Cripple MOAB)
 > - camo ✓
 > - new Projectile (Shrapnel): pierce 6
 > - new Damage: damage 12 · pops all types
@@ -559,28 +578,109 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new SlowMaimMoab: moab Duration 4.5 · bfb Duration 4 · zomg Duration 2 · ddt Duration 2.5 · bad Duration 0.5 · bloon Per Hit Damage Addition 5
 > - new Emission: spread 45° · use Projectile Rotation yes · count 5
 
-### Path 2 · Night Vision Goggles → Shrapnel Shot → Bouncing Bullet → Supply Drop → Elite Sniper
+> [!info]- + Fast Firing · x-0-1 · cooldown -30%
+> **Tiers 1–5** (Full Metal Jacket → Cripple MOAB)
+> - cooldown -30%
 
-| Tier | + Full Metal Jacket (1-x-0) | + Large Caliber (2-x-0) | + Fast Firing (0-x-1) | + Even Faster Firing (0-x-2) |
-|---|---|---|---|---|
-| **1** Night Vision Goggles | damage +2 (2→4)<br>now pops all types | damage +5 (2→7)<br>now pops all types | cooldown -30% (1.59→1.113s) | cooldown -51% (1.59→0.7791s) |
-| **2** Shrapnel Shot | damage +1 (1→2)<br>now pops all types<br>damage +2 (2→4) | damage +2 (1→3)<br>now pops all types<br>damage +5 (2→7) | cooldown -30% (1.59→1.113s) | cooldown -51% (1.59→0.7791s) |
-| **3** Bouncing Bullet | damage +1 (1→2)<br>now pops all types<br>damage +2 (2→4) | damage +2 (1→3)<br>now pops all types<br>damage +5 (2→7)<br>Bounces to new target: distance +40 (40→80) | cooldown -30% (1.59→1.113s) | cooldown -51% (1.59→0.7791s) |
-| **4** Supply Drop | damage +1 (1→2)<br>now pops all types<br>damage +2 (2→4)<br>Bounces to new target: max Bounces ∞<br>ActivateAbilitiesOnAbility (Ability) #2: ability To Find Supply Drop 5 → Supply Drop | damage +2 (1→3)<br>now pops all types<br>damage +5 (2→7)<br>Bounces to new target: distance +40 (40→80)<br>Bounces to new target: max Bounces ∞<br>ActivateAbilitiesOnAbility (Ability) #2: ability To Find Supply Drop 5 → Supply Drop | cooldown -30% (1.59→1.113s)<br>Bounces to new target: max Bounces ∞<br>ActivateAbilitiesOnAbility (Ability) #2: ability To Find Supply Drop 5 → Supply Drop | cooldown -51% (1.59→0.7791s)<br>Bounces to new target: max Bounces ∞<br>ActivateAbilitiesOnAbility (Ability) #2: ability To Find Supply Drop 5 → Supply Drop |
-| **5** Elite Sniper | damage +1 (1→2)<br>now pops all types<br>damage +2 (2→4) | damage +2 (1→3)<br>now pops all types<br>damage +5 (2→7)<br>Bounces to new target: distance +40 (40→80) | cooldown -30% (0.636→0.4452s) | cooldown -51% (0.636→0.3116s) |
+> [!info]- + Even Faster Firing · x-0-2 · cooldown -51%
+> **Tiers 1–5** (Full Metal Jacket → Cripple MOAB)
+> - cooldown -51%
 
-### Path 3 · Fast Firing → Even Faster Firing → Semi-Automatic → Full Auto Rifle → Elite Defender
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
 
-| Tier | + Full Metal Jacket (1-0-x) | + Large Caliber (2-0-x) | + Night Vision Goggles (0-1-x) | + Shrapnel Shot (0-2-x) |
-|---|---|---|---|---|
-| **1** Fast Firing | damage +2 (2→4)<br>now pops all types | damage +5 (2→7)<br>now pops all types | camo ✓<br>new Bonus damage (Camo): +2 damage vs Camo | camo ✓<br>new Projectile (Shrapnel): pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 160 · lasts 0.2s<br>new Bonus damage (Camo): +2 damage vs Camo<br>new Emission: spread 45° · use Projectile Rotation yes · count 5 |
-| **2** Even Faster Firing | damage +2 (2→4)<br>now pops all types | damage +5 (2→7)<br>now pops all types | camo ✓<br>new Bonus damage (Camo): +2 damage vs Camo | camo ✓<br>new Projectile (Shrapnel): pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 160 · lasts 0.2s<br>new Bonus damage (Camo): +2 damage vs Camo<br>new Emission: spread 45° · use Projectile Rotation yes · count 5 |
-| **3** Semi-Automatic | damage +2 (2→4)<br>now pops all types | damage +5 (2→7)<br>now pops all types | camo ✓<br>new Bonus damage (Camo): +2 damage vs Camo | camo ✓<br>new Projectile (Shrapnel): pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 160 · lasts 0.2s<br>new Bonus damage (Camo): +2 damage vs Camo<br>new Emission: spread 45° · use Projectile Rotation yes · count 5 |
-| **4** Full Auto Rifle | damage +2 (2→4)<br>now pops all types | damage +5 (2→7)<br>now pops all types | camo ✓<br>new Bonus damage (Camo): +2 damage vs Camo | camo ✓<br>new Projectile (Shrapnel): pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 160 · lasts 0.2s<br>new Bonus damage (Camo): +2 damage vs Camo<br>*… +2 more, see below* |
-| **5** Elite Defender | damage +2 (2→4)<br>now pops all types | damage +5 (2→7)<br>now pops all types | camo ✓<br>new Bonus damage (Camo): +2 damage vs Camo | camo ✓<br>new Projectile (Shrapnel): pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 160 · lasts 0.2s<br>new Bonus damage (Camo): +2 damage vs Camo<br>*… +2 more, see below* |
+> [!info]- + Full Metal Jacket · 1-x-0
+> **Tier 1** (Night Vision Goggles)
+> - damage +2 (2→4)
+> - now pops all types
+> **Tiers 2–3** (Shrapnel Shot → Bouncing Bullet)
+> - damage +1
+> - now pops all types
+> - damage +2
+> **Tier 4** (Supply Drop)
+> - damage +1 (1→2)
+> - now pops all types
+> - damage +2 (2→4)
+> - Bounces to new target: max Bounces ∞
+> - ActivateAbilitiesOnAbility (Ability) #2: ability To Find Supply Drop 5 → Supply Drop
+> **Tier 5** (Elite Sniper)
+> - damage +1 (1→2)
+> - now pops all types
+> - damage +2 (2→4)
 
-> [!abstract]- All changes of the long crosspaths · path 3
-> **0-2-4** vs 0-0-4
+> [!info]- + Large Caliber · 2-x-0
+> **Tier 1** (Night Vision Goggles)
+> - damage +5 (2→7)
+> - now pops all types
+> **Tier 2** (Shrapnel Shot)
+> - damage +2 (1→3)
+> - now pops all types
+> - damage +5 (2→7)
+> **Tier 3** (Bouncing Bullet)
+> - damage +2 (1→3)
+> - now pops all types
+> - damage +5 (2→7)
+> - Bounces to new target: distance +40 (40→80)
+> **Tier 4** (Supply Drop)
+> - damage +2 (1→3)
+> - now pops all types
+> - damage +5 (2→7)
+> - Bounces to new target: distance +40 (40→80)
+> - Bounces to new target: max Bounces ∞
+> - ActivateAbilitiesOnAbility (Ability) #2: ability To Find Supply Drop 5 → Supply Drop
+> **Tier 5** (Elite Sniper)
+> - damage +2 (1→3)
+> - now pops all types
+> - damage +5 (2→7)
+> - Bounces to new target: distance +40 (40→80)
+
+> [!info]- + Fast Firing · 0-x-1
+> **Tiers 1–3** (Night Vision Goggles → Bouncing Bullet)
+> - cooldown -30%
+> **Tier 4** (Supply Drop)
+> - cooldown -30% (1.59→1.113s)
+> - Bounces to new target: max Bounces ∞
+> - ActivateAbilitiesOnAbility (Ability) #2: ability To Find Supply Drop 5 → Supply Drop
+> **Tier 5** (Elite Sniper)
+> - cooldown -30% (0.636→0.4452s)
+
+> [!info]- + Even Faster Firing · 0-x-2
+> **Tiers 1–3** (Night Vision Goggles → Bouncing Bullet)
+> - cooldown -51%
+> **Tier 4** (Supply Drop)
+> - cooldown -51% (1.59→0.7791s)
+> - Bounces to new target: max Bounces ∞
+> - ActivateAbilitiesOnAbility (Ability) #2: ability To Find Supply Drop 5 → Supply Drop
+> **Tier 5** (Elite Sniper)
+> - cooldown -51% (0.636→0.3116s)
+
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
+
+> [!info]- + Full Metal Jacket · 1-0-x · damage +2; now pops all types
+> **Tiers 1–5** (Fast Firing → Elite Defender)
+> - damage +2
+> - now pops all types
+
+> [!info]- + Large Caliber · 2-0-x · damage +5; now pops all types
+> **Tiers 1–5** (Fast Firing → Elite Defender)
+> - damage +5
+> - now pops all types
+
+> [!info]- + Night Vision Goggles · 0-1-x · camo ✓; new Bonus damage (Camo): +2 damage vs Camo
+> **Tiers 1–5** (Fast Firing → Elite Defender)
+> - camo ✓
+> - new Bonus damage (Camo): +2 damage vs Camo
+
+> [!info]- + Shrapnel Shot · 0-2-x
+> **Tiers 1–3** (Fast Firing → Semi-Automatic)
+> - camo ✓
+> - new Projectile (Shrapnel): pierce 2
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Travel: speed 160 · lasts 0.2s
+> - new Bonus damage (Camo): +2 damage vs Camo
+> - new Emission: spread 45° · use Projectile Rotation yes · count 5
+> **Tiers 4–5** (Full Auto Rifle → Elite Defender)
 > - camo ✓
 > - new Projectile (Shrapnel): pierce 2
 > - new Damage: damage 1 · can't damage Lead, Frozen
@@ -588,21 +688,19 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Bonus damage (Camo): +2 damage vs Camo
 > - new Bonus damage (Ceramic): +1 damage vs Ceramic
 > - new Emission: spread 45° · use Projectile Rotation yes · count 5
->
-> **0-2-5** vs 0-0-5
-> - camo ✓
-> - new Projectile (Shrapnel): pierce 2
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Travel: speed 160 · lasts 0.2s
-> - new Bonus damage (Camo): +2 damage vs Camo
-> - new Bonus damage (Ceramic): +1 damage vs Ceramic
-> - new Emission: spread 45° · use Projectile Rotation yes · count 5
+
+%% col-end %%
 
 ## Paragon
 
+%% col-start %%
+%% col-break:78 %%
 **S.P.I.D.E.R. Monkey** · **$800,000** · E $680,000 · H $864,000 · I $960,000
 *Simia ex umbris*
 Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.
+%% col-break:22 %%
+![[BTD6 Sniper Monkey Paragon.png|180]]
+%% col-end %%
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 20

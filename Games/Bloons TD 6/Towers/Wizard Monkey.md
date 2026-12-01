@@ -626,20 +626,14 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Guided Magic → Arcane Blast → Arcane Mastery → Arcane Spike → Archmage
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Fireball (x-1-0) | + Wall of Fire (x-2-0) | + Intense Magic (x-0-1) | + Monkey Sense (x-0-2) |
-|---|---|---|---|---|
-| **1** Guided Magic | new Attack (Attack Fireball): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 200 · lasts 0.8s<br>*… +3 more, see below* | new Attack (Attack Fireball): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 200 · lasts 0.8s<br>*… +10 more, see below* | Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400) | range +10 (40→50)<br>camo ✓<br>Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400) |
-| **2** Arcane Blast | new Attack (Attack Fireball): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 200 · lasts 0.8s<br>*… +3 more, see below* | new Attack (Attack Fireball): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 200 · lasts 0.8s<br>*… +10 more, see below* | Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400) | range +10 (40→50)<br>camo ✓<br>Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400) |
-| **3** Arcane Mastery | new Attack (Attack Fireball): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 200 · lasts 1.4s<br>*… +3 more, see below* | new Attack (Attack Fireball): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 200 · lasts 1.4s<br>*… +10 more, see below* | Projectile (BaseProjectile): pierce +5 (7→12)<br>speed +200 (200→400) | range +10 (60→70)<br>camo ✓<br>Projectile (BaseProjectile): pierce +5 (7→12)<br>speed +200 (200→400) |
-| **4** Arcane Spike | new Attack (Attack Fireball): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 200 · lasts 1.4s<br>*… +4 more, see below* | new Attack (Attack Fireball): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 200 · lasts 1.4s<br>*… +12 more, see below* | Projectile (BaseProjectile): pierce +5 (7→12)<br>speed +200 (200→400) | range +10 (60→70)<br>camo ✓<br>Projectile (BaseProjectile): pierce +5 (7→12)<br>speed +200 (200→400) |
-| **5** Archmage | new Attack (Attack Fireball): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 1.1s<br>new Emission: spread 60° · count 3<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>*… +5 more, see below* | new Attack (Attack Fireball): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 1.1s<br>new Emission: spread 60° · count 3<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>*… +13 more, see below* | Projectile (BaseProjectile): pierce +5 (11→16)<br>speed +200 (200→400)<br>Projectile (DBProjectile): pierce +2 (3→5)<br>speed +125 (125→250) | range +10 (60→70)<br>camo ✓<br>Projectile (BaseProjectile): pierce +5 (11→16)<br>speed +200 (200→400)<br>Attack (Attack Dragon's Breath): camo ✓<br>*… +2 more, see below* |
-
-> [!abstract]- All changes of the long crosspaths · path 1
-> **1-1-0** vs 1-0-0
+> [!info]- + Fireball · x-1-0
+> **Tier 1** (Guided Magic)
 > - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
 > - new Weapon: cooldown 2.2s
 > - new Projectile: max pierce 1 · pierce 1
@@ -648,25 +642,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Projectile (Explosion): pierce 15
 > - new Damage: damage 1 · can't damage Black
 > - new Lifetime: lasts 0.1s
->
-> **1-2-0** vs 1-0-0
-> - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
-> - new Weapon: cooldown 2.2s
-> - new Projectile: max pierce 1 · pierce 1
-> - new Damage: damage 1 · can't damage Purple
-> - new Travel: speed 200 · lasts 0.8s
-> - new Projectile (Explosion): pierce 15
-> - new Damage: damage 1 · can't damage Black
-> - new Lifetime: lasts 0.1s
-> - new Attack (Attack Wall of Fire): camo ✗ · attack Through Walls yes
-> - new Weapon: cooldown 6.5s · start In Cooldown yes · custom Start Cooldown 0.5
-> - new Projectile: pierce 10
-> - new Lifetime: lasts 6.5s
-> - new RefreshPierce: every 0.15
-> - new ClearHitBloons: every 0.15
-> - new TargetTrackOrDefault: use Tower Range yes · use Closest Track yes · max Track Offset 4
->
-> **2-1-0** vs 2-0-0
+> **Tier 2** (Arcane Blast)
 > - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
 > - new Weapon: cooldown 2.2s
 > - new Projectile: max pierce 1 · pierce 1
@@ -675,25 +651,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Projectile (Explosion): pierce 15
 > - new Damage: damage 2 · can't damage Black
 > - new Lifetime: lasts 0.1s
->
-> **2-2-0** vs 2-0-0
-> - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
-> - new Weapon: cooldown 2.2s
-> - new Projectile: max pierce 1 · pierce 1
-> - new Damage: damage 1 · can't damage Purple
-> - new Travel: speed 200 · lasts 0.8s
-> - new Projectile (Explosion): pierce 15
-> - new Damage: damage 2 · can't damage Black
-> - new Lifetime: lasts 0.1s
-> - new Attack (Attack Wall of Fire): camo ✗ · attack Through Walls yes
-> - new Weapon: cooldown 6.5s · start In Cooldown yes · custom Start Cooldown 0.5
-> - new Projectile: pierce 10
-> - new Lifetime: lasts 6.5s
-> - new RefreshPierce: every 0.15
-> - new ClearHitBloons: every 0.15
-> - new TargetTrackOrDefault: use Tower Range yes · use Closest Track yes · max Track Offset 4
->
-> **3-1-0** vs 3-0-0
+> **Tier 3** (Arcane Mastery)
 > - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
 > - new Weapon: cooldown 2.2s
 > - new Projectile: max pierce 1 · pierce 1
@@ -702,25 +660,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Projectile (Explosion): pierce 19
 > - new Damage: damage 2 · can't damage Black
 > - new Lifetime: lasts 0.1s
->
-> **3-2-0** vs 3-0-0
-> - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
-> - new Weapon: cooldown 2.2s
-> - new Projectile: max pierce 1 · pierce 1
-> - new Damage: damage 1 · can't damage Purple
-> - new Travel: speed 200 · lasts 1.4s
-> - new Projectile (Explosion): pierce 19
-> - new Damage: damage 2 · can't damage Black
-> - new Lifetime: lasts 0.1s
-> - new Attack (Attack Wall of Fire): camo ✗ · attack Through Walls yes
-> - new Weapon: cooldown 6.5s · start In Cooldown yes · custom Start Cooldown 0.5
-> - new Projectile: pierce 10
-> - new Lifetime: lasts 6.5s
-> - new RefreshPierce: every 0.15
-> - new ClearHitBloons: every 0.15
-> - new TargetTrackOrDefault: use Tower Range yes · use Closest Track yes · max Track Offset 4
->
-> **4-1-0** vs 4-0-0
+> **Tier 4** (Arcane Spike)
 > - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
 > - new Weapon: cooldown 2.2s
 > - new Projectile: max pierce 1 · pierce 1
@@ -730,8 +670,68 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Damage: damage 2 · can't damage Black
 > - new Lifetime: lasts 0.1s
 > - new Bonus damage (Moabs): +6 damage vs Moabs
->
-> **4-2-0** vs 4-0-0
+> **Tier 5** (Archmage)
+> - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 1.1s
+> - new Emission: spread 60° · count 3
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 200 · lasts 1.4s
+> - new Projectile (Explosion): pierce 23
+> - new Damage: damage 9 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - new Bonus damage (Moabs): +24 damage vs Moabs
+
+> [!info]- + Wall of Fire · x-2-0
+> **Tier 1** (Guided Magic)
+> - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 2.2s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 200 · lasts 0.8s
+> - new Projectile (Explosion): pierce 15
+> - new Damage: damage 1 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - new Attack (Attack Wall of Fire): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 6.5s · start In Cooldown yes · custom Start Cooldown 0.5
+> - new Projectile: pierce 10
+> - new Lifetime: lasts 6.5s
+> - new RefreshPierce: every 0.15
+> - new ClearHitBloons: every 0.15
+> - new TargetTrackOrDefault: use Tower Range yes · use Closest Track yes · max Track Offset 4
+> **Tier 2** (Arcane Blast)
+> - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 2.2s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 200 · lasts 0.8s
+> - new Projectile (Explosion): pierce 15
+> - new Damage: damage 2 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - new Attack (Attack Wall of Fire): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 6.5s · start In Cooldown yes · custom Start Cooldown 0.5
+> - new Projectile: pierce 10
+> - new Lifetime: lasts 6.5s
+> - new RefreshPierce: every 0.15
+> - new ClearHitBloons: every 0.15
+> - new TargetTrackOrDefault: use Tower Range yes · use Closest Track yes · max Track Offset 4
+> **Tier 3** (Arcane Mastery)
+> - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 2.2s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 200 · lasts 1.4s
+> - new Projectile (Explosion): pierce 19
+> - new Damage: damage 2 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - new Attack (Attack Wall of Fire): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 6.5s · start In Cooldown yes · custom Start Cooldown 0.5
+> - new Projectile: pierce 10
+> - new Lifetime: lasts 6.5s
+> - new RefreshPierce: every 0.15
+> - new ClearHitBloons: every 0.15
+> - new TargetTrackOrDefault: use Tower Range yes · use Closest Track yes · max Track Offset 4
+> **Tier 4** (Arcane Spike)
 > - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
 > - new Weapon: cooldown 2.2s
 > - new Projectile: max pierce 1 · pierce 1
@@ -749,20 +749,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new ClearHitBloons: every 0.15
 > - new Bonus damage (Moabs): +2 damage vs Moabs
 > - new TargetTrackOrDefault: use Tower Range yes · use Closest Track yes · max Track Offset 4
->
-> **5-1-0** vs 5-0-0
-> - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
-> - new Weapon: cooldown 1.1s
-> - new Emission: spread 60° · count 3
-> - new Projectile: max pierce 1 · pierce 1
-> - new Damage: damage 1 · can't damage Purple
-> - new Travel: speed 200 · lasts 1.4s
-> - new Projectile (Explosion): pierce 23
-> - new Damage: damage 9 · can't damage Black
-> - new Lifetime: lasts 0.1s
-> - new Bonus damage (Moabs): +24 damage vs Moabs
->
-> **5-2-0** vs 5-0-0
+> **Tier 5** (Archmage)
 > - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
 > - new Weapon: cooldown 1.1s
 > - new Emission: spread 60° · count 3
@@ -781,8 +768,24 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new ClearHitBloons: every 0.15
 > - new Bonus damage (Moabs): +6 damage vs Moabs
 > - new TargetTrackOrDefault: use Tower Range yes · use Closest Track yes · max Track Offset 4
->
-> **5-0-2** vs 5-0-0
+
+> [!info]- + Intense Magic · x-0-1
+> **Tiers 1–4** (Guided Magic → Arcane Spike)
+> - Projectile (BaseProjectile): pierce +5
+> - speed +200
+> **Tier 5** (Archmage)
+> - Projectile (BaseProjectile): pierce +5 (11→16)
+> - speed +200 (200→400)
+> - Projectile (DBProjectile): pierce +2 (3→5)
+> - speed +125 (125→250)
+
+> [!info]- + Monkey Sense · x-0-2
+> **Tiers 1–4** (Guided Magic → Arcane Spike)
+> - range +10
+> - camo ✓
+> - Projectile (BaseProjectile): pierce +5
+> - speed +200
+> **Tier 5** (Archmage)
 > - range +10 (60→70)
 > - camo ✓
 > - Projectile (BaseProjectile): pierce +5 (11→16)
@@ -791,18 +794,16 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - Projectile (DBProjectile): pierce +2 (3→5)
 > - speed +125 (125→250)
 
-### Path 2 · Fireball → Wall of Fire → Dragon's Breath → Summon Phoenix → Wizard Lord Phoenix
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
 
-| Tier | + Guided Magic (1-x-0) | + Arcane Blast (2-x-0) | + Intense Magic (0-x-1) | + Monkey Sense (0-x-2) |
-|---|---|---|---|---|
-| **1** Fireball | attack Through Walls yes<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Fireball): attack Through Walls yes | attack Through Walls yes<br>damage +1 (1→2)<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Fireball): attack Through Walls yes | Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400)<br>Projectile (Explosion): pierce +5 (15→20) | range +10 (40→50)<br>camo ✓<br>Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400)<br>Attack (Attack Fireball): camo ✓<br>Projectile (Explosion): pierce +5 (15→20) |
-| **2** Wall of Fire | attack Through Walls yes<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Fireball): attack Through Walls yes<br>Attack (Attack Wall of Fire): attack Through Walls yes<br>*… +2 more, see below* | attack Through Walls yes<br>damage +1 (1→2)<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Fireball): attack Through Walls yes<br>*… +3 more, see below* | Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400)<br>Projectile (Explosion): pierce +5 (15→20)<br>pierce +5 (10→15) | range +10 (40→50)<br>camo ✓<br>Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400)<br>Attack (Attack Fireball): camo ✓<br>*… +3 more, see below* |
-| **3** Dragon's Breath | attack Through Walls yes<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Fireball): attack Through Walls yes<br>Attack (Attack Wall of Fire): attack Through Walls yes<br>*… +3 more, see below* | attack Through Walls yes<br>damage +1 (1→2)<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Fireball): attack Through Walls yes<br>*… +5 more, see below* | Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400)<br>Projectile (Explosion): pierce +5 (15→20)<br>pierce +5 (20→25)<br>Projectile (DBProjectile): pierce +2 (3→5)<br>speed +125 (125→250) | range +10 (40→50)<br>camo ✓<br>Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400)<br>Attack (Attack Fireball): camo ✓<br>*… +6 more, see below* |
-| **4** Summon Phoenix | attack Through Walls yes<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Fireball): attack Through Walls yes<br>Attack (Attack Wall of Fire): attack Through Walls yes<br>*… +3 more, see below* | attack Through Walls yes<br>damage +1 (1→2)<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Fireball): attack Through Walls yes<br>*… +5 more, see below* | Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400)<br>Projectile (Explosion): pierce +5 (15→20)<br>pierce +5 (20→25)<br>Projectile (DBProjectile): pierce +2 (3→5)<br>speed +125 (125→250) | range +10 (40→50)<br>new OverrideCamoDetection: detect Camo yes<br>camo ✓<br>Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400)<br>*… +7 more, see below* |
-| **5** Wizard Lord Phoenix | attack Through Walls yes<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Fireball): attack Through Walls yes<br>Attack (Attack Wall of Fire): attack Through Walls yes<br>*… +3 more, see below* | attack Through Walls yes<br>damage +1 (1→2)<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Fireball): attack Through Walls yes<br>*… +5 more, see below* | Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400)<br>Projectile (Explosion): pierce +5 (15→20)<br>pierce +5 (20→25)<br>Projectile (DBProjectile): pierce +2 (15→17)<br>speed +125 (125→250) | range +10 (40→50)<br>new OverrideCamoDetection: detect Camo yes<br>camo ✓<br>Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400)<br>*… +7 more, see below* |
-
-> [!abstract]- All changes of the long crosspaths · path 2
-> **1-2-0** vs 0-2-0
+> [!info]- + Guided Magic · 1-x-0
+> **Tier 1** (Fireball)
+> - attack Through Walls yes
+> - lifespan +0.4 (0.4→0.8)
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> - Attack (Attack Fireball): attack Through Walls yes
+> **Tier 2** (Wall of Fire)
 > - attack Through Walls yes
 > - lifespan +0.4 (0.4→0.8)
 > - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
@@ -810,8 +811,24 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - Attack (Attack Wall of Fire): attack Through Walls yes
 > - Lifetime: lifespan +2 (4.5→6.5)
 > - ~~force Target Track yes~~
->
-> **2-2-0** vs 0-2-0
+> **Tiers 3–5** (Dragon's Breath → Wizard Lord Phoenix)
+> - attack Through Walls yes
+> - lifespan +0.4
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> - Attack (Attack Fireball): attack Through Walls yes
+> - Attack (Attack Wall of Fire): attack Through Walls yes
+> - Lifetime: lifespan +2
+> - ~~force Target Track yes~~
+> - Attack (Attack Dragon's Breath): attack Through Walls yes
+
+> [!info]- + Arcane Blast · 2-x-0
+> **Tier 1** (Fireball)
+> - attack Through Walls yes
+> - damage +1 (1→2)
+> - lifespan +0.4 (0.4→0.8)
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> - Attack (Attack Fireball): attack Through Walls yes
+> **Tier 2** (Wall of Fire)
 > - attack Through Walls yes
 > - damage +1 (1→2)
 > - lifespan +0.4 (0.4→0.8)
@@ -820,8 +837,45 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - Attack (Attack Wall of Fire): attack Through Walls yes
 > - Lifetime: lifespan +2 (4.5→6.5)
 > - ~~force Target Track yes~~
->
-> **0-2-2** vs 0-2-0
+> **Tiers 3–5** (Dragon's Breath → Wizard Lord Phoenix)
+> - attack Through Walls yes
+> - damage +1
+> - lifespan +0.4
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> - Attack (Attack Fireball): attack Through Walls yes
+> - damage +1
+> - Attack (Attack Wall of Fire): attack Through Walls yes
+> - Lifetime: lifespan +2
+> - ~~force Target Track yes~~
+> - Attack (Attack Dragon's Breath): attack Through Walls yes
+
+> [!info]- + Intense Magic · 0-x-1
+> **Tier 1** (Fireball)
+> - Projectile (BaseProjectile): pierce +5 (3→8)
+> - speed +200 (200→400)
+> - Projectile (Explosion): pierce +5 (15→20)
+> **Tier 2** (Wall of Fire)
+> - Projectile (BaseProjectile): pierce +5 (3→8)
+> - speed +200 (200→400)
+> - Projectile (Explosion): pierce +5 (15→20)
+> - pierce +5 (10→15)
+> **Tiers 3–5** (Dragon's Breath → Wizard Lord Phoenix)
+> - Projectile (BaseProjectile): pierce +5
+> - speed +200
+> - Projectile (Explosion): pierce +5
+> - pierce +5
+> - Projectile (DBProjectile): pierce +2
+> - speed +125
+
+> [!info]- + Monkey Sense · 0-x-2
+> **Tier 1** (Fireball)
+> - range +10 (40→50)
+> - camo ✓
+> - Projectile (BaseProjectile): pierce +5 (3→8)
+> - speed +200 (200→400)
+> - Attack (Attack Fireball): camo ✓
+> - Projectile (Explosion): pierce +5 (15→20)
+> **Tier 2** (Wall of Fire)
 > - range +10 (40→50)
 > - camo ✓
 > - Projectile (BaseProjectile): pierce +5 (3→8)
@@ -830,30 +884,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - Projectile (Explosion): pierce +5 (15→20)
 > - Attack (Attack Wall of Fire): camo ✓
 > - pierce +5 (10→15)
->
-> **1-3-0** vs 0-3-0
-> - attack Through Walls yes
-> - lifespan +0.4 (0.4→0.8)
-> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
-> - Attack (Attack Fireball): attack Through Walls yes
-> - Attack (Attack Wall of Fire): attack Through Walls yes
-> - Lifetime: lifespan +2 (4.5→6.5)
-> - ~~force Target Track yes~~
-> - Attack (Attack Dragon's Breath): attack Through Walls yes
->
-> **2-3-0** vs 0-3-0
-> - attack Through Walls yes
-> - damage +1 (1→2)
-> - lifespan +0.4 (0.4→0.8)
-> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
-> - Attack (Attack Fireball): attack Through Walls yes
-> - damage +1 (3→4)
-> - Attack (Attack Wall of Fire): attack Through Walls yes
-> - Lifetime: lifespan +2 (4.5→6.5)
-> - ~~force Target Track yes~~
-> - Attack (Attack Dragon's Breath): attack Through Walls yes
->
-> **0-3-2** vs 0-3-0
+> **Tier 3** (Dragon's Breath)
 > - range +10 (40→50)
 > - camo ✓
 > - Projectile (BaseProjectile): pierce +5 (3→8)
@@ -865,91 +896,96 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - Attack (Attack Dragon's Breath): camo ✓
 > - Projectile (DBProjectile): pierce +2 (3→5)
 > - speed +125 (125→250)
->
-> **1-4-0** vs 0-4-0
+> **Tiers 4–5** (Summon Phoenix → Wizard Lord Phoenix)
+> - range +10
+> - new OverrideCamoDetection: detect Camo yes
+> - camo ✓
+> - Projectile (BaseProjectile): pierce +5
+> - speed +200
+> - Attack (Attack Fireball): camo ✓
+> - Projectile (Explosion): pierce +5
+> - Attack (Attack Wall of Fire): camo ✓
+> - pierce +5
+> - Attack (Attack Dragon's Breath): camo ✓
+> - Projectile (DBProjectile): pierce +2
+> - speed +125
+
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
+
+> [!info]- + Guided Magic · 1-0-x
+> **Tier 1** (Intense Magic)
 > - attack Through Walls yes
 > - lifespan +0.4 (0.4→0.8)
 > - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
-> - Attack (Attack Fireball): attack Through Walls yes
-> - Attack (Attack Wall of Fire): attack Through Walls yes
-> - Lifetime: lifespan +2 (4.5→6.5)
-> - ~~force Target Track yes~~
-> - Attack (Attack Dragon's Breath): attack Through Walls yes
->
-> **2-4-0** vs 0-4-0
+> **Tier 2** (Monkey Sense)
+> - attack Through Walls yes
+> - lifespan +0.4 (0.4→0.8)
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> - loses OverrideCamoDetection
+> **Tier 3** (Shimmer)
+> - attack Through Walls yes
+> - lifespan +0.4 (0.4→0.8)
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> - Attack (Attack Shimmer): attack Through Walls yes
+> - loses OverrideCamoDetection
+> **Tier 4** (Necromancer: Unpopped Army)
+> - Attack (Attack Shimmer): attack Through Walls yes
+> - attack Through Walls yes
+> - lifespan +0.4 (0.4→0.8)
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> - TravelAlongPath: lifespan +3 (7→10)
+> - loses OverrideCamoDetection
+> **Tier 5** (Prince of Darkness)
+> - Attack (Attack Shimmer): attack Through Walls yes
+> - attack Through Walls yes
+> - lifespan +0.4 (0.4→0.8)
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> - TravelAlongPath: lifespan +3 (7→10)
+> - TravelAlongPath: lifespan +5 (10→15)
+> - TravelAlongPath: lifespan +5 (15→20)
+> - loses OverrideCamoDetection
+
+> [!info]- + Arcane Blast · 2-0-x
+> **Tier 1** (Intense Magic)
 > - attack Through Walls yes
 > - damage +1 (1→2)
 > - lifespan +0.4 (0.4→0.8)
 > - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
-> - Attack (Attack Fireball): attack Through Walls yes
-> - damage +1 (3→4)
-> - Attack (Attack Wall of Fire): attack Through Walls yes
-> - Lifetime: lifespan +2 (4.5→6.5)
-> - ~~force Target Track yes~~
-> - Attack (Attack Dragon's Breath): attack Through Walls yes
->
-> **0-4-2** vs 0-4-0
-> - range +10 (40→50)
-> - new OverrideCamoDetection: detect Camo yes
-> - camo ✓
-> - Projectile (BaseProjectile): pierce +5 (3→8)
-> - speed +200 (200→400)
-> - Attack (Attack Fireball): camo ✓
-> - Projectile (Explosion): pierce +5 (15→20)
-> - Attack (Attack Wall of Fire): camo ✓
-> - pierce +5 (20→25)
-> - Attack (Attack Dragon's Breath): camo ✓
-> - Projectile (DBProjectile): pierce +2 (3→5)
-> - speed +125 (125→250)
->
-> **1-5-0** vs 0-5-0
-> - attack Through Walls yes
-> - lifespan +0.4 (0.4→0.8)
-> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
-> - Attack (Attack Fireball): attack Through Walls yes
-> - Attack (Attack Wall of Fire): attack Through Walls yes
-> - Lifetime: lifespan +2 (4.5→6.5)
-> - ~~force Target Track yes~~
-> - Attack (Attack Dragon's Breath): attack Through Walls yes
->
-> **2-5-0** vs 0-5-0
+> **Tier 2** (Monkey Sense)
 > - attack Through Walls yes
 > - damage +1 (1→2)
 > - lifespan +0.4 (0.4→0.8)
 > - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
-> - Attack (Attack Fireball): attack Through Walls yes
-> - damage +1 (9→10)
-> - Attack (Attack Wall of Fire): attack Through Walls yes
-> - Lifetime: lifespan +2 (4.5→6.5)
-> - ~~force Target Track yes~~
-> - Attack (Attack Dragon's Breath): attack Through Walls yes
->
-> **0-5-2** vs 0-5-0
-> - range +10 (40→50)
-> - new OverrideCamoDetection: detect Camo yes
-> - camo ✓
-> - Projectile (BaseProjectile): pierce +5 (3→8)
-> - speed +200 (200→400)
-> - Attack (Attack Fireball): camo ✓
-> - Projectile (Explosion): pierce +5 (15→20)
-> - Attack (Attack Wall of Fire): camo ✓
-> - pierce +5 (20→25)
-> - Attack (Attack Dragon's Breath): camo ✓
-> - Projectile (DBProjectile): pierce +2 (15→17)
-> - speed +125 (125→250)
+> - loses OverrideCamoDetection
+> **Tier 3** (Shimmer)
+> - attack Through Walls yes
+> - damage +1 (1→2)
+> - lifespan +0.4 (0.4→0.8)
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> - Attack (Attack Shimmer): attack Through Walls yes
+> - loses OverrideCamoDetection
+> **Tier 4** (Necromancer: Unpopped Army)
+> - Attack (Attack Shimmer): attack Through Walls yes
+> - attack Through Walls yes
+> - damage +1 (1→2)
+> - lifespan +0.4 (0.4→0.8)
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> - TravelAlongPath: lifespan +3 (7→10)
+> - loses OverrideCamoDetection
+> **Tier 5** (Prince of Darkness)
+> - Attack (Attack Shimmer): attack Through Walls yes
+> - attack Through Walls yes
+> - damage +1 (1→2)
+> - lifespan +0.4 (0.4→0.8)
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> - TravelAlongPath: lifespan +3 (7→10)
+> - TravelAlongPath: lifespan +5 (10→15)
+> - TravelAlongPath: lifespan +5 (15→20)
+> - loses OverrideCamoDetection
 
-### Path 3 · Intense Magic → Monkey Sense → Shimmer → Necromancer: Unpopped Army → Prince of Darkness
-
-| Tier | + Guided Magic (1-0-x) | + Arcane Blast (2-0-x) | + Fireball (0-1-x) | + Wall of Fire (0-2-x) |
-|---|---|---|---|---|
-| **1** Intense Magic | attack Through Walls yes<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360 | attack Through Walls yes<br>damage +1 (1→2)<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360 | new Attack (Attack Fireball): camo ✗<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 400 · lasts 0.4s<br>*… +3 more, see below* | new Attack (Attack Fireball): camo ✗<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 400 · lasts 0.4s<br>*… +10 more, see below* |
-| **2** Monkey Sense | attack Through Walls yes<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>loses OverrideCamoDetection | attack Through Walls yes<br>damage +1 (1→2)<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>loses OverrideCamoDetection | new Attack (Attack Fireball): camo ✓<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 400 · lasts 0.4s<br>*… +4 more, see below* | new Attack (Attack Fireball): camo ✓<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 400 · lasts 0.4s<br>*… +11 more, see below* |
-| **3** Shimmer | attack Through Walls yes<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Shimmer): attack Through Walls yes<br>loses OverrideCamoDetection | attack Through Walls yes<br>damage +1 (1→2)<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Shimmer): attack Through Walls yes<br>loses OverrideCamoDetection | new Attack (Attack Fireball): camo ✓<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 400 · lasts 0.4s<br>*… +4 more, see below* | new Attack (Attack Fireball): camo ✓<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 400 · lasts 0.4s<br>*… +11 more, see below* |
-| **4** Necromancer: Unpopped Army | Attack (Attack Shimmer): attack Through Walls yes<br>attack Through Walls yes<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>TravelAlongPath: lifespan +3 (7→10)<br>loses OverrideCamoDetection | Attack (Attack Shimmer): attack Through Walls yes<br>attack Through Walls yes<br>damage +1 (1→2)<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>*… +2 more, see below* | new Attack (Attack Fireball): camo ✓<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 400 · lasts 0.4s<br>*… +4 more, see below* | new Attack (Attack Fireball): camo ✓<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 400 · lasts 0.4s<br>*… +11 more, see below* |
-| **5** Prince of Darkness | Attack (Attack Shimmer): attack Through Walls yes<br>attack Through Walls yes<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>TravelAlongPath: lifespan +3 (7→10)<br>*… +3 more, see below* | Attack (Attack Shimmer): attack Through Walls yes<br>attack Through Walls yes<br>damage +1 (1→2)<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>*… +4 more, see below* | new Attack (Attack Fireball): camo ✓<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 400 · lasts 0.4s<br>*… +4 more, see below* | new Attack (Attack Fireball): camo ✓<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 400 · lasts 0.4s<br>*… +11 more, see below* |
-
-> [!abstract]- All changes of the long crosspaths · path 3
-> **0-1-1** vs 0-0-1
+> [!info]- + Fireball · 0-1-x
+> **Tier 1** (Intense Magic)
 > - new Attack (Attack Fireball): camo ✗
 > - new Weapon: cooldown 2.2s
 > - new Projectile: max pierce 1 · pierce 1
@@ -958,8 +994,19 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Projectile (Explosion): pierce 20
 > - new Damage: damage 1 · can't damage Black
 > - new Lifetime: lasts 0.1s
->
-> **0-2-1** vs 0-0-1
+> **Tiers 2–5** (Monkey Sense → Prince of Darkness)
+> - new Attack (Attack Fireball): camo ✓
+> - new Weapon: cooldown 2.2s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 400 · lasts 0.4s
+> - new Projectile (Explosion): pierce 20
+> - new Damage: damage 1 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - loses OverrideCamoDetection
+
+> [!info]- + Wall of Fire · 0-2-x
+> **Tier 1** (Intense Magic)
 > - new Attack (Attack Fireball): camo ✗
 > - new Weapon: cooldown 2.2s
 > - new Projectile: max pierce 1 · pierce 1
@@ -975,19 +1022,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new RefreshPierce: every 0.15
 > - new ClearHitBloons: every 0.15
 > - new TargetTrackOrDefault: use Tower Range yes · force Target Track yes · use Closest Track yes · max Track Offset 4
->
-> **0-1-2** vs 0-0-2
-> - new Attack (Attack Fireball): camo ✓
-> - new Weapon: cooldown 2.2s
-> - new Projectile: max pierce 1 · pierce 1
-> - new Damage: damage 1 · can't damage Purple
-> - new Travel: speed 400 · lasts 0.4s
-> - new Projectile (Explosion): pierce 20
-> - new Damage: damage 1 · can't damage Black
-> - new Lifetime: lasts 0.1s
-> - loses OverrideCamoDetection
->
-> **0-2-2** vs 0-0-2
+> **Tiers 2–5** (Monkey Sense → Prince of Darkness)
 > - new Attack (Attack Fireball): camo ✓
 > - new Weapon: cooldown 2.2s
 > - new Projectile: max pierce 1 · pierce 1
@@ -1004,129 +1039,19 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new ClearHitBloons: every 0.15
 > - new TargetTrackOrDefault: use Tower Range yes · force Target Track yes · use Closest Track yes · max Track Offset 4
 > - loses OverrideCamoDetection
->
-> **0-1-3** vs 0-0-3
-> - new Attack (Attack Fireball): camo ✓
-> - new Weapon: cooldown 2.2s
-> - new Projectile: max pierce 1 · pierce 1
-> - new Damage: damage 1 · can't damage Purple
-> - new Travel: speed 400 · lasts 0.4s
-> - new Projectile (Explosion): pierce 20
-> - new Damage: damage 1 · can't damage Black
-> - new Lifetime: lasts 0.1s
-> - loses OverrideCamoDetection
->
-> **0-2-3** vs 0-0-3
-> - new Attack (Attack Fireball): camo ✓
-> - new Weapon: cooldown 2.2s
-> - new Projectile: max pierce 1 · pierce 1
-> - new Damage: damage 1 · can't damage Purple
-> - new Travel: speed 400 · lasts 0.4s
-> - new Projectile (Explosion): pierce 20
-> - new Damage: damage 1 · can't damage Black
-> - new Lifetime: lasts 0.1s
-> - new Attack (Attack Wall of Fire): camo ✓
-> - new Weapon: cooldown 6.5s · start In Cooldown yes · custom Start Cooldown 0.5
-> - new Projectile: pierce 15
-> - new Lifetime: lasts 4.5s
-> - new RefreshPierce: every 0.15
-> - new ClearHitBloons: every 0.15
-> - new TargetTrackOrDefault: use Tower Range yes · force Target Track yes · use Closest Track yes · max Track Offset 4
-> - loses OverrideCamoDetection
->
-> **2-0-4** vs 0-0-4
-> - Attack (Attack Shimmer): attack Through Walls yes
-> - attack Through Walls yes
-> - damage +1 (1→2)
-> - lifespan +0.4 (0.4→0.8)
-> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
-> - TravelAlongPath: lifespan +3 (7→10)
-> - loses OverrideCamoDetection
->
-> **0-1-4** vs 0-0-4
-> - new Attack (Attack Fireball): camo ✓
-> - new Weapon: cooldown 2.2s
-> - new Projectile: max pierce 1 · pierce 1
-> - new Damage: damage 1 · can't damage Purple
-> - new Travel: speed 400 · lasts 0.4s
-> - new Projectile (Explosion): pierce 20
-> - new Damage: damage 1 · can't damage Black
-> - new Lifetime: lasts 0.1s
-> - loses OverrideCamoDetection
->
-> **0-2-4** vs 0-0-4
-> - new Attack (Attack Fireball): camo ✓
-> - new Weapon: cooldown 2.2s
-> - new Projectile: max pierce 1 · pierce 1
-> - new Damage: damage 1 · can't damage Purple
-> - new Travel: speed 400 · lasts 0.4s
-> - new Projectile (Explosion): pierce 20
-> - new Damage: damage 1 · can't damage Black
-> - new Lifetime: lasts 0.1s
-> - new Attack (Attack Wall of Fire): camo ✓
-> - new Weapon: cooldown 6.5s · start In Cooldown yes · custom Start Cooldown 0.5
-> - new Projectile: pierce 15
-> - new Lifetime: lasts 4.5s
-> - new RefreshPierce: every 0.15
-> - new ClearHitBloons: every 0.15
-> - new TargetTrackOrDefault: use Tower Range yes · force Target Track yes · use Closest Track yes · max Track Offset 4
-> - loses OverrideCamoDetection
->
-> **1-0-5** vs 0-0-5
-> - Attack (Attack Shimmer): attack Through Walls yes
-> - attack Through Walls yes
-> - lifespan +0.4 (0.4→0.8)
-> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
-> - TravelAlongPath: lifespan +3 (7→10)
-> - TravelAlongPath: lifespan +5 (10→15)
-> - TravelAlongPath: lifespan +5 (15→20)
-> - loses OverrideCamoDetection
->
-> **2-0-5** vs 0-0-5
-> - Attack (Attack Shimmer): attack Through Walls yes
-> - attack Through Walls yes
-> - damage +1 (1→2)
-> - lifespan +0.4 (0.4→0.8)
-> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
-> - TravelAlongPath: lifespan +3 (7→10)
-> - TravelAlongPath: lifespan +5 (10→15)
-> - TravelAlongPath: lifespan +5 (15→20)
-> - loses OverrideCamoDetection
->
-> **0-1-5** vs 0-0-5
-> - new Attack (Attack Fireball): camo ✓
-> - new Weapon: cooldown 2.2s
-> - new Projectile: max pierce 1 · pierce 1
-> - new Damage: damage 1 · can't damage Purple
-> - new Travel: speed 400 · lasts 0.4s
-> - new Projectile (Explosion): pierce 20
-> - new Damage: damage 1 · can't damage Black
-> - new Lifetime: lasts 0.1s
-> - loses OverrideCamoDetection
->
-> **0-2-5** vs 0-0-5
-> - new Attack (Attack Fireball): camo ✓
-> - new Weapon: cooldown 2.2s
-> - new Projectile: max pierce 1 · pierce 1
-> - new Damage: damage 1 · can't damage Purple
-> - new Travel: speed 400 · lasts 0.4s
-> - new Projectile (Explosion): pierce 20
-> - new Damage: damage 1 · can't damage Black
-> - new Lifetime: lasts 0.1s
-> - new Attack (Attack Wall of Fire): camo ✓
-> - new Weapon: cooldown 6.5s · start In Cooldown yes · custom Start Cooldown 0.5
-> - new Projectile: pierce 15
-> - new Lifetime: lasts 4.5s
-> - new RefreshPierce: every 0.15
-> - new ClearHitBloons: every 0.15
-> - new TargetTrackOrDefault: use Tower Range yes · force Target Track yes · use Closest Track yes · max Track Offset 4
-> - loses OverrideCamoDetection
+
+%% col-end %%
 
 ## Paragon
 
+%% col-start %%
+%% col-break:78 %%
 **Magus Perfectus** · **$800,000** · E $680,000 · H $864,000 · I $960,000
 *Only the most perfect Wizard can channel the ancient powers of the beyond.*
 Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.
+%% col-break:22 %%
+![[BTD6 Wizard Monkey Paragon.png|180]]
+%% col-end %%
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 80

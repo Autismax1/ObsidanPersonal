@@ -762,20 +762,40 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Glue Soak → Corrosive Glue → Bloon Dissolver → Bloon Liquefier → The Bloon Solver
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Bigger Globs (x-1-0) | + Glue Splatter (x-2-0) | + Stickier Glue (x-0-1) | + Stronger Glue (x-0-2) |
-|---|---|---|---|---|
-| **1** Glue Soak | pierce +1 (1→2) | max pierce 1<br>pierce +3 (1→4)<br>new On hit: pass On Collided With yes<br>new Projectile (Splat): pierce 4<br>new FilterOutTag (Splat): tag Moabs<br>*… +5 more, see below* | Slow: lifespan +7 (11→18) | Slow: lifespan +7 (11→18)<br>Slow: multiplier −0.25 (0.5→0.25) |
-| **2** Corrosive Glue | pierce +1 (1→2)<br>new FilterOutTag: tag Boss | max pierce 1<br>pierce +3 (1→4)<br>new FilterOutTag: tag Boss<br>new On hit: pass On Collided With yes<br>new Projectile (Splat): pierce 4<br>*… +6 more, see below* | Slow: lifespan +7 (11→18)<br>new Applies to bloon (GlueDot): layers ∞ · lasts 18s · glue Level 2<br>new Damage over time: damage 1 · pops all types · every 2<br>new Applies to bloon (GlueDot) #2: layers ∞ · lasts 18s · glue Level 2<br>loses Applies to bloon<br>loses Damage over time | Slow: lifespan +7 (11→18)<br>Slow: multiplier −0.25 (0.5→0.25)<br>new Applies to bloon (GlueDot): layers ∞ · lasts 18s · glue Level 2<br>new Damage over time: damage 1 · pops all types · every 2<br>new Applies to bloon (GlueDot) #2: layers ∞ · lasts 18s · glue Level 2<br>*… +2 more, see below* |
-| **3** Bloon Dissolver | pierce +1 (2→3)<br>new Applies to bloon (GlueDot): layers ∞ · lasts 11s · glue Level 3<br>new Damage over time: damage 1 · pops all types · every 0.5<br>new Bonus damage (Ceramic): +2 damage vs Ceramic<br>new Applies to bloon (GlueDot) #2: layers ∞ · lasts 11s · glue Level 3<br>*… +3 more, see below* | max pierce 1<br>pierce +3 (2→5)<br>new Applies to bloon (GlueDot): layers ∞ · lasts 11s · glue Level 3<br>new Damage over time: damage 1 · pops all types · every 0.5<br>new Bonus damage (Ceramic): +2 damage vs Ceramic<br>*… +11 more, see below* | Slow: lifespan +7 (11→18)<br>new Applies to bloon (GlueDot): layers ∞ · lasts 18s · glue Level 3<br>new Damage over time: damage 1 · pops all types · every 0.5<br>new Bonus damage (Ceramic): +2 damage vs Ceramic<br>new Applies to bloon (GlueDot) #2: layers ∞ · lasts 18s · glue Level 3<br>*… +3 more, see below* | Slow: lifespan +7 (11→18)<br>Slow: multiplier −0.25 (0.5→0.25)<br>new Applies to bloon (GlueDot): layers ∞ · lasts 18s · glue Level 3<br>new Damage over time: damage 1 · pops all types · every 0.5<br>new Bonus damage (Ceramic): +2 damage vs Ceramic<br>*… +4 more, see below* |
-| **4** Bloon Liquefier | pierce +1 (2→3)<br>new Applies to bloon (GlueDot) #2: layers ∞ · lasts 11s · glue Level 4<br>new Damage over time: damage 1 · pops all types · every 0.1<br>new Bonus damage (Ceramic): +2 damage vs Ceramic | max pierce 1<br>pierce +3 (2→5)<br>new Applies to bloon (GlueDot) #2: layers ∞ · lasts 11s · glue Level 4<br>new Damage over time: damage 1 · pops all types · every 0.1<br>new Bonus damage (Ceramic): +2 damage vs Ceramic<br>*… +12 more, see below* | Slow: lifespan +7 (11→18)<br>Applies to bloon (GlueDot): lifespan +7 (11→18)<br>new Applies to bloon (GlueDot) #2: layers ∞ · lasts 18s · glue Level 4<br>new Damage over time: damage 1 · pops all types · every 0.1<br>new Bonus damage (Ceramic): +2 damage vs Ceramic<br>*… +3 more, see below* | Slow: lifespan +7 (11→18)<br>Slow: multiplier −0.25 (0.5→0.25)<br>Applies to bloon (GlueDot): lifespan +7 (11→18)<br>new Applies to bloon (GlueDot) #2: layers ∞ · lasts 18s · glue Level 4<br>new Damage over time: damage 1 · pops all types · every 0.1<br>*… +4 more, see below* |
-| **5** The Bloon Solver | pierce +1 (4→5)<br>Projectile (Splat): pierce +1 (4→5)<br>Projectile (Linger): pierce +1 (3→4)<br>loses Bonus damage (Ceramic, Moabs) | pierce +4 (4→8)<br>Projectile (Splat): pierce +4 (4→8)<br>Projectile (Linger): pierce +1 (3→4)<br>loses Bonus damage (Ceramic, Moabs) | Slow: lifespan +7 (11→18)<br>Applies to bloon (GlueDot): lifespan +7 (11→18)<br>Applies to bloon (GlueLinger): lifespan +7 (11→18)<br>Lifetime: rounds 1<br>Lifetime: lifespan +4.9 (7.7→12.6)<br>loses Bonus damage (Ceramic, Moabs) | Slow: lifespan +7 (11→18)<br>Slow: multiplier −0.25 (0.5→0.25)<br>Applies to bloon (GlueDot): lifespan +7 (11→18)<br>Applies to bloon (GlueLinger): lifespan +7 (11→18)<br>Lifetime: rounds 1<br>*… +2 more, see below* |
+> [!info]- + Bigger Globs · x-1-0
+> **Tier 1** (Glue Soak)
+> - pierce +1 (1→2)
+> **Tier 2** (Corrosive Glue)
+> - pierce +1 (1→2)
+> - new FilterOutTag: tag Boss
+> **Tier 3** (Bloon Dissolver)
+> - pierce +1 (2→3)
+> - new Applies to bloon (GlueDot): layers ∞ · lasts 11s · glue Level 3
+> - new Damage over time: damage 1 · pops all types · every 0.5
+> - new Bonus damage (Ceramic): +2 damage vs Ceramic
+> - new Applies to bloon (GlueDot) #2: layers ∞ · lasts 11s · glue Level 3
+> - loses Applies to bloon
+> - loses Damage over time
+> - loses Bonus damage (Ceramic)
+> **Tier 4** (Bloon Liquefier)
+> - pierce +1 (2→3)
+> - new Applies to bloon (GlueDot) #2: layers ∞ · lasts 11s · glue Level 4
+> - new Damage over time: damage 1 · pops all types · every 0.1
+> - new Bonus damage (Ceramic): +2 damage vs Ceramic
+> **Tier 5** (The Bloon Solver)
+> - pierce +1 (4→5)
+> - Projectile (Splat): pierce +1 (4→5)
+> - Projectile (Linger): pierce +1 (3→4)
+> - loses Bonus damage (Ceramic, Moabs)
 
-> [!abstract]- All changes of the long crosspaths · path 1
-> **1-2-0** vs 1-0-0
+> [!info]- + Glue Splatter · x-2-0
+> **Tier 1** (Glue Soak)
 > - max pierce 1
 > - pierce +3 (1→4)
 > - new On hit: pass On Collided With yes
@@ -786,8 +806,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Slow: layers ∞ · glue Level 1 · count Glue Achievement yes · lasts 11s · multiplier 0.5
 > - new Lifetime: lasts 0.1s
 > - new SlowModifierForTag: tag Moabs · slow Id Glue · slow Multiplier 1 · reset To Unmodified yes
->
-> **2-2-0** vs 2-0-0
+> **Tier 2** (Corrosive Glue)
 > - max pierce 1
 > - pierce +3 (1→4)
 > - new FilterOutTag: tag Boss
@@ -799,27 +818,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Applies to bloon: layers ∞ · lasts 11s
 > - new Damage over time: damage 1 · pops all types · every 2
 > - new SlowModifierForTag: tag Moabs · slow Id Glue · slow Multiplier 1 · reset To Unmodified yes
->
-> **2-0-2** vs 2-0-0
-> - Slow: lifespan +7 (11→18)
-> - Slow: multiplier −0.25 (0.5→0.25)
-> - new Applies to bloon (GlueDot): layers ∞ · lasts 18s · glue Level 2
-> - new Damage over time: damage 1 · pops all types · every 2
-> - new Applies to bloon (GlueDot) #2: layers ∞ · lasts 18s · glue Level 2
-> - loses Applies to bloon
-> - loses Damage over time
->
-> **3-1-0** vs 3-0-0
-> - pierce +1 (2→3)
-> - new Applies to bloon (GlueDot): layers ∞ · lasts 11s · glue Level 3
-> - new Damage over time: damage 1 · pops all types · every 0.5
-> - new Bonus damage (Ceramic): +2 damage vs Ceramic
-> - new Applies to bloon (GlueDot) #2: layers ∞ · lasts 11s · glue Level 3
-> - loses Applies to bloon
-> - loses Damage over time
-> - loses Bonus damage (Ceramic)
->
-> **3-2-0** vs 3-0-0
+> **Tier 3** (Bloon Dissolver)
 > - max pierce 1
 > - pierce +3 (2→5)
 > - new Applies to bloon (GlueDot): layers ∞ · lasts 11s · glue Level 3
@@ -836,29 +835,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses Applies to bloon
 > - loses Damage over time
 > - loses Bonus damage (Ceramic)
->
-> **3-0-1** vs 3-0-0
-> - Slow: lifespan +7 (11→18)
-> - new Applies to bloon (GlueDot): layers ∞ · lasts 18s · glue Level 3
-> - new Damage over time: damage 1 · pops all types · every 0.5
-> - new Bonus damage (Ceramic): +2 damage vs Ceramic
-> - new Applies to bloon (GlueDot) #2: layers ∞ · lasts 18s · glue Level 3
-> - loses Applies to bloon
-> - loses Damage over time
-> - loses Bonus damage (Ceramic)
->
-> **3-0-2** vs 3-0-0
-> - Slow: lifespan +7 (11→18)
-> - Slow: multiplier −0.25 (0.5→0.25)
-> - new Applies to bloon (GlueDot): layers ∞ · lasts 18s · glue Level 3
-> - new Damage over time: damage 1 · pops all types · every 0.5
-> - new Bonus damage (Ceramic): +2 damage vs Ceramic
-> - new Applies to bloon (GlueDot) #2: layers ∞ · lasts 18s · glue Level 3
-> - loses Applies to bloon
-> - loses Damage over time
-> - loses Bonus damage (Ceramic)
->
-> **4-2-0** vs 4-0-0
+> **Tier 4** (Bloon Liquefier)
 > - max pierce 1
 > - pierce +3 (2→5)
 > - new Applies to bloon (GlueDot) #2: layers ∞ · lasts 11s · glue Level 4
@@ -876,8 +853,32 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new FilterOutTag: tag Boss
 > - new Lifetime: use Round Time yes · lasts 7.7s
 > - new Damage: damage 4 · pops all types
->
-> **4-0-1** vs 4-0-0
+> **Tier 5** (The Bloon Solver)
+> - pierce +4 (4→8)
+> - Projectile (Splat): pierce +4 (4→8)
+> - Projectile (Linger): pierce +1 (3→4)
+> - loses Bonus damage (Ceramic, Moabs)
+
+> [!info]- + Stickier Glue · x-0-1
+> **Tier 1** (Glue Soak)
+> - Slow: lifespan +7 (11→18)
+> **Tier 2** (Corrosive Glue)
+> - Slow: lifespan +7 (11→18)
+> - new Applies to bloon (GlueDot): layers ∞ · lasts 18s · glue Level 2
+> - new Damage over time: damage 1 · pops all types · every 2
+> - new Applies to bloon (GlueDot) #2: layers ∞ · lasts 18s · glue Level 2
+> - loses Applies to bloon
+> - loses Damage over time
+> **Tier 3** (Bloon Dissolver)
+> - Slow: lifespan +7 (11→18)
+> - new Applies to bloon (GlueDot): layers ∞ · lasts 18s · glue Level 3
+> - new Damage over time: damage 1 · pops all types · every 0.5
+> - new Bonus damage (Ceramic): +2 damage vs Ceramic
+> - new Applies to bloon (GlueDot) #2: layers ∞ · lasts 18s · glue Level 3
+> - loses Applies to bloon
+> - loses Damage over time
+> - loses Bonus damage (Ceramic)
+> **Tier 4** (Bloon Liquefier)
 > - Slow: lifespan +7 (11→18)
 > - Applies to bloon (GlueDot): lifespan +7 (11→18)
 > - new Applies to bloon (GlueDot) #2: layers ∞ · lasts 18s · glue Level 4
@@ -886,8 +887,37 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - Applies to bloon (GlueLinger): lifespan +7 (11→18)
 > - Lifetime: rounds 1
 > - Lifetime: lifespan +4.9 (7.7→12.6)
->
-> **4-0-2** vs 4-0-0
+> **Tier 5** (The Bloon Solver)
+> - Slow: lifespan +7 (11→18)
+> - Applies to bloon (GlueDot): lifespan +7 (11→18)
+> - Applies to bloon (GlueLinger): lifespan +7 (11→18)
+> - Lifetime: rounds 1
+> - Lifetime: lifespan +4.9 (7.7→12.6)
+> - loses Bonus damage (Ceramic, Moabs)
+
+> [!info]- + Stronger Glue · x-0-2
+> **Tier 1** (Glue Soak)
+> - Slow: lifespan +7 (11→18)
+> - Slow: multiplier −0.25 (0.5→0.25)
+> **Tier 2** (Corrosive Glue)
+> - Slow: lifespan +7 (11→18)
+> - Slow: multiplier −0.25 (0.5→0.25)
+> - new Applies to bloon (GlueDot): layers ∞ · lasts 18s · glue Level 2
+> - new Damage over time: damage 1 · pops all types · every 2
+> - new Applies to bloon (GlueDot) #2: layers ∞ · lasts 18s · glue Level 2
+> - loses Applies to bloon
+> - loses Damage over time
+> **Tier 3** (Bloon Dissolver)
+> - Slow: lifespan +7 (11→18)
+> - Slow: multiplier −0.25 (0.5→0.25)
+> - new Applies to bloon (GlueDot): layers ∞ · lasts 18s · glue Level 3
+> - new Damage over time: damage 1 · pops all types · every 0.5
+> - new Bonus damage (Ceramic): +2 damage vs Ceramic
+> - new Applies to bloon (GlueDot) #2: layers ∞ · lasts 18s · glue Level 3
+> - loses Applies to bloon
+> - loses Damage over time
+> - loses Bonus damage (Ceramic)
+> **Tier 4** (Bloon Liquefier)
 > - Slow: lifespan +7 (11→18)
 > - Slow: multiplier −0.25 (0.5→0.25)
 > - Applies to bloon (GlueDot): lifespan +7 (11→18)
@@ -897,8 +927,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - Applies to bloon (GlueLinger): lifespan +7 (11→18)
 > - Lifetime: rounds 1
 > - Lifetime: lifespan +4.9 (7.7→12.6)
->
-> **5-0-2** vs 5-0-0
+> **Tier 5** (The Bloon Solver)
 > - Slow: lifespan +7 (11→18)
 > - Slow: multiplier −0.25 (0.5→0.25)
 > - Applies to bloon (GlueDot): lifespan +7 (11→18)
@@ -907,18 +936,20 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - Lifetime: lifespan +4.9 (7.7→12.6)
 > - loses Bonus damage (Ceramic, Moabs)
 
-### Path 2 · Bigger Globs → Glue Splatter → Glue Hose → Glue Strike → Glue Storm
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
 
-| Tier | + Glue Soak (1-x-0) | + Corrosive Glue (2-x-0) | + Stickier Glue (0-x-1) | + Stronger Glue (0-x-2) |
-|---|---|---|---|---|
-| **1** Bigger Globs | Slow: layers ∞ | FilterGlueLevel: glue Level +1 (1→2)<br>new FilterOutTag: tag Boss<br>Slow: layers ∞<br>Slow: glue Level +1 (1→2)<br>new Applies to bloon: layers ∞ · lasts 11s · glue Level 2<br>*… +5 more, see below* | Slow: lifespan +7 (11→18) | Slow: lifespan +7 (11→18)<br>Slow: multiplier −0.25 (0.5→0.25) |
-| **2** Glue Splatter | Slow: layers ∞ | FilterGlueLevel: glue Level +1 (1→2)<br>new FilterOutTag: tag Boss<br>Slow: layers ∞<br>Slow: glue Level +1 (1→2)<br>new Applies to bloon: layers ∞ · lasts 11s<br>*… +8 more, see below* | Slow: lifespan +7 (11→18) | Slow: lifespan +7 (11→18)<br>Slow: multiplier −0.25 (0.5→0.25) |
-| **3** Glue Hose | Slow: layers ∞ | FilterGlueLevel: glue Level +1 (1→2)<br>new FilterOutTag: tag Boss<br>Slow: layers ∞<br>Slow: glue Level +1 (1→2)<br>new Applies to bloon: layers ∞ · lasts 11s<br>*… +8 more, see below* | Slow: lifespan +7 (11→18) | Slow: lifespan +7 (11→18)<br>Slow: multiplier −0.25 (0.5→0.25) |
-| **4** Glue Strike | Slow: layers ∞<br>Slow: dont Remove On Bloon Degrade yes<br>~~layers 5~~<br>AddBonusDamagePerHitToBloon: dont Remove On Bloon Degrade yes | FilterGlueLevel: glue Level +1 (1→2)<br>Slow: layers ∞<br>Slow: glue Level +1 (1→2)<br>new Applies to bloon: layers ∞ · lasts 11s<br>new Damage over time: damage 1 · pops all types · every 2<br>*… +11 more, see below* | Slow: lifespan +7 (11→18)<br>AddBonusDamagePerHitToBloon: lifespan +7 (11→18)<br>RemoveDamageTypeModifier: lifespan +7 (11→18) | Slow: lifespan +7 (11→18)<br>Slow: multiplier −0.25 (0.5→0.25)<br>AddBonusDamagePerHitToBloon: lifespan +7 (11→18)<br>RemoveDamageTypeModifier: lifespan +7 (11→18) |
-| **5** Glue Storm | Slow: layers ∞<br>Slow: dont Remove On Bloon Degrade yes<br>~~layers 5~~<br>AddBonusDamagePerHitToBloon: dont Remove On Bloon Degrade yes | FilterGlueLevel: glue Level +1 (1→2)<br>new FilterOutTag: tag Boss<br>Slow: layers ∞<br>Slow: glue Level +1 (1→2)<br>new Applies to bloon: layers ∞ · lasts 11s<br>*… +12 more, see below* | Slow: lifespan +7 (11→18)<br>AddBonusDamagePerHitToBloon: lifespan +7 (11→18)<br>RemoveDamageTypeModifier: lifespan +7 (11→18) | Slow: lifespan +7 (11→18)<br>Slow: multiplier −0.25 (0.5→0.25)<br>AddBonusDamagePerHitToBloon: lifespan +7 (11→18)<br>RemoveDamageTypeModifier: lifespan +7 (11→18) |
+> [!info]- + Glue Soak · 1-x-0
+> **Tiers 1–3** (Bigger Globs → Glue Hose)
+> - Slow: layers ∞
+> **Tiers 4–5** (Glue Strike → Glue Storm)
+> - Slow: layers ∞
+> - Slow: dont Remove On Bloon Degrade yes
+> - ~~layers 5~~
+> - AddBonusDamagePerHitToBloon: dont Remove On Bloon Degrade yes
 
-> [!abstract]- All changes of the long crosspaths · path 2
-> **2-1-0** vs 0-1-0
+> [!info]- + Corrosive Glue · 2-x-0
+> **Tier 1** (Bigger Globs)
 > - FilterGlueLevel: glue Level +1 (1→2)
 > - new FilterOutTag: tag Boss
 > - Slow: layers ∞
@@ -929,12 +960,11 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses FilterOutTag (Projectile) #2
 > - loses FilterOutTag (Attack)
 > - loses FilterOutTag (Attack) #2
->
-> **2-2-0** vs 0-2-0
-> - FilterGlueLevel: glue Level +1 (1→2)
+> **Tiers 2–3** (Glue Splatter → Glue Hose)
+> - FilterGlueLevel: glue Level +1
 > - new FilterOutTag: tag Boss
 > - Slow: layers ∞
-> - Slow: glue Level +1 (1→2)
+> - Slow: glue Level +1
 > - new Applies to bloon: layers ∞ · lasts 11s
 > - new Damage over time: damage 1 · pops all types · every 2
 > - new Applies to bloon: layers ∞ · lasts 11s · glue Level 2
@@ -944,23 +974,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses FilterOutTag (Splat) #2
 > - loses FilterOutTag (Attack)
 > - loses FilterOutTag (Attack) #2
->
-> **2-3-0** vs 0-3-0
-> - FilterGlueLevel: glue Level +1 (1→2)
-> - new FilterOutTag: tag Boss
-> - Slow: layers ∞
-> - Slow: glue Level +1 (1→2)
-> - new Applies to bloon: layers ∞ · lasts 11s
-> - new Damage over time: damage 1 · pops all types · every 2
-> - new Applies to bloon: layers ∞ · lasts 11s · glue Level 2
-> - loses FilterOutTag (Projectile)
-> - loses FilterOutTag (Projectile) #2
-> - loses FilterOutTag (Splat)
-> - loses FilterOutTag (Splat) #2
-> - loses FilterOutTag (Attack)
-> - loses FilterOutTag (Attack) #2
->
-> **2-4-0** vs 0-4-0
+> **Tier 4** (Glue Strike)
 > - FilterGlueLevel: glue Level +1 (1→2)
 > - Slow: layers ∞
 > - Slow: glue Level +1 (1→2)
@@ -977,8 +991,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses FilterOutTag (Splat) #2
 > - loses FilterOutTag (Attack)
 > - loses FilterOutTag (Attack) #2
->
-> **2-5-0** vs 0-5-0
+> **Tier 5** (Glue Storm)
 > - FilterGlueLevel: glue Level +1 (1→2)
 > - new FilterOutTag: tag Boss
 > - Slow: layers ∞
@@ -997,21 +1010,51 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses FilterOutTag (Attack)
 > - loses FilterOutTag (Attack) #2
 
-### Path 3 · Stickier Glue → Stronger Glue → MOAB Glue → Relentless Glue → Super Glue
+> [!info]- + Stickier Glue · 0-x-1
+> **Tiers 1–3** (Bigger Globs → Glue Hose)
+> - Slow: lifespan +7
+> **Tiers 4–5** (Glue Strike → Glue Storm)
+> - Slow: lifespan +7
+> - AddBonusDamagePerHitToBloon: lifespan +7
+> - RemoveDamageTypeModifier: lifespan +7
 
-| Tier | + Glue Soak (1-0-x) | + Corrosive Glue (2-0-x) | + Bigger Globs (0-1-x) | + Glue Splatter (0-2-x) |
-|---|---|---|---|---|
-| **1** Stickier Glue | Slow: layers ∞ | FilterGlueLevel: glue Level +1 (1→2)<br>Slow: layers ∞<br>Slow: glue Level +1 (1→2)<br>new Applies to bloon (GlueDot): layers ∞ · lasts 18s · glue Level 2<br>new Damage over time: damage 1 · pops all types · every 2<br>*… +5 more, see below* | pierce +1 (1→2) | max pierce 1<br>pierce +3 (1→4)<br>new On hit: pass On Collided With yes<br>new Projectile (Splat): pierce 4<br>new FilterOutTag (Splat): tag Moabs<br>*… +5 more, see below* |
-| **2** Stronger Glue | Slow: layers ∞ | FilterGlueLevel: glue Level +1 (1→2)<br>Slow: layers ∞<br>Slow: glue Level +1 (1→2)<br>new Applies to bloon (GlueDot): layers ∞ · lasts 18s · glue Level 2<br>new Damage over time: damage 1 · pops all types · every 2<br>*… +5 more, see below* | pierce +1 (1→2) | max pierce 1<br>pierce +3 (1→4)<br>new On hit: pass On Collided With yes<br>new Projectile (Splat): pierce 4<br>new FilterOutTag (Splat): tag Moabs<br>*… +5 more, see below* |
-| **3** MOAB Glue | Slow: layers ∞ | FilterGlueLevel: glue Level −3 (5→2)<br>Slow: layers ∞<br>Slow: glue Level −3 (5→2)<br>new Applies to bloon: layers ∞ · lasts 18s · glue Level 2<br>new Damage over time: damage 1 · pops all types · every 2<br>new Bonus damage (Moabs): +9 damage vs Moabs | pierce +1 (1→2) | max pierce 1<br>pierce +3 (1→4)<br>new On hit: pass On Collided With yes<br>new Projectile (Splat): pierce 4<br>new FilterGlueLevel: glue Level 5<br>*… +7 more, see below* |
-| **4** Relentless Glue | Slow: layers ∞<br>Applies to bloon (DegradeSplat): layers ∞<br>new AddBehaviorModifierForTag #2: tag Moabs · mutator Multiplier 0.5<br>new SlowModifierForTag #2: tag Miniboss · slow Id Glue · reset To Unmodified yes<br>Applies to bloon (DegradeSplatEffect): layers ∞<br>loses AddBehaviorModifierForTag #4 | FilterGlueLevel: glue Level −5 (7→2)<br>new FilterOutTag: tag Boss<br>Slow: layers ∞<br>Slow: glue Level −5 (7→2)<br>new Applies to bloon (GlueDot): layers ∞ · lasts 18s · glue Level 2<br>*… +10 more, see below* | pierce +1 (1→2)<br>Projectile (SplatOnPop): pierce +1 (6→7)<br>new AddBehaviorModifierForTag #2: tag Moabs · mutator Multiplier 0.5<br>new AddBehaviorModifierForTag #3: tag Moabs · mutator Multiplier 0.5<br>loses AddBehaviorModifierForTag #4 | max pierce 1<br>pierce +3 (1→4)<br>new On hit: pass On Collided With yes<br>new Projectile (Splat): pierce 4<br>new FilterGlueLevel: glue Level 7<br>*… +26 more, see below* |
-| **5** Super Glue | Slow: layers ∞<br>SlowForBloon (NonMoabs): layers ∞<br>SlowForBloon (Moab): layers ∞<br>SlowForBloon (Bfb): layers ∞<br>SlowForBloon (Zomg): layers ∞<br>*… +2 more, see below* | FilterGlueLevel: glue Level −2 (8→6)<br>Slow: layers ∞<br>Slow: glue Level −2 (7→5)<br>new Applies to bloon (GlueDot): layers ∞ · lasts 18s · glue Level 2<br>new Damage over time: damage 21 · pops all types · every 2<br>*… +13 more, see below* | pierce +1 (6→7)<br>Projectile (SplatOnPop): pierce +1 (11→12) | max pierce 1<br>pierce +3 (6→9)<br>new On hit: pass On Collided With yes<br>new Projectile (Splat): pierce 9<br>new FilterGlueLevel: glue Level 9<br>*… +29 more, see below* |
+> [!info]- + Stronger Glue · 0-x-2
+> **Tiers 1–3** (Bigger Globs → Glue Hose)
+> - Slow: lifespan +7
+> - Slow: multiplier −0.25
+> **Tiers 4–5** (Glue Strike → Glue Storm)
+> - Slow: lifespan +7
+> - Slow: multiplier −0.25
+> - AddBonusDamagePerHitToBloon: lifespan +7
+> - RemoveDamageTypeModifier: lifespan +7
 
-> [!abstract]- All changes of the long crosspaths · path 3
-> **2-0-1** vs 0-0-1
-> - FilterGlueLevel: glue Level +1 (1→2)
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
+
+> [!info]- + Glue Soak · 1-0-x
+> **Tiers 1–3** (Stickier Glue → MOAB Glue)
 > - Slow: layers ∞
-> - Slow: glue Level +1 (1→2)
+> **Tier 4** (Relentless Glue)
+> - Slow: layers ∞
+> - Applies to bloon (DegradeSplat): layers ∞
+> - new AddBehaviorModifierForTag #2: tag Moabs · mutator Multiplier 0.5
+> - new SlowModifierForTag #2: tag Miniboss · slow Id Glue · reset To Unmodified yes
+> - Applies to bloon (DegradeSplatEffect): layers ∞
+> - loses AddBehaviorModifierForTag #4
+> **Tier 5** (Super Glue)
+> - Slow: layers ∞
+> - SlowForBloon (NonMoabs): layers ∞
+> - SlowForBloon (Moab): layers ∞
+> - SlowForBloon (Bfb): layers ∞
+> - SlowForBloon (Zomg): layers ∞
+> - Applies to bloon (DegradeSplat): layers ∞
+> - Applies to bloon (DegradeSplatEffect): layers ∞
+
+> [!info]- + Corrosive Glue · 2-0-x
+> **Tiers 1–2** (Stickier Glue → Stronger Glue)
+> - FilterGlueLevel: glue Level +1
+> - Slow: layers ∞
+> - Slow: glue Level +1
 > - new Applies to bloon (GlueDot): layers ∞ · lasts 18s · glue Level 2
 > - new Damage over time: damage 1 · pops all types · every 2
 > - new Applies to bloon (GlueDot) #2: layers ∞ · lasts 18s · glue Level 2
@@ -1019,58 +1062,14 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses FilterOutTag (Projectile) #2
 > - loses FilterOutTag (Attack)
 > - loses FilterOutTag (Attack) #2
->
-> **0-2-1** vs 0-0-1
-> - max pierce 1
-> - pierce +3 (1→4)
-> - new On hit: pass On Collided With yes
-> - new Projectile (Splat): pierce 4
-> - new FilterOutTag (Splat): tag Moabs
-> - new FilterGlueLevel: glue Level 1
-> - new FilterOutTag (Splat) #2: tag Boss
-> - new Slow: layers 3 · glue Level 1 · count Glue Achievement yes · lasts 18s · multiplier 0.5
-> - new Lifetime: lasts 0.1s
-> - new SlowModifierForTag: tag Moabs · slow Id Glue · slow Multiplier 1 · reset To Unmodified yes
->
-> **2-0-2** vs 0-0-2
-> - FilterGlueLevel: glue Level +1 (1→2)
+> **Tier 3** (MOAB Glue)
+> - FilterGlueLevel: glue Level −3 (5→2)
 > - Slow: layers ∞
-> - Slow: glue Level +1 (1→2)
-> - new Applies to bloon (GlueDot): layers ∞ · lasts 18s · glue Level 2
+> - Slow: glue Level −3 (5→2)
+> - new Applies to bloon: layers ∞ · lasts 18s · glue Level 2
 > - new Damage over time: damage 1 · pops all types · every 2
-> - new Applies to bloon (GlueDot) #2: layers ∞ · lasts 18s · glue Level 2
-> - loses FilterOutTag (Projectile)
-> - loses FilterOutTag (Projectile) #2
-> - loses FilterOutTag (Attack)
-> - loses FilterOutTag (Attack) #2
->
-> **0-2-2** vs 0-0-2
-> - max pierce 1
-> - pierce +3 (1→4)
-> - new On hit: pass On Collided With yes
-> - new Projectile (Splat): pierce 4
-> - new FilterOutTag (Splat): tag Moabs
-> - new FilterGlueLevel: glue Level 1
-> - new FilterOutTag (Splat) #2: tag Boss
-> - new Slow: layers 3 · glue Level 1 · count Glue Achievement yes · lasts 18s · multiplier 0.25
-> - new Lifetime: lasts 0.1s
-> - new SlowModifierForTag: tag Moabs · slow Id Glue · slow Multiplier 1 · reset To Unmodified yes
->
-> **0-2-3** vs 0-0-3
-> - max pierce 1
-> - pierce +3 (1→4)
-> - new On hit: pass On Collided With yes
-> - new Projectile (Splat): pierce 4
-> - new FilterGlueLevel: glue Level 5
-> - new FilterOutTag: tag Boss
-> - new Slow: layers 3 · glue Level 5 · count Glue Achievement yes · lasts 18s · multiplier 0.25
-> - new Lifetime: lasts 0.1s
-> - new SlowModifierForTag (SlowModifierTag): tag Moabs · slow Id Glue · slow Multiplier 2.5 · lifespan Override 6.75
-> - new SlowModifierForTag (SlowModifierTagBad): tag Bad · slow Id Glue · slow Multiplier 1.6 · reset To Unmodified yes
-> - new AddBehaviorModifierForTag: tag Moabs · mutator Multiplier 0.375
-> - new SlowModifierForTag: tag Miniboss · slow Id Glue · slow Multiplier 1 · reset To Unmodified yes
->
-> **2-0-4** vs 0-0-4
+> - new Bonus damage (Moabs): +9 damage vs Moabs
+> **Tier 4** (Relentless Glue)
 > - FilterGlueLevel: glue Level −5 (7→2)
 > - new FilterOutTag: tag Boss
 > - Slow: layers ∞
@@ -1086,8 +1085,76 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses AddBehaviorModifierForTag #4
 > - loses FilterOutTag (Attack)
 > - loses FilterOutTag (Attack) #2
->
-> **0-2-4** vs 0-0-4
+> **Tier 5** (Super Glue)
+> - FilterGlueLevel: glue Level −2 (8→6)
+> - Slow: layers ∞
+> - Slow: glue Level −2 (7→5)
+> - new Applies to bloon (GlueDot): layers ∞ · lasts 18s · glue Level 2
+> - new Damage over time: damage 21 · pops all types · every 2
+> - new Bonus damage (Moabs): +39 damage vs Moabs
+> - SlowForBloon (NonMoabs): layers ∞
+> - SlowForBloon (NonMoabs): chance −2 (7→5)
+> - SlowForBloon (Moab): layers ∞
+> - SlowForBloon (Moab): chance −2 (7→5)
+> - SlowForBloon (Bfb): layers ∞
+> - SlowForBloon (Bfb): chance −2 (7→5)
+> - SlowForBloon (Zomg): layers ∞
+> - SlowForBloon (Zomg): chance −2 (7→5)
+> - Applies to bloon (DegradeSplat): layers ∞
+> - new Damage: damage 1 · pops all types
+> - Applies to bloon (DegradeSplatEffect): layers ∞
+> - FilterGlueLevel: glue Level −2 (9→7)
+
+> [!info]- + Bigger Globs · 0-1-x
+> **Tiers 1–3** (Stickier Glue → MOAB Glue)
+> - pierce +1
+> **Tier 4** (Relentless Glue)
+> - pierce +1 (1→2)
+> - Projectile (SplatOnPop): pierce +1 (6→7)
+> - new AddBehaviorModifierForTag #2: tag Moabs · mutator Multiplier 0.5
+> - new AddBehaviorModifierForTag #3: tag Moabs · mutator Multiplier 0.5
+> - loses AddBehaviorModifierForTag #4
+> **Tier 5** (Super Glue)
+> - pierce +1 (6→7)
+> - Projectile (SplatOnPop): pierce +1 (11→12)
+
+> [!info]- + Glue Splatter · 0-2-x
+> **Tier 1** (Stickier Glue)
+> - max pierce 1
+> - pierce +3 (1→4)
+> - new On hit: pass On Collided With yes
+> - new Projectile (Splat): pierce 4
+> - new FilterOutTag (Splat): tag Moabs
+> - new FilterGlueLevel: glue Level 1
+> - new FilterOutTag (Splat) #2: tag Boss
+> - new Slow: layers 3 · glue Level 1 · count Glue Achievement yes · lasts 18s · multiplier 0.5
+> - new Lifetime: lasts 0.1s
+> - new SlowModifierForTag: tag Moabs · slow Id Glue · slow Multiplier 1 · reset To Unmodified yes
+> **Tier 2** (Stronger Glue)
+> - max pierce 1
+> - pierce +3 (1→4)
+> - new On hit: pass On Collided With yes
+> - new Projectile (Splat): pierce 4
+> - new FilterOutTag (Splat): tag Moabs
+> - new FilterGlueLevel: glue Level 1
+> - new FilterOutTag (Splat) #2: tag Boss
+> - new Slow: layers 3 · glue Level 1 · count Glue Achievement yes · lasts 18s · multiplier 0.25
+> - new Lifetime: lasts 0.1s
+> - new SlowModifierForTag: tag Moabs · slow Id Glue · slow Multiplier 1 · reset To Unmodified yes
+> **Tier 3** (MOAB Glue)
+> - max pierce 1
+> - pierce +3 (1→4)
+> - new On hit: pass On Collided With yes
+> - new Projectile (Splat): pierce 4
+> - new FilterGlueLevel: glue Level 5
+> - new FilterOutTag: tag Boss
+> - new Slow: layers 3 · glue Level 5 · count Glue Achievement yes · lasts 18s · multiplier 0.25
+> - new Lifetime: lasts 0.1s
+> - new SlowModifierForTag (SlowModifierTag): tag Moabs · slow Id Glue · slow Multiplier 2.5 · lifespan Override 6.75
+> - new SlowModifierForTag (SlowModifierTagBad): tag Bad · slow Id Glue · slow Multiplier 1.6 · reset To Unmodified yes
+> - new AddBehaviorModifierForTag: tag Moabs · mutator Multiplier 0.375
+> - new SlowModifierForTag: tag Miniboss · slow Id Glue · slow Multiplier 1 · reset To Unmodified yes
+> **Tier 4** (Relentless Glue)
 > - max pierce 1
 > - pierce +3 (1→4)
 > - new On hit: pass On Collided With yes
@@ -1119,37 +1186,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new SlowModifierForTag: tag Miniboss · slow Id Glue · slow Multiplier 1 · reset To Unmodified yes
 > - Projectile (SplatOnPop): pierce +3 (6→9)
 > - loses AddBehaviorModifierForTag #4
->
-> **1-0-5** vs 0-0-5
-> - Slow: layers ∞
-> - SlowForBloon (NonMoabs): layers ∞
-> - SlowForBloon (Moab): layers ∞
-> - SlowForBloon (Bfb): layers ∞
-> - SlowForBloon (Zomg): layers ∞
-> - Applies to bloon (DegradeSplat): layers ∞
-> - Applies to bloon (DegradeSplatEffect): layers ∞
->
-> **2-0-5** vs 0-0-5
-> - FilterGlueLevel: glue Level −2 (8→6)
-> - Slow: layers ∞
-> - Slow: glue Level −2 (7→5)
-> - new Applies to bloon (GlueDot): layers ∞ · lasts 18s · glue Level 2
-> - new Damage over time: damage 21 · pops all types · every 2
-> - new Bonus damage (Moabs): +39 damage vs Moabs
-> - SlowForBloon (NonMoabs): layers ∞
-> - SlowForBloon (NonMoabs): chance −2 (7→5)
-> - SlowForBloon (Moab): layers ∞
-> - SlowForBloon (Moab): chance −2 (7→5)
-> - SlowForBloon (Bfb): layers ∞
-> - SlowForBloon (Bfb): chance −2 (7→5)
-> - SlowForBloon (Zomg): layers ∞
-> - SlowForBloon (Zomg): chance −2 (7→5)
-> - Applies to bloon (DegradeSplat): layers ∞
-> - new Damage: damage 1 · pops all types
-> - Applies to bloon (DegradeSplatEffect): layers ∞
-> - FilterGlueLevel: glue Level −2 (9→7)
->
-> **0-2-5** vs 0-0-5
+> **Tier 5** (Super Glue)
 > - max pierce 1
 > - pierce +3 (6→9)
 > - new On hit: pass On Collided With yes
@@ -1184,3 +1221,5 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Damage: damage 1 · max damage 1 · pops all types · ignore Damage Multipliers yes
 > - Projectile (SplatOnPop): pierce +3 (11→14)
 > - new AddBehaviorModifierForTag #4: tag Moabs · mutator Multiplier 0.375
+
+%% col-end %%

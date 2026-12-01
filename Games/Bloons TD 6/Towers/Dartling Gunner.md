@@ -672,39 +672,121 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Focused Firing → Laser Shock → Laser Cannon → Plasma Accelerator → Ray of Doom
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Advanced Targeting (x-1-0) | + Faster Barrel Spin (x-2-0) | + Faster Swivel (x-0-1) | + Powerful Darts (x-0-2) |
-|---|---|---|---|---|
-| **1** Focused Firing | camo ✓ | camo ✓<br>cooldown -34% (0.2→0.132s) | — | pierce +2 (1→3)<br>can't damage Lead<br>speed +120 (350→470)<br>lifespan −0.4085 (1.6→1.192) |
-| **2** Laser Shock | camo ✓ | camo ✓<br>cooldown -34% (0.2→0.132s) | — | pierce +2 (1→3)<br>can't damage Lead<br>speed +120 (350→470)<br>lifespan −0.4085 (1.6→1.192)<br>Damage over time: can't damage Lead |
-| **3** Laser Cannon | camo ✓ | camo ✓<br>cooldown -34% (0.2→0.132s) | — | pierce +3 (6→9)<br>speed +120 (500→620)<br>lifespan −0.2168 (1.12→0.9032) |
-| **4** Plasma Accelerator | camo ✓ | camo ✓<br>cooldown -34% (0.2→0.132s) | LineProjectileEmission: length Speed +520 (360→880)<br>LineProjectileEmission: length Per Frame +8.667 (6→14.67)<br>~~use Tower Rotation yes~~ | LineProjectileEmission: length Speed +520 (360→880)<br>LineProjectileEmission: length Per Frame +8.667 (6→14.67)<br>~~use Tower Rotation yes~~<br>Projectile (ProjectileAtEnd): pierce +100 (50→150)<br>pierce +100 (50→150) |
-| **5** Ray of Doom | camo ✓<br>new Bonus damage (): damage Multiplier 1 | camo ✓<br>cooldown -34% (0.2→0.132s)<br>new Bonus damage (): damage Multiplier 1 | LineProjectileEmission: length Speed +520 (360→880)<br>LineProjectileEmission: length Per Frame +8.667 (6→14.67)<br>new Bonus damage (): damage Multiplier 1 | LineProjectileEmission: length Speed +520 (360→880)<br>LineProjectileEmission: length Per Frame +8.667 (6→14.67)<br>pierce +26 (999→1025)<br>new Bonus damage (): damage Multiplier 1 |
+> [!info]- + Advanced Targeting · x-1-0
+> **Tiers 1–4** (Focused Firing → Plasma Accelerator)
+> - camo ✓
+> **Tier 5** (Ray of Doom)
+> - camo ✓
+> - new Bonus damage (): damage Multiplier 1
 
-### Path 2 · Advanced Targeting → Faster Barrel Spin → Hydra Rocket Pods → Rocket Storm → M.A.D
+> [!info]- + Faster Barrel Spin · x-2-0
+> **Tiers 1–4** (Focused Firing → Plasma Accelerator)
+> - camo ✓
+> - cooldown -34%
+> **Tier 5** (Ray of Doom)
+> - camo ✓
+> - cooldown -34% (0.2→0.132s)
+> - new Bonus damage (): damage Multiplier 1
 
-| Tier | + Focused Firing (1-x-0) | + Laser Shock (2-x-0) | + Faster Swivel (0-x-1) | + Powerful Darts (0-x-2) |
-|---|---|---|---|---|
-| **1** Advanced Targeting | Emission: spread −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6) | Emission: spread −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6)<br>new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes<br>new Damage over time: damage 1 · can't damage Lead, Frozen · every 0.95<br>new DamageModifierForBloonState: bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1 | — | pierce +2 (1→3)<br>can't damage Lead<br>speed +120 (350→470)<br>lifespan −0.2918 (1.143→0.8511) |
-| **2** Faster Barrel Spin | Emission: spread −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6) | Emission: spread −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6)<br>new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes<br>new Damage over time: damage 1 · can't damage Lead, Frozen · every 0.95<br>new DamageModifierForBloonState: bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1 | — | pierce +2 (1→3)<br>can't damage Lead<br>speed +120 (350→470)<br>lifespan −0.2918 (1.143→0.8511) |
-| **3** Hydra Rocket Pods | Emission: random Rotation Cone −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6) | Emission: random Rotation Cone −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6)<br>new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes<br>new Damage over time: damage 1 · pops all types · every 0.95<br>new DamageModifierForBloonState: bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1 | — | pierce +2 (6→8)<br>speed +120 (350→470)<br>lifespan −0.2918 (1.143→0.8511)<br>Projectile (Blast): pierce +2 (6→8) |
-| **4** Rocket Storm | Emission: random Rotation Cone −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6)<br>Emission: spread −54 (90→36) | Emission: random Rotation Cone −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6)<br>new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes<br>new Damage over time: damage 1 · pops all types · every 0.95<br>new DamageModifierForBloonState (LaserShockDamageUp): bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1<br>*… +2 more, see below* | — | pierce +2 (8→10)<br>speed +120 (350→470)<br>lifespan −0.2918 (1.143→0.8511)<br>Projectile (Blast): pierce +4 (8→12)<br>TravelCurvy: speed +120 (350→470)<br>*… +2 more, see below* |
-| **5** M.A.D | Emission: random Rotation Cone −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6)<br>Emission: spread −54 (90→36) | Emission: random Rotation Cone −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6)<br>new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes<br>new Damage over time: damage 1 · pops all types · every 0.95<br>new DamageModifierForBloonState (LaserShockDamageUp): bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1<br>*… +2 more, see below* | — | speed +120 (350→470)<br>lifespan −0.2918 (1.143→0.8511)<br>Projectile (Blast): pierce +2 (8→10)<br>TravelCurvy: speed +120 (350→470)<br>TravelCurvy: lifespan −0.2918 (1.143→0.8511)<br>Projectile (Blast): pierce +2 (18→20) |
+> [!info]- + Faster Swivel · x-0-1
+> **Tiers 1–3** (Focused Firing → Laser Cannon)
+> - no change
+> **Tier 4** (Plasma Accelerator)
+> - LineProjectileEmission: length Speed +520 (360→880)
+> - LineProjectileEmission: length Per Frame +8.667 (6→14.67)
+> - ~~use Tower Rotation yes~~
+> **Tier 5** (Ray of Doom)
+> - LineProjectileEmission: length Speed +520 (360→880)
+> - LineProjectileEmission: length Per Frame +8.667 (6→14.67)
+> - new Bonus damage (): damage Multiplier 1
 
-> [!abstract]- All changes of the long crosspaths · path 2
-> **2-4-0** vs 0-4-0
+> [!info]- + Powerful Darts · x-0-2
+> **Tier 1** (Focused Firing)
+> - pierce +2 (1→3)
+> - can't damage Lead
+> - speed +120 (350→470)
+> - lifespan −0.4085 (1.6→1.192)
+> **Tier 2** (Laser Shock)
+> - pierce +2 (1→3)
+> - can't damage Lead
+> - speed +120 (350→470)
+> - lifespan −0.4085 (1.6→1.192)
+> - Damage over time: can't damage Lead
+> **Tier 3** (Laser Cannon)
+> - pierce +3 (6→9)
+> - speed +120 (500→620)
+> - lifespan −0.2168 (1.12→0.9032)
+> **Tier 4** (Plasma Accelerator)
+> - LineProjectileEmission: length Speed +520 (360→880)
+> - LineProjectileEmission: length Per Frame +8.667 (6→14.67)
+> - ~~use Tower Rotation yes~~
+> - Projectile (ProjectileAtEnd): pierce +100 (50→150)
+> - pierce +100 (50→150)
+> **Tier 5** (Ray of Doom)
+> - LineProjectileEmission: length Speed +520 (360→880)
+> - LineProjectileEmission: length Per Frame +8.667 (6→14.67)
+> - pierce +26 (999→1025)
+> - new Bonus damage (): damage Multiplier 1
+
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
+
+> [!info]- + Focused Firing · 1-x-0
+> **Tiers 1–2** (Advanced Targeting → Faster Barrel Spin)
+> - Emission: spread −13.8
+> - lifespan +0.4571
+> **Tier 3** (Hydra Rocket Pods)
+> - Emission: random Rotation Cone −13.8 (23→9.2)
+> - lifespan +0.4571 (1.143→1.6)
+> **Tiers 4–5** (Rocket Storm → M.A.D)
+> - Emission: random Rotation Cone −13.8
+> - lifespan +0.4571
+> - Emission: spread −54
+
+> [!info]- + Laser Shock · 2-x-0
+> **Tiers 1–2** (Advanced Targeting → Faster Barrel Spin)
+> - Emission: spread −13.8
+> - lifespan +0.4571
+> - new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes
+> - new Damage over time: damage 1 · can't damage Lead, Frozen · every 0.95
+> - new DamageModifierForBloonState: bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1
+> **Tier 3** (Hydra Rocket Pods)
 > - Emission: random Rotation Cone −13.8 (23→9.2)
 > - lifespan +0.4571 (1.143→1.6)
 > - new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes
 > - new Damage over time: damage 1 · pops all types · every 0.95
+> - new DamageModifierForBloonState: bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1
+> **Tiers 4–5** (Rocket Storm → M.A.D)
+> - Emission: random Rotation Cone −13.8
+> - lifespan +0.4571
+> - new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes
+> - new Damage over time: damage 1 · pops all types · every 0.95
 > - new DamageModifierForBloonState (LaserShockDamageUp): bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1
 > - new DamageModifierForBloonState (LaserShockDamageUp) #2: bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1
-> - Emission: spread −54 (90→36)
->
-> **0-4-2** vs 0-4-0
+> - Emission: spread −54
+
+> [!info]- + Faster Swivel · 0-x-1
+> **Tiers 1–5** (Advanced Targeting → M.A.D)
+> - no change
+
+> [!info]- + Powerful Darts · 0-x-2
+> **Tiers 1–2** (Advanced Targeting → Faster Barrel Spin)
+> - pierce +2
+> - can't damage Lead
+> - speed +120
+> - lifespan −0.2918
+> **Tier 3** (Hydra Rocket Pods)
+> - pierce +2 (6→8)
+> - speed +120 (350→470)
+> - lifespan −0.2918 (1.143→0.8511)
+> - Projectile (Blast): pierce +2 (6→8)
+> **Tier 4** (Rocket Storm)
 > - pierce +2 (8→10)
 > - speed +120 (350→470)
 > - lifespan −0.2918 (1.143→0.8511)
@@ -712,28 +794,29 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - TravelCurvy: speed +120 (350→470)
 > - TravelCurvy: lifespan −0.2918 (1.143→0.8511)
 > - Projectile (Blast): pierce +2 (8→10)
->
-> **2-5-0** vs 0-5-0
-> - Emission: random Rotation Cone −13.8 (23→9.2)
+> **Tier 5** (M.A.D)
+> - speed +120 (350→470)
+> - lifespan −0.2918 (1.143→0.8511)
+> - Projectile (Blast): pierce +2 (8→10)
+> - TravelCurvy: speed +120 (350→470)
+> - TravelCurvy: lifespan −0.2918 (1.143→0.8511)
+> - Projectile (Blast): pierce +2 (18→20)
+
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
+
+> [!info]- + Focused Firing · 1-0-x
+> **Tier 1** (Faster Swivel)
+> - Emission: spread −13.8 (23→9.2)
 > - lifespan +0.4571 (1.143→1.6)
-> - new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes
-> - new Damage over time: damage 1 · pops all types · every 0.95
-> - new DamageModifierForBloonState (LaserShockDamageUp): bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1
-> - new DamageModifierForBloonState (LaserShockDamageUp) #2: bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1
-> - Emission: spread −54 (90→36)
-
-### Path 3 · Faster Swivel → Powerful Darts → Buckshot → Bloon Area Denial System → Bloon Exclusion Zone
-
-| Tier | + Focused Firing (1-0-x) | + Laser Shock (2-0-x) | + Advanced Targeting (0-1-x) | + Faster Barrel Spin (0-2-x) |
-|---|---|---|---|---|
-| **1** Faster Swivel | Emission: spread −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6) | Emission: spread −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6)<br>new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes<br>new Damage over time: damage 1 · can't damage Lead, Frozen · every 0.95<br>new DamageModifierForBloonState: bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1 | camo ✓ | camo ✓<br>cooldown -34% (0.2→0.132s) |
-| **2** Powerful Darts | Emission: spread −13.8 (23→9.2)<br>lifespan +0.3404 (0.8511→1.192) | Emission: spread −13.8 (23→9.2)<br>lifespan +0.3404 (0.8511→1.192)<br>new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes<br>new Damage over time: damage 1 · can't damage Lead · every 0.95<br>new DamageModifierForBloonState: bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1 | camo ✓ | camo ✓<br>cooldown -34% (0.2→0.132s) |
-| **3** Buckshot | Emission: spread −27.6 (46→18.4)<br>TravelStraitSlowdown: lifespan +0.1 (0.25→0.35)<br>TravelStraitSlowdown: max Distance +52 (130→182) | Emission: spread −27.6 (46→18.4)<br>TravelStraitSlowdown: lifespan +0.1 (0.25→0.35)<br>TravelStraitSlowdown: max Distance +52 (130→182)<br>new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes<br>new Damage over time: damage 2 · can't damage Lead · every 0.95<br>new DamageModifierForBloonState: bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 2 | camo ✓ | camo ✓<br>cooldown -34% (1.2→0.792s) |
-| **4** Bloon Area Denial System | Attack (Attack1): range +52 (130→182)<br>Emission: spread −27.6 (46→18.4)<br>TravelStraitSlowdown: lifespan +0.1 (0.25→0.35)<br>TravelStraitSlowdown: max Distance +52 (130→182)<br>Attack (Attack2): range +52 (130→182)<br>*… +2 more, see below* | Attack (Attack1): range +52 (130→182)<br>Emission: spread −27.6 (46→18.4)<br>TravelStraitSlowdown: lifespan +0.1 (0.25→0.35)<br>TravelStraitSlowdown: max Distance +52 (130→182)<br>new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes<br>*… +5 more, see below* | Attack (Attack1): camo ✓<br>Attack (Attack2): camo ✓<br>Attack (Attack3): camo ✓<br>Attack (Attack4): camo ✓ | Attack (Attack1): camo ✓<br>cooldown -34% (1.2→0.792s)<br>Attack (Attack2): camo ✓<br>Attack (Attack3): camo ✓<br>Attack (Attack4): camo ✓ |
-| **5** Bloon Exclusion Zone | Attack (AttackBloonExclusionZone1): range +52 (130→182)<br>Emission: spread −27.6 (46→18.4)<br>TravelStraitSlowdown: lifespan +0.1 (0.25→0.35)<br>TravelStraitSlowdown: max Distance +52 (130→182)<br>Attack (AttackBloonExclusionZone2): range +52 (130→182)<br>*… +4 more, see below* | Attack (AttackBloonExclusionZone1): range +52 (130→182)<br>Emission: spread −27.6 (46→18.4)<br>TravelStraitSlowdown: lifespan +0.1 (0.25→0.35)<br>TravelStraitSlowdown: max Distance +52 (130→182)<br>new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes<br>*… +7 more, see below* | Attack (AttackBloonExclusionZone1): camo ✓<br>Attack (AttackBloonExclusionZone2): camo ✓<br>Attack (AttackBloonExclusionZone3): camo ✓<br>Attack (AttackBloonExclusionZone4): camo ✓<br>Attack (AttackBloonExclusionZone5): camo ✓<br>Attack (AttackBloonExclusionZone6): camo ✓ | Attack (AttackBloonExclusionZone1): camo ✓<br>cooldown -34% (1.2→0.792s)<br>Attack (AttackBloonExclusionZone2): camo ✓<br>Attack (AttackBloonExclusionZone3): camo ✓<br>Attack (AttackBloonExclusionZone4): camo ✓<br>*… +2 more, see below* |
-
-> [!abstract]- All changes of the long crosspaths · path 3
-> **1-0-4** vs 0-0-4
+> **Tier 2** (Powerful Darts)
+> - Emission: spread −13.8 (23→9.2)
+> - lifespan +0.3404 (0.8511→1.192)
+> **Tier 3** (Buckshot)
+> - Emission: spread −27.6 (46→18.4)
+> - TravelStraitSlowdown: lifespan +0.1 (0.25→0.35)
+> - TravelStraitSlowdown: max Distance +52 (130→182)
+> **Tier 4** (Bloon Area Denial System)
 > - Attack (Attack1): range +52 (130→182)
 > - Emission: spread −27.6 (46→18.4)
 > - TravelStraitSlowdown: lifespan +0.1 (0.25→0.35)
@@ -741,8 +824,38 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - Attack (Attack2): range +52 (130→182)
 > - Attack (Attack3): range +52 (130→182)
 > - Attack (Attack4): range +52 (130→182)
->
-> **2-0-4** vs 0-0-4
+> **Tier 5** (Bloon Exclusion Zone)
+> - Attack (AttackBloonExclusionZone1): range +52 (130→182)
+> - Emission: spread −27.6 (46→18.4)
+> - TravelStraitSlowdown: lifespan +0.1 (0.25→0.35)
+> - TravelStraitSlowdown: max Distance +52 (130→182)
+> - Attack (AttackBloonExclusionZone2): range +52 (130→182)
+> - Attack (AttackBloonExclusionZone3): range +52 (130→182)
+> - Attack (AttackBloonExclusionZone4): range +52 (130→182)
+> - Attack (AttackBloonExclusionZone5): range +52 (130→182)
+> - Attack (AttackBloonExclusionZone6): range +52 (130→182)
+
+> [!info]- + Laser Shock · 2-0-x
+> **Tier 1** (Faster Swivel)
+> - Emission: spread −13.8 (23→9.2)
+> - lifespan +0.4571 (1.143→1.6)
+> - new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes
+> - new Damage over time: damage 1 · can't damage Lead, Frozen · every 0.95
+> - new DamageModifierForBloonState: bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1
+> **Tier 2** (Powerful Darts)
+> - Emission: spread −13.8 (23→9.2)
+> - lifespan +0.3404 (0.8511→1.192)
+> - new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes
+> - new Damage over time: damage 1 · can't damage Lead · every 0.95
+> - new DamageModifierForBloonState: bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1
+> **Tier 3** (Buckshot)
+> - Emission: spread −27.6 (46→18.4)
+> - TravelStraitSlowdown: lifespan +0.1 (0.25→0.35)
+> - TravelStraitSlowdown: max Distance +52 (130→182)
+> - new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes
+> - new Damage over time: damage 2 · can't damage Lead · every 0.95
+> - new DamageModifierForBloonState: bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 2
+> **Tier 4** (Bloon Area Denial System)
 > - Attack (Attack1): range +52 (130→182)
 > - Emission: spread −27.6 (46→18.4)
 > - TravelStraitSlowdown: lifespan +0.1 (0.25→0.35)
@@ -753,19 +866,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - Attack (Attack2): range +52 (130→182)
 > - Attack (Attack3): range +52 (130→182)
 > - Attack (Attack4): range +52 (130→182)
->
-> **1-0-5** vs 0-0-5
-> - Attack (AttackBloonExclusionZone1): range +52 (130→182)
-> - Emission: spread −27.6 (46→18.4)
-> - TravelStraitSlowdown: lifespan +0.1 (0.25→0.35)
-> - TravelStraitSlowdown: max Distance +52 (130→182)
-> - Attack (AttackBloonExclusionZone2): range +52 (130→182)
-> - Attack (AttackBloonExclusionZone3): range +52 (130→182)
-> - Attack (AttackBloonExclusionZone4): range +52 (130→182)
-> - Attack (AttackBloonExclusionZone5): range +52 (130→182)
-> - Attack (AttackBloonExclusionZone6): range +52 (130→182)
->
-> **2-0-5** vs 0-0-5
+> **Tier 5** (Bloon Exclusion Zone)
 > - Attack (AttackBloonExclusionZone1): range +52 (130→182)
 > - Emission: spread −27.6 (46→18.4)
 > - TravelStraitSlowdown: lifespan +0.1 (0.25→0.35)
@@ -778,8 +879,34 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - Attack (AttackBloonExclusionZone4): range +52 (130→182)
 > - Attack (AttackBloonExclusionZone5): range +52 (130→182)
 > - Attack (AttackBloonExclusionZone6): range +52 (130→182)
->
-> **0-2-5** vs 0-0-5
+
+> [!info]- + Advanced Targeting · 0-1-x
+> **Tiers 1–3** (Faster Swivel → Buckshot)
+> - camo ✓
+> **Tier 4** (Bloon Area Denial System)
+> - Attack (Attack1): camo ✓
+> - Attack (Attack2): camo ✓
+> - Attack (Attack3): camo ✓
+> - Attack (Attack4): camo ✓
+> **Tier 5** (Bloon Exclusion Zone)
+> - Attack (AttackBloonExclusionZone1): camo ✓
+> - Attack (AttackBloonExclusionZone2): camo ✓
+> - Attack (AttackBloonExclusionZone3): camo ✓
+> - Attack (AttackBloonExclusionZone4): camo ✓
+> - Attack (AttackBloonExclusionZone5): camo ✓
+> - Attack (AttackBloonExclusionZone6): camo ✓
+
+> [!info]- + Faster Barrel Spin · 0-2-x
+> **Tiers 1–3** (Faster Swivel → Buckshot)
+> - camo ✓
+> - cooldown -34%
+> **Tier 4** (Bloon Area Denial System)
+> - Attack (Attack1): camo ✓
+> - cooldown -34% (1.2→0.792s)
+> - Attack (Attack2): camo ✓
+> - Attack (Attack3): camo ✓
+> - Attack (Attack4): camo ✓
+> **Tier 5** (Bloon Exclusion Zone)
 > - Attack (AttackBloonExclusionZone1): camo ✓
 > - cooldown -34% (1.2→0.792s)
 > - Attack (AttackBloonExclusionZone2): camo ✓
@@ -787,3 +914,5 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - Attack (AttackBloonExclusionZone4): camo ✓
 > - Attack (AttackBloonExclusionZone5): camo ✓
 > - Attack (AttackBloonExclusionZone6): camo ✓
+
+%% col-end %%

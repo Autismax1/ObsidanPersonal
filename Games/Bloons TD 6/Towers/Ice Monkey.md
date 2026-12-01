@@ -914,20 +914,29 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Permafrost → Cold Snap → Ice Shards → Embrittlement → Super Brittle
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Enhanced Freeze (x-1-0) | + Deep Freeze (x-2-0) | + Larger Radius (x-0-1) | + Re-Freeze (x-0-2) |
-|---|---|---|---|---|
-| **1** Permafrost | Freeze: lifespan +0.25 (1.5→1.75)<br>cooldown -25% (2.4→1.8s) | Projectile (BaseProjectile): pierce +5 (40→45)<br>Freeze: layers +1 (2→3)<br>Freeze: lifespan +0.7 (1.5→2.2)<br>Slow: layers +1 (2→3)<br>cooldown -25% (2.4→1.8s) | range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27) | range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27) |
-| **2** Cold Snap | Freeze: lifespan +0.25 (1.5→1.75)<br>cooldown -25% (2.4→1.8s) | Projectile (BaseProjectile): pierce +5 (40→45)<br>Freeze: layers +1 (2→3)<br>Freeze: lifespan +0.7 (1.5→2.2)<br>Slow: layers +1 (2→3)<br>cooldown -25% (2.4→1.8s) | range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27) | range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27) |
-| **3** Ice Shards | Applies to bloon: lifespan +0.25 (1.5→1.75)<br>Freeze: lifespan +0.25 (1.5→1.75)<br>cooldown -25% (2.4→1.8s) | Projectile (BaseProjectile): pierce +5 (40→45)<br>Slow: layers +1 (2→3)<br>Applies to bloon: layers +1 (2→3)<br>Applies to bloon: lifespan +0.7 (1.5→2.2)<br>Freeze: layers +1 (2→3)<br>*… +2 more, see below* | range +7 (25→32)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (25→32)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27) | range +7 (25→32)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (25→32)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27) |
-| **4** Embrittlement | Applies to bloon: lifespan +0.25 (1.5→1.75)<br>Freeze: lifespan +0.25 (1.5→1.75)<br>cooldown -25% (2.4→1.8s) | Projectile (BaseProjectile): pierce +5 (40→45)<br>Slow: layers +1 (3→4)<br>Applies to bloon: layers +1 (3→4)<br>Applies to bloon: lifespan +0.7 (1.5→2.2)<br>RemoveDamageTypeModifier: layers +1 (3→4)<br>*… +4 more, see below* | range +7 (25→32)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (25→32)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27) | range +7 (25→32)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (25→32)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27) |
-| **5** Super Brittle | Applies to bloon: lifespan +0.25 (1.5→1.75)<br>Freeze: lifespan +0.25 (1.5→1.75)<br>cooldown -25% (1.56→1.17s) | Projectile (BaseProjectile): pierce +5 (40→45)<br>Slow: layers +1 (6→7)<br>Applies to bloon: layers +1 (6→7)<br>Applies to bloon: lifespan +0.7 (1.5→2.2)<br>RemoveDamageTypeModifier: layers +1 (6→7)<br>*… +4 more, see below* | range +7 (25→32)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (25→32)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27) | range +7 (25→32)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (25→32)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27) |
+> [!info]- + Enhanced Freeze · x-1-0
+> **Tiers 1–2** (Permafrost → Cold Snap)
+> - Freeze: lifespan +0.25
+> - cooldown -25%
+> **Tiers 3–5** (Ice Shards → Super Brittle)
+> - Applies to bloon: lifespan +0.25
+> - Freeze: lifespan +0.25
+> - cooldown -25%
 
-> [!abstract]- All changes of the long crosspaths · path 1
-> **3-2-0** vs 3-0-0
+> [!info]- + Deep Freeze · x-2-0
+> **Tiers 1–2** (Permafrost → Cold Snap)
+> - Projectile (BaseProjectile): pierce +5
+> - Freeze: layers +1
+> - Freeze: lifespan +0.7
+> - Slow: layers +1
+> - cooldown -25%
+> **Tier 3** (Ice Shards)
 > - Projectile (BaseProjectile): pierce +5 (40→45)
 > - Slow: layers +1 (2→3)
 > - Applies to bloon: layers +1 (2→3)
@@ -935,41 +944,58 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - Freeze: layers +1 (2→3)
 > - Freeze: lifespan +0.7 (1.5→2.2)
 > - cooldown -25% (2.4→1.8s)
->
-> **4-2-0** vs 4-0-0
-> - Projectile (BaseProjectile): pierce +5 (40→45)
-> - Slow: layers +1 (3→4)
-> - Applies to bloon: layers +1 (3→4)
-> - Applies to bloon: lifespan +0.7 (1.5→2.2)
-> - RemoveDamageTypeModifier: layers +1 (3→4)
-> - Freeze: layers +1 (3→4)
-> - Freeze: lifespan +0.7 (1.5→2.2)
-> - AddBonusDamagePerHitToBloon: layers +1 (3→4)
-> - cooldown -25% (2.4→1.8s)
->
-> **5-2-0** vs 5-0-0
-> - Projectile (BaseProjectile): pierce +5 (40→45)
-> - Slow: layers +1 (6→7)
-> - Applies to bloon: layers +1 (6→7)
-> - Applies to bloon: lifespan +0.7 (1.5→2.2)
-> - RemoveDamageTypeModifier: layers +1 (6→7)
-> - Freeze: layers +1 (6→7)
-> - Freeze: lifespan +0.7 (1.5→2.2)
-> - AddBonusDamagePerHitToBloon: layers +1 (6→7)
-> - cooldown -25% (1.56→1.17s)
+> **Tiers 4–5** (Embrittlement → Super Brittle)
+> - Projectile (BaseProjectile): pierce +5
+> - Slow: layers +1
+> - Applies to bloon: layers +1
+> - Applies to bloon: lifespan +0.7
+> - RemoveDamageTypeModifier: layers +1
+> - Freeze: layers +1
+> - Freeze: lifespan +0.7
+> - AddBonusDamagePerHitToBloon: layers +1
+> - cooldown -25%
 
-### Path 2 · Enhanced Freeze → Deep Freeze → Arctic Wind → Snowstorm → Absolute Zero
+> [!info]- + Larger Radius · x-0-1
+> **Tiers 1–5** (Permafrost → Super Brittle)
+> - range +7
+> - LinkProjectileRadiusToTowerRange: base Tower Range +7
+> - LinkProjectileRadiusToTowerRange: display Radius +7
 
-| Tier | + Permafrost (1-x-0) | + Cold Snap (2-x-0) | + Larger Radius (0-x-1) | + Re-Freeze (0-x-2) |
-|---|---|---|---|---|
-| **1** Enhanced Freeze | new Slow: layers 2 · cascade Mutators yes · lasts ∞s · multiplier 0.5 | can't damage White<br>new Slow: layers 2 · cascade Mutators yes · lasts ∞s · multiplier 0.5<br>camo ✓<br>loses FilterBloonIfDamageType | range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27) | range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27) |
-| **2** Deep Freeze | new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5 | can't damage White<br>new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5<br>camo ✓<br>loses FilterBloonIfDamageType | range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27) | range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27) |
-| **3** Arctic Wind | new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5 | can't damage White<br>new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5<br>camo ✓<br>new FilterOutTag: tag Ice · disable When Support Mutator IDs false<br>loses FilterBloonIfDamageType<br>*… +2 more, see below* | range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27)<br>SlowBloonsZone: zone Radius +7 (25→32) | range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27)<br>SlowBloonsZone: zone Radius +7 (25→32) |
-| **4** Snowstorm | new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5<br>loses FilterOveridingMutatedTarget | can't damage White<br>new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5<br>camo ✓<br>new FilterOutTag: tag Ice · disable When Support Mutator IDs false<br>now pops all types<br>*… +4 more, see below* | range +7 (30→37)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (30→37)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27)<br>SlowBloonsZone: zone Radius +7 (35→42)<br>loses FilterOveridingMutatedTarget | range +7 (30→37)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (30→37)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27)<br>SlowBloonsZone: zone Radius +7 (35→42)<br>loses FilterOveridingMutatedTarget |
-| **5** Absolute Zero | new Slow: layers 8 · cascade Mutators yes · lasts ∞s · multiplier 1<br>~~prevent Mutation yes~~<br>new SlowModifierForTag (RegularBloonPermafrost): tag Moabs · slow Id Permafrost · slow Multiplier 0.5 · make Not Tag yes<br>new SlowModifierForTag (MoabPermafrost): tag Moabs · slow Id Permafrost · slow Multiplier 0.75 | can't damage White<br>new Slow: layers 8 · cascade Mutators yes · lasts ∞s · multiplier 1<br>~~prevent Mutation yes~~<br>camo ✓<br>new SlowModifierForTag (RegularBloonPermafrost): tag Moabs · slow Id Permafrost · slow Multiplier 0.5 · make Not Tag yes<br>*… +2 more, see below* | range +7 (40→47)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (40→47)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27) | range +7 (40→47)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (40→47)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27) |
+> [!info]- + Re-Freeze · x-0-2
+> **Tiers 1–5** (Permafrost → Super Brittle)
+> - range +7
+> - LinkProjectileRadiusToTowerRange: base Tower Range +7
+> - LinkProjectileRadiusToTowerRange: display Radius +7
 
-> [!abstract]- All changes of the long crosspaths · path 2
-> **2-3-0** vs 0-3-0
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
+
+> [!info]- + Permafrost · 1-x-0
+> **Tier 1** (Enhanced Freeze)
+> - new Slow: layers 2 · cascade Mutators yes · lasts ∞s · multiplier 0.5
+> **Tiers 2–3** (Deep Freeze → Arctic Wind)
+> - new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5
+> **Tier 4** (Snowstorm)
+> - new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5
+> - loses FilterOveridingMutatedTarget
+> **Tier 5** (Absolute Zero)
+> - new Slow: layers 8 · cascade Mutators yes · lasts ∞s · multiplier 1
+> - ~~prevent Mutation yes~~
+> - new SlowModifierForTag (RegularBloonPermafrost): tag Moabs · slow Id Permafrost · slow Multiplier 0.5 · make Not Tag yes
+> - new SlowModifierForTag (MoabPermafrost): tag Moabs · slow Id Permafrost · slow Multiplier 0.75
+
+> [!info]- + Cold Snap · 2-x-0
+> **Tier 1** (Enhanced Freeze)
+> - can't damage White
+> - new Slow: layers 2 · cascade Mutators yes · lasts ∞s · multiplier 0.5
+> - camo ✓
+> - loses FilterBloonIfDamageType
+> **Tier 2** (Deep Freeze)
+> - can't damage White
+> - new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5
+> - camo ✓
+> - loses FilterBloonIfDamageType
+> **Tier 3** (Arctic Wind)
 > - can't damage White
 > - new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5
 > - camo ✓
@@ -977,8 +1003,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses FilterBloonIfDamageType
 > - loses FilterOutTag (ArcticWindZoneBloon)
 > - loses FilterOutTag (ArcticWindZoneBloon) #2
->
-> **2-4-0** vs 0-4-0
+> **Tier 4** (Snowstorm)
 > - can't damage White
 > - new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5
 > - camo ✓
@@ -988,8 +1013,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses FilterBloonIfDamageType
 > - loses FilterOutTag (ArcticWindZoneBloon)
 > - loses FilterOutTag (ArcticWindZoneBloon) #2
->
-> **2-5-0** vs 0-5-0
+> **Tier 5** (Absolute Zero)
 > - can't damage White
 > - new Slow: layers 8 · cascade Mutators yes · lasts ∞s · multiplier 1
 > - ~~prevent Mutation yes~~
@@ -998,21 +1022,124 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new SlowModifierForTag (MoabPermafrost): tag Moabs · slow Id Permafrost · slow Multiplier 0.75
 > - loses FilterBloonIfDamageType
 
-### Path 3 · Larger Radius → Re-Freeze → Cryo Cannon → Icicles → Icicle Impale
+> [!info]- + Larger Radius · 0-x-1
+> **Tiers 1–2** (Enhanced Freeze → Deep Freeze)
+> - range +7
+> - LinkProjectileRadiusToTowerRange: base Tower Range +7
+> - LinkProjectileRadiusToTowerRange: display Radius +7
+> **Tier 3** (Arctic Wind)
+> - range +7 (20→27)
+> - LinkProjectileRadiusToTowerRange: base Tower Range +7 (20→27)
+> - LinkProjectileRadiusToTowerRange: display Radius +7 (20→27)
+> - SlowBloonsZone: zone Radius +7 (25→32)
+> **Tier 4** (Snowstorm)
+> - range +7 (30→37)
+> - LinkProjectileRadiusToTowerRange: base Tower Range +7 (30→37)
+> - LinkProjectileRadiusToTowerRange: display Radius +7 (20→27)
+> - SlowBloonsZone: zone Radius +7 (35→42)
+> - loses FilterOveridingMutatedTarget
+> **Tier 5** (Absolute Zero)
+> - range +7 (40→47)
+> - LinkProjectileRadiusToTowerRange: base Tower Range +7 (40→47)
+> - LinkProjectileRadiusToTowerRange: display Radius +7 (20→27)
 
-| Tier | + Permafrost (1-0-x) | + Cold Snap (2-0-x) | + Enhanced Freeze (0-1-x) | + Deep Freeze (0-2-x) |
-|---|---|---|---|---|
-| **1** Larger Radius | new Slow: layers 2 · cascade Mutators yes · lasts ∞s · multiplier 0.5 | new Slow: layers 2 · cascade Mutators yes · lasts ∞s · multiplier 0.5<br>can't damage White<br>camo ✓<br>loses FilterBloonIfDamageType | Freeze: lifespan +0.25 (1.5→1.75)<br>cooldown -25% (2.4→1.8s) | Projectile (BaseProjectile): pierce +5 (40→45)<br>Freeze: layers +1 (2→3)<br>Freeze: lifespan +0.7 (1.5→2.2)<br>cooldown -25% (2.4→1.8s) |
-| **2** Re-Freeze | new Slow: layers 2 · cascade Mutators yes · lasts ∞s · multiplier 0.5 | new Slow: layers 2 · cascade Mutators yes · lasts ∞s · multiplier 0.5<br>can't damage White<br>camo ✓<br>loses FilterBloonIfDamageType | Freeze: lifespan +0.25 (1.5→1.75)<br>cooldown -25% (2.4→1.8s) | Projectile (BaseProjectile): pierce +5 (40→45)<br>Freeze: layers +1 (2→3)<br>Freeze: lifespan +0.7 (1.5→2.2)<br>cooldown -25% (2.4→1.8s) |
-| **3** Cryo Cannon | new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5 | camo ✓<br>can't damage White<br>new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5<br>loses FilterBloonIfDamageType | cooldown -25% (1.2→0.9s)<br>Freeze: lifespan +0.25 (1.5→1.75) | cooldown -25% (1.2→0.9s)<br>Projectile (BaseProjectile): pierce +5 (40→45)<br>Freeze: layers +1 (3→4)<br>Freeze: lifespan +0.7 (1.5→2.2) |
-| **4** Icicles | new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5 | camo ✓<br>can't damage White<br>new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5<br>now pops all types<br>loses FilterBloonIfDamageType | cooldown -25% (0.75→0.5625s)<br>Freeze: lifespan +0.25 (1.5→1.75)<br>Applies to bloon: lifespan +0.25 (1.5→1.75) | cooldown -25% (0.75→0.5625s)<br>Projectile (BaseProjectile): pierce +5 (40→45)<br>Freeze: layers +1 (3→4)<br>Freeze: lifespan +0.7 (1.5→2.2)<br>Applies to bloon: lifespan +0.7 (1.5→2.2) |
-| **5** Icicle Impale | new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 1 | camo ✓<br>now pops all types<br>new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 1<br>loses FilterBloonIfDamageType | cooldown -25% (0.75→0.5625s)<br>Freeze: lifespan +0.25 (1.5→1.75)<br>Applies to bloon: lifespan +0.25 (1.5→1.75) | cooldown -25% (0.75→0.5625s)<br>Projectile (BaseProjectile): pierce +5 (40→45)<br>Freeze: layers +1 (3→4)<br>Freeze: lifespan +0.7 (1.5→2.2)<br>Applies to bloon: lifespan +0.7 (1.5→2.2) |
+> [!info]- + Re-Freeze · 0-x-2
+> **Tiers 1–2** (Enhanced Freeze → Deep Freeze)
+> - range +7
+> - LinkProjectileRadiusToTowerRange: base Tower Range +7
+> - LinkProjectileRadiusToTowerRange: display Radius +7
+> **Tier 3** (Arctic Wind)
+> - range +7 (20→27)
+> - LinkProjectileRadiusToTowerRange: base Tower Range +7 (20→27)
+> - LinkProjectileRadiusToTowerRange: display Radius +7 (20→27)
+> - SlowBloonsZone: zone Radius +7 (25→32)
+> **Tier 4** (Snowstorm)
+> - range +7 (30→37)
+> - LinkProjectileRadiusToTowerRange: base Tower Range +7 (30→37)
+> - LinkProjectileRadiusToTowerRange: display Radius +7 (20→27)
+> - SlowBloonsZone: zone Radius +7 (35→42)
+> - loses FilterOveridingMutatedTarget
+> **Tier 5** (Absolute Zero)
+> - range +7 (40→47)
+> - LinkProjectileRadiusToTowerRange: base Tower Range +7 (40→47)
+> - LinkProjectileRadiusToTowerRange: display Radius +7 (20→27)
+
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
+
+> [!info]- + Permafrost · 1-0-x
+> **Tiers 1–2** (Larger Radius → Re-Freeze)
+> - new Slow: layers 2 · cascade Mutators yes · lasts ∞s · multiplier 0.5
+> **Tiers 3–4** (Cryo Cannon → Icicles)
+> - new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5
+> **Tier 5** (Icicle Impale)
+> - new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 1
+
+> [!info]- + Cold Snap · 2-0-x
+> **Tiers 1–2** (Larger Radius → Re-Freeze)
+> - new Slow: layers 2 · cascade Mutators yes · lasts ∞s · multiplier 0.5
+> - can't damage White
+> - camo ✓
+> - loses FilterBloonIfDamageType
+> **Tier 3** (Cryo Cannon)
+> - camo ✓
+> - can't damage White
+> - new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5
+> - loses FilterBloonIfDamageType
+> **Tier 4** (Icicles)
+> - camo ✓
+> - can't damage White
+> - new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5
+> - now pops all types
+> - loses FilterBloonIfDamageType
+> **Tier 5** (Icicle Impale)
+> - camo ✓
+> - now pops all types
+> - new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 1
+> - loses FilterBloonIfDamageType
+
+> [!info]- + Enhanced Freeze · 0-1-x
+> **Tiers 1–2** (Larger Radius → Re-Freeze)
+> - Freeze: lifespan +0.25
+> - cooldown -25%
+> **Tier 3** (Cryo Cannon)
+> - cooldown -25% (1.2→0.9s)
+> - Freeze: lifespan +0.25 (1.5→1.75)
+> **Tiers 4–5** (Icicles → Icicle Impale)
+> - cooldown -25%
+> - Freeze: lifespan +0.25
+> - Applies to bloon: lifespan +0.25
+
+> [!info]- + Deep Freeze · 0-2-x
+> **Tiers 1–2** (Larger Radius → Re-Freeze)
+> - Projectile (BaseProjectile): pierce +5
+> - Freeze: layers +1
+> - Freeze: lifespan +0.7
+> - cooldown -25%
+> **Tier 3** (Cryo Cannon)
+> - cooldown -25% (1.2→0.9s)
+> - Projectile (BaseProjectile): pierce +5 (40→45)
+> - Freeze: layers +1 (3→4)
+> - Freeze: lifespan +0.7 (1.5→2.2)
+> **Tiers 4–5** (Icicles → Icicle Impale)
+> - cooldown -25%
+> - Projectile (BaseProjectile): pierce +5
+> - Freeze: layers +1
+> - Freeze: lifespan +0.7
+> - Applies to bloon: lifespan +0.7
+
+%% col-end %%
 
 ## Paragon
 
+%% col-start %%
+%% col-break:78 %%
 **Herald of Everfrost** · **$300,000** · E $255,000 · H $324,000 · I $360,000
 *As the eternal frost descends and cold reigns supreme, even the baddest of Bloons are helpless against its icy grasp.*
 Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.
+%% col-break:22 %%
+![[BTD6 Ice Monkey Paragon.png|180]]
+%% col-end %%
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 46

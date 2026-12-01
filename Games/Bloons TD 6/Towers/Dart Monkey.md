@@ -421,43 +421,113 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Sharp Shots → Razor Sharp Shots → Spike-o-pult → Juggernaut → Ultra-Juggernaut
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Quick Shots (x-1-0) | + Very Quick Shots (x-2-0) | + Long Range Darts (x-0-1) | + Enhanced Eyesight (x-0-2) |
-|---|---|---|---|---|
-| **1** Sharp Shots | cooldown -15% (0.95→0.8075s) | cooldown -33% (0.95→0.6365s) | range +8 (32→40)<br>lifespan +0.0875 (0.25→0.3375) | range +16 (32→48)<br>camo ✓<br>speed +50 (300→350)<br>lifespan +0.1116 (0.25→0.3616) |
-| **2** Razor Sharp Shots | cooldown -15% (0.95→0.8075s) | cooldown -33% (0.95→0.6365s) | range +8 (32→40)<br>lifespan +0.0875 (0.25→0.3375) | range +16 (32→48)<br>camo ✓<br>speed +50 (300→350)<br>lifespan +0.1116 (0.25→0.3616) |
-| **3** Spike-o-pult | cooldown -15% (1.15→0.9775s) | cooldown -33% (1.15→0.7705s) | range +8 (36.8→44.8)<br>lifespan +0.35 (1→1.35) | range +16 (36.8→52.8)<br>camo ✓<br>speed +50 (150→200)<br>lifespan +0.2656 (1→1.266) |
-| **4** Juggernaut | cooldown -15% (1→0.85s) | cooldown -33% (1→0.67s) | range +8 (36.8→44.8)<br>lifespan +0.35 (1→1.35) | range +16 (36.8→52.8)<br>camo ✓<br>speed +100 (300→400)<br>lifespan +0.2656 (1→1.266) |
-| **5** Ultra-Juggernaut | cooldown -15% (1→0.85s) | cooldown -33% (1→0.67s) | range +8 (36.8→44.8)<br>lifespan +0.35 (1→1.35) | range +16 (36.8→52.8)<br>camo ✓<br>speed +100 (300→400)<br>lifespan +0.2656 (1→1.266)<br>speed +50 (150→200) |
+> [!info]- + Quick Shots · x-1-0 · cooldown -15%
+> **Tiers 1–5** (Sharp Shots → Ultra-Juggernaut)
+> - cooldown -15%
 
-### Path 2 · Quick Shots → Very Quick Shots → Triple Shot → Super Monkey Fan Club → Plasma Monkey Fan Club
+> [!info]- + Very Quick Shots · x-2-0 · cooldown -33%
+> **Tiers 1–5** (Sharp Shots → Ultra-Juggernaut)
+> - cooldown -33%
 
-| Tier | + Sharp Shots (1-x-0) | + Razor Sharp Shots (2-x-0) | + Long Range Darts (0-x-1) | + Enhanced Eyesight (0-x-2) |
-|---|---|---|---|---|
-| **1** Quick Shots | pierce +1 (2→3) | pierce +3 (2→5) | range +8 (32→40)<br>lifespan +0.0875 (0.25→0.3375) | range +16 (32→48)<br>camo ✓<br>speed +50 (300→350)<br>lifespan +0.1116 (0.25→0.3616) |
-| **2** Very Quick Shots | pierce +1 (2→3) | pierce +3 (2→5) | range +8 (32→40)<br>lifespan +0.0875 (0.25→0.3375) | range +16 (32→48)<br>camo ✓<br>speed +50 (300→350)<br>lifespan +0.1116 (0.25→0.3616) |
-| **3** Triple Shot | pierce +1 (2→3) | pierce +3 (2→5) | range +8 (32→40)<br>lifespan +0.0875 (0.25→0.3375) | range +16 (32→48)<br>camo ✓<br>speed +50 (300→350)<br>lifespan +0.1116 (0.25→0.3616) |
-| **4** Super Monkey Fan Club | pierce +1 (2→3) | pierce +3 (2→5) | range +8 (32→40)<br>lifespan +0.0875 (0.25→0.3375) | range +16 (32→48)<br>camo ✓<br>speed +50 (300→350)<br>lifespan +0.1116 (0.25→0.3616) |
-| **5** Plasma Monkey Fan Club | pierce +1 (2→3) | pierce +3 (2→5) | range +8 (32→40)<br>lifespan +0.0875 (0.25→0.3375) | range +16 (32→48)<br>camo ✓<br>speed +50 (300→350)<br>lifespan +0.1116 (0.25→0.3616) |
+> [!info]- + Long Range Darts · x-0-1
+> **Tiers 1–2** (Sharp Shots → Razor Sharp Shots)
+> - range +8
+> - lifespan +0.0875
+> **Tiers 3–5** (Spike-o-pult → Ultra-Juggernaut)
+> - range +8
+> - lifespan +0.35
 
-### Path 3 · Long Range Darts → Enhanced Eyesight → Crossbow → Sharp Shooter → Crossbow Master
+> [!info]- + Enhanced Eyesight · x-0-2
+> **Tiers 1–2** (Sharp Shots → Razor Sharp Shots)
+> - range +16
+> - camo ✓
+> - speed +50
+> - lifespan +0.1116
+> **Tier 3** (Spike-o-pult)
+> - range +16 (36.8→52.8)
+> - camo ✓
+> - speed +50 (150→200)
+> - lifespan +0.2656 (1→1.266)
+> **Tier 4** (Juggernaut)
+> - range +16 (36.8→52.8)
+> - camo ✓
+> - speed +100 (300→400)
+> - lifespan +0.2656 (1→1.266)
+> **Tier 5** (Ultra-Juggernaut)
+> - range +16 (36.8→52.8)
+> - camo ✓
+> - speed +100 (300→400)
+> - lifespan +0.2656 (1→1.266)
+> - speed +50 (150→200)
 
-| Tier | + Sharp Shots (1-0-x) | + Razor Sharp Shots (2-0-x) | + Quick Shots (0-1-x) | + Very Quick Shots (0-2-x) |
-|---|---|---|---|---|
-| **1** Long Range Darts | pierce +1 (2→3) | pierce +3 (2→5) | cooldown -15% (0.95→0.8075s) | cooldown -33% (0.95→0.6365s) |
-| **2** Enhanced Eyesight | pierce +1 (2→3) | pierce +3 (2→5) | cooldown -15% (0.95→0.8075s) | cooldown -33% (0.95→0.6365s) |
-| **3** Crossbow | pierce +3 (5→8) | pierce +8 (5→13) | cooldown -15% (0.95→0.8075s) | cooldown -33% (0.95→0.6365s) |
-| **4** Sharp Shooter | pierce +3 (5→8) | pierce +8 (5→13) | cooldown -15% (0.475→0.4038s) | cooldown -33% (0.475→0.3183s) |
-| **5** Crossbow Master | pierce +8 (8→16) | pierce +16 (8→24) | cooldown -15% (0.475→0.4038s) | cooldown -33% (0.475→0.3183s) |
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
+
+> [!info]- + Sharp Shots · 1-x-0 · pierce +1
+> **Tiers 1–5** (Quick Shots → Plasma Monkey Fan Club)
+> - pierce +1
+
+> [!info]- + Razor Sharp Shots · 2-x-0 · pierce +3
+> **Tiers 1–5** (Quick Shots → Plasma Monkey Fan Club)
+> - pierce +3
+
+> [!info]- + Long Range Darts · 0-x-1 · range +8; lifespan +0.0875
+> **Tiers 1–5** (Quick Shots → Plasma Monkey Fan Club)
+> - range +8
+> - lifespan +0.0875
+
+> [!info]- + Enhanced Eyesight · 0-x-2
+> **Tiers 1–5** (Quick Shots → Plasma Monkey Fan Club)
+> - range +16
+> - camo ✓
+> - speed +50
+> - lifespan +0.1116
+
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
+
+> [!info]- + Sharp Shots · 1-0-x
+> **Tiers 1–2** (Long Range Darts → Enhanced Eyesight)
+> - pierce +1
+> **Tiers 3–4** (Crossbow → Sharp Shooter)
+> - pierce +3
+> **Tier 5** (Crossbow Master)
+> - pierce +8 (8→16)
+
+> [!info]- + Razor Sharp Shots · 2-0-x
+> **Tiers 1–2** (Long Range Darts → Enhanced Eyesight)
+> - pierce +3
+> **Tiers 3–4** (Crossbow → Sharp Shooter)
+> - pierce +8
+> **Tier 5** (Crossbow Master)
+> - pierce +16 (8→24)
+
+> [!info]- + Quick Shots · 0-1-x · cooldown -15%
+> **Tiers 1–5** (Long Range Darts → Crossbow Master)
+> - cooldown -15%
+
+> [!info]- + Very Quick Shots · 0-2-x · cooldown -33%
+> **Tiers 1–5** (Long Range Darts → Crossbow Master)
+> - cooldown -33%
+
+%% col-end %%
 
 ## Paragon
 
+%% col-start %%
+%% col-break:78 %%
 **Apex Plasma Master** · **$150,000** · E $127,500 · H $162,000 · I $180,000
 *Fill the area with Bloon shredding plasma juggernaut balls, leaving nothing behind...*
 Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.
+%% col-break:22 %%
+![[BTD6 Dart Monkey Paragon.png|180]]
+%% col-end %%
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 85

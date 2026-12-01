@@ -22,7 +22,7 @@ leak_lives: 5
 > **Health** 1 · **RBE** 5 (health of it and everything inside) · **Speed** 87.5 (3.5× red)
 > **Pops into** 1× [[Yellow Bloon]]
 > **Immune to** nothing ([[Damage and Immunities]]) · **Leak** 5 lives
-> **Cash per pop** $1
+> **Cash per pop** $1 · **First seen** [[Rounds#Rounds 1–20|round 15]] · camo 47 · regrow 48
 %% col-break:22 %%
 ![[BTD6 Pink Bloon.png|180]]
 %% col-end %%

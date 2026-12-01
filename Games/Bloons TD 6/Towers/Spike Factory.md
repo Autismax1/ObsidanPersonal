@@ -720,103 +720,76 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Bigger Stacks → White Hot Spikes → Spiked Balls → Spiked Mines → Super Mines
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Faster Production (x-1-0) | + Even Faster Production (x-2-0) | + Long Reach (x-0-1) | + Directed Spikes (x-0-2) |
-|---|---|---|---|---|
-| **1** Bigger Stacks | cooldown -20% (1.75→1.4s) | cooldown -40% (1.75→1.05s) | range +8 (34→42)<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98) | range +8 (34→42)<br>new StartOfRoundRateBuff: modifier 0.25 · duration 3<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98)<br>new CloseTargetTrack: max Offset 3<br>*… +2 more, see below* |
-| **2** White Hot Spikes | cooldown -20% (1.75→1.4s) | cooldown -40% (1.75→1.05s) | range +8 (34→42)<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98) | range +8 (34→42)<br>new StartOfRoundRateBuff: modifier 0.25 · duration 3<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98)<br>new CloseTargetTrack: max Offset 3<br>*… +2 more, see below* |
-| **3** Spiked Balls | cooldown -20% (1.75→1.4s) | cooldown -40% (1.75→1.05s) | range +8 (34→42)<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98) | range +8 (34→42)<br>new StartOfRoundRateBuff: modifier 0.25 · duration 3<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98)<br>new CloseTargetTrack: max Offset 3<br>*… +2 more, see below* |
-| **4** Spiked Mines | cooldown -20% (1.75→1.4s) | cooldown -40% (1.75→1.05s) | range +8 (34→42)<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98) | range +8 (34→42)<br>new StartOfRoundRateBuff: modifier 0.25 · duration 3<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98)<br>new CloseTargetTrack: max Offset 3<br>*… +2 more, see below* |
-| **5** Super Mines | cooldown -20% (3.5→2.8s) | cooldown -40% (3.5→2.1s) | range +8 (34→42)<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98) | range +8 (34→42)<br>new StartOfRoundRateBuff: modifier 0.25 · duration 3<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98)<br>new CloseTargetTrack: max Offset 3<br>*… +2 more, see below* |
+> [!info]- + Faster Production · x-1-0 · cooldown -20%
+> **Tiers 1–5** (Bigger Stacks → Super Mines)
+> - cooldown -20%
 
-> [!abstract]- All changes of the long crosspaths · path 1
-> **1-0-2** vs 1-0-0
-> - range +8 (34→42)
+> [!info]- + Even Faster Production · x-2-0 · cooldown -40%
+> **Tiers 1–5** (Bigger Stacks → Super Mines)
+> - cooldown -40%
+
+> [!info]- + Long Reach · x-0-1
+> **Tiers 1–5** (Bigger Stacks → Super Mines)
+> - range +8
+> - Lifetime: lifespan +50
+> - FadeProjectile: start Fading At +50
+
+> [!info]- + Directed Spikes · x-0-2
+> **Tiers 1–5** (Bigger Stacks → Super Mines)
+> - range +8
 > - new StartOfRoundRateBuff: modifier 0.25 · duration 3
-> - Lifetime: lifespan +50 (50→100)
-> - FadeProjectile: start Fading At +50 (48→98)
-> - new CloseTargetTrack: max Offset 3
-> - new SmartTargetTrack: max Offset 3
-> - new AutoTargetTrack: max Offset 3
->
-> **2-0-2** vs 2-0-0
-> - range +8 (34→42)
-> - new StartOfRoundRateBuff: modifier 0.25 · duration 3
-> - Lifetime: lifespan +50 (50→100)
-> - FadeProjectile: start Fading At +50 (48→98)
-> - new CloseTargetTrack: max Offset 3
-> - new SmartTargetTrack: max Offset 3
-> - new AutoTargetTrack: max Offset 3
->
-> **3-0-2** vs 3-0-0
-> - range +8 (34→42)
-> - new StartOfRoundRateBuff: modifier 0.25 · duration 3
-> - Lifetime: lifespan +50 (50→100)
-> - FadeProjectile: start Fading At +50 (48→98)
-> - new CloseTargetTrack: max Offset 3
-> - new SmartTargetTrack: max Offset 3
-> - new AutoTargetTrack: max Offset 3
->
-> **4-0-2** vs 4-0-0
-> - range +8 (34→42)
-> - new StartOfRoundRateBuff: modifier 0.25 · duration 3
-> - Lifetime: lifespan +50 (50→100)
-> - FadeProjectile: start Fading At +50 (48→98)
-> - new CloseTargetTrack: max Offset 3
-> - new SmartTargetTrack: max Offset 3
-> - new AutoTargetTrack: max Offset 3
->
-> **5-0-2** vs 5-0-0
-> - range +8 (34→42)
-> - new StartOfRoundRateBuff: modifier 0.25 · duration 3
-> - Lifetime: lifespan +50 (50→100)
-> - FadeProjectile: start Fading At +50 (48→98)
+> - Lifetime: lifespan +50
+> - FadeProjectile: start Fading At +50
 > - new CloseTargetTrack: max Offset 3
 > - new SmartTargetTrack: max Offset 3
 > - new AutoTargetTrack: max Offset 3
 
-### Path 2 · Faster Production → Even Faster Production → MOAB SHREDR → Spike Storm → Carpet of Spikes
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
 
-| Tier | + Bigger Stacks (1-x-0) | + White Hot Spikes (2-x-0) | + Long Reach (0-x-1) | + Directed Spikes (0-x-2) |
-|---|---|---|---|---|
-| **1** Faster Production | pierce +5 (5→10) | pierce +5 (5→10)<br>now pops all types | range +8 (34→42)<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98) | range +8 (34→42)<br>new StartOfRoundRateBuff: modifier 0.25 · duration 3<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98)<br>new CloseTargetTrack: max Offset 3<br>*… +2 more, see below* |
-| **2** Even Faster Production | pierce +5 (5→10) | pierce +5 (5→10)<br>now pops all types | range +8 (34→42)<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98) | range +8 (34→42)<br>new StartOfRoundRateBuff: modifier 0.25 · duration 3<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98)<br>new CloseTargetTrack: max Offset 3<br>*… +2 more, see below* |
-| **3** MOAB SHREDR | pierce +5 (5→10) | pierce +5 (5→10)<br>now pops all types | range +8 (34→42)<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98) | range +8 (34→42)<br>new StartOfRoundRateBuff: modifier 0.25 · duration 3<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98)<br>new CloseTargetTrack: max Offset 3<br>*… +2 more, see below* |
-| **4** Spike Storm | pierce +5 (5→10) | pierce +5 (5→10)<br>now pops all types | range +8 (34→42)<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98)<br>AgeRandom: min Lifespan +9 (9→18)<br>AgeRandom: max Lifespan +11 (11→22) | range +8 (34→42)<br>new StartOfRoundRateBuff: modifier 0.25 · duration 3<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98)<br>new CloseTargetTrack: max Offset 3<br>*… +5 more, see below* |
-| **5** Carpet of Spikes | pierce +5 (10→15) | pierce +5 (10→15)<br>now pops all types | range +8 (50→58)<br>AgeRandom: min Lifespan +18 (18→36)<br>AgeRandom: max Lifespan +22 (22→44)<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98) | range +8 (50→58)<br>AgeRandom: min Lifespan +18 (18→36)<br>AgeRandom: max Lifespan +22 (22→44)<br>TargetTrack: only Target Paths With Bloons yes<br>new StartOfRoundRateBuff: modifier 0.25 · duration 3<br>*… +5 more, see below* |
+> [!info]- + Bigger Stacks · 1-x-0 · pierce +5
+> **Tiers 1–5** (Faster Production → Carpet of Spikes)
+> - pierce +5
 
-> [!abstract]- All changes of the long crosspaths · path 2
-> **0-1-2** vs 0-1-0
+> [!info]- + White Hot Spikes · 2-x-0 · pierce +5; now pops all types
+> **Tiers 1–5** (Faster Production → Carpet of Spikes)
+> - pierce +5
+> - now pops all types
+
+> [!info]- + Long Reach · 0-x-1
+> **Tiers 1–3** (Faster Production → MOAB SHREDR)
+> - range +8
+> - Lifetime: lifespan +50
+> - FadeProjectile: start Fading At +50
+> **Tier 4** (Spike Storm)
 > - range +8 (34→42)
-> - new StartOfRoundRateBuff: modifier 0.25 · duration 3
 > - Lifetime: lifespan +50 (50→100)
 > - FadeProjectile: start Fading At +50 (48→98)
+> - AgeRandom: min Lifespan +9 (9→18)
+> - AgeRandom: max Lifespan +11 (11→22)
+> **Tier 5** (Carpet of Spikes)
+> - range +8 (50→58)
+> - AgeRandom: min Lifespan +18 (18→36)
+> - AgeRandom: max Lifespan +22 (22→44)
+> - Lifetime: lifespan +50 (50→100)
+> - FadeProjectile: start Fading At +50 (48→98)
+
+> [!info]- + Directed Spikes · 0-x-2
+> **Tiers 1–3** (Faster Production → MOAB SHREDR)
+> - range +8
+> - new StartOfRoundRateBuff: modifier 0.25 · duration 3
+> - Lifetime: lifespan +50
+> - FadeProjectile: start Fading At +50
 > - new CloseTargetTrack: max Offset 3
 > - new SmartTargetTrack: max Offset 3
 > - new AutoTargetTrack: max Offset 3
->
-> **0-2-2** vs 0-2-0
-> - range +8 (34→42)
-> - new StartOfRoundRateBuff: modifier 0.25 · duration 3
-> - Lifetime: lifespan +50 (50→100)
-> - FadeProjectile: start Fading At +50 (48→98)
-> - new CloseTargetTrack: max Offset 3
-> - new SmartTargetTrack: max Offset 3
-> - new AutoTargetTrack: max Offset 3
->
-> **0-3-2** vs 0-3-0
-> - range +8 (34→42)
-> - new StartOfRoundRateBuff: modifier 0.25 · duration 3
-> - Lifetime: lifespan +50 (50→100)
-> - FadeProjectile: start Fading At +50 (48→98)
-> - new CloseTargetTrack: max Offset 3
-> - new SmartTargetTrack: max Offset 3
-> - new AutoTargetTrack: max Offset 3
->
-> **0-4-2** vs 0-4-0
+> **Tier 4** (Spike Storm)
 > - range +8 (34→42)
 > - new StartOfRoundRateBuff: modifier 0.25 · duration 3
 > - Lifetime: lifespan +50 (50→100)
@@ -827,8 +800,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - AgeRandom: min Lifespan +9 (9→18)
 > - AgeRandom: max Lifespan +11 (11→22)
 > - TargetTrack: only Target Paths With Bloons yes
->
-> **0-5-2** vs 0-5-0
+> **Tier 5** (Carpet of Spikes)
 > - range +8 (50→58)
 > - AgeRandom: min Lifespan +18 (18→36)
 > - AgeRandom: max Lifespan +22 (22→44)
@@ -840,21 +812,43 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new SmartTargetTrack: max Offset 3
 > - new AutoTargetTrack: max Offset 3
 
-### Path 3 · Long Reach → Directed Spikes → Long Life Spikes → Deadly Spikes → Perma-Spike
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
 
-| Tier | + Bigger Stacks (1-0-x) | + White Hot Spikes (2-0-x) | + Faster Production (0-1-x) | + Even Faster Production (0-2-x) |
-|---|---|---|---|---|
-| **1** Long Reach | pierce +5 (5→10) | pierce +5 (5→10)<br>now pops all types | cooldown -20% (1.75→1.4s) | cooldown -40% (1.75→1.05s) |
-| **2** Directed Spikes | pierce +5 (5→10) | pierce +5 (5→10)<br>now pops all types | cooldown -20% (1.75→1.4s) | cooldown -40% (1.75→1.05s) |
-| **3** Long Life Spikes | pierce +5 (5→10) | pierce +5 (5→10)<br>now pops all types | cooldown -20% (1.75→1.4s) | cooldown -40% (1.75→1.05s) |
-| **4** Deadly Spikes | pierce +5 (5→10) | pierce +5 (5→10)<br>now pops all types | cooldown -20% (1.75→1.4s) | cooldown -40% (1.75→1.05s) |
-| **5** Perma-Spike | pierce +35 (50→85) | pierce +35 (50→85)<br>now pops all types | cooldown -20% (6.062→4.85s) | cooldown -40% (6.062→3.638s) |
+> [!info]- + Bigger Stacks · 1-0-x
+> **Tiers 1–4** (Long Reach → Deadly Spikes)
+> - pierce +5
+> **Tier 5** (Perma-Spike)
+> - pierce +35 (50→85)
+
+> [!info]- + White Hot Spikes · 2-0-x
+> **Tiers 1–4** (Long Reach → Deadly Spikes)
+> - pierce +5
+> - now pops all types
+> **Tier 5** (Perma-Spike)
+> - pierce +35 (50→85)
+> - now pops all types
+
+> [!info]- + Faster Production · 0-1-x · cooldown -20%
+> **Tiers 1–5** (Long Reach → Perma-Spike)
+> - cooldown -20%
+
+> [!info]- + Even Faster Production · 0-2-x · cooldown -40%
+> **Tiers 1–5** (Long Reach → Perma-Spike)
+> - cooldown -40%
+
+%% col-end %%
 
 ## Paragon
 
+%% col-start %%
+%% col-break:78 %%
 **Mega Massive Munitions Factory** · **$750,000** · E $637,500 · H $810,000 · I $900,000
 *A factory of explosive spike Bloon annihilation.*
 Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.
+%% col-break:22 %%
+![[BTD6 Spike Factory Paragon.png|180]]
+%% col-end %%
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 42

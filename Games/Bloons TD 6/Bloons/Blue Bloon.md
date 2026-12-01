@@ -22,7 +22,7 @@ leak_lives: 2
 > **Health** 1 · **RBE** 2 (health of it and everything inside) · **Speed** 35 (1.4× red)
 > **Pops into** 1× [[Red Bloon]]
 > **Immune to** nothing ([[Damage and Immunities]]) · **Leak** 2 lives
-> **Cash per pop** $1
+> **Cash per pop** $1 · **First seen** [[Rounds#Rounds 1–20|round 3]]
 %% col-break:22 %%
 ![[BTD6 Blue Bloon.png|180]]
 %% col-end %%

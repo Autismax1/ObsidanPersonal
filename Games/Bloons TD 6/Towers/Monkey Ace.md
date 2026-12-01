@@ -769,20 +769,14 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Rapid Fire → Lots More Darts → Fighter Plane → Operation: Dart Storm → Sky Shredder
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Exploding Pineapple (x-1-0) | + Spy Plane (x-2-0) | + Sharper Darts (x-0-1) | + Centered Path (x-0-2) |
-|---|---|---|---|---|
-| **1** Rapid Fire | new AttackAirUnit (Attack): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 1.26s<br>new Emission: spread 360° · count 8<br>new Projectile (MainProjectile): pierce 5<br>new Damage: damage 1 · can't damage Lead, Frozen<br>*… +22 more, see below* | new AttackAirUnit (Attack): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 1.26s<br>new Emission: spread 360° · count 8<br>new Projectile (MainProjectile): pierce 5<br>new Damage: damage 1 · can't damage Lead, Frozen<br>*… +23 more, see below* | Projectile (MainProjectile): pierce +3 (5→8) | Projectile (MainProjectile): pierce +3 (5→8)<br>new CenterElipsePattern: width Radius 90 · height Radius 90 · display Count 30 · can Select Point yes |
-| **2** Lots More Darts | new AttackAirUnit (Attack): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 1.26s<br>new Emission: spread 360° · count 12<br>new Projectile (MainProjectile): pierce 5<br>new Damage: damage 1 · can't damage Lead, Frozen<br>*… +22 more, see below* | new AttackAirUnit (Attack): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 1.26s<br>new Emission: spread 360° · count 12<br>new Projectile (MainProjectile): pierce 5<br>new Damage: damage 1 · can't damage Lead, Frozen<br>*… +23 more, see below* | Projectile (MainProjectile): pierce +3 (5→8) | Projectile (MainProjectile): pierce +3 (5→8)<br>new CenterElipsePattern: width Radius 90 · height Radius 90 · display Count 30 · can Select Point yes |
-| **3** Fighter Plane | new AttackAirUnit (PineappleBombs): camo ✓ · range ∞<br>new Weapon (PineappleWeapon): cooldown 1.2s<br>new Projectile: pierce 1<br>new Splits into: fraction 1<br>new Projectile (Explosion): pierce 20<br>*… +5 more, see below* | AttackAirUnit (Attack): camo ✓<br>Bonus damage (Camo): +1 damage vs Camo<br>new AttackAirUnit (PineappleBombs): camo ✓ · range ∞<br>new Weapon (PineappleWeapon): cooldown 1.2s<br>new Projectile: pierce 1<br>*… +9 more, see below* | Projectile (MainProjectile): pierce +3 (5→8) | Projectile (MainProjectile): pierce +3 (5→8)<br>new CenterElipsePattern: width Radius 90 · height Radius 90 · display Count 30 · can Select Point yes |
-| **4** Operation: Dart Storm | new AttackAirUnit (PineappleBombs): camo ✓ · range ∞<br>new Weapon (PineappleWeapon): cooldown 1.2s<br>new Projectile: pierce 1<br>new Splits into: fraction 1<br>new Projectile (Explosion): pierce 20<br>*… +5 more, see below* | AttackAirUnit (Attack): camo ✓<br>Bonus damage (Camo): +1 damage vs Camo<br>new AttackAirUnit (PineappleBombs): camo ✓ · range ∞<br>new Weapon (PineappleWeapon): cooldown 1.2s<br>new Projectile: pierce 1<br>*… +9 more, see below* | Projectile (MainProjectile): pierce +3 (5→8) | Projectile (MainProjectile): pierce +3 (5→8)<br>new CenterElipsePattern: width Radius 90 · height Radius 90 · display Count 30 · can Select Point yes |
-| **5** Sky Shredder | new AttackAirUnit (PineappleBombs): camo ✓ · range ∞<br>new Weapon (PineappleWeapon): cooldown 1.2s<br>new Projectile: pierce 1<br>new Splits into: fraction 1<br>new Projectile (Explosion): pierce 20<br>*… +6 more, see below* | AttackAirUnit (Attack): camo ✓<br>Bonus damage (Camo): +3 damage vs Camo<br>new AttackAirUnit (PineappleBombs): camo ✓ · range ∞<br>new Weapon (PineappleWeapon): cooldown 1.2s<br>new Projectile: pierce 1<br>*… +10 more, see below* | Projectile (MainProjectile): pierce +3 (8→11) | Projectile (MainProjectile): pierce +3 (8→11)<br>new CenterElipsePattern: width Radius 90 · height Radius 90 · display Count 30 · can Select Point yes |
-
-> [!abstract]- All changes of the long crosspaths · path 1
-> **1-1-0** vs 1-0-0
+> [!info]- + Exploding Pineapple · x-1-0
+> **Tier 1** (Rapid Fire)
 > - new AttackAirUnit (Attack): camo ✗ · attack Through Walls yes
 > - new Weapon: cooldown 1.26s
 > - new Emission: spread 360° · count 8
@@ -810,38 +804,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses CirclePattern
 > - loses FigureEightPattern (FigureEight)
 > - loses FigureEightPattern (FigureInfinite)
->
-> **1-2-0** vs 1-0-0
-> - new AttackAirUnit (Attack): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 1.26s
-> - new Emission: spread 360° · count 8
-> - new Projectile (MainProjectile): pierce 5
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Travel: speed 120 · lasts 1.4s
-> - new Bonus damage (Camo): +1 damage vs Camo
-> - new CirclePattern: display Count 30
-> - new FigureEightPattern (FigureEight): display Count 30 · use Tower Position yes
-> - new FigureEightPattern (FigureInfinite): rotated yes · display Count 30 · use Tower Position yes
-> - new AttackAirUnit (PineappleBombs): camo ✓ · range ∞
-> - new Weapon (PineappleWeapon): cooldown 1.2s
-> - new Projectile: pierce 1
-> - new Splits into: fraction 1
-> - new Projectile (Explosion): pierce 20
-> - new Lifetime: lasts 0.05s
-> - new Damage: damage 1 · can't damage Black
-> - new FallToGround: time To Take 2 · ground Offset 25
-> - new Lifetime: lasts 2s
-> - loses AttackAirUnit
-> - loses Weapon
-> - loses Emission
-> - loses Projectile (MainProjectile)
-> - loses Damage
-> - loses Travel
-> - loses CirclePattern
-> - loses FigureEightPattern (FigureEight)
-> - loses FigureEightPattern (FigureInfinite)
->
-> **2-1-0** vs 2-0-0
+> **Tier 2** (Lots More Darts)
 > - new AttackAirUnit (Attack): camo ✗ · attack Through Walls yes
 > - new Weapon: cooldown 1.26s
 > - new Emission: spread 360° · count 12
@@ -869,18 +832,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses CirclePattern
 > - loses FigureEightPattern (FigureEight)
 > - loses FigureEightPattern (FigureInfinite)
->
-> **2-2-0** vs 2-0-0
-> - new AttackAirUnit (Attack): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 1.26s
-> - new Emission: spread 360° · count 12
-> - new Projectile (MainProjectile): pierce 5
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Travel: speed 120 · lasts 1.4s
-> - new Bonus damage (Camo): +1 damage vs Camo
-> - new CirclePattern: display Count 30
-> - new FigureEightPattern (FigureEight): display Count 30 · use Tower Position yes
-> - new FigureEightPattern (FigureInfinite): rotated yes · display Count 30 · use Tower Position yes
+> **Tiers 3–4** (Fighter Plane → Operation: Dart Storm)
 > - new AttackAirUnit (PineappleBombs): camo ✓ · range ∞
 > - new Weapon (PineappleWeapon): cooldown 1.2s
 > - new Projectile: pierce 1
@@ -890,73 +842,8 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Damage: damage 1 · can't damage Black
 > - new FallToGround: time To Take 2 · ground Offset 25
 > - new Lifetime: lasts 2s
-> - loses AttackAirUnit
-> - loses Weapon
-> - loses Emission
-> - loses Projectile (MainProjectile)
-> - loses Damage
-> - loses Travel
-> - loses CirclePattern
-> - loses FigureEightPattern (FigureEight)
-> - loses FigureEightPattern (FigureInfinite)
->
-> **3-1-0** vs 3-0-0
-> - new AttackAirUnit (PineappleBombs): camo ✓ · range ∞
-> - new Weapon (PineappleWeapon): cooldown 1.2s
-> - new Projectile: pierce 1
-> - new Splits into: fraction 1
-> - new Projectile (Explosion): pierce 20
-> - new Lifetime: lasts 0.05s
-> - new Damage: damage 1 · can't damage Black
-> - new FallToGround: time To Take 2 · ground Offset 25
-> - new Lifetime: lasts 2s
-> - Projectile (Explosion): pierce +2 (4→6)
->
-> **3-2-0** vs 3-0-0
-> - AttackAirUnit (Attack): camo ✓
-> - Bonus damage (Camo): +1 damage vs Camo
-> - new AttackAirUnit (PineappleBombs): camo ✓ · range ∞
-> - new Weapon (PineappleWeapon): cooldown 1.2s
-> - new Projectile: pierce 1
-> - new Splits into: fraction 1
-> - new Projectile (Explosion): pierce 20
-> - new Lifetime: lasts 0.05s
-> - new Damage: damage 1 · can't damage Black
-> - new Bonus damage (Camo): +1 damage vs Camo
-> - new FallToGround: time To Take 2 · ground Offset 25
-> - new Lifetime: lasts 2s
-> - AttackAirUnit (Anti-MoabMissile): camo ✓
-> - Projectile (Explosion): pierce +2 (4→6)
->
-> **4-1-0** vs 4-0-0
-> - new AttackAirUnit (PineappleBombs): camo ✓ · range ∞
-> - new Weapon (PineappleWeapon): cooldown 1.2s
-> - new Projectile: pierce 1
-> - new Splits into: fraction 1
-> - new Projectile (Explosion): pierce 20
-> - new Lifetime: lasts 0.05s
-> - new Damage: damage 1 · can't damage Black
-> - new FallToGround: time To Take 2 · ground Offset 25
-> - new Lifetime: lasts 2s
-> - Projectile (Explosion): pierce +2 (4→6)
->
-> **4-2-0** vs 4-0-0
-> - AttackAirUnit (Attack): camo ✓
-> - Bonus damage (Camo): +1 damage vs Camo
-> - new AttackAirUnit (PineappleBombs): camo ✓ · range ∞
-> - new Weapon (PineappleWeapon): cooldown 1.2s
-> - new Projectile: pierce 1
-> - new Splits into: fraction 1
-> - new Projectile (Explosion): pierce 20
-> - new Lifetime: lasts 0.05s
-> - new Damage: damage 1 · can't damage Black
-> - new Bonus damage (Camo): +1 damage vs Camo
-> - new FallToGround: time To Take 2 · ground Offset 25
-> - new Lifetime: lasts 2s
-> - AttackAirUnit (Anti-MoabMissile): camo ✓
-> - Projectile (Explosion): pierce +2 (4→6)
->
-> **5-1-0** vs 5-0-0
+> - Projectile (Explosion): pierce +2
+> **Tier 5** (Sky Shredder)
 > - new AttackAirUnit (PineappleBombs): camo ✓ · range ∞
 > - new Weapon (PineappleWeapon): cooldown 1.2s
 > - new Projectile: pierce 1
@@ -968,8 +855,82 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new FallToGround: time To Take 2 · ground Offset 25
 > - new Lifetime: lasts 2s
 > - Projectile (Explosion): pierce +2 (5→7)
->
-> **5-2-0** vs 5-0-0
+
+> [!info]- + Spy Plane · x-2-0
+> **Tier 1** (Rapid Fire)
+> - new AttackAirUnit (Attack): camo ✓ · attack Through Walls yes
+> - new Weapon: cooldown 1.26s
+> - new Emission: spread 360° · count 8
+> - new Projectile (MainProjectile): pierce 5
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Travel: speed 120 · lasts 1.4s
+> - new Bonus damage (Camo): +1 damage vs Camo
+> - new CirclePattern: display Count 30
+> - new FigureEightPattern (FigureEight): display Count 30 · use Tower Position yes
+> - new FigureEightPattern (FigureInfinite): rotated yes · display Count 30 · use Tower Position yes
+> - new AttackAirUnit (PineappleBombs): camo ✓ · range ∞
+> - new Weapon (PineappleWeapon): cooldown 1.2s
+> - new Projectile: pierce 1
+> - new Splits into: fraction 1
+> - new Projectile (Explosion): pierce 20
+> - new Lifetime: lasts 0.05s
+> - new Damage: damage 1 · can't damage Black
+> - new FallToGround: time To Take 2 · ground Offset 25
+> - new Lifetime: lasts 2s
+> - loses AttackAirUnit
+> - loses Weapon
+> - loses Emission
+> - loses Projectile (MainProjectile)
+> - loses Damage
+> - loses Travel
+> - loses CirclePattern
+> - loses FigureEightPattern (FigureEight)
+> - loses FigureEightPattern (FigureInfinite)
+> **Tier 2** (Lots More Darts)
+> - new AttackAirUnit (Attack): camo ✓ · attack Through Walls yes
+> - new Weapon: cooldown 1.26s
+> - new Emission: spread 360° · count 12
+> - new Projectile (MainProjectile): pierce 5
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Travel: speed 120 · lasts 1.4s
+> - new Bonus damage (Camo): +1 damage vs Camo
+> - new CirclePattern: display Count 30
+> - new FigureEightPattern (FigureEight): display Count 30 · use Tower Position yes
+> - new FigureEightPattern (FigureInfinite): rotated yes · display Count 30 · use Tower Position yes
+> - new AttackAirUnit (PineappleBombs): camo ✓ · range ∞
+> - new Weapon (PineappleWeapon): cooldown 1.2s
+> - new Projectile: pierce 1
+> - new Splits into: fraction 1
+> - new Projectile (Explosion): pierce 20
+> - new Lifetime: lasts 0.05s
+> - new Damage: damage 1 · can't damage Black
+> - new FallToGround: time To Take 2 · ground Offset 25
+> - new Lifetime: lasts 2s
+> - loses AttackAirUnit
+> - loses Weapon
+> - loses Emission
+> - loses Projectile (MainProjectile)
+> - loses Damage
+> - loses Travel
+> - loses CirclePattern
+> - loses FigureEightPattern (FigureEight)
+> - loses FigureEightPattern (FigureInfinite)
+> **Tiers 3–4** (Fighter Plane → Operation: Dart Storm)
+> - AttackAirUnit (Attack): camo ✓
+> - Bonus damage (Camo): +1 damage vs Camo
+> - new AttackAirUnit (PineappleBombs): camo ✓ · range ∞
+> - new Weapon (PineappleWeapon): cooldown 1.2s
+> - new Projectile: pierce 1
+> - new Splits into: fraction 1
+> - new Projectile (Explosion): pierce 20
+> - new Lifetime: lasts 0.05s
+> - new Damage: damage 1 · can't damage Black
+> - new Bonus damage (Camo): +1 damage vs Camo
+> - new FallToGround: time To Take 2 · ground Offset 25
+> - new Lifetime: lasts 2s
+> - AttackAirUnit (Anti-MoabMissile): camo ✓
+> - Projectile (Explosion): pierce +2
+> **Tier 5** (Sky Shredder)
 > - AttackAirUnit (Attack): camo ✓
 > - Bonus damage (Camo): +3 damage vs Camo
 > - new AttackAirUnit (PineappleBombs): camo ✓ · range ∞
@@ -986,28 +947,61 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - AttackAirUnit (Anti-MoabMissile): camo ✓
 > - Projectile (Explosion): pierce +2 (5→7)
 
-### Path 2 · Exploding Pineapple → Spy Plane → Bomber Ace → Ground Zero → Tsar Bomba
+> [!info]- + Sharper Darts · x-0-1 · Projectile (MainProjectile): pierce +3
+> **Tiers 1–5** (Rapid Fire → Sky Shredder)
+> - Projectile (MainProjectile): pierce +3
 
-| Tier | + Rapid Fire (1-x-0) | + Lots More Darts (2-x-0) | + Sharper Darts (0-x-1) | + Centered Path (0-x-2) |
-|---|---|---|---|---|
-| **1** Exploding Pineapple | cooldown -25% (1.68→1.26s)<br>Weapon (PineappleWeapon): cooldown -25% (1.6→1.2s) | cooldown -25% (1.68→1.26s)<br>Emission: count +4 (8→12)<br>Weapon (PineappleWeapon): cooldown -25% (1.6→1.2s) | Projectile (MainProjectile): pierce +3 (5→8)<br>Projectile (Explosion): pierce +12 (20→32) | Projectile (MainProjectile): pierce +3 (5→8)<br>new CenterElipsePattern: width Radius 90 · height Radius 90 · display Count 30 · can Select Point yes<br>Projectile (Explosion): pierce +12 (20→32) |
-| **2** Spy Plane | cooldown -25% (1.68→1.26s)<br>Weapon (PineappleWeapon): cooldown -25% (1.6→1.2s) | cooldown -25% (1.68→1.26s)<br>Emission: count +4 (8→12)<br>Weapon (PineappleWeapon): cooldown -25% (1.6→1.2s) | Projectile (MainProjectile): pierce +3 (5→8)<br>Projectile (Explosion): pierce +12 (20→32) | Projectile (MainProjectile): pierce +3 (5→8)<br>new CenterElipsePattern: width Radius 90 · height Radius 90 · display Count 30 · can Select Point yes<br>Projectile (Explosion): pierce +12 (20→32) |
-| **3** Bomber Ace | cooldown -25% (1.68→1.26s)<br>Weapon (PineappleWeapon): cooldown -25% (1.6→1.2s) | cooldown -25% (1.68→1.26s)<br>Emission: count +4 (8→12)<br>Weapon (PineappleWeapon): cooldown -25% (1.6→1.2s) | Projectile (MainProjectile): pierce +3 (5→8)<br>Projectile (Explosion): pierce +12 (20→32) | Projectile (MainProjectile): pierce +3 (5→8)<br>new CenterElipsePattern: width Radius 90 · height Radius 90 · display Count 30 · can Select Point yes<br>Projectile (Explosion): pierce +12 (20→32) |
-| **4** Ground Zero | cooldown -25% (1.68→1.26s)<br>Weapon (PineappleWeapon): cooldown -25% (1.6→1.2s) | cooldown -25% (1.68→1.26s)<br>Emission: count +4 (8→12)<br>Weapon (PineappleWeapon): cooldown -25% (1.6→1.2s) | Projectile (MainProjectile): pierce +3 (5→8)<br>Projectile (Explosion): pierce +12 (40→52) | Projectile (MainProjectile): pierce +3 (5→8)<br>new CenterElipsePattern: width Radius 90 · height Radius 90 · display Count 30 · can Select Point yes<br>Projectile (Explosion): pierce +12 (40→52) |
-| **5** Tsar Bomba | cooldown -25% (1.68→1.26s)<br>Weapon (PineappleWeapon): cooldown -25% (1.6→1.2s) | cooldown -25% (1.68→1.26s)<br>Emission: count +4 (8→12)<br>Weapon (PineappleWeapon): cooldown -25% (1.6→1.2s) | Projectile (MainProjectile): pierce +3 (5→8)<br>Projectile (Explosion): pierce +12 (40→52) | Projectile (MainProjectile): pierce +3 (5→8)<br>new CenterElipsePattern: width Radius 90 · height Radius 90 · display Count 30 · can Select Point yes<br>Projectile (Explosion): pierce +12 (40→52) |
+> [!info]- + Centered Path · x-0-2 · Projectile (MainProjectile): pierce +3; new CenterElipsePattern: width Radius 90 · height Radius 90 · display Count 30 · can Select Point yes
+> **Tiers 1–5** (Rapid Fire → Sky Shredder)
+> - Projectile (MainProjectile): pierce +3
+> - new CenterElipsePattern: width Radius 90 · height Radius 90 · display Count 30 · can Select Point yes
 
-### Path 3 · Sharper Darts → Centered Path → Neva-Miss Targeting → Spectre → Flying Fortress
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
 
-| Tier | + Rapid Fire (1-0-x) | + Lots More Darts (2-0-x) | + Exploding Pineapple (0-1-x) | + Spy Plane (0-2-x) |
-|---|---|---|---|---|
-| **1** Sharper Darts | cooldown -25% (1.68→1.26s) | cooldown -25% (1.68→1.26s)<br>Emission: count +4 (8→12) | new AttackAirUnit (Attack): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 1.68s<br>new Emission: spread 360° · count 8<br>new Projectile (MainProjectile): pierce 8<br>new Damage: damage 1 · can't damage Lead, Frozen<br>*… +22 more, see below* | new AttackAirUnit (Attack): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 1.68s<br>new Emission: spread 360° · count 8<br>new Projectile (MainProjectile): pierce 8<br>new Damage: damage 1 · can't damage Lead, Frozen<br>*… +23 more, see below* |
-| **2** Centered Path | cooldown -25% (1.68→1.26s) | cooldown -25% (1.68→1.26s)<br>Emission: count +4 (8→12) | new AttackAirUnit (Attack): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 1.68s<br>new Emission: spread 360° · count 8<br>new Projectile (MainProjectile): pierce 8<br>new Damage: damage 1 · can't damage Lead, Frozen<br>*… +24 more, see below* | new AttackAirUnit (Attack): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 1.68s<br>new Emission: spread 360° · count 8<br>new Projectile (MainProjectile): pierce 8<br>new Damage: damage 1 · can't damage Lead, Frozen<br>*… +25 more, see below* |
-| **3** Neva-Miss Targeting | cooldown -25% (1.68→1.26s) | cooldown -25% (1.68→1.26s)<br>Emission: count +4 (8→12) | new AttackAirUnit (Attack): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 1.68s<br>new Emission: spread 360° · count 8<br>new Projectile (MainProjectile): pierce 8<br>new Damage: damage 1 · can't damage Lead, Frozen<br>*… +26 more, see below* | new AttackAirUnit (Attack): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 1.68s<br>new Emission: spread 360° · count 8<br>new Projectile (MainProjectile): pierce 8<br>new Damage: damage 1 · can't damage Lead, Frozen<br>*… +27 more, see below* |
-| **4** Spectre | cooldown -25% (0.06→0.045s)<br>cooldown -25% (1.68→1.26s) | cooldown -25% (0.06→0.045s)<br>cooldown -25% (1.68→1.26s)<br>Emission: count +4 (8→12) | Projectile (BombExplosion): pierce +10 (20→30)<br>new AttackAirUnit (PineappleBombs): camo ✓ · range ∞<br>new Weapon (PineappleWeapon): cooldown 1.6s<br>new Projectile: pierce 1<br>new Splits into: fraction 1<br>*… +5 more, see below* | AttackAirUnit (SpectreAttack): camo ✓<br>Bonus damage (Camo): +6 damage vs Camo<br>Projectile (BombExplosion): pierce +10 (20→30)<br>Bonus damage (Camo): +3 damage vs Camo<br>new AttackAirUnit (PineappleBombs): camo ✓ · range ∞<br>*… +10 more, see below* |
-| **5** Flying Fortress | cooldown -25% (0.04→0.03s)<br>cooldown -25% (1.68→1.26s) | cooldown -25% (0.04→0.03s)<br>cooldown -25% (1.68→1.26s)<br>Emission: count +4 (8→12) | Projectile (BombExplosion): pierce +15 (30→45)<br>new AttackAirUnit (PineappleBombs): camo ✓ · range ∞<br>new Weapon (PineappleWeapon): cooldown 1.6s<br>new Projectile: pierce 1<br>new Splits into: fraction 1<br>*… +5 more, see below* | AttackAirUnit (SpectreAttack): camo ✓<br>Bonus damage (Camo): +6 damage vs Camo<br>Projectile (BombExplosion): pierce +15 (30→45)<br>Bonus damage (Camo): +5 damage vs Camo<br>AttackAirUnit (SpectreAttackCenter): camo ✓<br>*… +12 more, see below* |
+> [!info]- + Rapid Fire · 1-x-0 · cooldown -25%; Weapon (PineappleWeapon): cooldown -25%
+> **Tiers 1–5** (Exploding Pineapple → Tsar Bomba)
+> - cooldown -25%
+> - Weapon (PineappleWeapon): cooldown -25%
 
-> [!abstract]- All changes of the long crosspaths · path 3
-> **0-1-1** vs 0-0-1
+> [!info]- + Lots More Darts · 2-x-0
+> **Tiers 1–5** (Exploding Pineapple → Tsar Bomba)
+> - cooldown -25%
+> - Emission: count +4
+> - Weapon (PineappleWeapon): cooldown -25%
+
+> [!info]- + Sharper Darts · 0-x-1 · Projectile (MainProjectile): pierce +3; Projectile (Explosion): pierce +12
+> **Tiers 1–5** (Exploding Pineapple → Tsar Bomba)
+> - Projectile (MainProjectile): pierce +3
+> - Projectile (Explosion): pierce +12
+
+> [!info]- + Centered Path · 0-x-2
+> **Tiers 1–5** (Exploding Pineapple → Tsar Bomba)
+> - Projectile (MainProjectile): pierce +3
+> - new CenterElipsePattern: width Radius 90 · height Radius 90 · display Count 30 · can Select Point yes
+> - Projectile (Explosion): pierce +12
+
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
+
+> [!info]- + Rapid Fire · 1-0-x
+> **Tiers 1–3** (Sharper Darts → Neva-Miss Targeting)
+> - cooldown -25%
+> **Tiers 4–5** (Spectre → Flying Fortress)
+> - cooldown -25%
+> - cooldown -25%
+
+> [!info]- + Lots More Darts · 2-0-x
+> **Tiers 1–3** (Sharper Darts → Neva-Miss Targeting)
+> - cooldown -25%
+> - Emission: count +4
+> **Tiers 4–5** (Spectre → Flying Fortress)
+> - cooldown -25%
+> - cooldown -25%
+> - Emission: count +4
+
+> [!info]- + Exploding Pineapple · 0-1-x
+> **Tier 1** (Sharper Darts)
 > - new AttackAirUnit (Attack): camo ✗ · attack Through Walls yes
 > - new Weapon: cooldown 1.68s
 > - new Emission: spread 360° · count 8
@@ -1035,38 +1029,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses CirclePattern
 > - loses FigureEightPattern (FigureEight)
 > - loses FigureEightPattern (FigureInfinite)
->
-> **0-2-1** vs 0-0-1
-> - new AttackAirUnit (Attack): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 1.68s
-> - new Emission: spread 360° · count 8
-> - new Projectile (MainProjectile): pierce 8
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Travel: speed 120 · lasts 1.4s
-> - new Bonus damage (Camo): +1 damage vs Camo
-> - new CirclePattern: display Count 30
-> - new FigureEightPattern (FigureEight): display Count 30 · use Tower Position yes
-> - new FigureEightPattern (FigureInfinite): rotated yes · display Count 30 · use Tower Position yes
-> - new AttackAirUnit (PineappleBombs): camo ✓ · range ∞
-> - new Weapon (PineappleWeapon): cooldown 1.6s
-> - new Projectile: pierce 1
-> - new Splits into: fraction 1
-> - new Projectile (Explosion): pierce 32
-> - new Lifetime: lasts 0.05s
-> - new Damage: damage 1 · can't damage Black
-> - new FallToGround: time To Take 2 · ground Offset 25
-> - new Lifetime: lasts 2s
-> - loses AttackAirUnit
-> - loses Weapon
-> - loses Emission
-> - loses Projectile (MainProjectile)
-> - loses Damage
-> - loses Travel
-> - loses CirclePattern
-> - loses FigureEightPattern (FigureEight)
-> - loses FigureEightPattern (FigureInfinite)
->
-> **0-1-2** vs 0-0-2
+> **Tier 2** (Centered Path)
 > - new AttackAirUnit (Attack): camo ✗ · attack Through Walls yes
 > - new Weapon: cooldown 1.68s
 > - new Emission: spread 360° · count 8
@@ -1096,40 +1059,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses FigureEightPattern (FigureEight)
 > - loses FigureEightPattern (FigureInfinite)
 > - loses CenterElipsePattern
->
-> **0-2-2** vs 0-0-2
-> - new AttackAirUnit (Attack): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 1.68s
-> - new Emission: spread 360° · count 8
-> - new Projectile (MainProjectile): pierce 8
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Travel: speed 120 · lasts 1.4s
-> - new Bonus damage (Camo): +1 damage vs Camo
-> - new CirclePattern: display Count 30
-> - new FigureEightPattern (FigureEight): display Count 30 · use Tower Position yes
-> - new FigureEightPattern (FigureInfinite): rotated yes · display Count 30 · use Tower Position yes
-> - new CenterElipsePattern: width Radius 90 · height Radius 90 · display Count 30 · can Select Point yes
-> - new AttackAirUnit (PineappleBombs): camo ✓ · range ∞
-> - new Weapon (PineappleWeapon): cooldown 1.6s
-> - new Projectile: pierce 1
-> - new Splits into: fraction 1
-> - new Projectile (Explosion): pierce 32
-> - new Lifetime: lasts 0.05s
-> - new Damage: damage 1 · can't damage Black
-> - new FallToGround: time To Take 2 · ground Offset 25
-> - new Lifetime: lasts 2s
-> - loses AttackAirUnit
-> - loses Weapon
-> - loses Emission
-> - loses Projectile (MainProjectile)
-> - loses Damage
-> - loses Travel
-> - loses CirclePattern
-> - loses FigureEightPattern (FigureEight)
-> - loses FigureEightPattern (FigureInfinite)
-> - loses CenterElipsePattern
->
-> **0-1-3** vs 0-0-3
+> **Tier 3** (Neva-Miss Targeting)
 > - new AttackAirUnit (Attack): camo ✗ · attack Through Walls yes
 > - new Weapon: cooldown 1.68s
 > - new Emission: spread 360° · count 8
@@ -1161,42 +1091,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses FigureEightPattern (FigureEight)
 > - loses FigureEightPattern (FigureInfinite)
 > - loses CenterElipsePattern
->
-> **0-2-3** vs 0-0-3
-> - new AttackAirUnit (Attack): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 1.68s
-> - new Emission: spread 360° · count 8
-> - new Projectile (MainProjectile): pierce 8
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Travel: speed 180 · lasts 3.333s
-> - new Bonus damage (Camo): +1 damage vs Camo
-> - new AdoraTrackTarget: rotation 9 · minimum Speed 20 · maximum Speed 350 · acceleration 50 · accelerate In Angle 1 · start Decelerating If Angle Greater Than 30 · lasts 1s
-> - new CirclePattern: display Count 30
-> - new FigureEightPattern (FigureEight): display Count 30 · use Tower Position yes
-> - new FigureEightPattern (FigureInfinite): rotated yes · display Count 30 · use Tower Position yes
-> - new CenterElipsePattern: width Radius 90 · height Radius 90 · display Count 30 · can Select Point yes
-> - new AttackAirUnit (PineappleBombs): camo ✓ · range ∞
-> - new Weapon (PineappleWeapon): cooldown 1.6s
-> - new Projectile: pierce 1
-> - new Splits into: fraction 1
-> - new Projectile (Explosion): pierce 32
-> - new Lifetime: lasts 0.05s
-> - new Damage: damage 1 · can't damage Black
-> - new FallToGround: time To Take 2 · ground Offset 25
-> - new Lifetime: lasts 2s
-> - loses AttackAirUnit
-> - loses Weapon
-> - loses Emission
-> - loses Projectile (MainProjectile)
-> - loses Damage
-> - loses Travel
-> - loses AdoraTrackTarget
-> - loses CirclePattern
-> - loses FigureEightPattern (FigureEight)
-> - loses FigureEightPattern (FigureInfinite)
-> - loses CenterElipsePattern
->
-> **0-1-4** vs 0-0-4
+> **Tier 4** (Spectre)
 > - Projectile (BombExplosion): pierce +10 (20→30)
 > - new AttackAirUnit (PineappleBombs): camo ✓ · range ∞
 > - new Weapon (PineappleWeapon): cooldown 1.6s
@@ -1207,8 +1102,113 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Damage: damage 1 · can't damage Black
 > - new FallToGround: time To Take 2 · ground Offset 25
 > - new Lifetime: lasts 2s
->
-> **0-2-4** vs 0-0-4
+> **Tier 5** (Flying Fortress)
+> - Projectile (BombExplosion): pierce +15 (30→45)
+> - new AttackAirUnit (PineappleBombs): camo ✓ · range ∞
+> - new Weapon (PineappleWeapon): cooldown 1.6s
+> - new Projectile: pierce 1
+> - new Splits into: fraction 1
+> - new Projectile (Explosion): pierce 32
+> - new Lifetime: lasts 0.05s
+> - new Damage: damage 1 · can't damage Black
+> - new FallToGround: time To Take 2 · ground Offset 25
+> - new Lifetime: lasts 2s
+
+> [!info]- + Spy Plane · 0-2-x
+> **Tier 1** (Sharper Darts)
+> - new AttackAirUnit (Attack): camo ✓ · attack Through Walls yes
+> - new Weapon: cooldown 1.68s
+> - new Emission: spread 360° · count 8
+> - new Projectile (MainProjectile): pierce 8
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Travel: speed 120 · lasts 1.4s
+> - new Bonus damage (Camo): +1 damage vs Camo
+> - new CirclePattern: display Count 30
+> - new FigureEightPattern (FigureEight): display Count 30 · use Tower Position yes
+> - new FigureEightPattern (FigureInfinite): rotated yes · display Count 30 · use Tower Position yes
+> - new AttackAirUnit (PineappleBombs): camo ✓ · range ∞
+> - new Weapon (PineappleWeapon): cooldown 1.6s
+> - new Projectile: pierce 1
+> - new Splits into: fraction 1
+> - new Projectile (Explosion): pierce 32
+> - new Lifetime: lasts 0.05s
+> - new Damage: damage 1 · can't damage Black
+> - new FallToGround: time To Take 2 · ground Offset 25
+> - new Lifetime: lasts 2s
+> - loses AttackAirUnit
+> - loses Weapon
+> - loses Emission
+> - loses Projectile (MainProjectile)
+> - loses Damage
+> - loses Travel
+> - loses CirclePattern
+> - loses FigureEightPattern (FigureEight)
+> - loses FigureEightPattern (FigureInfinite)
+> **Tier 2** (Centered Path)
+> - new AttackAirUnit (Attack): camo ✓ · attack Through Walls yes
+> - new Weapon: cooldown 1.68s
+> - new Emission: spread 360° · count 8
+> - new Projectile (MainProjectile): pierce 8
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Travel: speed 120 · lasts 1.4s
+> - new Bonus damage (Camo): +1 damage vs Camo
+> - new CirclePattern: display Count 30
+> - new FigureEightPattern (FigureEight): display Count 30 · use Tower Position yes
+> - new FigureEightPattern (FigureInfinite): rotated yes · display Count 30 · use Tower Position yes
+> - new CenterElipsePattern: width Radius 90 · height Radius 90 · display Count 30 · can Select Point yes
+> - new AttackAirUnit (PineappleBombs): camo ✓ · range ∞
+> - new Weapon (PineappleWeapon): cooldown 1.6s
+> - new Projectile: pierce 1
+> - new Splits into: fraction 1
+> - new Projectile (Explosion): pierce 32
+> - new Lifetime: lasts 0.05s
+> - new Damage: damage 1 · can't damage Black
+> - new FallToGround: time To Take 2 · ground Offset 25
+> - new Lifetime: lasts 2s
+> - loses AttackAirUnit
+> - loses Weapon
+> - loses Emission
+> - loses Projectile (MainProjectile)
+> - loses Damage
+> - loses Travel
+> - loses CirclePattern
+> - loses FigureEightPattern (FigureEight)
+> - loses FigureEightPattern (FigureInfinite)
+> - loses CenterElipsePattern
+> **Tier 3** (Neva-Miss Targeting)
+> - new AttackAirUnit (Attack): camo ✓ · attack Through Walls yes
+> - new Weapon: cooldown 1.68s
+> - new Emission: spread 360° · count 8
+> - new Projectile (MainProjectile): pierce 8
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Travel: speed 180 · lasts 3.333s
+> - new Bonus damage (Camo): +1 damage vs Camo
+> - new AdoraTrackTarget: rotation 9 · minimum Speed 20 · maximum Speed 350 · acceleration 50 · accelerate In Angle 1 · start Decelerating If Angle Greater Than 30 · lasts 1s
+> - new CirclePattern: display Count 30
+> - new FigureEightPattern (FigureEight): display Count 30 · use Tower Position yes
+> - new FigureEightPattern (FigureInfinite): rotated yes · display Count 30 · use Tower Position yes
+> - new CenterElipsePattern: width Radius 90 · height Radius 90 · display Count 30 · can Select Point yes
+> - new AttackAirUnit (PineappleBombs): camo ✓ · range ∞
+> - new Weapon (PineappleWeapon): cooldown 1.6s
+> - new Projectile: pierce 1
+> - new Splits into: fraction 1
+> - new Projectile (Explosion): pierce 32
+> - new Lifetime: lasts 0.05s
+> - new Damage: damage 1 · can't damage Black
+> - new FallToGround: time To Take 2 · ground Offset 25
+> - new Lifetime: lasts 2s
+> - loses AttackAirUnit
+> - loses Weapon
+> - loses Emission
+> - loses Projectile (MainProjectile)
+> - loses Damage
+> - loses Travel
+> - loses AdoraTrackTarget
+> - loses CirclePattern
+> - loses FigureEightPattern (FigureEight)
+> - loses FigureEightPattern (FigureInfinite)
+> - loses CenterElipsePattern
+> **Tier 4** (Spectre)
 > - AttackAirUnit (SpectreAttack): camo ✓
 > - Bonus damage (Camo): +6 damage vs Camo
 > - Projectile (BombExplosion): pierce +10 (20→30)
@@ -1224,20 +1224,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new FallToGround: time To Take 2 · ground Offset 25
 > - new Lifetime: lasts 2s
 > - AttackAirUnit (Attack): camo ✓
->
-> **0-1-5** vs 0-0-5
-> - Projectile (BombExplosion): pierce +15 (30→45)
-> - new AttackAirUnit (PineappleBombs): camo ✓ · range ∞
-> - new Weapon (PineappleWeapon): cooldown 1.6s
-> - new Projectile: pierce 1
-> - new Splits into: fraction 1
-> - new Projectile (Explosion): pierce 32
-> - new Lifetime: lasts 0.05s
-> - new Damage: damage 1 · can't damage Black
-> - new FallToGround: time To Take 2 · ground Offset 25
-> - new Lifetime: lasts 2s
->
-> **0-2-5** vs 0-0-5
+> **Tier 5** (Flying Fortress)
 > - AttackAirUnit (SpectreAttack): camo ✓
 > - Bonus damage (Camo): +6 damage vs Camo
 > - Projectile (BombExplosion): pierce +15 (30→45)
@@ -1256,11 +1243,18 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Lifetime: lasts 2s
 > - AttackAirUnit (Attack): camo ✓
 
+%% col-end %%
+
 ## Paragon
 
+%% col-start %%
+%% col-break:78 %%
 **Goliath Doomship** · **$900,000** · E $765,000 · H $972,000 · I $1,080,000
 *A flying shadow of darkness spells Bloon obliteration.*
 Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.
+%% col-break:22 %%
+![[BTD6 Monkey Ace Paragon.png|180]]
+%% col-end %%
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 22

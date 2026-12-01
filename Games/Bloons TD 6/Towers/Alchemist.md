@@ -761,20 +761,32 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Larger Potions → Acidic Mixture Dip → Berserker Brew → Stronger Stimulant → Permanent Brew
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Stronger Acid (x-1-0) | + Perishing Potions (x-2-0) | + Faster Throwing (x-0-1) | + Acid Pool (x-0-2) |
-|---|---|---|---|---|
-| **1** Larger Potions | Applies to bloon: lifespan +0.5 (4.05→4.55)<br>Damage over time: interval -25% (2→1.5s) | Applies to bloon: lifespan +0.5 (4.05→4.55)<br>Damage over time: interval -25% (2→1.5s)<br>new Bonus damage (Moabs): +4 damage vs Moabs<br>new Bonus damage (Moabs,Fortified): +15 damage vs Moabs,Fortified · must Include All Tags yes<br>new RemoveBloonModifiers: cleanse Fortified yes · bloon Tag Exclude List Moabs | cooldown -20% (2→1.6s) | cooldown -20% (2→1.6s)<br>new AcidPoolEmission: always Pool On Count 5<br>new AcidPoolEmission #2: always Pool On Count 5<br>AcidPool: lifespan If Misses 6.95 |
-| **2** Acidic Mixture Dip | Applies to bloon: lifespan +0.5 (4.05→4.55)<br>Damage over time: interval -25% (2→1.5s) | Applies to bloon: lifespan +0.5 (4.05→4.55)<br>Damage over time: interval -25% (2→1.5s)<br>new Bonus damage (Moabs): +4 damage vs Moabs<br>new Bonus damage (Moabs,Fortified): +15 damage vs Moabs,Fortified · must Include All Tags yes<br>new RemoveBloonModifiers: cleanse Fortified yes · bloon Tag Exclude List Moabs<br>AcidicMixtureCheck: max Count +2 (10→12) | cooldown -20% (2→1.6s)<br>cooldown -20% (10→8s) | cooldown -20% (2→1.6s)<br>new AcidPoolEmission: always Pool On Count 5<br>new AcidPoolEmission #2: always Pool On Count 5<br>AcidPool: lifespan If Misses 6.95<br>cooldown -20% (10→8s) |
-| **3** Berserker Brew | Applies to bloon: lifespan +0.5 (4.05→4.55)<br>Damage over time: interval -25% (2→1.5s) | Applies to bloon: lifespan +0.5 (4.05→4.55)<br>Damage over time: interval -25% (2→1.5s)<br>new Bonus damage (Moabs): +4 damage vs Moabs<br>new Bonus damage (Moabs,Fortified): +15 damage vs Moabs,Fortified · must Include All Tags yes<br>new RemoveBloonModifiers: cleanse Fortified yes · bloon Tag Exclude List Moabs<br>*… +4 more, see below* | cooldown -20% (2→1.6s)<br>cooldown -20% (10→8s)<br>cooldown -20% (8→6.4s) | cooldown -20% (2→1.6s)<br>new AcidPoolEmission: always Pool On Count 5<br>new AcidPoolEmission #2: always Pool On Count 5<br>AcidPool: lifespan If Misses 6.95<br>cooldown -20% (10→8s)<br>cooldown -20% (8→6.4s) |
-| **4** Stronger Stimulant | Applies to bloon: lifespan +0.5 (4.05→4.55)<br>Damage over time: interval -25% (2→1.5s) | Applies to bloon: lifespan +0.5 (4.05→4.55)<br>Damage over time: interval -25% (2→1.5s)<br>new Bonus damage (Moabs): +4 damage vs Moabs<br>new Bonus damage (Moabs,Fortified): +15 damage vs Moabs,Fortified · must Include All Tags yes<br>new RemoveBloonModifiers: cleanse Fortified yes · bloon Tag Exclude List Moabs<br>*… +3 more, see below* | cooldown -20% (2→1.6s)<br>cooldown -20% (10→8s)<br>cooldown -20% (8→6.4s) | cooldown -20% (2→1.6s)<br>new AcidPoolEmission: always Pool On Count 5<br>new AcidPoolEmission #2: always Pool On Count 5<br>AcidPool: lifespan If Misses 6.95<br>cooldown -20% (10→8s)<br>cooldown -20% (8→6.4s) |
-| **5** Permanent Brew | Applies to bloon: lifespan +0.5 (4.05→4.55)<br>Damage over time: interval -25% (2→1.5s) | Applies to bloon: lifespan +0.5 (4.05→4.55)<br>Damage over time: interval -25% (2→1.5s)<br>new Bonus damage (Moabs): +4 damage vs Moabs<br>new Bonus damage (Moabs,Fortified): +15 damage vs Moabs,Fortified · must Include All Tags yes<br>new RemoveBloonModifiers: cleanse Fortified yes · bloon Tag Exclude List Moabs | cooldown -20% (2→1.6s)<br>cooldown -20% (10→8s)<br>cooldown -20% (8→6.4s) | cooldown -20% (2→1.6s)<br>new AcidPoolEmission: always Pool On Count 5<br>new AcidPoolEmission #2: always Pool On Count 5<br>AcidPool: lifespan If Misses 6.95<br>cooldown -20% (10→8s)<br>cooldown -20% (8→6.4s) |
+> [!info]- + Stronger Acid · x-1-0 · Applies to bloon: lifespan +0.5; Damage over time: interval -25%
+> **Tiers 1–5** (Larger Potions → Permanent Brew)
+> - Applies to bloon: lifespan +0.5
+> - Damage over time: interval -25%
 
-> [!abstract]- All changes of the long crosspaths · path 1
-> **3-2-0** vs 3-0-0
+> [!info]- + Perishing Potions · x-2-0
+> **Tier 1** (Larger Potions)
+> - Applies to bloon: lifespan +0.5 (4.05→4.55)
+> - Damage over time: interval -25% (2→1.5s)
+> - new Bonus damage (Moabs): +4 damage vs Moabs
+> - new Bonus damage (Moabs,Fortified): +15 damage vs Moabs,Fortified · must Include All Tags yes
+> - new RemoveBloonModifiers: cleanse Fortified yes · bloon Tag Exclude List Moabs
+> **Tier 2** (Acidic Mixture Dip)
+> - Applies to bloon: lifespan +0.5 (4.05→4.55)
+> - Damage over time: interval -25% (2→1.5s)
+> - new Bonus damage (Moabs): +4 damage vs Moabs
+> - new Bonus damage (Moabs,Fortified): +15 damage vs Moabs,Fortified · must Include All Tags yes
+> - new RemoveBloonModifiers: cleanse Fortified yes · bloon Tag Exclude List Moabs
+> - AcidicMixtureCheck: max Count +2 (10→12)
+> **Tier 3** (Berserker Brew)
 > - Applies to bloon: lifespan +0.5 (4.05→4.55)
 > - Damage over time: interval -25% (2→1.5s)
 > - new Bonus damage (Moabs): +4 damage vs Moabs
@@ -784,8 +796,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - AddBerserkerBrewToProjectile: cap +15 (25→40)
 > - AddBerserkerBrewToProjectile: lifespan +1 (5→6)
 > - BerserkerBrewCheck: max Count +15 (25→40)
->
-> **4-2-0** vs 4-0-0
+> **Tier 4** (Stronger Stimulant)
 > - Applies to bloon: lifespan +0.5 (4.05→4.55)
 > - Damage over time: interval -25% (2→1.5s)
 > - new Bonus damage (Moabs): +4 damage vs Moabs
@@ -794,19 +805,67 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - AcidicMixtureCheck: max Count +2 (10→12)
 > - AddBerserkerBrewToProjectile: lifespan +1 (12→13)
 > - BerserkerBrewCheck: max Count +15 (40→55)
+> **Tier 5** (Permanent Brew)
+> - Applies to bloon: lifespan +0.5 (4.05→4.55)
+> - Damage over time: interval -25% (2→1.5s)
+> - new Bonus damage (Moabs): +4 damage vs Moabs
+> - new Bonus damage (Moabs,Fortified): +15 damage vs Moabs,Fortified · must Include All Tags yes
+> - new RemoveBloonModifiers: cleanse Fortified yes · bloon Tag Exclude List Moabs
 
-### Path 2 · Stronger Acid → Perishing Potions → Unstable Concoction → Transforming Tonic → Total Transformation
+> [!info]- + Faster Throwing · x-0-1
+> **Tier 1** (Larger Potions)
+> - cooldown -20% (2→1.6s)
+> **Tier 2** (Acidic Mixture Dip)
+> - cooldown -20% (2→1.6s)
+> - cooldown -20% (10→8s)
+> **Tiers 3–5** (Berserker Brew → Permanent Brew)
+> - cooldown -20%
+> - cooldown -20%
+> - cooldown -20%
 
-| Tier | + Larger Potions (1-x-0) | + Acidic Mixture Dip (2-x-0) | + Faster Throwing (0-x-1) | + Acid Pool (0-x-2) |
-|---|---|---|---|---|
-| **1** Stronger Acid | Projectile (AcidSplash): pierce +5 (15→20)<br>AcidPool: radius If Misses +3.5 (7→10.5)<br>AcidPool: pierce +5 (5→10) | Projectile (AcidSplash): pierce +5 (15→20)<br>AcidPool: radius If Misses +3.5 (7→10.5)<br>AcidPool: pierce +5 (5→10)<br>new Attack (AcidicMixture): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 10s<br>*… +6 more, see below* | cooldown -20% (2→1.6s) | cooldown -20% (2→1.6s)<br>new AcidPoolEmission: always Pool On Count 5<br>AcidPool: lifespan If Misses 6.95 |
-| **2** Perishing Potions | Projectile (AcidSplash): pierce +5 (15→20)<br>AcidPool: radius If Misses +3.5 (7→10.5)<br>AcidPool: pierce +5 (5→10) | Projectile (AcidSplash): pierce +5 (15→20)<br>AcidPool: radius If Misses +3.5 (7→10.5)<br>AcidPool: pierce +5 (5→10)<br>new Attack (AcidicMixture): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 10s<br>*… +6 more, see below* | cooldown -20% (2→1.6s) | cooldown -20% (2→1.6s)<br>new AcidPoolEmission: always Pool On Count 5<br>new AcidPoolEmission #2: always Pool On Count 5<br>AcidPool: lifespan If Misses 6.95 |
-| **3** Unstable Concoction | Projectile (AcidSplash): pierce +5 (15→20)<br>AcidPool: radius If Misses +3.5 (7→10.5)<br>AcidPool: pierce +5 (5→10)<br>Projectile (UnstableSplash): pierce +1 (3→4)<br>loses FilterMutatedTarget | Projectile (AcidSplash): pierce +5 (15→20)<br>AcidPool: radius If Misses +3.5 (7→10.5)<br>AcidPool: pierce +5 (5→10)<br>new Attack (AcidicMixture): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 10s<br>*… +8 more, see below* | cooldown -20% (2→1.6s)<br>cooldown -20% (6→4.8s)<br>loses FilterMutatedTarget | cooldown -20% (2→1.6s)<br>new AcidPoolEmission: always Pool On Count 5<br>new AcidPoolEmission #2: always Pool On Count 5<br>AcidPool: lifespan If Misses 6.95<br>cooldown -20% (6→4.8s)<br>loses FilterMutatedTarget |
-| **4** Transforming Tonic | Projectile (AcidSplash): pierce +5 (15→20)<br>AcidPool: radius If Misses +3.5 (7→10.5)<br>AcidPool: pierce +5 (5→10)<br>Projectile (UnstableSplash): pierce +1 (3→4)<br>Projectile (Transformed Projectile): pierce +3 (6→9) | Projectile (AcidSplash): pierce +5 (15→20)<br>AcidPool: radius If Misses +3.5 (7→10.5)<br>AcidPool: pierce +5 (5→10)<br>new Attack (AcidicMixture): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 10s<br>*… +8 more, see below* | cooldown -20% (2→1.6s)<br>cooldown -20% (6→4.8s)<br>Weapon (Transformed Weapon): cooldown -20% (0.03→0.024s) | cooldown -20% (2→1.6s)<br>new AcidPoolEmission: always Pool On Count 5<br>new AcidPoolEmission #2: always Pool On Count 5<br>AcidPool: lifespan If Misses 6.95<br>cooldown -20% (6→4.8s)<br>Weapon (Transformed Weapon): cooldown -20% (0.03→0.024s) |
-| **5** Total Transformation | Projectile (AcidSplash): pierce +5 (15→20)<br>AcidPool: radius If Misses +3.5 (7→10.5)<br>AcidPool: pierce +5 (5→10)<br>Projectile (UnstableSplash): pierce +1 (3→4)<br>Projectile (Transformed Projectile): pierce +3 (6→9) | Projectile (AcidSplash): pierce +5 (15→20)<br>AcidPool: radius If Misses +3.5 (7→10.5)<br>AcidPool: pierce +5 (5→10)<br>new Attack (AcidicMixture): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 10s<br>*… +8 more, see below* | cooldown -20% (2→1.6s)<br>cooldown -20% (6→4.8s)<br>Weapon (Transformed Weapon): cooldown -20% (0.03→0.024s) | cooldown -20% (2→1.6s)<br>new AcidPoolEmission: always Pool On Count 5<br>new AcidPoolEmission #2: always Pool On Count 5<br>AcidPool: lifespan If Misses 6.95<br>cooldown -20% (6→4.8s)<br>Weapon (Transformed Weapon): cooldown -20% (0.03→0.024s) |
+> [!info]- + Acid Pool · x-0-2
+> **Tier 1** (Larger Potions)
+> - cooldown -20% (2→1.6s)
+> - new AcidPoolEmission: always Pool On Count 5
+> - new AcidPoolEmission #2: always Pool On Count 5
+> - AcidPool: lifespan If Misses 6.95
+> **Tier 2** (Acidic Mixture Dip)
+> - cooldown -20% (2→1.6s)
+> - new AcidPoolEmission: always Pool On Count 5
+> - new AcidPoolEmission #2: always Pool On Count 5
+> - AcidPool: lifespan If Misses 6.95
+> - cooldown -20% (10→8s)
+> **Tiers 3–5** (Berserker Brew → Permanent Brew)
+> - cooldown -20%
+> - new AcidPoolEmission: always Pool On Count 5
+> - new AcidPoolEmission #2: always Pool On Count 5
+> - AcidPool: lifespan If Misses 6.95
+> - cooldown -20%
+> - cooldown -20%
 
-> [!abstract]- All changes of the long crosspaths · path 2
-> **2-1-0** vs 0-1-0
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
+
+> [!info]- + Larger Potions · 1-x-0
+> **Tiers 1–2** (Stronger Acid → Perishing Potions)
+> - Projectile (AcidSplash): pierce +5
+> - AcidPool: radius If Misses +3.5
+> - AcidPool: pierce +5
+> **Tier 3** (Unstable Concoction)
+> - Projectile (AcidSplash): pierce +5 (15→20)
+> - AcidPool: radius If Misses +3.5 (7→10.5)
+> - AcidPool: pierce +5 (5→10)
+> - Projectile (UnstableSplash): pierce +1 (3→4)
+> - loses FilterMutatedTarget
+> **Tiers 4–5** (Transforming Tonic → Total Transformation)
+> - Projectile (AcidSplash): pierce +5
+> - AcidPool: radius If Misses +3.5
+> - AcidPool: pierce +5
+> - Projectile (UnstableSplash): pierce +1
+> - Projectile (Transformed Projectile): pierce +3
+
+> [!info]- + Acidic Mixture Dip · 2-x-0
+> **Tier 1** (Stronger Acid)
 > - Projectile (AcidSplash): pierce +5 (15→20)
 > - AcidPool: radius If Misses +3.5 (7→10.5)
 > - AcidPool: pierce +5 (5→10)
@@ -818,8 +877,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Bonus damage (Ceramic): +1 damage vs Ceramic
 > - new Bonus damage (Moabs): +1 damage vs Moabs
 > - new Bonus damage (Lead,Fortified): +1 damage vs Lead,Fortified · must Include All Tags yes
->
-> **2-2-0** vs 0-2-0
+> **Tier 2** (Perishing Potions)
 > - Projectile (AcidSplash): pierce +5 (15→20)
 > - AcidPool: radius If Misses +3.5 (7→10.5)
 > - AcidPool: pierce +5 (5→10)
@@ -831,8 +889,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Bonus damage (Ceramic): +1 damage vs Ceramic
 > - new Bonus damage (Moabs): +1 damage vs Moabs
 > - new Bonus damage (Lead,Fortified): +1 damage vs Lead,Fortified · must Include All Tags yes
->
-> **2-3-0** vs 0-3-0
+> **Tier 3** (Unstable Concoction)
 > - Projectile (AcidSplash): pierce +5 (15→20)
 > - AcidPool: radius If Misses +3.5 (7→10.5)
 > - AcidPool: pierce +5 (5→10)
@@ -846,11 +903,10 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Bonus damage (Lead,Fortified): +1 damage vs Lead,Fortified · must Include All Tags yes
 > - Projectile (UnstableSplash): pierce +1 (3→4)
 > - loses FilterMutatedTarget
->
-> **2-4-0** vs 0-4-0
-> - Projectile (AcidSplash): pierce +5 (15→20)
-> - AcidPool: radius If Misses +3.5 (7→10.5)
-> - AcidPool: pierce +5 (5→10)
+> **Tiers 4–5** (Transforming Tonic → Total Transformation)
+> - Projectile (AcidSplash): pierce +5
+> - AcidPool: radius If Misses +3.5
+> - AcidPool: pierce +5
 > - new Attack (AcidicMixture): camo ✓ · attack Through Walls yes
 > - new Weapon: cooldown 10s
 > - new Projectile: pierce 1
@@ -859,39 +915,72 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Bonus damage (Ceramic): +1 damage vs Ceramic
 > - new Bonus damage (Moabs): +1 damage vs Moabs
 > - new Bonus damage (Lead,Fortified): +1 damage vs Lead,Fortified · must Include All Tags yes
-> - Projectile (UnstableSplash): pierce +1 (3→4)
-> - Projectile (Transformed Projectile): pierce +3 (6→9)
->
-> **2-5-0** vs 0-5-0
+> - Projectile (UnstableSplash): pierce +1
+> - Projectile (Transformed Projectile): pierce +3
+
+> [!info]- + Faster Throwing · 0-x-1
+> **Tiers 1–2** (Stronger Acid → Perishing Potions)
+> - cooldown -20%
+> **Tier 3** (Unstable Concoction)
+> - cooldown -20% (2→1.6s)
+> - cooldown -20% (6→4.8s)
+> - loses FilterMutatedTarget
+> **Tiers 4–5** (Transforming Tonic → Total Transformation)
+> - cooldown -20%
+> - cooldown -20%
+> - Weapon (Transformed Weapon): cooldown -20%
+
+> [!info]- + Acid Pool · 0-x-2
+> **Tier 1** (Stronger Acid)
+> - cooldown -20% (2→1.6s)
+> - new AcidPoolEmission: always Pool On Count 5
+> - AcidPool: lifespan If Misses 6.95
+> **Tier 2** (Perishing Potions)
+> - cooldown -20% (2→1.6s)
+> - new AcidPoolEmission: always Pool On Count 5
+> - new AcidPoolEmission #2: always Pool On Count 5
+> - AcidPool: lifespan If Misses 6.95
+> **Tier 3** (Unstable Concoction)
+> - cooldown -20% (2→1.6s)
+> - new AcidPoolEmission: always Pool On Count 5
+> - new AcidPoolEmission #2: always Pool On Count 5
+> - AcidPool: lifespan If Misses 6.95
+> - cooldown -20% (6→4.8s)
+> - loses FilterMutatedTarget
+> **Tiers 4–5** (Transforming Tonic → Total Transformation)
+> - cooldown -20%
+> - new AcidPoolEmission: always Pool On Count 5
+> - new AcidPoolEmission #2: always Pool On Count 5
+> - AcidPool: lifespan If Misses 6.95
+> - cooldown -20%
+> - Weapon (Transformed Weapon): cooldown -20%
+
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
+
+> [!info]- + Larger Potions · 1-0-x
+> **Tiers 1–3** (Faster Throwing → Lead to Gold)
+> - Projectile (AcidSplash): pierce +5
+> - AcidPool: radius If Misses +3.5
+> - AcidPool: pierce +5
+> **Tier 4** (Rubber to Gold)
 > - Projectile (AcidSplash): pierce +5 (15→20)
 > - AcidPool: radius If Misses +3.5 (7→10.5)
 > - AcidPool: pierce +5 (5→10)
-> - new Attack (AcidicMixture): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 10s
-> - new Projectile: pierce 1
-> - new AddAcidicMixtureToProjectile: cap 30
-> - new AcidicMixtureCheck: max Count 12
-> - new Bonus damage (Ceramic): +1 damage vs Ceramic
-> - new Bonus damage (Moabs): +1 damage vs Moabs
-> - new Bonus damage (Lead,Fortified): +1 damage vs Lead,Fortified · must Include All Tags yes
-> - Projectile (UnstableSplash): pierce +1 (3→4)
-> - Projectile (Transformed Projectile): pierce +3 (6→9)
-
-### Path 3 · Faster Throwing → Acid Pool → Lead to Gold → Rubber to Gold → Bloon Master Alchemist
-
-| Tier | + Larger Potions (1-0-x) | + Acidic Mixture Dip (2-0-x) | + Stronger Acid (0-1-x) | + Perishing Potions (0-2-x) |
-|---|---|---|---|---|
-| **1** Faster Throwing | Projectile (AcidSplash): pierce +5 (15→20)<br>AcidPool: radius If Misses +3.5 (7→10.5)<br>AcidPool: pierce +5 (5→10) | Projectile (AcidSplash): pierce +5 (15→20)<br>AcidPool: radius If Misses +3.5 (7→10.5)<br>AcidPool: pierce +5 (5→10)<br>new Attack (AcidicMixture): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 8s<br>*… +6 more, see below* | Applies to bloon: lifespan +0.5 (4.05→4.55)<br>Damage over time: interval -25% (2→1.5s) | Applies to bloon: lifespan +0.5 (4.05→4.55)<br>Damage over time: interval -25% (2→1.5s)<br>new Bonus damage (Moabs): +4 damage vs Moabs<br>new Bonus damage (Moabs,Fortified): +15 damage vs Moabs,Fortified · must Include All Tags yes<br>new RemoveBloonModifiers: cleanse Fortified yes · bloon Tag Exclude List Moabs |
-| **2** Acid Pool | Projectile (AcidSplash): pierce +5 (15→20)<br>AcidPool: radius If Misses +3.5 (7→10.5)<br>AcidPool: pierce +5 (5→10) | Projectile (AcidSplash): pierce +5 (15→20)<br>AcidPool: radius If Misses +3.5 (7→10.5)<br>AcidPool: pierce +5 (5→10)<br>new Attack (AcidicMixture): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 8s<br>*… +6 more, see below* | Applies to bloon: lifespan +0.5 (4.05→4.55)<br>Damage over time: interval -25% (2→1.5s)<br>loses AcidPoolEmission #2 | Applies to bloon: lifespan +0.5 (4.05→4.55)<br>Damage over time: interval -25% (2→1.5s)<br>new Bonus damage (Moabs): +4 damage vs Moabs<br>new Bonus damage (Moabs,Fortified): +15 damage vs Moabs,Fortified · must Include All Tags yes<br>new RemoveBloonModifiers: cleanse Fortified yes · bloon Tag Exclude List Moabs |
-| **3** Lead to Gold | Projectile (AcidSplash): pierce +5 (15→20)<br>AcidPool: radius If Misses +3.5 (7→10.5)<br>AcidPool: pierce +5 (5→10) | Projectile (AcidSplash): pierce +5 (15→20)<br>AcidPool: radius If Misses +3.5 (7→10.5)<br>AcidPool: pierce +5 (5→10)<br>new Attack (AcidicMixture): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 8s<br>*… +6 more, see below* | Applies to bloon: lifespan +0.5 (4.05→4.55)<br>Damage over time: interval -25% (2→1.5s) | Applies to bloon: lifespan +0.5 (4.05→4.55)<br>Damage over time: interval -25% (2→1.5s)<br>new Bonus damage (Moabs): +4 damage vs Moabs<br>new Bonus damage (Moabs,Fortified): +15 damage vs Moabs,Fortified · must Include All Tags yes<br>new RemoveBloonModifiers: cleanse Fortified yes · bloon Tag Exclude List Moabs |
-| **4** Rubber to Gold | Projectile (AcidSplash): pierce +5 (15→20)<br>AcidPool: radius If Misses +3.5 (7→10.5)<br>AcidPool: pierce +5 (5→10)<br>Projectile (RubberSplash): pierce +5 (15→20)<br>new FilterMutatedTarget (rubberfilter): mutation Ids RubberToGold<br>loses FilterMutatedTarget | Projectile (AcidSplash): pierce +5 (15→20)<br>AcidPool: radius If Misses +3.5 (7→10.5)<br>AcidPool: pierce +5 (5→10)<br>new Attack (AcidicMixture): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 8s<br>*… +9 more, see below* | Applies to bloon: lifespan +0.5 (4.05→4.55)<br>Damage over time: interval -25% (2→1.5s)<br>new FilterMutatedTarget (rubberfilter): mutation Ids RubberToGold<br>loses FilterMutatedTarget | Applies to bloon: lifespan +0.5 (4.05→4.55)<br>Damage over time: interval -25% (2→1.5s)<br>new Bonus damage (Moabs): +4 damage vs Moabs<br>new Bonus damage (Moabs,Fortified): +15 damage vs Moabs,Fortified · must Include All Tags yes<br>new RemoveBloonModifiers: cleanse Fortified yes · bloon Tag Exclude List Moabs<br>*… +2 more, see below* |
-| **5** Bloon Master Alchemist | Projectile (AcidSplash): pierce +5 (15→20)<br>AcidPool: radius If Misses +3.5 (7→10.5)<br>AcidPool: pierce +5 (5→10)<br>Projectile (RubberSplash): pierce +5 (15→20) | Projectile (AcidSplash): pierce +5 (15→20)<br>AcidPool: radius If Misses +3.5 (7→10.5)<br>AcidPool: pierce +5 (5→10)<br>new Attack (AcidicMixture): camo ✓ · attack Through Walls yes<br>new Weapon: cooldown 8s<br>*… +7 more, see below* | Applies to bloon: lifespan +0.5 (4.05→4.55)<br>Damage over time: interval -25% (2→1.5s) | Applies to bloon: lifespan +0.5 (4.05→4.55)<br>Damage over time: interval -25% (2→1.5s)<br>new Bonus damage (Moabs): +4 damage vs Moabs<br>new Bonus damage (Moabs,Fortified): +15 damage vs Moabs,Fortified · must Include All Tags yes<br>new RemoveBloonModifiers: cleanse Fortified yes · bloon Tag Exclude List Moabs |
-
-> [!abstract]- All changes of the long crosspaths · path 3
-> **2-0-1** vs 0-0-1
+> - Projectile (RubberSplash): pierce +5 (15→20)
+> - new FilterMutatedTarget (rubberfilter): mutation Ids RubberToGold
+> - loses FilterMutatedTarget
+> **Tier 5** (Bloon Master Alchemist)
 > - Projectile (AcidSplash): pierce +5 (15→20)
 > - AcidPool: radius If Misses +3.5 (7→10.5)
 > - AcidPool: pierce +5 (5→10)
+> - Projectile (RubberSplash): pierce +5 (15→20)
+
+> [!info]- + Acidic Mixture Dip · 2-0-x
+> **Tiers 1–3** (Faster Throwing → Lead to Gold)
+> - Projectile (AcidSplash): pierce +5
+> - AcidPool: radius If Misses +3.5
+> - AcidPool: pierce +5
 > - new Attack (AcidicMixture): camo ✓ · attack Through Walls yes
 > - new Weapon: cooldown 8s
 > - new Projectile: pierce 1
@@ -900,34 +989,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Bonus damage (Ceramic): +1 damage vs Ceramic
 > - new Bonus damage (Moabs): +1 damage vs Moabs
 > - new Bonus damage (Lead,Fortified): +1 damage vs Lead,Fortified · must Include All Tags yes
->
-> **2-0-2** vs 0-0-2
-> - Projectile (AcidSplash): pierce +5 (15→20)
-> - AcidPool: radius If Misses +3.5 (7→10.5)
-> - AcidPool: pierce +5 (5→10)
-> - new Attack (AcidicMixture): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 8s
-> - new Projectile: pierce 1
-> - new AddAcidicMixtureToProjectile: cap 30
-> - new AcidicMixtureCheck: max Count 10
-> - new Bonus damage (Ceramic): +1 damage vs Ceramic
-> - new Bonus damage (Moabs): +1 damage vs Moabs
-> - new Bonus damage (Lead,Fortified): +1 damage vs Lead,Fortified · must Include All Tags yes
->
-> **2-0-3** vs 0-0-3
-> - Projectile (AcidSplash): pierce +5 (15→20)
-> - AcidPool: radius If Misses +3.5 (7→10.5)
-> - AcidPool: pierce +5 (5→10)
-> - new Attack (AcidicMixture): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 8s
-> - new Projectile: pierce 1
-> - new AddAcidicMixtureToProjectile: cap 30
-> - new AcidicMixtureCheck: max Count 10
-> - new Bonus damage (Ceramic): +1 damage vs Ceramic
-> - new Bonus damage (Moabs): +1 damage vs Moabs
-> - new Bonus damage (Lead,Fortified): +1 damage vs Lead,Fortified · must Include All Tags yes
->
-> **2-0-4** vs 0-0-4
+> **Tier 4** (Rubber to Gold)
 > - Projectile (AcidSplash): pierce +5 (15→20)
 > - AcidPool: radius If Misses +3.5 (7→10.5)
 > - AcidPool: pierce +5 (5→10)
@@ -942,8 +1004,48 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - Projectile (RubberSplash): pierce +5 (15→20)
 > - new FilterMutatedTarget (rubberfilter): mutation Ids RubberToGold
 > - loses FilterMutatedTarget
->
-> **0-2-4** vs 0-0-4
+> **Tier 5** (Bloon Master Alchemist)
+> - Projectile (AcidSplash): pierce +5 (15→20)
+> - AcidPool: radius If Misses +3.5 (7→10.5)
+> - AcidPool: pierce +5 (5→10)
+> - new Attack (AcidicMixture): camo ✓ · attack Through Walls yes
+> - new Weapon: cooldown 8s
+> - new Projectile: pierce 1
+> - new AddAcidicMixtureToProjectile: cap 30
+> - new AcidicMixtureCheck: max Count 10
+> - new Bonus damage (Ceramic): +1 damage vs Ceramic
+> - new Bonus damage (Moabs): +1 damage vs Moabs
+> - new Bonus damage (Lead,Fortified): +1 damage vs Lead,Fortified · must Include All Tags yes
+> - Projectile (RubberSplash): pierce +5 (15→20)
+
+> [!info]- + Stronger Acid · 0-1-x
+> **Tier 1** (Faster Throwing)
+> - Applies to bloon: lifespan +0.5 (4.05→4.55)
+> - Damage over time: interval -25% (2→1.5s)
+> **Tier 2** (Acid Pool)
+> - Applies to bloon: lifespan +0.5 (4.05→4.55)
+> - Damage over time: interval -25% (2→1.5s)
+> - loses AcidPoolEmission #2
+> **Tier 3** (Lead to Gold)
+> - Applies to bloon: lifespan +0.5 (4.05→4.55)
+> - Damage over time: interval -25% (2→1.5s)
+> **Tier 4** (Rubber to Gold)
+> - Applies to bloon: lifespan +0.5 (4.05→4.55)
+> - Damage over time: interval -25% (2→1.5s)
+> - new FilterMutatedTarget (rubberfilter): mutation Ids RubberToGold
+> - loses FilterMutatedTarget
+> **Tier 5** (Bloon Master Alchemist)
+> - Applies to bloon: lifespan +0.5 (4.05→4.55)
+> - Damage over time: interval -25% (2→1.5s)
+
+> [!info]- + Perishing Potions · 0-2-x
+> **Tiers 1–3** (Faster Throwing → Lead to Gold)
+> - Applies to bloon: lifespan +0.5
+> - Damage over time: interval -25%
+> - new Bonus damage (Moabs): +4 damage vs Moabs
+> - new Bonus damage (Moabs,Fortified): +15 damage vs Moabs,Fortified · must Include All Tags yes
+> - new RemoveBloonModifiers: cleanse Fortified yes · bloon Tag Exclude List Moabs
+> **Tier 4** (Rubber to Gold)
 > - Applies to bloon: lifespan +0.5 (4.05→4.55)
 > - Damage over time: interval -25% (2→1.5s)
 > - new Bonus damage (Moabs): +4 damage vs Moabs
@@ -951,17 +1053,11 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new RemoveBloonModifiers: cleanse Fortified yes · bloon Tag Exclude List Moabs
 > - new FilterMutatedTarget (rubberfilter): mutation Ids RubberToGold
 > - loses FilterMutatedTarget
->
-> **2-0-5** vs 0-0-5
-> - Projectile (AcidSplash): pierce +5 (15→20)
-> - AcidPool: radius If Misses +3.5 (7→10.5)
-> - AcidPool: pierce +5 (5→10)
-> - new Attack (AcidicMixture): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 8s
-> - new Projectile: pierce 1
-> - new AddAcidicMixtureToProjectile: cap 30
-> - new AcidicMixtureCheck: max Count 10
-> - new Bonus damage (Ceramic): +1 damage vs Ceramic
-> - new Bonus damage (Moabs): +1 damage vs Moabs
-> - new Bonus damage (Lead,Fortified): +1 damage vs Lead,Fortified · must Include All Tags yes
-> - Projectile (RubberSplash): pierce +5 (15→20)
+> **Tier 5** (Bloon Master Alchemist)
+> - Applies to bloon: lifespan +0.5 (4.05→4.55)
+> - Damage over time: interval -25% (2→1.5s)
+> - new Bonus damage (Moabs): +4 damage vs Moabs
+> - new Bonus damage (Moabs,Fortified): +15 damage vs Moabs,Fortified · must Include All Tags yes
+> - new RemoveBloonModifiers: cleanse Fortified yes · bloon Tag Exclude List Moabs
+
+%% col-end %%

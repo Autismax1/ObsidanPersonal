@@ -831,20 +831,14 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Faster Shooting → Double Shot → Destroyer → Aircraft Carrier → Carrier Flagship
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Grape Shot (x-1-0) | + Hot Shot (x-2-0) | + Long Range (x-0-1) | + Crow's Nest (x-0-2) |
-|---|---|---|---|---|
-| **1** Faster Shooting | new Weapon (Weapon Grape Shot Primary): cooldown 1.012s<br>new Emission: spread 90° · count 5<br>new EmissionArcRotationOffTowerDirection: offset Rotation 90<br>new Projectile: pierce 1<br>new Damage: damage 1 · can't damage Lead, Frozen<br>*… +6 more, see below* | new Weapon (Weapon Grape Shot Primary): cooldown 1.012s<br>new Emission: spread 90° · count 5<br>new EmissionArcRotationOffTowerDirection: offset Rotation 90<br>new Projectile: pierce 1<br>new Damage: damage 1 · can't damage Purple<br>*… +8 more, see below* | range +11 (60→71)<br>pierce +2 (4→6)<br>speed +50 (200→250) | range +11 (60→71)<br>camo ✓<br>pierce +2 (4→6)<br>speed +50 (200→250) |
-| **2** Double Shot | new Weapon (Weapon Grape Shot Primary): cooldown 1.012s<br>new Emission: spread 90° · count 6<br>new EmissionArcRotationOffTowerDirection: offset Rotation 90<br>new Projectile: pierce 1<br>new Damage: damage 1 · can't damage Lead, Frozen<br>*… +6 more, see below* | new Weapon (Weapon Grape Shot Primary): cooldown 1.012s<br>new Emission: spread 90° · count 6<br>new EmissionArcRotationOffTowerDirection: offset Rotation 90<br>new Projectile: pierce 1<br>new Damage: damage 1 · can't damage Purple<br>*… +8 more, see below* | range +11 (60→71)<br>pierce +2 (4→6)<br>speed +50 (200→250) | range +11 (60→71)<br>camo ✓<br>pierce +2 (4→6)<br>speed +50 (200→250) |
-| **3** Destroyer | new Weapon (Weapon Grape Shot Primary): cooldown 0.2025s<br>new Emission: spread 90° · count 6<br>new EmissionArcRotationOffTowerDirection: offset Rotation 90<br>new Projectile: pierce 1<br>new Damage: damage 1 · can't damage Lead, Frozen<br>*… +6 more, see below* | new Weapon (Weapon Grape Shot Primary): cooldown 0.2025s<br>new Emission: spread 90° · count 6<br>new EmissionArcRotationOffTowerDirection: offset Rotation 90<br>new Projectile: pierce 1<br>new Damage: damage 1 · can't damage Purple<br>*… +8 more, see below* | range +11 (60→71)<br>pierce +2 (4→6)<br>speed +50 (200→250) | range +11 (60→71)<br>camo ✓<br>pierce +2 (4→6)<br>speed +50 (200→250) |
-| **4** Aircraft Carrier | new Weapon (Weapon Grape Shot Primary): cooldown 0.2025s<br>new Emission: spread 90° · count 6<br>new Projectile: pierce 1<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 200 · lasts 0.5s<br>*… +5 more, see below* | new Weapon (Weapon Grape Shot Primary): cooldown 0.2025s<br>new Emission: spread 90° · count 6<br>new Projectile: pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 200 · lasts 0.5s<br>*… +7 more, see below* | range +11 (60→71)<br>pierce +2 (4→6)<br>speed +50 (200→250)<br>lifespan −NaN (NaN→NaN) | range +11 (60→71)<br>camo ✓<br>pierce +2 (4→6)<br>speed +50 (200→250)<br>lifespan −NaN (NaN→NaN) |
-| **5** Carrier Flagship | new Weapon (Weapon Grape Shot Primary): cooldown 0.2025s<br>new Emission: spread 90° · count 6<br>new Projectile: pierce 1<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 200 · lasts 0.5s<br>*… +5 more, see below* | new Weapon (Weapon Grape Shot Primary): cooldown 0.2025s<br>new Emission: spread 90° · count 6<br>new Projectile: pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 200 · lasts 0.5s<br>*… +7 more, see below* | range +11 (60→71)<br>pierce +2 (7→9)<br>speed +50 (200→250)<br>lifespan −NaN (NaN→NaN) | range +11 (60→71)<br>camo ✓<br>pierce +2 (7→9)<br>speed +50 (200→250)<br>lifespan −NaN (NaN→NaN) |
-
-> [!abstract]- All changes of the long crosspaths · path 1
-> **1-1-0** vs 1-0-0
+> [!info]- + Grape Shot · x-1-0
+> **Tier 1** (Faster Shooting)
 > - new Weapon (Weapon Grape Shot Primary): cooldown 1.012s
 > - new Emission: spread 90° · count 5
 > - new EmissionArcRotationOffTowerDirection: offset Rotation 90
@@ -856,8 +850,44 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new EmissionArcRotationOffTowerDirection: offset Rotation -90
 > - new FireWhenAlternateWeaponIsReady: weapon Id 2
 > - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 57
->
-> **1-2-0** vs 1-0-0
+> **Tier 2** (Double Shot)
+> - new Weapon (Weapon Grape Shot Primary): cooldown 1.012s
+> - new Emission: spread 90° · count 6
+> - new EmissionArcRotationOffTowerDirection: offset Rotation 90
+> - new Projectile: pierce 1
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Travel: speed 200 · lasts 0.5s
+> - new FireAlternateWeapon: weapon Id 2
+> - new Weapon (Weapon Grape Shot Secondary): cooldown 0.05s
+> - new EmissionArcRotationOffTowerDirection: offset Rotation -90
+> - new FireWhenAlternateWeaponIsReady: weapon Id 2
+> - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 57
+> **Tier 3** (Destroyer)
+> - new Weapon (Weapon Grape Shot Primary): cooldown 0.2025s
+> - new Emission: spread 90° · count 6
+> - new EmissionArcRotationOffTowerDirection: offset Rotation 90
+> - new Projectile: pierce 1
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Travel: speed 200 · lasts 0.5s
+> - new FireAlternateWeapon: weapon Id 2
+> - new Weapon (Weapon Grape Shot Secondary): cooldown 0.05s
+> - new EmissionArcRotationOffTowerDirection: offset Rotation -90
+> - new FireWhenAlternateWeaponIsReady: weapon Id 2
+> - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 9
+> **Tiers 4–5** (Aircraft Carrier → Carrier Flagship)
+> - new Weapon (Weapon Grape Shot Primary): cooldown 0.2025s
+> - new Emission: spread 90° · count 6
+> - new Projectile: pierce 1
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Travel: speed 200 · lasts 0.5s
+> - new FireAlternateWeapon: weapon Id 2
+> - new Weapon (Weapon Grape Shot Secondary): cooldown 0.05s
+> - new FireWhenAlternateWeaponIsReady: weapon Id 2
+> - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 9
+> - lifespan −NaN
+
+> [!info]- + Hot Shot · x-2-0
+> **Tier 1** (Faster Shooting)
 > - new Weapon (Weapon Grape Shot Primary): cooldown 1.012s
 > - new Emission: spread 90° · count 5
 > - new EmissionArcRotationOffTowerDirection: offset Rotation 90
@@ -871,21 +901,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new EmissionArcRotationOffTowerDirection: offset Rotation -90
 > - new FireWhenAlternateWeaponIsReady: weapon Id 2
 > - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 57
->
-> **2-1-0** vs 2-0-0
-> - new Weapon (Weapon Grape Shot Primary): cooldown 1.012s
-> - new Emission: spread 90° · count 6
-> - new EmissionArcRotationOffTowerDirection: offset Rotation 90
-> - new Projectile: pierce 1
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Travel: speed 200 · lasts 0.5s
-> - new FireAlternateWeapon: weapon Id 2
-> - new Weapon (Weapon Grape Shot Secondary): cooldown 0.05s
-> - new EmissionArcRotationOffTowerDirection: offset Rotation -90
-> - new FireWhenAlternateWeaponIsReady: weapon Id 2
-> - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 57
->
-> **2-2-0** vs 2-0-0
+> **Tier 2** (Double Shot)
 > - new Weapon (Weapon Grape Shot Primary): cooldown 1.012s
 > - new Emission: spread 90° · count 6
 > - new EmissionArcRotationOffTowerDirection: offset Rotation 90
@@ -899,21 +915,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new EmissionArcRotationOffTowerDirection: offset Rotation -90
 > - new FireWhenAlternateWeaponIsReady: weapon Id 2
 > - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 57
->
-> **3-1-0** vs 3-0-0
-> - new Weapon (Weapon Grape Shot Primary): cooldown 0.2025s
-> - new Emission: spread 90° · count 6
-> - new EmissionArcRotationOffTowerDirection: offset Rotation 90
-> - new Projectile: pierce 1
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Travel: speed 200 · lasts 0.5s
-> - new FireAlternateWeapon: weapon Id 2
-> - new Weapon (Weapon Grape Shot Secondary): cooldown 0.05s
-> - new EmissionArcRotationOffTowerDirection: offset Rotation -90
-> - new FireWhenAlternateWeaponIsReady: weapon Id 2
-> - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 9
->
-> **3-2-0** vs 3-0-0
+> **Tier 3** (Destroyer)
 > - new Weapon (Weapon Grape Shot Primary): cooldown 0.2025s
 > - new Emission: spread 90° · count 6
 > - new EmissionArcRotationOffTowerDirection: offset Rotation 90
@@ -927,20 +929,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new EmissionArcRotationOffTowerDirection: offset Rotation -90
 > - new FireWhenAlternateWeaponIsReady: weapon Id 2
 > - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 9
->
-> **4-1-0** vs 4-0-0
-> - new Weapon (Weapon Grape Shot Primary): cooldown 0.2025s
-> - new Emission: spread 90° · count 6
-> - new Projectile: pierce 1
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Travel: speed 200 · lasts 0.5s
-> - new FireAlternateWeapon: weapon Id 2
-> - new Weapon (Weapon Grape Shot Secondary): cooldown 0.05s
-> - new FireWhenAlternateWeaponIsReady: weapon Id 2
-> - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 9
-> - lifespan −NaN (NaN→NaN)
->
-> **4-2-0** vs 4-0-0
+> **Tier 4** (Aircraft Carrier)
 > - new Weapon (Weapon Grape Shot Primary): cooldown 0.2025s
 > - new Emission: spread 90° · count 6
 > - new Projectile: pierce 1
@@ -953,20 +942,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new FireWhenAlternateWeaponIsReady: weapon Id 2
 > - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 9
 > - lifespan −NaN (NaN→NaN)
->
-> **5-1-0** vs 5-0-0
-> - new Weapon (Weapon Grape Shot Primary): cooldown 0.2025s
-> - new Emission: spread 90° · count 6
-> - new Projectile: pierce 1
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Travel: speed 200 · lasts 0.5s
-> - new FireAlternateWeapon: weapon Id 2
-> - new Weapon (Weapon Grape Shot Secondary): cooldown 0.05s
-> - new FireWhenAlternateWeaponIsReady: weapon Id 2
-> - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 9
-> - lifespan −NaN (NaN→NaN)
->
-> **5-2-0** vs 5-0-0
+> **Tier 5** (Carrier Flagship)
 > - new Weapon (Weapon Grape Shot Primary): cooldown 0.2025s
 > - new Emission: spread 90° · count 6
 > - new Projectile: pierce 1
@@ -980,40 +956,40 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 9
 > - lifespan −NaN (NaN→NaN)
 
-### Path 2 · Grape Shot → Hot Shot → Cannon Ship → Monkey Pirates → Pirate Lord
+> [!info]- + Long Range · x-0-1
+> **Tiers 1–3** (Faster Shooting → Destroyer)
+> - range +11
+> - pierce +2
+> - speed +50
+> **Tiers 4–5** (Aircraft Carrier → Carrier Flagship)
+> - range +11
+> - pierce +2
+> - speed +50
+> - lifespan −NaN
 
-| Tier | + Faster Shooting (1-x-0) | + Double Shot (2-x-0) | + Long Range (0-x-1) | + Crow's Nest (0-x-2) |
-|---|---|---|---|---|
-| **1** Grape Shot | cooldown -25% (1→0.75s)<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −15 (56→41)<br>Weapon (Weapon Grape Shot Primary): cooldown -25% (1.35→1.012s)<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −20 (77→57) | cooldown -25% (1→0.75s)<br>new ParallelEmission: spread Length 3 · count 2 · offset Start -1.5<br>new EmissionRotationOffTowerDirection: offset Rotation 90<br>new EmissionRotationOffTowerDirection: offset Rotation -90<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −15 (56→41)<br>*… +4 more, see below* | range +11 (60→71)<br>pierce +2 (4→6)<br>speed +50 (200→250)<br>pierce +1 (1→2) | range +11 (60→71)<br>camo ✓<br>pierce +2 (4→6)<br>speed +50 (200→250)<br>pierce +1 (1→2) |
-| **2** Hot Shot | cooldown -25% (1→0.75s)<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −15 (56→41)<br>Weapon (Weapon Grape Shot Primary): cooldown -25% (1.35→1.012s)<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −20 (77→57) | cooldown -25% (1→0.75s)<br>new ParallelEmission: spread Length 3 · count 2 · offset Start -1.5<br>new EmissionRotationOffTowerDirection: offset Rotation 90<br>new EmissionRotationOffTowerDirection: offset Rotation -90<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −15 (56→41)<br>*… +4 more, see below* | range +11 (60→71)<br>pierce +2 (4→6)<br>speed +50 (200→250)<br>pierce +1 (1→2) | range +11 (60→71)<br>camo ✓<br>pierce +2 (4→6)<br>speed +50 (200→250)<br>pierce +1 (1→2) |
-| **3** Cannon Ship | Weapon (Weapon Grape Shot Primary): cooldown -25% (1.35→1.012s)<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −20 (77→57)<br>Weapon (Weapon Cannon Primary): cooldown -25% (1.3→0.975s)<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −20 (75→55)<br>loses Weapon (Weapon Secondary)<br>*… +6 more, see below* | Weapon (Weapon Grape Shot Primary): cooldown -25% (1.35→1.012s)<br>Emission: count +1 (5→6)<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −20 (77→57)<br>Weapon (Weapon Cannon Primary): cooldown -25% (1.3→0.975s)<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −20 (75→55)<br>*… +7 more, see below* | range +11 (60→71)<br>pierce +1 (1→2)<br>speed +50 (200→250)<br>Projectile (Explosion): pierce +10 (20→30)<br>Projectile (Frag): max pierce +1 (1→2)<br>*… +8 more, see below* | range +11 (60→71)<br>camo ✓<br>pierce +1 (1→2)<br>speed +50 (200→250)<br>Projectile (Explosion): pierce +10 (20→30)<br>*… +9 more, see below* |
-| **4** Monkey Pirates | Weapon (Weapon Grape Shot Primary): cooldown -25% (1.35→1.012s)<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −20 (77→57)<br>Weapon (Weapon Cannon Arc Primary): cooldown -25% (1.3→0.975s) | Weapon (Weapon Grape Shot Primary): cooldown -25% (1.35→1.012s)<br>Emission: count +1 (5→6)<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −20 (77→57)<br>Weapon (Weapon Cannon Arc Primary): cooldown -25% (1.3→0.975s) | range +11 (60→71)<br>pierce +1 (1→2)<br>speed +50 (200→250)<br>Projectile (Explosion): pierce +10 (20→30)<br>Projectile (Frag): max pierce +1 (1→2)<br>Projectile (Frag): pierce +1 (1→2) | range +11 (60→71)<br>camo ✓<br>pierce +1 (1→2)<br>speed +50 (200→250)<br>Projectile (Explosion): pierce +10 (20→30)<br>*… +3 more, see below* |
-| **5** Pirate Lord | Weapon (Weapon Grape Shot Primary): cooldown -25% (0.8775→0.6581s)<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −13 (49→36)<br>Weapon (Weapon Cannon Arc Primary): cooldown -25% (0.845→0.6338s) | Weapon (Weapon Grape Shot Primary): cooldown -25% (0.8775→0.6581s)<br>Emission: count +1 (5→6)<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −13 (49→36)<br>Weapon (Weapon Cannon Arc Primary): cooldown -25% (0.845→0.6338s) | range +11 (60→71)<br>pierce +1 (1→2)<br>speed +50 (200→250)<br>Projectile (Explosion): pierce +10 (20→30)<br>Projectile (Frag): max pierce +1 (1→2)<br>Projectile (Frag): pierce +1 (1→2) | range +11 (60→71)<br>camo ✓<br>pierce +1 (1→2)<br>speed +50 (200→250)<br>Projectile (Explosion): pierce +10 (20→30)<br>*… +3 more, see below* |
+> [!info]- + Crow's Nest · x-0-2
+> **Tiers 1–3** (Faster Shooting → Destroyer)
+> - range +11
+> - camo ✓
+> - pierce +2
+> - speed +50
+> **Tiers 4–5** (Aircraft Carrier → Carrier Flagship)
+> - range +11
+> - camo ✓
+> - pierce +2
+> - speed +50
+> - lifespan −NaN
 
-> [!abstract]- All changes of the long crosspaths · path 2
-> **2-1-0** vs 0-1-0
-> - cooldown -25% (1→0.75s)
-> - new ParallelEmission: spread Length 3 · count 2 · offset Start -1.5
-> - new EmissionRotationOffTowerDirection: offset Rotation 90
-> - new EmissionRotationOffTowerDirection: offset Rotation -90
-> - FilterTargetAngleFilter: min Time Between Filter Targets Frames −15 (56→41)
-> - Weapon (Weapon Grape Shot Primary): cooldown -25% (1.35→1.012s)
-> - Emission: count +1 (5→6)
-> - FilterTargetAngleFilter: min Time Between Filter Targets Frames −20 (77→57)
-> - loses EmissionRotationOffTowerDirection
->
-> **2-2-0** vs 0-2-0
-> - cooldown -25% (1→0.75s)
-> - new ParallelEmission: spread Length 3 · count 2 · offset Start -1.5
-> - new EmissionRotationOffTowerDirection: offset Rotation 90
-> - new EmissionRotationOffTowerDirection: offset Rotation -90
-> - FilterTargetAngleFilter: min Time Between Filter Targets Frames −15 (56→41)
-> - Weapon (Weapon Grape Shot Primary): cooldown -25% (1.35→1.012s)
-> - Emission: count +1 (5→6)
-> - FilterTargetAngleFilter: min Time Between Filter Targets Frames −20 (77→57)
-> - loses EmissionRotationOffTowerDirection
->
-> **1-3-0** vs 0-3-0
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
+
+> [!info]- + Faster Shooting · 1-x-0
+> **Tiers 1–2** (Grape Shot → Hot Shot)
+> - cooldown -25%
+> - FilterTargetAngleFilter: min Time Between Filter Targets Frames −15
+> - Weapon (Weapon Grape Shot Primary): cooldown -25%
+> - FilterTargetAngleFilter: min Time Between Filter Targets Frames −20
+> **Tier 3** (Cannon Ship)
 > - Weapon (Weapon Grape Shot Primary): cooldown -25% (1.35→1.012s)
 > - FilterTargetAngleFilter: min Time Between Filter Targets Frames −20 (77→57)
 > - Weapon (Weapon Cannon Primary): cooldown -25% (1.3→0.975s)
@@ -1025,8 +1001,27 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses Travel
 > - loses FireWhenAlternateWeaponIsReady
 > - loses FilterTargetAngleFilter
->
-> **2-3-0** vs 0-3-0
+> **Tier 4** (Monkey Pirates)
+> - Weapon (Weapon Grape Shot Primary): cooldown -25% (1.35→1.012s)
+> - FilterTargetAngleFilter: min Time Between Filter Targets Frames −20 (77→57)
+> - Weapon (Weapon Cannon Arc Primary): cooldown -25% (1.3→0.975s)
+> **Tier 5** (Pirate Lord)
+> - Weapon (Weapon Grape Shot Primary): cooldown -25% (0.8775→0.6581s)
+> - FilterTargetAngleFilter: min Time Between Filter Targets Frames −13 (49→36)
+> - Weapon (Weapon Cannon Arc Primary): cooldown -25% (0.845→0.6338s)
+
+> [!info]- + Double Shot · 2-x-0
+> **Tiers 1–2** (Grape Shot → Hot Shot)
+> - cooldown -25%
+> - new ParallelEmission: spread Length 3 · count 2 · offset Start -1.5
+> - new EmissionRotationOffTowerDirection: offset Rotation 90
+> - new EmissionRotationOffTowerDirection: offset Rotation -90
+> - FilterTargetAngleFilter: min Time Between Filter Targets Frames −15
+> - Weapon (Weapon Grape Shot Primary): cooldown -25%
+> - Emission: count +1
+> - FilterTargetAngleFilter: min Time Between Filter Targets Frames −20
+> - loses EmissionRotationOffTowerDirection
+> **Tier 3** (Cannon Ship)
 > - Weapon (Weapon Grape Shot Primary): cooldown -25% (1.35→1.012s)
 > - Emission: count +1 (5→6)
 > - FilterTargetAngleFilter: min Time Between Filter Targets Frames −20 (77→57)
@@ -1039,8 +1034,24 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses Travel
 > - loses FireWhenAlternateWeaponIsReady
 > - loses FilterTargetAngleFilter
->
-> **0-3-1** vs 0-3-0
+> **Tier 4** (Monkey Pirates)
+> - Weapon (Weapon Grape Shot Primary): cooldown -25% (1.35→1.012s)
+> - Emission: count +1 (5→6)
+> - FilterTargetAngleFilter: min Time Between Filter Targets Frames −20 (77→57)
+> - Weapon (Weapon Cannon Arc Primary): cooldown -25% (1.3→0.975s)
+> **Tier 5** (Pirate Lord)
+> - Weapon (Weapon Grape Shot Primary): cooldown -25% (0.8775→0.6581s)
+> - Emission: count +1 (5→6)
+> - FilterTargetAngleFilter: min Time Between Filter Targets Frames −13 (49→36)
+> - Weapon (Weapon Cannon Arc Primary): cooldown -25% (0.845→0.6338s)
+
+> [!info]- + Long Range · 0-x-1
+> **Tiers 1–2** (Grape Shot → Hot Shot)
+> - range +11
+> - pierce +2
+> - speed +50
+> - pierce +1
+> **Tier 3** (Cannon Ship)
 > - range +11 (60→71)
 > - pierce +1 (1→2)
 > - speed +50 (200→250)
@@ -1054,8 +1065,22 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses Travel
 > - loses FireWhenAlternateWeaponIsReady
 > - loses FilterTargetAngleFilter
->
-> **0-3-2** vs 0-3-0
+> **Tiers 4–5** (Monkey Pirates → Pirate Lord)
+> - range +11
+> - pierce +1
+> - speed +50
+> - Projectile (Explosion): pierce +10
+> - Projectile (Frag): max pierce +1
+> - Projectile (Frag): pierce +1
+
+> [!info]- + Crow's Nest · 0-x-2
+> **Tiers 1–2** (Grape Shot → Hot Shot)
+> - range +11
+> - camo ✓
+> - pierce +2
+> - speed +50
+> - pierce +1
+> **Tier 3** (Cannon Ship)
 > - range +11 (60→71)
 > - camo ✓
 > - pierce +1 (1→2)
@@ -1070,39 +1095,49 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - loses Travel
 > - loses FireWhenAlternateWeaponIsReady
 > - loses FilterTargetAngleFilter
->
-> **0-4-2** vs 0-4-0
-> - range +11 (60→71)
+> **Tiers 4–5** (Monkey Pirates → Pirate Lord)
+> - range +11
 > - camo ✓
-> - pierce +1 (1→2)
-> - speed +50 (200→250)
-> - Projectile (Explosion): pierce +10 (20→30)
-> - Projectile (Frag): max pierce +1 (1→2)
-> - Projectile (Frag): pierce +1 (1→2)
-> - Attack (Grapple): camo ✓
->
-> **0-5-2** vs 0-5-0
-> - range +11 (60→71)
-> - camo ✓
-> - pierce +1 (1→2)
-> - speed +50 (200→250)
-> - Projectile (Explosion): pierce +10 (20→30)
-> - Projectile (Frag): max pierce +1 (1→2)
-> - Projectile (Frag): pierce +1 (1→2)
+> - pierce +1
+> - speed +50
+> - Projectile (Explosion): pierce +10
+> - Projectile (Frag): max pierce +1
+> - Projectile (Frag): pierce +1
 > - Attack (Grapple): camo ✓
 
-### Path 3 · Long Range → Crow's Nest → Merchantman → Favored Trades → Trade Empire
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
 
-| Tier | + Faster Shooting (1-0-x) | + Double Shot (2-0-x) | + Grape Shot (0-1-x) | + Hot Shot (0-2-x) |
-|---|---|---|---|---|
-| **1** Long Range | cooldown -25% (1→0.75s)<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −15 (56→41) | cooldown -25% (1→0.75s)<br>new ParallelEmission: spread Length 3 · count 2 · offset Start -1.5<br>new EmissionRotationOffTowerDirection: offset Rotation 90<br>new EmissionRotationOffTowerDirection: offset Rotation -90<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −15 (56→41)<br>loses EmissionRotationOffTowerDirection | new Weapon (Weapon Grape Shot Primary): cooldown 1.35s<br>new Emission: spread 90° · count 5<br>new EmissionArcRotationOffTowerDirection: offset Rotation 90<br>new Projectile: pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>*… +6 more, see below* | new Weapon (Weapon Grape Shot Primary): cooldown 1.35s<br>new Emission: spread 90° · count 5<br>new EmissionArcRotationOffTowerDirection: offset Rotation 90<br>new Projectile: pierce 2<br>new Damage: damage 1 · can't damage Purple<br>*… +8 more, see below* |
-| **2** Crow's Nest | cooldown -25% (1→0.75s)<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −15 (56→41) | cooldown -25% (1→0.75s)<br>new ParallelEmission: spread Length 3 · count 2 · offset Start -1.5<br>new EmissionRotationOffTowerDirection: offset Rotation 90<br>new EmissionRotationOffTowerDirection: offset Rotation -90<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −15 (56→41)<br>loses EmissionRotationOffTowerDirection | new Weapon (Weapon Grape Shot Primary): cooldown 1.35s<br>new Emission: spread 90° · count 5<br>new EmissionArcRotationOffTowerDirection: offset Rotation 90<br>new Projectile: pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>*… +6 more, see below* | new Weapon (Weapon Grape Shot Primary): cooldown 1.35s<br>new Emission: spread 90° · count 5<br>new EmissionArcRotationOffTowerDirection: offset Rotation 90<br>new Projectile: pierce 2<br>new Damage: damage 1 · can't damage Purple<br>*… +8 more, see below* |
-| **3** Merchantman | cooldown -25% (1→0.75s)<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −15 (56→41) | cooldown -25% (1→0.75s)<br>new ParallelEmission: spread Length 3 · count 2 · offset Start -1.5<br>new EmissionRotationOffTowerDirection: offset Rotation 90<br>new EmissionRotationOffTowerDirection: offset Rotation -90<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −15 (56→41)<br>loses EmissionRotationOffTowerDirection | new Weapon (Weapon Grape Shot Primary): cooldown 1.35s<br>new Emission: spread 90° · count 5<br>new EmissionArcRotationOffTowerDirection: offset Rotation 90<br>new Projectile: pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>*… +7 more, see below* | new Weapon (Weapon Grape Shot Primary): cooldown 1.35s<br>new Emission: spread 90° · count 5<br>new EmissionArcRotationOffTowerDirection: offset Rotation 90<br>new Projectile: pierce 2<br>new Damage: damage 1 · can't damage Purple<br>*… +9 more, see below* |
-| **4** Favored Trades | cooldown -25% (0.5→0.375s)<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −7 (26→19) | cooldown -25% (0.5→0.375s)<br>new ParallelEmission: spread Length 3 · count 2 · offset Start -1.5<br>new EmissionRotationOffTowerDirection: offset Rotation 90<br>new EmissionRotationOffTowerDirection: offset Rotation -90<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −7 (26→19)<br>loses EmissionRotationOffTowerDirection | new Weapon (Weapon Grape Shot Primary): cooldown 0.75s<br>new Emission: spread 90° · count 5<br>new EmissionArcRotationOffTowerDirection: offset Rotation 90<br>new Projectile: pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>*… +8 more, see below* | new Weapon (Weapon Grape Shot Primary): cooldown 0.75s<br>new Emission: spread 90° · count 5<br>new EmissionArcRotationOffTowerDirection: offset Rotation 90<br>new Projectile: pierce 2<br>new Damage: damage 1 · can't damage Purple<br>*… +10 more, see below* |
-| **5** Trade Empire | cooldown -25% (0.5→0.375s)<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −7 (26→19) | cooldown -25% (0.5→0.375s)<br>new ParallelEmission: spread Length 3 · count 2 · offset Start -1.5<br>FilterTargetAngleFilter: min Time Between Filter Targets Frames −7 (26→19) | new Weapon (Weapon Grape Shot Primary): cooldown 0.75s<br>new Emission: spread 90° · count 5<br>new Projectile: pierce 2<br>new Damage: damage 2 · can't damage Lead, Frozen<br>new Travel: speed 250 · lasts 0.5s<br>*… +8 more, see below* | new Weapon (Weapon Grape Shot Primary): cooldown 0.75s<br>new Emission: spread 90° · count 5<br>new Projectile: pierce 2<br>new Damage: damage 2 · can't damage Purple<br>new Travel: speed 250 · lasts 0.5s<br>*… +10 more, see below* |
+> [!info]- + Faster Shooting · 1-0-x
+> **Tiers 1–3** (Long Range → Merchantman)
+> - cooldown -25%
+> - FilterTargetAngleFilter: min Time Between Filter Targets Frames −15
+> **Tiers 4–5** (Favored Trades → Trade Empire)
+> - cooldown -25%
+> - FilterTargetAngleFilter: min Time Between Filter Targets Frames −7
 
-> [!abstract]- All changes of the long crosspaths · path 3
-> **0-1-1** vs 0-0-1
+> [!info]- + Double Shot · 2-0-x
+> **Tiers 1–3** (Long Range → Merchantman)
+> - cooldown -25%
+> - new ParallelEmission: spread Length 3 · count 2 · offset Start -1.5
+> - new EmissionRotationOffTowerDirection: offset Rotation 90
+> - new EmissionRotationOffTowerDirection: offset Rotation -90
+> - FilterTargetAngleFilter: min Time Between Filter Targets Frames −15
+> - loses EmissionRotationOffTowerDirection
+> **Tier 4** (Favored Trades)
+> - cooldown -25% (0.5→0.375s)
+> - new ParallelEmission: spread Length 3 · count 2 · offset Start -1.5
+> - new EmissionRotationOffTowerDirection: offset Rotation 90
+> - new EmissionRotationOffTowerDirection: offset Rotation -90
+> - FilterTargetAngleFilter: min Time Between Filter Targets Frames −7 (26→19)
+> - loses EmissionRotationOffTowerDirection
+> **Tier 5** (Trade Empire)
+> - cooldown -25% (0.5→0.375s)
+> - new ParallelEmission: spread Length 3 · count 2 · offset Start -1.5
+> - FilterTargetAngleFilter: min Time Between Filter Targets Frames −7 (26→19)
+
+> [!info]- + Grape Shot · 0-1-x
+> **Tiers 1–2** (Long Range → Crow's Nest)
 > - new Weapon (Weapon Grape Shot Primary): cooldown 1.35s
 > - new Emission: spread 90° · count 5
 > - new EmissionArcRotationOffTowerDirection: offset Rotation 90
@@ -1114,51 +1149,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new EmissionArcRotationOffTowerDirection: offset Rotation -90
 > - new FireWhenAlternateWeaponIsReady: weapon Id 2
 > - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 77
->
-> **0-2-1** vs 0-0-1
-> - new Weapon (Weapon Grape Shot Primary): cooldown 1.35s
-> - new Emission: spread 90° · count 5
-> - new EmissionArcRotationOffTowerDirection: offset Rotation 90
-> - new Projectile: pierce 2
-> - new Damage: damage 1 · can't damage Purple
-> - new Travel: speed 250 · lasts 0.5s
-> - new Applies to bloon: layers ∞ · lasts 3.1s
-> - new Damage over time: damage 2 · can't damage Purple · every 1.5 · is Fire Based yes
-> - new FireAlternateWeapon: weapon Id 2
-> - new Weapon (Weapon Grape Shot Secondary): cooldown 0.05s
-> - new EmissionArcRotationOffTowerDirection: offset Rotation -90
-> - new FireWhenAlternateWeaponIsReady: weapon Id 2
-> - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 77
->
-> **0-1-2** vs 0-0-2
-> - new Weapon (Weapon Grape Shot Primary): cooldown 1.35s
-> - new Emission: spread 90° · count 5
-> - new EmissionArcRotationOffTowerDirection: offset Rotation 90
-> - new Projectile: pierce 2
-> - new Damage: damage 1 · can't damage Lead, Frozen
-> - new Travel: speed 250 · lasts 0.5s
-> - new FireAlternateWeapon: weapon Id 2
-> - new Weapon (Weapon Grape Shot Secondary): cooldown 0.05s
-> - new EmissionArcRotationOffTowerDirection: offset Rotation -90
-> - new FireWhenAlternateWeaponIsReady: weapon Id 2
-> - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 77
->
-> **0-2-2** vs 0-0-2
-> - new Weapon (Weapon Grape Shot Primary): cooldown 1.35s
-> - new Emission: spread 90° · count 5
-> - new EmissionArcRotationOffTowerDirection: offset Rotation 90
-> - new Projectile: pierce 2
-> - new Damage: damage 1 · can't damage Purple
-> - new Travel: speed 250 · lasts 0.5s
-> - new Applies to bloon: layers ∞ · lasts 3.1s
-> - new Damage over time: damage 2 · can't damage Purple · every 1.5 · is Fire Based yes
-> - new FireAlternateWeapon: weapon Id 2
-> - new Weapon (Weapon Grape Shot Secondary): cooldown 0.05s
-> - new EmissionArcRotationOffTowerDirection: offset Rotation -90
-> - new FireWhenAlternateWeaponIsReady: weapon Id 2
-> - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 77
->
-> **0-1-3** vs 0-0-3
+> **Tier 3** (Merchantman)
 > - new Weapon (Weapon Grape Shot Primary): cooldown 1.35s
 > - new Emission: spread 90° · count 5
 > - new EmissionArcRotationOffTowerDirection: offset Rotation 90
@@ -1171,24 +1162,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new EmissionArcRotationOffTowerDirection: offset Rotation -90
 > - new FireWhenAlternateWeaponIsReady: weapon Id 2
 > - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 77
->
-> **0-2-3** vs 0-0-3
-> - new Weapon (Weapon Grape Shot Primary): cooldown 1.35s
-> - new Emission: spread 90° · count 5
-> - new EmissionArcRotationOffTowerDirection: offset Rotation 90
-> - new Projectile: pierce 2
-> - new Damage: damage 1 · can't damage Purple
-> - new Travel: speed 250 · lasts 0.5s
-> - new Applies to bloon: layers ∞ · lasts 3.1s
-> - new Damage over time: damage 2 · can't damage Purple · every 1.5 · is Fire Based yes
-> - new DamageModifierForCashAmount: damage Multiplier 2 · cash Threshold 10,000 · stack Id merchant_cash_scale
-> - new FireAlternateWeapon: weapon Id 2
-> - new Weapon (Weapon Grape Shot Secondary): cooldown 0.05s
-> - new EmissionArcRotationOffTowerDirection: offset Rotation -90
-> - new FireWhenAlternateWeaponIsReady: weapon Id 2
-> - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 77
->
-> **0-1-4** vs 0-0-4
+> **Tier 4** (Favored Trades)
 > - new Weapon (Weapon Grape Shot Primary): cooldown 0.75s
 > - new Emission: spread 90° · count 5
 > - new EmissionArcRotationOffTowerDirection: offset Rotation 90
@@ -1202,8 +1176,52 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new EmissionArcRotationOffTowerDirection: offset Rotation -90
 > - new FireWhenAlternateWeaponIsReady: weapon Id 2
 > - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 41
->
-> **0-2-4** vs 0-0-4
+> **Tier 5** (Trade Empire)
+> - new Weapon (Weapon Grape Shot Primary): cooldown 0.75s
+> - new Emission: spread 90° · count 5
+> - new Projectile: pierce 2
+> - new Damage: damage 2 · can't damage Lead, Frozen
+> - new Travel: speed 250 · lasts 0.5s
+> - new Bonus damage (Ceramic): +1 damage vs Ceramic
+> - new Bonus damage (Moabs): +1 damage vs Moabs
+> - new DamageModifierForCashAmount (Projectile): damage Multiplier 2 · cash Threshold 10,000 · stack Id merchant_cash_scale
+> - new DamageModifierForCashAmount (Projectile) #2: damage Multiplier 3 · cash Threshold 50,000 · stack Id merchant_cash_scale
+> - new FireAlternateWeapon: weapon Id 2
+> - new Weapon (Weapon Grape Shot Secondary): cooldown 0.05s
+> - new FireWhenAlternateWeaponIsReady: weapon Id 2
+> - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 41
+
+> [!info]- + Hot Shot · 0-2-x
+> **Tiers 1–2** (Long Range → Crow's Nest)
+> - new Weapon (Weapon Grape Shot Primary): cooldown 1.35s
+> - new Emission: spread 90° · count 5
+> - new EmissionArcRotationOffTowerDirection: offset Rotation 90
+> - new Projectile: pierce 2
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 250 · lasts 0.5s
+> - new Applies to bloon: layers ∞ · lasts 3.1s
+> - new Damage over time: damage 2 · can't damage Purple · every 1.5 · is Fire Based yes
+> - new FireAlternateWeapon: weapon Id 2
+> - new Weapon (Weapon Grape Shot Secondary): cooldown 0.05s
+> - new EmissionArcRotationOffTowerDirection: offset Rotation -90
+> - new FireWhenAlternateWeaponIsReady: weapon Id 2
+> - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 77
+> **Tier 3** (Merchantman)
+> - new Weapon (Weapon Grape Shot Primary): cooldown 1.35s
+> - new Emission: spread 90° · count 5
+> - new EmissionArcRotationOffTowerDirection: offset Rotation 90
+> - new Projectile: pierce 2
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 250 · lasts 0.5s
+> - new Applies to bloon: layers ∞ · lasts 3.1s
+> - new Damage over time: damage 2 · can't damage Purple · every 1.5 · is Fire Based yes
+> - new DamageModifierForCashAmount: damage Multiplier 2 · cash Threshold 10,000 · stack Id merchant_cash_scale
+> - new FireAlternateWeapon: weapon Id 2
+> - new Weapon (Weapon Grape Shot Secondary): cooldown 0.05s
+> - new EmissionArcRotationOffTowerDirection: offset Rotation -90
+> - new FireWhenAlternateWeaponIsReady: weapon Id 2
+> - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 77
+> **Tier 4** (Favored Trades)
 > - new Weapon (Weapon Grape Shot Primary): cooldown 0.75s
 > - new Emission: spread 90° · count 5
 > - new EmissionArcRotationOffTowerDirection: offset Rotation 90
@@ -1219,23 +1237,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new EmissionArcRotationOffTowerDirection: offset Rotation -90
 > - new FireWhenAlternateWeaponIsReady: weapon Id 2
 > - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 41
->
-> **0-1-5** vs 0-0-5
-> - new Weapon (Weapon Grape Shot Primary): cooldown 0.75s
-> - new Emission: spread 90° · count 5
-> - new Projectile: pierce 2
-> - new Damage: damage 2 · can't damage Lead, Frozen
-> - new Travel: speed 250 · lasts 0.5s
-> - new Bonus damage (Ceramic): +1 damage vs Ceramic
-> - new Bonus damage (Moabs): +1 damage vs Moabs
-> - new DamageModifierForCashAmount (Projectile): damage Multiplier 2 · cash Threshold 10,000 · stack Id merchant_cash_scale
-> - new DamageModifierForCashAmount (Projectile) #2: damage Multiplier 3 · cash Threshold 50,000 · stack Id merchant_cash_scale
-> - new FireAlternateWeapon: weapon Id 2
-> - new Weapon (Weapon Grape Shot Secondary): cooldown 0.05s
-> - new FireWhenAlternateWeaponIsReady: weapon Id 2
-> - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 41
->
-> **0-2-5** vs 0-0-5
+> **Tier 5** (Trade Empire)
 > - new Weapon (Weapon Grape Shot Primary): cooldown 0.75s
 > - new Emission: spread 90° · count 5
 > - new Projectile: pierce 2
@@ -1252,11 +1254,18 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new FireWhenAlternateWeaponIsReady: weapon Id 2
 > - new FilterTargetAngleFilter: field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 41
 
+%% col-end %%
+
 ## Paragon
 
+%% col-start %%
+%% col-break:78 %%
 **Navarch of the Seas** · **$550,000** · E $467,500 · H $594,000 · I $660,000
 *The greatest thing ever to float on water.*
 Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.
+%% col-break:22 %%
+![[BTD6 Monkey Buccaneer Paragon.png|180]]
+%% col-end %%
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 60

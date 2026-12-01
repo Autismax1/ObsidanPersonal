@@ -720,49 +720,105 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Quickdraw → Standoff → Big Iron → Twin Sixes → The Blazing Sun
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Eagle Eye (x-1-0) | + Bullseye (x-2-0) | + Wanderer (x-0-1) | + Nomad (x-0-2) |
-|---|---|---|---|---|
-| **1** Quickdraw | camo ✓<br>new TargetDesperadoFirst: can Prioritise Camo yes<br>new TargetDesperadoLast: can Prioritise Camo yes<br>new TargetDesperadoClose: can Prioritise Camo yes<br>new TargetDesperadoStrong: can Prioritise Camo yes | camo ✓<br>new CritRollWithDistance: damage Multiplier 4 · chance 0.025 · bonus Per Distance 0.0025<br>new TargetDesperadoFirst: can Prioritise Camo yes<br>new TargetDesperadoLast: can Prioritise Camo yes<br>new TargetDesperadoClose: can Prioritise Camo yes<br>new TargetDesperadoStrong: can Prioritise Camo yes | new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · buff Locs Full Name BuffIconWanderer | new VigilanteTowerBehavior: lose Life Attack Speed Buff 0.6 · lose Life Range Buff 16 · lose Life Buff Duration Frames 900 · lose Life Buff Cooldown Frames 3600 · bloon Leak Value Modifier 2<br>new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5 · buff Locs Full Name BuffIconWanderer |
-| **2** Standoff | camo ✓<br>new TargetDesperadoFirst: can Prioritise Camo yes<br>new TargetDesperadoLast: can Prioritise Camo yes<br>new TargetDesperadoClose: can Prioritise Camo yes<br>new TargetDesperadoStrong: can Prioritise Camo yes | camo ✓<br>new CritRollWithDistance: damage Multiplier 4 · chance 0.025 · bonus Per Distance 0.0025<br>new TargetDesperadoFirst: can Prioritise Camo yes<br>new TargetDesperadoLast: can Prioritise Camo yes<br>new TargetDesperadoClose: can Prioritise Camo yes<br>new TargetDesperadoStrong: can Prioritise Camo yes | new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · buff Locs Full Name BuffIconWanderer | new VigilanteTowerBehavior: lose Life Attack Speed Buff 0.6 · lose Life Range Buff 16 · lose Life Buff Duration Frames 900 · lose Life Buff Cooldown Frames 3600 · bloon Leak Value Modifier 2<br>new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5 · buff Locs Full Name BuffIconWanderer |
-| **3** Big Iron | camo ✓<br>new TargetDesperadoFirst: can Prioritise Camo yes<br>new TargetDesperadoLast: can Prioritise Camo yes<br>new TargetDesperadoClose: can Prioritise Camo yes<br>new TargetDesperadoStrong: can Prioritise Camo yes | camo ✓<br>new CritRollWithDistance: damage Multiplier 4 · chance 0.025 · bonus Per Distance 0.0025<br>new TargetDesperadoFirst: can Prioritise Camo yes<br>new TargetDesperadoLast: can Prioritise Camo yes<br>new TargetDesperadoClose: can Prioritise Camo yes<br>new TargetDesperadoStrong: can Prioritise Camo yes | new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · buff Locs Full Name BuffIconWanderer | new VigilanteTowerBehavior: lose Life Attack Speed Buff 0.6 · lose Life Range Buff 16 · lose Life Buff Duration Frames 900 · lose Life Buff Cooldown Frames 3600 · bloon Leak Value Modifier 2<br>new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5 · buff Locs Full Name BuffIconWanderer |
-| **4** Twin Sixes | camo ✓<br>new TargetDesperadoFirst: can Prioritise Camo yes<br>new TargetDesperadoLast: can Prioritise Camo yes<br>new TargetDesperadoClose: can Prioritise Camo yes<br>new TargetDesperadoStrong: can Prioritise Camo yes | camo ✓<br>new CritRollWithDistance: damage Multiplier 4 · chance 0.025 · bonus Per Distance 0.0025<br>new TargetDesperadoFirst: can Prioritise Camo yes<br>new TargetDesperadoLast: can Prioritise Camo yes<br>new TargetDesperadoClose: can Prioritise Camo yes<br>new TargetDesperadoStrong: can Prioritise Camo yes | new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · buff Locs Full Name BuffIconWanderer | new VigilanteTowerBehavior: lose Life Attack Speed Buff 0.6 · lose Life Range Buff 16 · lose Life Buff Duration Frames 900 · lose Life Buff Cooldown Frames 3600 · bloon Leak Value Modifier 2<br>new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5 · buff Locs Full Name BuffIconWanderer |
-| **5** The Blazing Sun | camo ✓<br>new TargetDesperadoFirst: can Prioritise Camo yes<br>new TargetDesperadoLast: can Prioritise Camo yes<br>new TargetDesperadoClose: can Prioritise Camo yes<br>new TargetDesperadoStrong: can Prioritise Camo yes | camo ✓<br>new CritRollWithDistance: damage Multiplier 4 · chance 0.025 · bonus Per Distance 0.0025<br>new TargetDesperadoFirst: can Prioritise Camo yes<br>new TargetDesperadoLast: can Prioritise Camo yes<br>new TargetDesperadoClose: can Prioritise Camo yes<br>new TargetDesperadoStrong: can Prioritise Camo yes | new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · buff Locs Full Name BuffIconWanderer | new VigilanteTowerBehavior: lose Life Attack Speed Buff 0.6 · lose Life Range Buff 16 · lose Life Buff Duration Frames 900 · lose Life Buff Cooldown Frames 3600 · bloon Leak Value Modifier 2<br>new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5 · buff Locs Full Name BuffIconWanderer |
+> [!info]- + Eagle Eye · x-1-0
+> **Tiers 1–5** (Quickdraw → The Blazing Sun)
+> - camo ✓
+> - new TargetDesperadoFirst: can Prioritise Camo yes
+> - new TargetDesperadoLast: can Prioritise Camo yes
+> - new TargetDesperadoClose: can Prioritise Camo yes
+> - new TargetDesperadoStrong: can Prioritise Camo yes
 
-### Path 2 · Eagle Eye → Bullseye → Deadeye → Bounty Hunter → Golden Justice
-
-| Tier | + Quickdraw (1-x-0) | + Standoff (2-x-0) | + Wanderer (0-x-1) | + Nomad (0-x-2) |
-|---|---|---|---|---|
-| **1** Eagle Eye | new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50 | new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50<br>new Standoff: max Rate Increase 0.6 · rate Decrease Per Bloon 0.1 | new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · buff Locs Full Name BuffIconWanderer | new VigilanteTowerBehavior: lose Life Attack Speed Buff 0.6 · lose Life Range Buff 16 · lose Life Buff Duration Frames 900 · lose Life Buff Cooldown Frames 3600 · bloon Leak Value Modifier 2<br>new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5 · buff Locs Full Name BuffIconWanderer |
-| **2** Bullseye | new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50 | new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50<br>new Standoff: max Rate Increase 0.6 · rate Decrease Per Bloon 0.1 | new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · buff Locs Full Name BuffIconWanderer | new VigilanteTowerBehavior: lose Life Attack Speed Buff 0.6 · lose Life Range Buff 16 · lose Life Buff Duration Frames 900 · lose Life Buff Cooldown Frames 3600 · bloon Leak Value Modifier 2<br>new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5 · buff Locs Full Name BuffIconWanderer |
-| **3** Deadeye | new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50 | new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50<br>new Standoff: max Rate Increase 0.6 · rate Decrease Per Bloon 0.1 | new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · buff Locs Full Name BuffIconWanderer<br>new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · buff Locs Full Name BuffIconWandererRifle | new VigilanteTowerBehavior: lose Life Attack Speed Buff 0.6 · lose Life Range Buff 16 · lose Life Buff Duration Frames 900 · lose Life Buff Cooldown Frames 3600 · bloon Leak Value Modifier 2<br>new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5 · buff Locs Full Name BuffIconWanderer<br>new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5 · buff Locs Full Name BuffIconWandererRifle |
-| **4** Bounty Hunter | new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50 | new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50<br>new Standoff: max Rate Increase 0.6 · rate Decrease Per Bloon 0.1 | new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · buff Locs Full Name BuffIconWanderer<br>new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · buff Locs Full Name BuffIconWandererRifle<br>new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 | new VigilanteTowerBehavior: lose Life Attack Speed Buff 0.6 · lose Life Range Buff 16 · lose Life Buff Duration Frames 900 · lose Life Buff Cooldown Frames 3600 · bloon Leak Value Modifier 2<br>new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5 · buff Locs Full Name BuffIconWanderer<br>new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5 · buff Locs Full Name BuffIconWandererRifle<br>new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5 |
-| **5** Golden Justice | new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50 | new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50<br>new Standoff: max Rate Increase 0.6 · rate Decrease Per Bloon 0.1 | new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · buff Locs Full Name BuffIconWanderer<br>new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · buff Locs Full Name BuffIconWandererRifle<br>new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 | new VigilanteTowerBehavior: lose Life Attack Speed Buff 0.6 · lose Life Range Buff 16 · lose Life Buff Duration Frames 900 · lose Life Buff Cooldown Frames 3600 · bloon Leak Value Modifier 2<br>new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5 · buff Locs Full Name BuffIconWanderer<br>new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5 · buff Locs Full Name BuffIconWandererRifle<br>new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5 |
-
-### Path 3 · Wanderer → Nomad → Enforcer → Avenger → The Desert Phantom
-
-| Tier | + Quickdraw (1-0-x) | + Standoff (2-0-x) | + Eagle Eye (0-1-x) | + Bullseye (0-2-x) |
-|---|---|---|---|---|
-| **1** Wanderer | new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50 | new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50<br>new Standoff: max Rate Increase 0.6 · rate Decrease Per Bloon 0.1 | camo ✓<br>new TargetDesperadoFirst: can Prioritise Camo yes<br>new TargetDesperadoLast: can Prioritise Camo yes<br>new TargetDesperadoClose: can Prioritise Camo yes<br>new TargetDesperadoStrong: can Prioritise Camo yes | camo ✓<br>new CritRollWithDistance: damage Multiplier 4 · chance 0.025 · bonus Per Distance 0.0025<br>new TargetDesperadoFirst: can Prioritise Camo yes<br>new TargetDesperadoLast: can Prioritise Camo yes<br>new TargetDesperadoClose: can Prioritise Camo yes<br>new TargetDesperadoStrong: can Prioritise Camo yes |
-| **2** Nomad | new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50 | new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50<br>new Standoff: max Rate Increase 0.6 · rate Decrease Per Bloon 0.1 | camo ✓<br>new TargetDesperadoFirst: can Prioritise Camo yes<br>new TargetDesperadoLast: can Prioritise Camo yes<br>new TargetDesperadoClose: can Prioritise Camo yes<br>new TargetDesperadoStrong: can Prioritise Camo yes | camo ✓<br>new CritRollWithDistance: damage Multiplier 4 · chance 0.025 · bonus Per Distance 0.0025<br>new TargetDesperadoFirst: can Prioritise Camo yes<br>new TargetDesperadoLast: can Prioritise Camo yes<br>new TargetDesperadoClose: can Prioritise Camo yes<br>new TargetDesperadoStrong: can Prioritise Camo yes |
-| **3** Enforcer | new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50 | new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50<br>new Standoff: max Rate Increase 0.6 · rate Decrease Per Bloon 0.1 | camo ✓<br>new TargetDesperadoFirst: can Prioritise Camo yes<br>new TargetDesperadoLast: can Prioritise Camo yes<br>new TargetDesperadoClose: can Prioritise Camo yes<br>new TargetDesperadoStrong: can Prioritise Camo yes<br>Attack (AttackShotgun): camo ✓ | camo ✓<br>new CritRollWithDistance: damage Multiplier 4 · chance 0.025 · bonus Per Distance 0.0025<br>new TargetDesperadoFirst: can Prioritise Camo yes<br>new TargetDesperadoLast: can Prioritise Camo yes<br>new TargetDesperadoClose: can Prioritise Camo yes<br>*… +2 more, see below* |
-| **4** Avenger | new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50 | new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50<br>new Standoff: max Rate Increase 0.6 · rate Decrease Per Bloon 0.1 | camo ✓<br>new TargetDesperadoFirst: can Prioritise Camo yes<br>new TargetDesperadoLast: can Prioritise Camo yes<br>new TargetDesperadoClose: can Prioritise Camo yes<br>new TargetDesperadoStrong: can Prioritise Camo yes<br>*… +2 more, see below* | camo ✓<br>new CritRollWithDistance: damage Multiplier 4 · chance 0.025 · bonus Per Distance 0.0025<br>new TargetDesperadoFirst: can Prioritise Camo yes<br>new TargetDesperadoLast: can Prioritise Camo yes<br>new TargetDesperadoClose: can Prioritise Camo yes<br>*… +3 more, see below* |
-| **5** The Desert Phantom | new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50<br>new Bonus damage (Ceramic): +10 damage vs Ceramic | new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50<br>new Standoff: max Rate Increase 0.6 · rate Decrease Per Bloon 0.1 | camo ✓<br>new TargetDesperadoFirst: can Prioritise Camo yes<br>new TargetDesperadoLast: can Prioritise Camo yes<br>new TargetDesperadoClose: can Prioritise Camo yes<br>new TargetDesperadoStrong: can Prioritise Camo yes<br>Attack (AttackShotgun): camo ✓ | camo ✓<br>new CritRollWithDistance: damage Multiplier 4 · chance 0.025 · bonus Per Distance 0.0025<br>new TargetDesperadoFirst: can Prioritise Camo yes<br>new TargetDesperadoLast: can Prioritise Camo yes<br>new TargetDesperadoClose: can Prioritise Camo yes<br>*… +2 more, see below* |
-
-> [!abstract]- All changes of the long crosspaths · path 3
-> **0-2-3** vs 0-0-3
+> [!info]- + Bullseye · x-2-0
+> **Tiers 1–5** (Quickdraw → The Blazing Sun)
 > - camo ✓
 > - new CritRollWithDistance: damage Multiplier 4 · chance 0.025 · bonus Per Distance 0.0025
 > - new TargetDesperadoFirst: can Prioritise Camo yes
 > - new TargetDesperadoLast: can Prioritise Camo yes
 > - new TargetDesperadoClose: can Prioritise Camo yes
 > - new TargetDesperadoStrong: can Prioritise Camo yes
+
+> [!info]- + Wanderer · x-0-1 · new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · buff Locs Full Name BuffIconWanderer
+> **Tiers 1–5** (Quickdraw → The Blazing Sun)
+> - new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · buff Locs Full Name BuffIconWanderer
+
+> [!info]- + Nomad · x-0-2 · new VigilanteTowerBehavior: lose Life Attack Speed Buff 0.6 · lose Life Range Buff 16 · lose Life Buff Duration Frames 900 · lose Life Buff Cooldown Frames 3600 · bloon Leak Value Modifier 2; new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5 · buff Locs Full Name BuffIconWanderer
+> **Tiers 1–5** (Quickdraw → The Blazing Sun)
+> - new VigilanteTowerBehavior: lose Life Attack Speed Buff 0.6 · lose Life Range Buff 16 · lose Life Buff Duration Frames 900 · lose Life Buff Cooldown Frames 3600 · bloon Leak Value Modifier 2
+> - new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5 · buff Locs Full Name BuffIconWanderer
+
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
+
+> [!info]- + Quickdraw · 1-x-0 · new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50
+> **Tiers 1–5** (Eagle Eye → Golden Justice)
+> - new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50
+
+> [!info]- + Standoff · 2-x-0 · new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50; new Standoff: max Rate Increase 0.6 · rate Decrease Per Bloon 0.1
+> **Tiers 1–5** (Eagle Eye → Golden Justice)
+> - new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50
+> - new Standoff: max Rate Increase 0.6 · rate Decrease Per Bloon 0.1
+
+> [!info]- + Wanderer · 0-x-1
+> **Tiers 1–2** (Eagle Eye → Bullseye)
+> - new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · buff Locs Full Name BuffIconWanderer
+> **Tier 3** (Deadeye)
+> - new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · buff Locs Full Name BuffIconWanderer
+> - new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · buff Locs Full Name BuffIconWandererRifle
+> **Tiers 4–5** (Bounty Hunter → Golden Justice)
+> - new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · buff Locs Full Name BuffIconWanderer
+> - new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · buff Locs Full Name BuffIconWandererRifle
+> - new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09
+
+> [!info]- + Nomad · 0-x-2
+> **Tiers 1–2** (Eagle Eye → Bullseye)
+> - new VigilanteTowerBehavior: lose Life Attack Speed Buff 0.6 · lose Life Range Buff 16 · lose Life Buff Duration Frames 900 · lose Life Buff Cooldown Frames 3600 · bloon Leak Value Modifier 2
+> - new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5 · buff Locs Full Name BuffIconWanderer
+> **Tier 3** (Deadeye)
+> - new VigilanteTowerBehavior: lose Life Attack Speed Buff 0.6 · lose Life Range Buff 16 · lose Life Buff Duration Frames 900 · lose Life Buff Cooldown Frames 3600 · bloon Leak Value Modifier 2
+> - new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5 · buff Locs Full Name BuffIconWanderer
+> - new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5 · buff Locs Full Name BuffIconWandererRifle
+> **Tiers 4–5** (Bounty Hunter → Golden Justice)
+> - new VigilanteTowerBehavior: lose Life Attack Speed Buff 0.6 · lose Life Range Buff 16 · lose Life Buff Duration Frames 900 · lose Life Buff Cooldown Frames 3600 · bloon Leak Value Modifier 2
+> - new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5 · buff Locs Full Name BuffIconWanderer
+> - new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5 · buff Locs Full Name BuffIconWandererRifle
+> - new VagrantWeaponBehavior: no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5
+
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
+
+> [!info]- + Quickdraw · 1-0-x
+> **Tiers 1–4** (Wanderer → Avenger)
+> - new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50
+> **Tier 5** (The Desert Phantom)
+> - new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50
+> - new Bonus damage (Ceramic): +10 damage vs Ceramic
+
+> [!info]- + Standoff · 2-0-x · new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50; new Standoff: max Rate Increase 0.6 · rate Decrease Per Bloon 0.1
+> **Tiers 1–5** (Wanderer → The Desert Phantom)
+> - new BloonDistanceRateBonus: rate Bonus Per Range 0.01 · range Max 50
+> - new Standoff: max Rate Increase 0.6 · rate Decrease Per Bloon 0.1
+
+> [!info]- + Eagle Eye · 0-1-x
+> **Tiers 1–2** (Wanderer → Nomad)
+> - camo ✓
+> - new TargetDesperadoFirst: can Prioritise Camo yes
+> - new TargetDesperadoLast: can Prioritise Camo yes
+> - new TargetDesperadoClose: can Prioritise Camo yes
+> - new TargetDesperadoStrong: can Prioritise Camo yes
+> **Tier 3** (Enforcer)
+> - camo ✓
+> - new TargetDesperadoFirst: can Prioritise Camo yes
+> - new TargetDesperadoLast: can Prioritise Camo yes
+> - new TargetDesperadoClose: can Prioritise Camo yes
+> - new TargetDesperadoStrong: can Prioritise Camo yes
 > - Attack (AttackShotgun): camo ✓
->
-> **0-1-4** vs 0-0-4
+> **Tier 4** (Avenger)
 > - camo ✓
 > - new TargetDesperadoFirst: can Prioritise Camo yes
 > - new TargetDesperadoLast: can Prioritise Camo yes
@@ -770,8 +826,31 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new TargetDesperadoStrong: can Prioritise Camo yes
 > - Attack (AttackShotgun): camo ✓
 > - new Standoff: max Rate Increase 0.6 · rate Decrease Per Bloon 0.1
->
-> **0-2-4** vs 0-0-4
+> **Tier 5** (The Desert Phantom)
+> - camo ✓
+> - new TargetDesperadoFirst: can Prioritise Camo yes
+> - new TargetDesperadoLast: can Prioritise Camo yes
+> - new TargetDesperadoClose: can Prioritise Camo yes
+> - new TargetDesperadoStrong: can Prioritise Camo yes
+> - Attack (AttackShotgun): camo ✓
+
+> [!info]- + Bullseye · 0-2-x
+> **Tiers 1–2** (Wanderer → Nomad)
+> - camo ✓
+> - new CritRollWithDistance: damage Multiplier 4 · chance 0.025 · bonus Per Distance 0.0025
+> - new TargetDesperadoFirst: can Prioritise Camo yes
+> - new TargetDesperadoLast: can Prioritise Camo yes
+> - new TargetDesperadoClose: can Prioritise Camo yes
+> - new TargetDesperadoStrong: can Prioritise Camo yes
+> **Tier 3** (Enforcer)
+> - camo ✓
+> - new CritRollWithDistance: damage Multiplier 4 · chance 0.025 · bonus Per Distance 0.0025
+> - new TargetDesperadoFirst: can Prioritise Camo yes
+> - new TargetDesperadoLast: can Prioritise Camo yes
+> - new TargetDesperadoClose: can Prioritise Camo yes
+> - new TargetDesperadoStrong: can Prioritise Camo yes
+> - Attack (AttackShotgun): camo ✓
+> **Tier 4** (Avenger)
 > - camo ✓
 > - new CritRollWithDistance: damage Multiplier 4 · chance 0.025 · bonus Per Distance 0.0025
 > - new TargetDesperadoFirst: can Prioritise Camo yes
@@ -780,8 +859,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new TargetDesperadoStrong: can Prioritise Camo yes
 > - Attack (AttackShotgun): camo ✓
 > - new Standoff: max Rate Increase 0.6 · rate Decrease Per Bloon 0.1
->
-> **0-2-5** vs 0-0-5
+> **Tier 5** (The Desert Phantom)
 > - camo ✓
 > - new CritRollWithDistance: damage Multiplier 4 · chance 0.025 · bonus Per Distance 0.0025
 > - new TargetDesperadoFirst: can Prioritise Camo yes
@@ -789,3 +867,5 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new TargetDesperadoClose: can Prioritise Camo yes
 > - new TargetDesperadoStrong: can Prioritise Camo yes
 > - Attack (AttackShotgun): camo ✓
+
+%% col-end %%

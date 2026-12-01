@@ -405,32 +405,42 @@ def tower_note(tid):
             prev_fl = fl
     L += ['%% col-end %%', '']
 
-    # 3. crosspaths: what the first two tiers of another path add on top of each tier
+    # 3. crosspaths: one collapsed card per crosspath upgrade, tiers with the same effect merged
     L += ['## Crosspaths', '',
-          'What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 '
-          '(e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.', '']
+          'What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). '
+          'Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; '
+          'exact before → after values are shown where a single tier is listed.', '', '%% col-start %%']
     for p, tiers in enumerate(paths):
         others = [q for q in range(3) if q != p and paths[q]]
-        cols = [(q, k) for q in others for k in (1, 2) if len(paths[q]) >= k]
-        head = [f'+ {up_name(paths[q][k - 1][2])} ({code([k if i == q else ("x" if i == p else 0) for i in range(3)])})' for q, k in cols]
-        L += [f'### Path {p + 1} · {" → ".join(up_name(x[2]) for x in tiers if x[2])}', '',
-              '| Tier | ' + ' | '.join(head) + ' |', '|---|' + '---|' * len(cols)]
-        more = []
-        for tier, t, up, dl, fl, total in tiers:
-            cells = []
-            for q, k in cols:
-                tt = [0, 0, 0]
-                tt[p], tt[q] = tier, k
-                x = tower_variant(tid, tuple(tt))
-                bits = delta_bits(fl, F.flatten(x)) if x else ['not available']
-                if len(bits) > 6:  # long ones go to the box below the table
-                    more += [f'**{code(tt)}** vs {code([tier if i == p else 0 for i in range(3)])}'] + [f'- {b}' for b in bits] + ['']
-                    bits = bits[:5] + [f'*… +{len(bits) - 5} more, see below*']
-                cells.append('<br>'.join(b.replace('|', '\\|') for b in bits) or '—')
-            L.append(f'| **{tier}** {up_name(up) if up else ""} | ' + ' | '.join(cells) + ' |')
-        L += ['']
-        if more:
-            L += [f'> [!abstract]- All changes of the long crosspaths · path {p + 1}'] + quote(more[:-1]) + ['']
+        L += ['%% col-break:33,b:green-soft,sb:1,bc:green %%', f'**Path {p + 1}** with …', '']
+        for q in others:
+            for k in (1, 2):
+                if len(paths[q]) < k:
+                    continue
+                rows = []
+                for tier, t, up, dl, fl, total in tiers:
+                    tt = [0, 0, 0]
+                    tt[p], tt[q] = tier, k
+                    x = tower_variant(tid, tuple(tt))
+                    rows.append((tier, delta_bits(fl, F.flatten(x)) if x else ['not available']))
+                groups = []
+                for tier, bits in rows:
+                    key = [re.sub(r' \([^()]*→[^()]*\)', '', b) for b in bits]
+                    if groups and groups[-1][2] == key:
+                        groups[-1][1] = tier
+                    else:
+                        groups.append([tier, tier, key, bits])
+                body = []
+                for a, b, key, bits in groups:
+                    label = f'Tier {a}' if a == b else f'Tiers {a}–{b}'
+                    shown = bits if a == b else key
+                    body += [f'**{label}** ({up_name(tiers[a - 1][2])}' + (f' → {up_name(tiers[b - 1][2])}' if a != b else '') + ')']
+                    body += [f'- {x}' for x in shown] or ['- no change']
+                code_x = '-'.join('x' if i == p else str(k if i == q else 0) for i in range(3))
+                same = len(groups) == 1 and 0 < len(groups[0][2]) <= 2  # same short effect on every tier: show it in the title
+                hint = ' · ' + '; '.join(groups[0][2]) if same else ''
+                L += [f'> [!info]- + {up_name(paths[q][k - 1][2])} · {code_x}{hint}'] + quote(body) + ['']
+    L += ['%% col-end %%', '']
     if para:
         L += ['## Paragon', '', '%% col-start %%', '%% col-break:78 %%', f'**{para_name}**' + (f' · {cost_line(para_up["cost"])}' if para_up else '')]
         pd = LOC.get(f'{para_up["_name"]} Description', '') if para_up else ''
@@ -586,6 +596,15 @@ def who_pops(props):
     return L + ['%% col-end %%']
 
 
+def first_rounds_text(base):
+    fr = first_rounds(base)
+    if not fr:
+        return ' · **Rounds** not in standard rounds 1–100'
+    parts = [f'[[Rounds#Rounds {(fr["any"] - 1) // 20 * 20 + 1}–{(fr["any"] - 1) // 20 * 20 + 20}|round {fr["any"]}]]']
+    parts += [f'{w.lower()} {fr[w]}' for w, _ in TRAITS if w in fr]
+    return ' · **First seen** ' + ' · '.join(parts)
+
+
 def bloon_note(base):
     vs = [b for b in BLOONS.values() if b.get('baseId') == base and b.get('legendsType', -1) == -1]
     vs.sort(key=lambda b: (len(b['_name']), b['_name']))
@@ -602,7 +621,8 @@ def bloon_note(base):
          f'> **Health** {b0.get("maxHealth")} · **RBE** {rbe(base):,} (health of it and everything inside) · **Speed** {speed_text(b0.get("speed", 0))}',
          f'> **Pops into** {child_text(b0)}',
          f'> **Immune to** {", ".join(imm) + " damage" if imm else "nothing"} ([[Damage and Immunities]]) · **Leak** {int(leak(base)):,} lives',
-         f'> **Cash per pop** ${fmt(next((x.get("cash", 0) for x in items(b0.get("behaviors")) if x.get("$type") == "DistributeCashModel"), 0))}', '',
+         f'> **Cash per pop** ${fmt(next((x.get("cash", 0) for x in items(b0.get("behaviors")) if x.get("$type") == "DistributeCashModel"), 0))}'
+         + first_rounds_text(base), '',
          '## Variants', '', '| Variant | Health | RBE | Speed | Pops into | Leak |', '|---|---|---|---|---|---|']
     for b in vs:
         L.append(f'| {variant_label(b)} | {b.get("maxHealth")} | {rbe(b["_name"]):,} | {fmt(b.get("speed"))} | {child_text(b)} | {int(leak(b["_name"])):,} |')
@@ -672,13 +692,93 @@ def boss_note(boss):
             prev = fl
         return out
     L += ['', '## Tiers', '', 'Each card compares with the tier before; Elite 1 compares with normal tier 1.', '',
-          '%% col-start %%', '%% col-break:50,b:red-soft,sb:1,bc:red %%', '**Normal**', ''] + cards(tiers, 'Tier')
+          '%% col-start %%', '%% col-break:50,b:red-soft,sb:1,bc:red %%', '**Normal**', ''] + card_picture(image_name(disp)) + [''] \
+        + cards(tiers, 'Tier')
     if elite[0]:
-        L += ['%% col-break:50,b:purple-soft,sb:1,bc:purple %%', '**Elite**', ''] + cards(elite, 'Elite', F.flatten(tiers[0]))
+        L += ['%% col-break:50,b:purple-soft,sb:1,bc:purple %%', '**Elite**', ''] + card_picture(f'BTD6 {disp} Elite.png') + [''] \
+            + cards(elite, 'Elite', F.flatten(tiers[0]))
     L += ['%% col-end %%']
     ROOT_LABEL[0] = 'Tower'
     write(f'Bosses/{safe(disp)}.md', '\n'.join(add_picture(L, disp)))
     return dict(front, file=disp, id=boss, image=image_name(disp))
+
+
+# ---------------------------------------------------------------- rounds
+ROUNDS_FILE = os.path.join(os.path.dirname(FLAT), 'rounds.json')
+ROUNDS = json.load(open(ROUNDS_FILE))[:100] if os.path.exists(ROUNDS_FILE) else []
+TRAITS = [('Camo', 'isCamo'), ('Regrow', 'isGrow'), ('Fortified', 'isFortified')]
+
+
+def bloon_props(bid, top=True):
+    """Popping-relevant properties of a bloon and everything inside it."""
+    b = BLOONS[bid]
+    own = set(flags(b.get('bloonProperties', 0))) | ({'Camo'} if b.get('isCamo') else set())
+    inner = set().union(*(bloon_props(c) for c in children(b) if c in BLOONS)) if children(b) else set()
+    return own | inner
+
+
+def variant_words(b):
+    return ', '.join(w.lower() for w, f in TRAITS if b.get(f))
+
+
+def round_info(i):
+    groups = {}
+    for gr in ROUNDS[i - 1]['bloonGroups']:
+        groups[gr['bloon']] = groups.get(gr['bloon'], 0) + gr['count']
+    end = max(gr['start'] + gr['duration'] for gr in ROUNDS[i - 1]['bloonGroups'])
+    top = set().union(*(set(flags(BLOONS[b].get('bloonProperties', 0))) | ({'Camo'} if BLOONS[b].get('isCamo') else set())
+                        for b in groups))
+    allp = set().union(*(bloon_props(b) for b in groups))
+    return groups, sum(rbe(b) * n for b, n in groups.items()), end, top, allp
+
+
+def rounds_note():
+    if not ROUNDS:
+        return
+    L = ['---', 'tags:', '  - btd6/reference', '---', '# Rounds', '',
+         '[[Bloons TD 6]] › Rounds · also: [[Bloons]], [[Damage and Immunities]]', '',
+         '> [!summary] Standard rounds 1–100',
+         '> From the game\'s `DefaultRoundSet` (normal games; Alternate Bloons Rounds and other modes differ).',
+         '> **RBE** = total damage needed to clear the round (every layer of every bloon). **Length** = seconds until the last bloon spawns, '
+         'at normal speed. **RBE/s** = RBE ÷ length, how hard the round pushes.',
+         '> **Needs** = what your defence must handle: **bold** if bloons with it spawn directly, *italic* if it only shows up inside '
+         'other bloons (e.g. Zebras inside Ceramics need Black and White popping). Who can pop what: [[Damage and Immunities#Who pops what]].',
+         '> From round 81 the game also speeds bloons up and gives MOAB-class bloons extra health (code-side rules documented by Blooncyclopedia, not in the data); RBE here is the unscaled value.', '',
+         ' · '.join(f'[[#Rounds {a}–{a + 19}]]' for a in range(1, 101, 20)), '']
+    for i in range(1, len(ROUNDS) + 1):
+        if i % 20 == 1:
+            L += [f'## Rounds {i}–{i + 19}', '', '| Round | Bloons | RBE | Length | RBE/s | Needs |', '|---|---|---|---|---|---|']
+        groups, total, end, top, allp = round_info(i)
+        cells = []
+        for b, n in groups.items():
+            bl = BLOONS[b]
+            f = bloon_file(bl['baseId'])
+            short = LOC.get(bl['baseId'], bl['baseId'])
+            v = variant_words(bl)
+            cells.append(f'{n}× [[{f}\\|{short}]]' + (f' {v}' if v else ''))
+        needs = [f'**{p}**' if p in top else f'*{p}*' for p in PROPS if p in allp]
+        moab = [LOC.get(BLOONS[b]['baseId'], b) for b in groups if BLOONS[b].get('isMoab')]
+        if moab:
+            needs.append('MOAB-class (' + ', '.join(dict.fromkeys(moab)) + ')')
+        L.append(f'| **{i}** | {" · ".join(cells)} | {total:,} | {end:.1f}s | {total / max(end, 1):,.0f} | {" · ".join(needs) or "—"} |')
+        if i % 20 == 0:
+            L.append('')
+    write('Reference/Rounds.md', '\n'.join(L))
+
+
+def first_rounds(base):
+    """First standard round with this bloon, and with each variant trait."""
+    out = {}
+    for i in range(1, len(ROUNDS) + 1):
+        for gr in ROUNDS[i - 1]['bloonGroups']:
+            b = BLOONS[gr['bloon']]
+            if b.get('baseId') != base:
+                continue
+            out.setdefault('any', i)
+            for w, f in TRAITS:
+                if b.get(f):
+                    out.setdefault(w, i)
+    return out
 
 
 def base_file(folder, props, order):
@@ -814,6 +914,7 @@ if __name__ == '__main__':
     base_file('Bloons', {'health': 'Health', 'rbe': 'RBE', 'speed': 'Speed', 'immune_to': 'Immune to',
                          'leak_lives': 'Leak (lives)'}, 'rbe')
     index_notes(trows, hrows, brows, boss_rows)
+    rounds_note()
     # overwrite in place (deleting whole folders confuses Obsidian's file watcher); only drop notes no longer generated
     for folder in ('Towers', 'Heroes', 'Bloons', 'Bosses'):
         for f in os.listdir(os.path.join(OUT, folder)):

@@ -774,30 +774,102 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 
 ## Crosspaths
 
-What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
+What a crosspath adds compared with the same tier without it; x-2 includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can join tier 3+. Tiers with the same effect are merged; exact before → after values are shown where a single tier is listed.
 
-### Path 1 · Hard Thorns → Heart of Thunder → Druid of the Storm → Ball Lightning → Monarch of Storms
+%% col-start %%
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 1** with …
 
-| Tier | + Thorn Swarm (x-1-0) | + Heart of Oak (x-2-0) | + Druidic Reach (x-0-1) | + Heart of Vengeance (x-0-2) |
-|---|---|---|---|---|
-| **1** Hard Thorns | Emission: count +3 (5→8) | Emission: count +3 (5→8)<br>RemoveBloonModifiers: cleanse Regen yes<br>new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100 | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4) | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4)<br>new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1 |
-| **2** Heart of Thunder | Emission: count +3 (5→8) | Emission: count +3 (5→8)<br>RemoveBloonModifiers: cleanse Regen yes<br>new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100 | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4) | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4)<br>new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1 |
-| **3** Druid of the Storm | Emission: count +3 (5→8)<br>loses RemoveBloonModifiers | Emission: count +3 (5→8)<br>RemoveBloonModifiers: cleanse Regen yes<br>new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100<br>~~cleanse Only If Damaged yes~~ | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4)<br>lifespan +0.3472 (1.042→1.389)<br>loses RemoveBloonModifiers | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4)<br>new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1<br>lifespan +0.3472 (1.042→1.389)<br>loses RemoveBloonModifiers |
-| **4** Ball Lightning | Emission: count +3 (5→8) | Emission: count +3 (5→8)<br>RemoveBloonModifiers: cleanse Regen yes<br>new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100 | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4)<br>lifespan +1.25 (3.75→5)<br>lifespan +0.3472 (1.042→1.389) | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4)<br>new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1<br>lifespan +1.25 (3.75→5)<br>lifespan +0.3472 (1.042→1.389) |
-| **5** Monarch of Storms | Emission: count +3 (5→8) | Emission: count +3 (5→8)<br>RemoveBloonModifiers: cleanse Regen yes<br>new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100 | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4)<br>lifespan +1.25 (3.75→5)<br>lifespan +4.286 (12.86→17.14)<br>lifespan +0.3472 (1.042→1.389) | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4)<br>new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1<br>lifespan +1.25 (3.75→5)<br>lifespan +4.286 (12.86→17.14)<br>lifespan +0.3472 (1.042→1.389) |
+> [!info]- + Thorn Swarm · x-1-0
+> **Tiers 1–2** (Hard Thorns → Heart of Thunder)
+> - Emission: count +3
+> **Tier 3** (Druid of the Storm)
+> - Emission: count +3 (5→8)
+> - loses RemoveBloonModifiers
+> **Tiers 4–5** (Ball Lightning → Monarch of Storms)
+> - Emission: count +3
 
-### Path 2 · Thorn Swarm → Heart of Oak → Druid of the Jungle → Jungle's Bounty → Spirit of the Forest
+> [!info]- + Heart of Oak · x-2-0
+> **Tiers 1–2** (Hard Thorns → Heart of Thunder)
+> - Emission: count +3
+> - RemoveBloonModifiers: cleanse Regen yes
+> - new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100
+> **Tier 3** (Druid of the Storm)
+> - Emission: count +3 (5→8)
+> - RemoveBloonModifiers: cleanse Regen yes
+> - new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100
+> - ~~cleanse Only If Damaged yes~~
+> **Tiers 4–5** (Ball Lightning → Monarch of Storms)
+> - Emission: count +3
+> - RemoveBloonModifiers: cleanse Regen yes
+> - new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100
 
-| Tier | + Hard Thorns (1-x-0) | + Heart of Thunder (2-x-0) | + Druidic Reach (0-x-1) | + Heart of Vengeance (0-x-2) |
-|---|---|---|---|---|
-| **1** Thorn Swarm | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +2 more, see below* | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4) | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4)<br>new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1 |
-| **2** Heart of Oak | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +3 more, see below* | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4) | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4)<br>new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1 |
-| **3** Druid of the Jungle | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +3 more, see below* | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4)<br>Lifetime: lifespan +1.5 (4.5→6) | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4)<br>new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1<br>Lifetime: lifespan +1.5 (4.5→6) |
-| **4** Jungle's Bounty | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>new FilterOutOffscreen #2: include Bloon Radius yes | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +4 more, see below* | range +10 (45→55)<br>lifespan +0.1 (0.3→0.4)<br>Lifetime: lifespan +3 (9→12)<br>new FilterOutOffscreen #2: include Bloon Radius yes | range +10 (45→55)<br>lifespan +0.1 (0.3→0.4)<br>new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1<br>Lifetime: lifespan +3 (9→12)<br>new FilterOutOffscreen #2: include Bloon Radius yes |
-| **5** Spirit of the Forest | DamageOverTimeCustom: now pops all types<br>Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>cooldown -75% (2.6→0.65s)<br>new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1 | DamageOverTimeCustom: now pops all types<br>Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>*… +5 more, see below* | range +10 (45→55)<br>lifespan +0.1 (0.3→0.4)<br>Lifetime: lifespan +3 (9→12) | range +10 (45→55)<br>lifespan +0.1 (0.3→0.4)<br>new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1<br>Lifetime: lifespan +3 (9→12) |
+> [!info]- + Druidic Reach · x-0-1
+> **Tiers 1–2** (Hard Thorns → Heart of Thunder)
+> - range +10
+> - lifespan +0.1
+> **Tier 3** (Druid of the Storm)
+> - range +10 (35→45)
+> - lifespan +0.1 (0.3→0.4)
+> - lifespan +0.3472 (1.042→1.389)
+> - loses RemoveBloonModifiers
+> **Tier 4** (Ball Lightning)
+> - range +10 (35→45)
+> - lifespan +0.1 (0.3→0.4)
+> - lifespan +1.25 (3.75→5)
+> - lifespan +0.3472 (1.042→1.389)
+> **Tier 5** (Monarch of Storms)
+> - range +10 (35→45)
+> - lifespan +0.1 (0.3→0.4)
+> - lifespan +1.25 (3.75→5)
+> - lifespan +4.286 (12.86→17.14)
+> - lifespan +0.3472 (1.042→1.389)
 
-> [!abstract]- All changes of the long crosspaths · path 2
-> **2-1-0** vs 0-1-0
+> [!info]- + Heart of Vengeance · x-0-2
+> **Tiers 1–2** (Hard Thorns → Heart of Thunder)
+> - range +10
+> - lifespan +0.1
+> - new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1
+> **Tier 3** (Druid of the Storm)
+> - range +10 (35→45)
+> - lifespan +0.1 (0.3→0.4)
+> - new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1
+> - lifespan +0.3472 (1.042→1.389)
+> - loses RemoveBloonModifiers
+> **Tier 4** (Ball Lightning)
+> - range +10 (35→45)
+> - lifespan +0.1 (0.3→0.4)
+> - new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1
+> - lifespan +1.25 (3.75→5)
+> - lifespan +0.3472 (1.042→1.389)
+> **Tier 5** (Monarch of Storms)
+> - range +10 (35→45)
+> - lifespan +0.1 (0.3→0.4)
+> - new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1
+> - lifespan +1.25 (3.75→5)
+> - lifespan +4.286 (12.86→17.14)
+> - lifespan +0.3472 (1.042→1.389)
+
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 2** with …
+
+> [!info]- + Hard Thorns · 1-x-0
+> **Tiers 1–3** (Thorn Swarm → Druid of the Jungle)
+> - Projectile (BaseProjectile): pierce +1
+> - now pops all types
+> **Tier 4** (Jungle's Bounty)
+> - Projectile (BaseProjectile): pierce +1 (1→2)
+> - now pops all types
+> - new FilterOutOffscreen #2: include Bloon Radius yes
+> **Tier 5** (Spirit of the Forest)
+> - DamageOverTimeCustom: now pops all types
+> - Projectile (BaseProjectile): pierce +1 (1→2)
+> - now pops all types
+> - cooldown -75% (2.6→0.65s)
+> - new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1
+
+> [!info]- + Heart of Thunder · 2-x-0
+> **Tier 1** (Thorn Swarm)
 > - Projectile (BaseProjectile): pierce +1 (1→2)
 > - now pops all types
 > - new Weapon (Lightning): cooldown 2.3s
@@ -805,9 +877,8 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Damage: damage 2 · can't damage Purple
 > - new Lightning: splits 2 · split Range 86 · delay 0.05
 > - new RemoveBloonModifiers: cleanse Only If Damaged yes
->
-> **2-2-0** vs 0-2-0
-> - Projectile (BaseProjectile): pierce +1 (1→2)
+> **Tiers 2–3** (Heart of Oak → Druid of the Jungle)
+> - Projectile (BaseProjectile): pierce +1
 > - now pops all types
 > - new Weapon (Lightning): cooldown 2.3s
 > - new Projectile (LightningProj): max pierce 5 · pierce 5
@@ -815,18 +886,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Lightning: splits 2 · split Range 86 · delay 0.05
 > - new RemoveBloonModifiers: cleanse Regen yes · cleanse Only If Damaged yes
 > - new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100
->
-> **2-3-0** vs 0-3-0
-> - Projectile (BaseProjectile): pierce +1 (1→2)
-> - now pops all types
-> - new Weapon (Lightning): cooldown 2.3s
-> - new Projectile (LightningProj): max pierce 5 · pierce 5
-> - new Damage: damage 2 · can't damage Purple
-> - new Lightning: splits 2 · split Range 86 · delay 0.05
-> - new RemoveBloonModifiers: cleanse Regen yes · cleanse Only If Damaged yes
-> - new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100
->
-> **2-4-0** vs 0-4-0
+> **Tier 4** (Jungle's Bounty)
 > - Projectile (BaseProjectile): pierce +1 (1→2)
 > - now pops all types
 > - new Weapon (Lightning): cooldown 2.3s
@@ -836,8 +896,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new RemoveBloonModifiers: cleanse Regen yes · cleanse Only If Damaged yes
 > - new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100
 > - new FilterOutOffscreen #2: include Bloon Radius yes
->
-> **2-5-0** vs 0-5-0
+> **Tier 5** (Spirit of the Forest)
 > - DamageOverTimeCustom: now pops all types
 > - Projectile (BaseProjectile): pierce +1 (1→2)
 > - now pops all types
@@ -849,18 +908,56 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100
 > - cooldown -75% (2.6→0.65s)
 
-### Path 3 · Druidic Reach → Heart of Vengeance → Druid of Wrath → Poplust → Avatar of Wrath
+> [!info]- + Druidic Reach · 0-x-1
+> **Tiers 1–2** (Thorn Swarm → Heart of Oak)
+> - range +10
+> - lifespan +0.1
+> **Tier 3** (Druid of the Jungle)
+> - range +10 (35→45)
+> - lifespan +0.1 (0.3→0.4)
+> - Lifetime: lifespan +1.5 (4.5→6)
+> **Tier 4** (Jungle's Bounty)
+> - range +10 (45→55)
+> - lifespan +0.1 (0.3→0.4)
+> - Lifetime: lifespan +3 (9→12)
+> - new FilterOutOffscreen #2: include Bloon Radius yes
+> **Tier 5** (Spirit of the Forest)
+> - range +10 (45→55)
+> - lifespan +0.1 (0.3→0.4)
+> - Lifetime: lifespan +3 (9→12)
 
-| Tier | + Hard Thorns (1-0-x) | + Heart of Thunder (2-0-x) | + Thorn Swarm (0-1-x) | + Heart of Oak (0-2-x) |
-|---|---|---|---|---|
-| **1** Druidic Reach | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +2 more, see below* | Emission: count +3 (5→8) | Emission: count +3 (5→8)<br>RemoveBloonModifiers: cleanse Regen yes<br>new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100 |
-| **2** Heart of Vengeance | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +3 more, see below* | Emission: count +3 (5→8) | Emission: count +3 (5→8)<br>RemoveBloonModifiers: cleanse Regen yes<br>new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100 |
-| **3** Druid of Wrath | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +3 more, see below* | Emission: count +3 (5→8) | Emission: count +3 (5→8)<br>RemoveBloonModifiers: cleanse Regen yes<br>new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100 |
-| **4** Poplust | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +3 more, see below* | Emission: count +3 (5→8) | Emission: count +3 (5→8)<br>RemoveBloonModifiers: cleanse Regen yes<br>new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100 |
-| **5** Avatar of Wrath | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>new Weapon (Lightning): cooldown 1.15s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +4 more, see below* | Emission: count +3 (5→8) | Emission: count +3 (5→8)<br>RemoveBloonModifiers: cleanse Regen yes<br>new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100 |
+> [!info]- + Heart of Vengeance · 0-x-2
+> **Tiers 1–2** (Thorn Swarm → Heart of Oak)
+> - range +10
+> - lifespan +0.1
+> - new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1
+> **Tier 3** (Druid of the Jungle)
+> - range +10 (35→45)
+> - lifespan +0.1 (0.3→0.4)
+> - new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1
+> - Lifetime: lifespan +1.5 (4.5→6)
+> **Tier 4** (Jungle's Bounty)
+> - range +10 (45→55)
+> - lifespan +0.1 (0.3→0.4)
+> - new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1
+> - Lifetime: lifespan +3 (9→12)
+> - new FilterOutOffscreen #2: include Bloon Radius yes
+> **Tier 5** (Spirit of the Forest)
+> - range +10 (45→55)
+> - lifespan +0.1 (0.3→0.4)
+> - new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1
+> - Lifetime: lifespan +3 (9→12)
 
-> [!abstract]- All changes of the long crosspaths · path 3
-> **2-0-1** vs 0-0-1
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+**Path 3** with …
+
+> [!info]- + Hard Thorns · 1-0-x · Projectile (BaseProjectile): pierce +1; now pops all types
+> **Tiers 1–5** (Druidic Reach → Avatar of Wrath)
+> - Projectile (BaseProjectile): pierce +1
+> - now pops all types
+
+> [!info]- + Heart of Thunder · 2-0-x
+> **Tier 1** (Druidic Reach)
 > - Projectile (BaseProjectile): pierce +1 (1→2)
 > - now pops all types
 > - new Weapon (Lightning): cooldown 2.3s
@@ -868,29 +965,8 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Damage: damage 2 · can't damage Purple
 > - new Lightning: splits 2 · split Range 86 · delay 0.05
 > - new RemoveBloonModifiers: cleanse Only If Damaged yes
->
-> **2-0-2** vs 0-0-2
-> - Projectile (BaseProjectile): pierce +1 (1→2)
-> - now pops all types
-> - new Weapon (Lightning): cooldown 2.3s
-> - new Projectile (LightningProj): max pierce 5 · pierce 5
-> - new Damage: damage 2 · can't damage Purple
-> - new Lightning: splits 2 · split Range 86 · delay 0.05
-> - new RemoveBloonModifiers: cleanse Only If Damaged yes
-> - new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1
->
-> **2-0-3** vs 0-0-3
-> - Projectile (BaseProjectile): pierce +1 (1→2)
-> - now pops all types
-> - new Weapon (Lightning): cooldown 2.3s
-> - new Projectile (LightningProj): max pierce 5 · pierce 5
-> - new Damage: damage 2 · can't damage Purple
-> - new Lightning: splits 2 · split Range 86 · delay 0.05
-> - new RemoveBloonModifiers: cleanse Only If Damaged yes
-> - new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1
->
-> **2-0-4** vs 0-0-4
-> - Projectile (BaseProjectile): pierce +1 (1→2)
+> **Tiers 2–4** (Heart of Vengeance → Poplust)
+> - Projectile (BaseProjectile): pierce +1
 > - now pops all types
 > - new Weapon (Lightning): cooldown 2.3s
 > - new Projectile (LightningProj): max pierce 5 · pierce 5
@@ -898,8 +974,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Lightning: splits 2 · split Range 86 · delay 0.05
 > - new RemoveBloonModifiers: cleanse Only If Damaged yes
 > - new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1
->
-> **2-0-5** vs 0-0-5
+> **Tier 5** (Avatar of Wrath)
 > - Projectile (BaseProjectile): pierce +1 (1→2)
 > - now pops all types
 > - new Weapon (Lightning): cooldown 1.15s
@@ -910,11 +985,28 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new DamageModifierWrath: rbe Threshold 3000 · damage 1 · max Damage Boost 30
 > - new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1
 
+> [!info]- + Thorn Swarm · 0-1-x · Emission: count +3
+> **Tiers 1–5** (Druidic Reach → Avatar of Wrath)
+> - Emission: count +3
+
+> [!info]- + Heart of Oak · 0-2-x
+> **Tiers 1–5** (Druidic Reach → Avatar of Wrath)
+> - Emission: count +3
+> - RemoveBloonModifiers: cleanse Regen yes
+> - new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100
+
+%% col-end %%
+
 ## Paragon
 
+%% col-start %%
+%% col-break:78 %%
 **Root of all Nature** · **$475,000** · E $403,750 · H $513,000 · I $570,000
 *That from which all life branches.*
 Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.
+%% col-break:22 %%
+![[BTD6 Druid (BTD6) Paragon.png|180]]
+%% col-end %%
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 50
