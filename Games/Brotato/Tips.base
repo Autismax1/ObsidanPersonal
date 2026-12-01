@@ -2,7 +2,7 @@ filters:
   and:
     - file.inFolder("Games/Brotato/Tips")
 formulas:
-  impact_rank: 'if(impact == "core", 1, if(impact == "build", 2, 3))'
+  impact_rank: if(impact == "core", 1, if(impact == "build", 2, 3))
 properties:
   note.topic:
     displayName: Topic

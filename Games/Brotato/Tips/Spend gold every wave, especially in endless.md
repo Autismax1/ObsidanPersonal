@@ -7,7 +7,7 @@ applies_to:
   - gold
   - rerolls
   - endless
-verified: code
+verified: tested
 impact: core
 added: 2026-11-30
 ---

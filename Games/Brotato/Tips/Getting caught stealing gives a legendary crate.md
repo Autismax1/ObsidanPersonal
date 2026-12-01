@@ -7,7 +7,7 @@ applies_to:
   - Gangster
   - stealing
   - elites
-verified: code
+verified: tested
 impact: build
 added: 2026-11-30
 ---

@@ -7,7 +7,7 @@ applies_to:
   - mutation
   - Tumor
   - stat gains
-verified: code
+verified: tested
 impact: build
 added: 2026-11-30
 ---

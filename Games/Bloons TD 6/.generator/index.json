@@ -1,0 +1,1792 @@
+{
+ "towers": [
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/primary"
+   ],
+   "category": "Primary",
+   "cost": 200,
+   "cost_hard": 215,
+   "range": 32.0,
+   "damage": 1.0,
+   "pierce": 2.0,
+   "cooldown": 0.95,
+   "camo": false,
+   "cant_damage": [
+    "Lead",
+    "Frozen"
+   ],
+   "path_1": [
+    "Sharp Shots",
+    "Razor Sharp Shots",
+    "Spike-o-pult",
+    "Juggernaut",
+    "Ultra-Juggernaut"
+   ],
+   "path_2": [
+    "Quick Shots",
+    "Very Quick Shots",
+    "Triple Shot",
+    "Super Monkey Fan Club",
+    "Plasma Monkey Fan Club"
+   ],
+   "path_3": [
+    "Long Range Darts",
+    "Enhanced Eyesight",
+    "Crossbow",
+    "Sharp Shooter",
+    "Crossbow Master"
+   ],
+   "paragon": "Apex Plasma Master",
+   "file": "Dart Monkey"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/primary"
+   ],
+   "category": "Primary",
+   "cost": 315,
+   "cost_hard": 340,
+   "range": 43.0,
+   "damage": 1.0,
+   "pierce": 4.0,
+   "cooldown": 1.2,
+   "camo": false,
+   "cant_damage": [
+    "Lead",
+    "Frozen"
+   ],
+   "path_1": [
+    "Improved Rangs",
+    "Glaives",
+    "Glaive Ricochet",
+    "M.O.A.R Glaives",
+    "Glaive Lord"
+   ],
+   "path_2": [
+    "Faster Throwing",
+    "Faster Rangs",
+    "Bionic Boomerang",
+    "Turbo Charge",
+    "Perma Charge"
+   ],
+   "path_3": [
+    "Long Range Rangs",
+    "Red Hot Rangs",
+    "Kylie Boomerang",
+    "MOAB Press",
+    "MOAB Domination"
+   ],
+   "paragon": "Glaive Dominus",
+   "file": "Boomerang Monkey"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/primary"
+   ],
+   "category": "Primary",
+   "cost": 375,
+   "cost_hard": 405,
+   "range": 40.0,
+   "damage": 1.0,
+   "pierce": 22.0,
+   "cooldown": 1.5,
+   "camo": false,
+   "cant_damage": [
+    "Black"
+   ],
+   "path_1": [
+    "Bigger Bombs",
+    "Heavy Bombs",
+    "Really Big Bombs",
+    "Bloon Impact",
+    "Bloon Crush"
+   ],
+   "path_2": [
+    "Faster Reload",
+    "Missile Launcher",
+    "MOAB Mauler",
+    "MOAB Assassin",
+    "MOAB Eliminator"
+   ],
+   "path_3": [
+    "Extra Range",
+    "Frag Bombs",
+    "Cluster Bombs",
+    "Recursive Cluster",
+    "Bomb Blitz"
+   ],
+   "paragon": "Ballistic Obliteration Missile Bunker",
+   "file": "Bomb Shooter"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/primary"
+   ],
+   "category": "Primary",
+   "cost": 260,
+   "cost_hard": 280,
+   "range": 23.0,
+   "damage": 1.0,
+   "pierce": 1.0,
+   "cooldown": 1.12,
+   "camo": false,
+   "cant_damage": [
+    "Lead",
+    "Frozen"
+   ],
+   "path_1": [
+    "Faster Shooting",
+    "Even Faster Shooting",
+    "Hot Shots",
+    "Ring of Fire",
+    "Inferno Ring"
+   ],
+   "path_2": [
+    "Long Range Tacks",
+    "Super Range Tacks",
+    "Blade Shooter",
+    "Blade Maelstrom",
+    "Super Maelstrom"
+   ],
+   "path_3": [
+    "More Tacks",
+    "Even More Tacks",
+    "Tack Sprayer",
+    "Overdrive",
+    "The Tack Zone"
+   ],
+   "paragon": "Crucible of Steel and Flame",
+   "file": "Tack Shooter"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/primary"
+   ],
+   "category": "Primary",
+   "cost": 400,
+   "cost_hard": 430,
+   "range": 20.0,
+   "damage": 1.0,
+   "cooldown": 2.4,
+   "camo": false,
+   "cant_damage": [
+    "Lead",
+    "White"
+   ],
+   "path_1": [
+    "Permafrost",
+    "Cold Snap",
+    "Ice Shards",
+    "Embrittlement",
+    "Super Brittle"
+   ],
+   "path_2": [
+    "Enhanced Freeze",
+    "Deep Freeze",
+    "Arctic Wind",
+    "Snowstorm",
+    "Absolute Zero"
+   ],
+   "path_3": [
+    "Larger Radius",
+    "Re-Freeze",
+    "Cryo Cannon",
+    "Icicles",
+    "Icicle Impale"
+   ],
+   "paragon": "Herald of Everfrost",
+   "file": "Ice Monkey"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/primary"
+   ],
+   "category": "Primary",
+   "cost": 225,
+   "cost_hard": 245,
+   "range": 46.0,
+   "cooldown": 1.0,
+   "camo": false,
+   "cant_damage": [],
+   "path_1": [
+    "Glue Soak",
+    "Corrosive Glue",
+    "Bloon Dissolver",
+    "Bloon Liquefier",
+    "The Bloon Solver"
+   ],
+   "path_2": [
+    "Bigger Globs",
+    "Glue Splatter",
+    "Glue Hose",
+    "Glue Strike",
+    "Glue Storm"
+   ],
+   "path_3": [
+    "Stickier Glue",
+    "Stronger Glue",
+    "MOAB Glue",
+    "Relentless Glue",
+    "Super Glue"
+   ],
+   "paragon": "",
+   "file": "Glue Gunner"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/primary"
+   ],
+   "category": "Primary",
+   "cost": 300,
+   "cost_hard": 325,
+   "range": 60.0,
+   "damage": 1.0,
+   "pierce": 1.0,
+   "cooldown": 1.2,
+   "camo": false,
+   "cant_damage": [
+    "Lead",
+    "Frozen"
+   ],
+   "path_1": [
+    "Quickdraw",
+    "Standoff",
+    "Big Iron",
+    "Twin Sixes",
+    "The Blazing Sun"
+   ],
+   "path_2": [
+    "Eagle Eye",
+    "Bullseye",
+    "Deadeye",
+    "Bounty Hunter",
+    "Golden Justice"
+   ],
+   "path_3": [
+    "Wanderer",
+    "Nomad",
+    "Enforcer",
+    "Avenger",
+    "The Desert Phantom"
+   ],
+   "paragon": "",
+   "file": "Desperado"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/military"
+   ],
+   "category": "Military",
+   "cost": 350,
+   "cost_hard": 380,
+   "range": "global",
+   "damage": 2.0,
+   "pierce": 1.0,
+   "cooldown": 1.59,
+   "camo": false,
+   "cant_damage": [
+    "Lead",
+    "Frozen"
+   ],
+   "path_1": [
+    "Full Metal Jacket",
+    "Large Caliber",
+    "Deadly Precision",
+    "Maim MOAB",
+    "Cripple MOAB"
+   ],
+   "path_2": [
+    "Night Vision Goggles",
+    "Shrapnel Shot",
+    "Bouncing Bullet",
+    "Supply Drop",
+    "Elite Sniper"
+   ],
+   "path_3": [
+    "Fast Firing",
+    "Even Faster Firing",
+    "Semi-Automatic",
+    "Full Auto Rifle",
+    "Elite Defender"
+   ],
+   "paragon": "S.P.I.D.E.R. Monkey",
+   "file": "Sniper Monkey"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/military"
+   ],
+   "category": "Military",
+   "cost": 325,
+   "cost_hard": 350,
+   "range": 42.0,
+   "damage": 1.0,
+   "pierce": 2.0,
+   "cooldown": 0.75,
+   "camo": true,
+   "cant_damage": [
+    "Lead",
+    "Frozen"
+   ],
+   "path_1": [
+    "Longer Range",
+    "Advanced Intel",
+    "Submerge and Support",
+    "Bloontonium Reactor",
+    "Energizer"
+   ],
+   "path_2": [
+    "Barbed Darts",
+    "Heat-tipped Darts",
+    "Ballistic Missile",
+    "First Strike Capability",
+    "Pre-emptive Strike"
+   ],
+   "path_3": [
+    "Twin Guns",
+    "Airburst Darts",
+    "Triple Guns",
+    "Armor Piercing Darts",
+    "Sub Commander"
+   ],
+   "paragon": "Nautic Siege Core",
+   "file": "Monkey Sub"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/military"
+   ],
+   "category": "Military",
+   "cost": 400,
+   "cost_hard": 430,
+   "range": 60.0,
+   "damage": 1.0,
+   "pierce": 4.0,
+   "cooldown": 1.0,
+   "camo": false,
+   "cant_damage": [
+    "Lead",
+    "Frozen"
+   ],
+   "path_1": [
+    "Faster Shooting",
+    "Double Shot",
+    "Destroyer",
+    "Aircraft Carrier",
+    "Carrier Flagship"
+   ],
+   "path_2": [
+    "Grape Shot",
+    "Hot Shot",
+    "Cannon Ship",
+    "Monkey Pirates",
+    "Pirate Lord"
+   ],
+   "path_3": [
+    "Long Range",
+    "Crow's Nest",
+    "Merchantman",
+    "Favored Trades",
+    "Trade Empire"
+   ],
+   "paragon": "Navarch of the Seas",
+   "file": "Monkey Buccaneer"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/military"
+   ],
+   "category": "Military",
+   "cost": 800,
+   "cost_hard": 865,
+   "range": 22.0,
+   "damage": 1.0,
+   "pierce": 5.0,
+   "cooldown": 1.68,
+   "camo": false,
+   "cant_damage": [
+    "Lead",
+    "Frozen"
+   ],
+   "path_1": [
+    "Rapid Fire",
+    "Lots More Darts",
+    "Fighter Plane",
+    "Operation: Dart Storm",
+    "Sky Shredder"
+   ],
+   "path_2": [
+    "Exploding Pineapple",
+    "Spy Plane",
+    "Bomber Ace",
+    "Ground Zero",
+    "Tsar Bomba"
+   ],
+   "path_3": [
+    "Sharper Darts",
+    "Centered Path",
+    "Neva-Miss Targeting",
+    "Spectre",
+    "Flying Fortress"
+   ],
+   "paragon": "Goliath Doomship",
+   "file": "Monkey Ace"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/military"
+   ],
+   "category": "Military",
+   "cost": 1500,
+   "cost_hard": 1620,
+   "range": 22.0,
+   "damage": 1.0,
+   "pierce": 3.0,
+   "cooldown": 0.57,
+   "camo": false,
+   "cant_damage": [
+    "Lead",
+    "Frozen"
+   ],
+   "path_1": [
+    "Quad Darts",
+    "Pursuit",
+    "Razor Rotors",
+    "Apache Dartship",
+    "Apache Prime"
+   ],
+   "path_2": [
+    "Bigger Jets",
+    "IFR",
+    "Downdraft",
+    "Support Chinook",
+    "Special Poperations"
+   ],
+   "path_3": [
+    "Faster Darts",
+    "Faster Firing",
+    "MOAB Shove",
+    "Comanche Defense",
+    "Comanche Commander"
+   ],
+   "paragon": "",
+   "file": "Heli Pilot"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/military"
+   ],
+   "category": "Military",
+   "cost": 600,
+   "cost_hard": 650,
+   "range": 30.0,
+   "damage": 2.0,
+   "pierce": 25.0,
+   "cooldown": 2.0,
+   "camo": false,
+   "cant_damage": [
+    "Black"
+   ],
+   "path_1": [
+    "Bigger Blast",
+    "Bloon Buster",
+    "Shell Shock",
+    "The Big One",
+    "The Biggest One"
+   ],
+   "path_2": [
+    "Faster Reload",
+    "Rapid Reload",
+    "Heavy Shells",
+    "Artillery Battery",
+    "Pop and Awe"
+   ],
+   "path_3": [
+    "Increased Accuracy",
+    "Burny Stuff",
+    "Signal Flare",
+    "Shattering Shells",
+    "Blooncineration"
+   ],
+   "paragon": "",
+   "file": "Mortar Monkey"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/military"
+   ],
+   "category": "Military",
+   "cost": 850,
+   "cost_hard": 920,
+   "range": "global",
+   "damage": 1.0,
+   "pierce": 1.0,
+   "cooldown": 0.2,
+   "camo": false,
+   "cant_damage": [
+    "Lead",
+    "Frozen"
+   ],
+   "path_1": [
+    "Focused Firing",
+    "Laser Shock",
+    "Laser Cannon",
+    "Plasma Accelerator",
+    "Ray of Doom"
+   ],
+   "path_2": [
+    "Advanced Targeting",
+    "Faster Barrel Spin",
+    "Hydra Rocket Pods",
+    "Rocket Storm",
+    "M.A.D"
+   ],
+   "path_3": [
+    "Faster Swivel",
+    "Powerful Darts",
+    "Buckshot",
+    "Bloon Area Denial System",
+    "Bloon Exclusion Zone"
+   ],
+   "paragon": "",
+   "file": "Dartling Gunner"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/magic"
+   ],
+   "category": "Magic",
+   "cost": 250,
+   "cost_hard": 270,
+   "range": 40.0,
+   "damage": 1.0,
+   "pierce": 3.0,
+   "cooldown": 1.1,
+   "camo": false,
+   "cant_damage": [
+    "Lead",
+    "Purple"
+   ],
+   "path_1": [
+    "Guided Magic",
+    "Arcane Blast",
+    "Arcane Mastery",
+    "Arcane Spike",
+    "Archmage"
+   ],
+   "path_2": [
+    "Fireball",
+    "Wall of Fire",
+    "Dragon's Breath",
+    "Summon Phoenix",
+    "Wizard Lord Phoenix"
+   ],
+   "path_3": [
+    "Intense Magic",
+    "Monkey Sense",
+    "Shimmer",
+    "Necromancer: Unpopped Army",
+    "Prince of Darkness"
+   ],
+   "paragon": "Magus Perfectus",
+   "file": "Wizard Monkey"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/magic"
+   ],
+   "category": "Magic",
+   "cost": 2500,
+   "cost_hard": 2700,
+   "range": 50.0,
+   "damage": 1.0,
+   "pierce": 1.0,
+   "cooldown": 0.045,
+   "camo": false,
+   "cant_damage": [
+    "Lead",
+    "Frozen"
+   ],
+   "path_1": [
+    "Laser Blasts",
+    "Plasma Blasts",
+    "Sun Avatar",
+    "Sun Temple",
+    "True Sun God"
+   ],
+   "path_2": [
+    "Super Range",
+    "Epic Range",
+    "Robo Monkey",
+    "Tech Terror",
+    "The Anti-Bloon"
+   ],
+   "path_3": [
+    "Knockback",
+    "Ultravision",
+    "Dark Knight",
+    "Dark Champion",
+    "Legend of the Night"
+   ],
+   "paragon": "",
+   "file": "Super Monkey"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/magic"
+   ],
+   "category": "Magic",
+   "cost": 400,
+   "cost_hard": 430,
+   "range": 40.0,
+   "damage": 1.0,
+   "pierce": 2.0,
+   "cooldown": 0.62,
+   "camo": true,
+   "cant_damage": [
+    "Lead",
+    "Frozen"
+   ],
+   "path_1": [
+    "Ninja Discipline",
+    "Sharp Shurikens",
+    "Double Shot",
+    "Bloonjitsu",
+    "Grandmaster Ninja"
+   ],
+   "path_2": [
+    "Distraction",
+    "Counter-Espionage",
+    "Shinobi Tactics",
+    "Bloon Sabotage",
+    "Grand Saboteur"
+   ],
+   "path_3": [
+    "Seeking Shuriken",
+    "Caltrops",
+    "Flash Bomb",
+    "Sticky Bomb",
+    "Master Bomber"
+   ],
+   "paragon": "Ascended Shadow",
+   "file": "Ninja Monkey"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/magic"
+   ],
+   "category": "Magic",
+   "cost": 550,
+   "cost_hard": 595,
+   "range": 45.0,
+   "damage": 1.0,
+   "pierce": 15.0,
+   "cooldown": 2.0,
+   "camo": false,
+   "cant_damage": [],
+   "path_1": [
+    "Larger Potions",
+    "Acidic Mixture Dip",
+    "Berserker Brew",
+    "Stronger Stimulant",
+    "Permanent Brew"
+   ],
+   "path_2": [
+    "Stronger Acid",
+    "Perishing Potions",
+    "Unstable Concoction",
+    "Transforming Tonic",
+    "Total Transformation"
+   ],
+   "path_3": [
+    "Faster Throwing",
+    "Acid Pool",
+    "Lead to Gold",
+    "Rubber to Gold",
+    "Bloon Master Alchemist"
+   ],
+   "paragon": "",
+   "file": "Alchemist"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/magic"
+   ],
+   "category": "Magic",
+   "cost": 400,
+   "cost_hard": 430,
+   "range": 35.0,
+   "damage": 1.0,
+   "pierce": 1.0,
+   "cooldown": 1.1,
+   "camo": false,
+   "cant_damage": [
+    "Lead",
+    "Frozen"
+   ],
+   "path_1": [
+    "Hard Thorns",
+    "Heart of Thunder",
+    "Druid of the Storm",
+    "Ball Lightning",
+    "Monarch of Storms"
+   ],
+   "path_2": [
+    "Thorn Swarm",
+    "Heart of Oak",
+    "Druid of the Jungle",
+    "Jungle's Bounty",
+    "Spirit of the Forest"
+   ],
+   "path_3": [
+    "Druidic Reach",
+    "Heart of Vengeance",
+    "Druid of Wrath",
+    "Poplust",
+    "Avatar of Wrath"
+   ],
+   "paragon": "Root of all Nature",
+   "file": "Druid (BTD6)"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/magic"
+   ],
+   "category": "Magic",
+   "cost": 300,
+   "cost_hard": 325,
+   "range": 28.0,
+   "damage": 2.0,
+   "pierce": 3.0,
+   "cooldown": 1.2,
+   "camo": false,
+   "cant_damage": [
+    "Lead"
+   ],
+   "path_1": [
+    "Trident Efficiency",
+    "Trident Swiftness",
+    "Abyss Dweller",
+    "Abyssal Warrior",
+    "Lord of the Abyss"
+   ],
+   "path_2": [
+    "Sharper Prongs",
+    "Tidal Chill",
+    "Riptide Champion",
+    "Arctic Knight",
+    "Popseidon"
+   ],
+   "path_3": [
+    "Echosense Precision",
+    "Echosense Network",
+    "Alluring Melody",
+    "Symphonic Resonance",
+    "The Final Harmonic"
+   ],
+   "paragon": "",
+   "file": "Mermonkey"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/magic"
+   ],
+   "category": "Magic",
+   "cost": 205,
+   "cost_hard": 220,
+   "range": 48.0,
+   "damage": 1.0,
+   "pierce": 4.0,
+   "cooldown": 1.55,
+   "camo": false,
+   "cant_damage": [
+    "Lead",
+    "Frozen"
+   ],
+   "path_1": [
+    "Aerial Attunement",
+    "Zephyr Sense",
+    "Wind Weaver",
+    "Galesage",
+    "Farwind Seer"
+   ],
+   "path_2": [
+    "Storm's Pulse",
+    "Thundering Arc",
+    "Galvanic Conduit",
+    "Thunder's Decree",
+    "Stormwrath Archon"
+   ],
+   "path_3": [
+    "Shatterpoint",
+    "Icebore",
+    "Coldchain",
+    "Frozen Verdict",
+    "Winter's Mercy"
+   ],
+   "paragon": "",
+   "file": "Skywarden"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/support"
+   ],
+   "category": "Support",
+   "cost": 1250,
+   "cost_hard": 1350,
+   "range": 40.0,
+   "cooldown": 0.05,
+   "camo": false,
+   "cant_damage": [],
+   "path_1": [
+    "Increased Production",
+    "Greater Production",
+    "Banana Plantation",
+    "Banana Research Facility",
+    "Banana Central"
+   ],
+   "path_2": [
+    "Long Life Bananas",
+    "Valuable Bananas",
+    "Monkey Bank",
+    "IMF Loan",
+    "Monkey-Nomics"
+   ],
+   "path_3": [
+    "EZ Collect",
+    "Banana Salvage",
+    "Marketplace",
+    "Central Market",
+    "Monkey Wall Street"
+   ],
+   "paragon": "",
+   "file": "Banana Farm"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/support"
+   ],
+   "category": "Support",
+   "cost": 1000,
+   "cost_hard": 1080,
+   "range": 34.0,
+   "damage": 1.0,
+   "pierce": 5.0,
+   "cooldown": 1.75,
+   "camo": false,
+   "cant_damage": [
+    "Lead",
+    "Frozen"
+   ],
+   "path_1": [
+    "Bigger Stacks",
+    "White Hot Spikes",
+    "Spiked Balls",
+    "Spiked Mines",
+    "Super Mines"
+   ],
+   "path_2": [
+    "Faster Production",
+    "Even Faster Production",
+    "MOAB SHREDR",
+    "Spike Storm",
+    "Carpet of Spikes"
+   ],
+   "path_3": [
+    "Long Reach",
+    "Directed Spikes",
+    "Long Life Spikes",
+    "Deadly Spikes",
+    "Perma-Spike"
+   ],
+   "paragon": "Mega Massive Munitions Factory",
+   "file": "Spike Factory"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/support"
+   ],
+   "category": "Support",
+   "cost": 1200,
+   "cost_hard": 1295,
+   "range": 40.0,
+   "camo": false,
+   "cant_damage": [],
+   "path_1": [
+    "Bigger Radius",
+    "Jungle Drums",
+    "Primary Training",
+    "Primary Mentoring",
+    "Primary Expertise"
+   ],
+   "path_2": [
+    "Grow Blocker",
+    "Radar Scanner",
+    "Monkey Intelligence Bureau",
+    "Call to Arms",
+    "Homeland Defense"
+   ],
+   "path_3": [
+    "Monkey Business",
+    "Monkey Commerce",
+    "Monkey Town",
+    "Monkey City",
+    "Monkeyopolis"
+   ],
+   "paragon": "",
+   "file": "Monkey Village"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/support"
+   ],
+   "category": "Support",
+   "cost": 350,
+   "cost_hard": 380,
+   "range": 40.0,
+   "damage": 1.0,
+   "pierce": 3.0,
+   "cooldown": 0.7,
+   "camo": false,
+   "cant_damage": [
+    "Lead",
+    "Frozen"
+   ],
+   "path_1": [
+    "Sentry Gun",
+    "Faster Engineering",
+    "Sprockets",
+    "Sentry Expert",
+    "Sentry Champion"
+   ],
+   "path_2": [
+    "Larger Service Area",
+    "Deconstruction",
+    "Cleansing Foam",
+    "Overclock",
+    "Ultraboost"
+   ],
+   "path_3": [
+    "Oversize Nails",
+    "Pin",
+    "Double Gun",
+    "Bloon Trap",
+    "XXXL Trap"
+   ],
+   "paragon": "Master Builder",
+   "file": "Engineer Monkey"
+  },
+  {
+   "tags": [
+    "btd6/tower",
+    "btd6/tower/support"
+   ],
+   "category": "Support",
+   "cost": 250,
+   "cost_hard": 270,
+   "range": 20.0,
+   "damage": 1.0,
+   "pierce": 4.0,
+   "cooldown": 1.4,
+   "camo": false,
+   "cant_damage": [
+    "Lead",
+    "Purple"
+   ],
+   "path_1": [
+    "Piranha",
+    "Barracuda",
+    "Great White",
+    "Orca",
+    "Megalodon"
+   ],
+   "path_2": [
+    "Microraptor",
+    "Adasaurus",
+    "Velociraptor",
+    "Tyrannosaurus Rex",
+    "Giganotosaurus"
+   ],
+   "path_3": [
+    "Gyrfalcon",
+    "Horned Owl",
+    "Golden Eagle",
+    "Giant Condor",
+    "Pou\u0101kai"
+   ],
+   "paragon": "",
+   "file": "Beast Handler"
+  }
+ ],
+ "heroes": [
+  {
+   "tags": [
+    "btd6/hero"
+   ],
+   "cost": 540,
+   "cost_hard": 585,
+   "xp_scale": 1.0,
+   "range": 50.0,
+   "damage": 1.0,
+   "pierce": 3.0,
+   "cooldown": 0.95,
+   "camo": false,
+   "role": "Archer",
+   "file": "Quincy",
+   "xp_lv2": 180,
+   "xp_lv10": 43280,
+   "xp_lv20": 213560
+  },
+  {
+   "tags": [
+    "btd6/hero"
+   ],
+   "cost": 725,
+   "cost_hard": 785,
+   "xp_scale": 1.0,
+   "range": 38.0,
+   "damage": 1.0,
+   "pierce": 2.0,
+   "cooldown": 0.5,
+   "camo": false,
+   "role": "Pyromaniac",
+   "file": "Gwendolin",
+   "xp_lv2": 180,
+   "xp_lv10": 43280,
+   "xp_lv20": 213560
+  },
+  {
+   "tags": [
+    "btd6/hero"
+   ],
+   "cost": 700,
+   "cost_hard": 755,
+   "xp_scale": 1.0,
+   "range": 55.0,
+   "damage": 2.0,
+   "pierce": 10.0,
+   "cooldown": 1.2,
+   "camo": false,
+   "role": "Artillery Commander",
+   "file": "Striker Jones",
+   "xp_lv2": 180,
+   "xp_lv10": 43280,
+   "xp_lv20": 213560
+  },
+  {
+   "tags": [
+    "btd6/hero"
+   ],
+   "cost": 650,
+   "cost_hard": 700,
+   "xp_scale": 1.0,
+   "range": 43.0,
+   "damage": 2.0,
+   "pierce": 4.0,
+   "cooldown": 1.35,
+   "camo": false,
+   "role": "Forest Guardian",
+   "file": "Obyn Greenfoot",
+   "xp_lv2": 180,
+   "xp_lv10": 43280,
+   "xp_lv20": 213560
+  },
+  {
+   "tags": [
+    "btd6/hero"
+   ],
+   "cost": 2000,
+   "cost_hard": 2160,
+   "xp_scale": 1.71,
+   "range": 65.0,
+   "damage": 3.0,
+   "pierce": 12.0,
+   "cooldown": 1.5,
+   "camo": false,
+   "role": "Tank",
+   "file": "Captain Churchill",
+   "xp_lv2": 308,
+   "xp_lv10": 74010,
+   "xp_lv20": 365190
+  },
+  {
+   "tags": [
+    "btd6/hero"
+   ],
+   "cost": 1200,
+   "cost_hard": 1295,
+   "xp_scale": 1.5,
+   "range": 20.0,
+   "camo": false,
+   "role": "Code Monkey",
+   "file": "Benjamin",
+   "xp_lv2": 270,
+   "xp_lv10": 64920,
+   "xp_lv20": 320340
+  },
+  {
+   "tags": [
+    "btd6/hero"
+   ],
+   "cost": 550,
+   "cost_hard": 595,
+   "xp_scale": 1.425,
+   "range": 40.0,
+   "damage": 1.0,
+   "pierce": 1.0,
+   "cooldown": 1.2,
+   "camo": true,
+   "role": "Voodoo Monkey",
+   "file": "Ezili",
+   "xp_lv2": 257,
+   "xp_lv10": 61677,
+   "xp_lv20": 304329
+  },
+  {
+   "tags": [
+    "btd6/hero"
+   ],
+   "cost": 800,
+   "cost_hard": 865,
+   "xp_scale": 1.425,
+   "range": 27.0,
+   "damage": 3.0,
+   "pierce": 1.0,
+   "cooldown": 1.1,
+   "camo": false,
+   "role": "Giant Monkey",
+   "file": "Pat Fusty",
+   "xp_lv2": 257,
+   "xp_lv10": 61677,
+   "xp_lv20": 304329
+  },
+  {
+   "tags": [
+    "btd6/hero"
+   ],
+   "cost": 1000,
+   "cost_hard": 1080,
+   "xp_scale": 1.71,
+   "range": 45.0,
+   "damage": 1.0,
+   "pierce": 5.0,
+   "cooldown": 1.0,
+   "camo": false,
+   "role": "High Priestess",
+   "file": "Adora",
+   "xp_lv2": 308,
+   "xp_lv10": 74010,
+   "xp_lv20": 365190
+  },
+  {
+   "tags": [
+    "btd6/hero"
+   ],
+   "cost": 900,
+   "cost_hard": 970,
+   "xp_scale": 1.425,
+   "range": 50.0,
+   "damage": 2.0,
+   "pierce": 3.0,
+   "cooldown": 0.8,
+   "camo": false,
+   "role": "Naval Commander",
+   "file": "Admiral Brickell",
+   "xp_lv2": 257,
+   "xp_lv10": 61677,
+   "xp_lv20": 304329
+  },
+  {
+   "tags": [
+    "btd6/hero"
+   ],
+   "cost": 650,
+   "cost_hard": 700,
+   "xp_scale": 1.0,
+   "range": 55.0,
+   "camo": false,
+   "role": "Drone Operator",
+   "file": "Etienne",
+   "xp_lv2": 180,
+   "xp_lv10": 43280,
+   "xp_lv20": 213560
+  },
+  {
+   "tags": [
+    "btd6/hero"
+   ],
+   "cost": 600,
+   "cost_hard": 650,
+   "xp_scale": 1.425,
+   "range": 23.0,
+   "damage": 1.0,
+   "pierce": 3.0,
+   "cooldown": 0.45,
+   "camo": true,
+   "role": "Swordmaster",
+   "file": "Sauda",
+   "xp_lv2": 257,
+   "xp_lv10": 61677,
+   "xp_lv20": 304329
+  },
+  {
+   "tags": [
+    "btd6/hero"
+   ],
+   "cost": 1000,
+   "cost_hard": 1080,
+   "xp_scale": 1.5,
+   "range": "global",
+   "pierce": 1.0,
+   "cooldown": 1.0,
+   "camo": true,
+   "role": "Psionic Monkey",
+   "file": "Psi",
+   "xp_lv2": 270,
+   "xp_lv10": 64920,
+   "xp_lv20": 320340
+  },
+  {
+   "tags": [
+    "btd6/hero"
+   ],
+   "cost": 750,
+   "cost_hard": 810,
+   "xp_scale": 1.0,
+   "range": 40.0,
+   "damage": 1.0,
+   "pierce": 1.0,
+   "cooldown": 1.1,
+   "camo": false,
+   "role": "Mystic Shopkeeper",
+   "file": "Geraldo",
+   "xp_lv2": 180,
+   "xp_lv10": 43280,
+   "xp_lv20": 213560
+  },
+  {
+   "tags": [
+    "btd6/hero"
+   ],
+   "cost": 1325,
+   "cost_hard": 1430,
+   "xp_scale": 1.425,
+   "range": 50.0,
+   "camo": false,
+   "role": "Spirit Walker",
+   "file": "Corvus",
+   "xp_lv2": 257,
+   "xp_lv10": 61677,
+   "xp_lv20": 304329
+  },
+  {
+   "tags": [
+    "btd6/hero"
+   ],
+   "cost": 875,
+   "cost_hard": 945,
+   "xp_scale": 1.425,
+   "range": 60.0,
+   "damage": 3.0,
+   "pierce": 3.0,
+   "cooldown": 1.0,
+   "camo": false,
+   "role": "Tinkerer",
+   "file": "Rosalia",
+   "xp_lv2": 257,
+   "xp_lv10": 61677,
+   "xp_lv20": 304329
+  },
+  {
+   "tags": [
+    "btd6/hero"
+   ],
+   "cost": 850,
+   "cost_hard": 920,
+   "xp_scale": 1.5,
+   "range": 55.0,
+   "pierce": 10.0,
+   "cooldown": 1.4,
+   "camo": true,
+   "role": "Ice Shaper",
+   "file": "Silas",
+   "xp_lv2": 270,
+   "xp_lv10": 64920,
+   "xp_lv20": 320340
+  },
+  {
+   "tags": [
+    "btd6/hero"
+   ],
+   "cost": 650,
+   "cost_hard": 700,
+   "xp_scale": 1.425,
+   "range": 30.0,
+   "damage": 1.0,
+   "pierce": 4.0,
+   "cooldown": 0.5,
+   "camo": false,
+   "role": "Courtly Monkey",
+   "file": "Dan D'Monke",
+   "xp_lv2": 257,
+   "xp_lv10": 61677,
+   "xp_lv20": 304329
+  }
+ ],
+ "bloons": [
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/bloon/basic"
+   ],
+   "health": 1,
+   "rbe": 1,
+   "speed": 25.0,
+   "layer": 1,
+   "immune_to": [],
+   "children": [],
+   "leak_lives": 1,
+   "file": "Red Bloon",
+   "kind": "Bloon"
+  },
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/bloon/basic"
+   ],
+   "health": 1,
+   "rbe": 2,
+   "speed": 35.0,
+   "layer": 2,
+   "immune_to": [],
+   "children": [
+    "Red"
+   ],
+   "leak_lives": 2,
+   "file": "Blue Bloon",
+   "kind": "Bloon"
+  },
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/bloon/basic"
+   ],
+   "health": 1,
+   "rbe": 3,
+   "speed": 45.0,
+   "layer": 3,
+   "immune_to": [],
+   "children": [
+    "Blue"
+   ],
+   "leak_lives": 3,
+   "file": "Green Bloon",
+   "kind": "Bloon"
+  },
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/bloon/basic"
+   ],
+   "health": 1,
+   "rbe": 4,
+   "speed": 80.0,
+   "layer": 4,
+   "immune_to": [],
+   "children": [
+    "Green"
+   ],
+   "leak_lives": 4,
+   "file": "Yellow Bloon",
+   "kind": "Bloon"
+  },
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/bloon/basic"
+   ],
+   "health": 1,
+   "rbe": 5,
+   "speed": 87.5,
+   "layer": 5,
+   "immune_to": [],
+   "children": [
+    "Yellow"
+   ],
+   "leak_lives": 5,
+   "file": "Pink Bloon",
+   "kind": "Bloon"
+  },
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/bloon/basic"
+   ],
+   "health": 1,
+   "rbe": 11,
+   "speed": 45.0,
+   "layer": 6,
+   "immune_to": [
+    "Black"
+   ],
+   "children": [
+    "Pink",
+    "Pink"
+   ],
+   "leak_lives": 11,
+   "file": "Black Bloon",
+   "kind": "Bloon"
+  },
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/bloon/basic"
+   ],
+   "health": 1,
+   "rbe": 11,
+   "speed": 50.0,
+   "layer": 6,
+   "immune_to": [
+    "White"
+   ],
+   "children": [
+    "Pink",
+    "Pink"
+   ],
+   "leak_lives": 11,
+   "file": "White Bloon",
+   "kind": "Bloon"
+  },
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/bloon/basic"
+   ],
+   "health": 1,
+   "rbe": 11,
+   "speed": 75.0,
+   "layer": 6,
+   "immune_to": [
+    "Purple"
+   ],
+   "children": [
+    "Pink",
+    "Pink"
+   ],
+   "leak_lives": 11,
+   "file": "Purple Bloon",
+   "kind": "Bloon"
+  },
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/bloon/basic"
+   ],
+   "health": 1,
+   "rbe": 23,
+   "speed": 25.0,
+   "layer": 7,
+   "immune_to": [
+    "Lead"
+   ],
+   "children": [
+    "Black",
+    "Black"
+   ],
+   "leak_lives": 23,
+   "file": "Lead Bloon",
+   "kind": "Bloon"
+  },
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/bloon/basic"
+   ],
+   "health": 1,
+   "rbe": 23,
+   "speed": 45.0,
+   "layer": 7,
+   "immune_to": [
+    "Black",
+    "White"
+   ],
+   "children": [
+    "Black",
+    "White"
+   ],
+   "leak_lives": 23,
+   "file": "Zebra Bloon",
+   "kind": "Bloon"
+  },
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/bloon/basic"
+   ],
+   "health": 1,
+   "rbe": 47,
+   "speed": 55.0,
+   "layer": 8,
+   "immune_to": [],
+   "children": [
+    "Zebra",
+    "Zebra"
+   ],
+   "leak_lives": 47,
+   "file": "Rainbow Bloon",
+   "kind": "Bloon"
+  },
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/bloon/basic"
+   ],
+   "health": 10,
+   "rbe": 104,
+   "speed": 62.5,
+   "layer": 9,
+   "immune_to": [],
+   "children": [
+    "Rainbow",
+    "Rainbow"
+   ],
+   "leak_lives": 104,
+   "file": "Ceramic Bloon",
+   "kind": "Bloon"
+  },
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/bloon/moab"
+   ],
+   "health": 200,
+   "rbe": 616,
+   "speed": 25.0,
+   "layer": 10,
+   "immune_to": [],
+   "children": [
+    "Ceramic",
+    "Ceramic",
+    "Ceramic",
+    "Ceramic"
+   ],
+   "leak_lives": 616,
+   "file": "MOAB",
+   "kind": "MOAB"
+  },
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/bloon/moab"
+   ],
+   "health": 700,
+   "rbe": 3164,
+   "speed": 6.25,
+   "layer": 11,
+   "immune_to": [],
+   "children": [
+    "Moab",
+    "Moab",
+    "Moab",
+    "Moab"
+   ],
+   "leak_lives": 3164,
+   "file": "BFB",
+   "kind": "MOAB"
+  },
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/bloon/moab"
+   ],
+   "health": 4000,
+   "rbe": 16656,
+   "speed": 4.5,
+   "layer": 12,
+   "immune_to": [],
+   "children": [
+    "Bfb",
+    "Bfb",
+    "Bfb",
+    "Bfb"
+   ],
+   "leak_lives": 16656,
+   "file": "ZOMG",
+   "kind": "MOAB"
+  },
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/bloon/moab"
+   ],
+   "health": 400,
+   "rbe": 816,
+   "speed": 66.0,
+   "layer": 12,
+   "immune_to": [
+    "Lead",
+    "Black"
+   ],
+   "children": [
+    "CeramicRegrow",
+    "CeramicRegrow",
+    "CeramicRegrow",
+    "CeramicRegrow"
+   ],
+   "leak_lives": 816,
+   "file": "DDT",
+   "kind": "MOAB"
+  },
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/bloon/moab"
+   ],
+   "health": 20000,
+   "rbe": 55760,
+   "speed": 4.5,
+   "layer": 13,
+   "immune_to": [],
+   "children": [
+    "Zomg",
+    "Zomg",
+    "DdtCamo",
+    "DdtCamo",
+    "DdtCamo"
+   ],
+   "leak_lives": 55760,
+   "file": "BAD",
+   "kind": "MOAB"
+  },
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/bloon/basic"
+   ],
+   "health": 8,
+   "rbe": 8,
+   "speed": 30.0,
+   "layer": 1,
+   "immune_to": [],
+   "children": [],
+   "leak_lives": 0,
+   "file": "Golden Bloon",
+   "kind": "Bloon"
+  }
+ ],
+ "bosses": [
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/boss"
+   ],
+   "health_t1": 20000,
+   "health_t5": 3000000,
+   "elite_health_t1": 50000,
+   "elite_health_t5": 40000000,
+   "speed": 1.25,
+   "file": "Bloonarius"
+  },
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/boss"
+   ],
+   "health_t1": 14000,
+   "health_t5": 2100000,
+   "elite_health_t1": 30000,
+   "elite_health_t5": 24000000,
+   "speed": 2.0,
+   "file": "Lych"
+  },
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/boss"
+   ],
+   "health_t1": 20000,
+   "health_t5": 2512500,
+   "elite_health_t1": 41800,
+   "elite_health_t5": 33500000,
+   "speed": 3.5999999046325684,
+   "file": "Vortex"
+  },
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/boss"
+   ],
+   "health_t1": 7500,
+   "health_t5": 1000000,
+   "elite_health_t1": 15000,
+   "elite_health_t5": 12500000,
+   "speed": 1.25,
+   "file": "Dreadbloon"
+  },
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/boss"
+   ],
+   "health_t1": 9500,
+   "health_t5": 1450000,
+   "elite_health_t1": 19000,
+   "elite_health_t5": 15500000,
+   "speed": 0.800000011920929,
+   "file": "Phayze"
+  },
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/boss"
+   ],
+   "health_t1": 17500,
+   "health_t5": 3000000,
+   "elite_health_t1": 43000,
+   "elite_health_t5": 35000000,
+   "speed": 1.0,
+   "file": "Blastapopoulos"
+  },
+  {
+   "tags": [
+    "btd6/bloon",
+    "btd6/boss"
+   ],
+   "health_t1": 20000,
+   "health_t5": 3800000,
+   "elite_health_t1": 95000,
+   "elite_health_t5": 65000000,
+   "speed": 2.0,
+   "file": "Diamondback"
+  }
+ ],
+ "skipped": [
+  "Sheriff"
+ ]
+}

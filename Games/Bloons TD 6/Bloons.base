@@ -1,0 +1,27 @@
+filters:
+  and:
+    - file.inFolder("Games/Bloons TD 6/Bloons")
+properties:
+  note.health:
+    displayName: Health
+  note.rbe:
+    displayName: RBE
+  note.speed:
+    displayName: Speed
+  note.immune_to:
+    displayName: Immune to
+  note.leak_lives:
+    displayName: Leak (lives)
+views:
+  - type: table
+    name: All
+    order:
+      - file.name
+      - health
+      - rbe
+      - speed
+      - immune_to
+      - leak_lives
+    sort:
+      - property: rbe
+        direction: ASC

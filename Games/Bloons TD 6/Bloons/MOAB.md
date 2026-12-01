@@ -1,0 +1,40 @@
+---
+tags:
+  - btd6/bloon
+  - btd6/bloon/moab
+health: 200
+rbe: 616
+speed: 25
+layer: 10
+immune_to: []
+children:
+  - Ceramic
+  - Ceramic
+  - Ceramic
+  - Ceramic
+leak_lives: 616
+---
+
+# MOAB
+
+[[Bloons TD 6]] › [[Bloons]] · MOAB-class · game data v57.4
+
+> [!summary] At a glance
+> **Health** 200 · **RBE** 616 (health of it and everything inside) · **Speed** 25 (1× red)
+> **Pops into** 4× [[Ceramic Bloon]]
+> **Immune to** nothing ([[Damage and Immunities]]) · **Leak** 616 lives
+> **Cash per pop** $1
+
+## Variants
+
+| Variant | Health | RBE | Speed | Pops into | Leak |
+|---|---|---|---|---|---|
+| normal | 200 | 616 | 25 | 4× [[Ceramic Bloon]] | 616 |
+| Fortified | 400 | 856 | 25 | 4× [[Ceramic Bloon]] | 856 |
+
+## Properties
+- **Fortified** health 200 → 400.
+
+> [!abstract]- Behaviours in the game data
+> - **Bloon** max Health 200 · leak Damage 200 · layer Number 10 · speed 25
+> - **SpawnChildren** children Ceramic, Ceramic, Ceramic, Ceramic

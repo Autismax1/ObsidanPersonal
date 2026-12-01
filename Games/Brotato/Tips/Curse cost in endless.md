@@ -6,7 +6,7 @@ topic: curse
 applies_to:
   - endless
   - curse
-verified: code
+verified: tested
 impact: build
 added: 2026-11-30
 ---

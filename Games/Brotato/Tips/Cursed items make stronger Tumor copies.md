@@ -7,7 +7,7 @@ topic: evolution
 applies_to:
   - mutation
   - curse
-verified: code
+verified: tested
 impact: build
 added: 2026-11-30
 ---

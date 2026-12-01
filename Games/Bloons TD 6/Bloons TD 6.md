@@ -1,0 +1,43 @@
+---
+tags:
+  - btd6
+  - btd6/index
+aliases:
+  - BTD6
+  - BTD6 Wiki
+---
+# Bloons TD 6
+
+Stats read from the game's own data file (version 57.4): every tower, upgrade, hero level, bloon and boss with its real numbers.
+
+> [!tip] Picking towers for a map
+> 1. Check what the rounds throw at you in [[Bloons]]: camo, lead, purple, fortified, MOAB-class.
+> 2. Open a tower in [[Towers]] and look for `camo ✓` and what it **can't damage** ([[Damage and Immunities]]).
+> 3. For a boss, open it under [[Bloons#Bosses|Bosses]]: health per tier, skull triggers and what it spawns.
+
+%% col-start %%
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+## Towers
+- [[Towers]]: all 26, sortable table plus one note each
+- Each note: base stats, every upgrade with price on all difficulties, XP to unlock, stat changes, full stats from tier 3, paragon
+- [[Reading Stat Blocks]]: what the terms in the stat lists mean
+%% col-break:33,b:green-soft,sb:1,bc:green %%
+## Heroes
+- [[Heroes]]: all 18, sortable table plus one note each
+- Each note: level 1 stats, XP per level, what every level changes, full stats at level 20
+- [[Costs and XP#Hero XP|Hero XP table]]
+%% col-break:33,b:red-soft,sb:1,bc:red %%
+## Bloons
+- [[Bloons]]: 13 bloons and 5 MOAB-class with health, RBE, speed, children, variants
+- Bosses: [[Bloonarius]] · [[Lych]] · [[Vortex]] · [[Dreadbloon]] · [[Phayze]] · [[Blastapopoulos]] · [[Diamondback]]
+%% col-end %%
+
+%% col-start %%
+%% col-break:50,b:yellow-soft,sb:1,bc:yellow %%
+## Reference
+- [[Damage and Immunities]]: which bloons resist what, which towers can't hit them
+- [[Costs and XP]]: difficulty price formula, hero XP
+%% col-break:50,b:secondary,sb:1,bc:gray %%
+## Other
+- [[About BTD6 Notes]]: source, how the data was read, what's not covered
+%% col-end %%

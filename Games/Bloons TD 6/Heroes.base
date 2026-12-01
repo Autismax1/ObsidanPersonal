@@ -1,0 +1,36 @@
+filters:
+  and:
+    - file.inFolder("Games/Bloons TD 6/Heroes")
+properties:
+  note.role:
+    displayName: Role
+  note.cost:
+    displayName: Cost (Medium)
+  note.xp_scale:
+    displayName: XP scale
+  note.range:
+    displayName: Range
+  note.damage:
+    displayName: Damage
+  note.pierce:
+    displayName: Pierce
+  note.cooldown:
+    displayName: Cooldown (s)
+  note.camo:
+    displayName: Camo
+views:
+  - type: table
+    name: All
+    order:
+      - file.name
+      - role
+      - cost
+      - xp_scale
+      - range
+      - damage
+      - pierce
+      - cooldown
+      - camo
+    sort:
+      - property: cost
+        direction: ASC

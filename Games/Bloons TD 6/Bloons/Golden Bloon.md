@@ -1,0 +1,36 @@
+---
+tags:
+  - btd6/bloon
+  - btd6/bloon/basic
+health: 8
+rbe: 8
+speed: 30
+layer: 1
+immune_to: []
+children: []
+leak_lives: 0
+---
+
+# Golden Bloon
+
+[[Bloons TD 6]] › [[Bloons]] · Bloon · game data v57.4
+
+> [!summary] At a glance
+> **Health** 8 · **RBE** 8 (health of it and everything inside) · **Speed** 30 (1.2× red)
+> **Pops into** —
+> **Immune to** nothing ([[Damage and Immunities]]) · **Leak** 0 lives
+> **Cash per pop** $0
+
+## Variants
+
+| Variant | Health | RBE | Speed | Pops into | Leak |
+|---|---|---|---|---|---|
+| normal | 8 | 8 | 30 | — | 0 |
+| Camo | 8 | 8 | 30 | — | 0 |
+
+## Properties
+- **Camo** only towers with camo detection can target it.
+
+> [!abstract]- Behaviours in the game data
+> - **Bloon** max Health 8 · layer Number 1 · dont Show In Sandbox On Release yes · speed 30
+> - **GoldenBloon** reward Text Life Time 2 · invulnerable Time 0.9 · cant Jump Time 2.5 · speed Increase Time 2 · speed Increase When Damaged 2.5 · jump Chance Total 20 · jump Chance Backward 2 · min Jump Dist 30 · max Jump Dist Perc Of Track 0.2 · jump Speed Multiplier 1.5

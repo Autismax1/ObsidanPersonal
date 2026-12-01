@@ -1,0 +1,14 @@
+#!/bin/sh
+# Regenerate the Bloons TD 6 notes from the installed game.
+# usage: PY=<python with UnityPy capstone pefile> run.sh <game dir> <work dir> <vault "Bloons TD 6" folder> <game version>
+# <work dir>/out/meta_bundle.json must exist first (REA: inspect_il2cpp_metadata + export_evidence_bundle, see About BTD6 Notes).
+set -e
+PY=${PY:-python3}
+G=$(cd "$(dirname "$0")" && pwd)
+cd "$2"
+$PY -I "$G/prep.py" "$1"
+$PY -I "$G/extract.py"
+$PY -I "$G/loadops.py"
+$PY -I "$G/decode.py"
+$PY -I "$G/tojson.py"
+$PY -I "$G/generate.py" out/flat.json out/english.txt "$3" "$4"

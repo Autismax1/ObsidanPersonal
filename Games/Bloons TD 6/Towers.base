@@ -1,0 +1,36 @@
+filters:
+  and:
+    - file.inFolder("Games/Bloons TD 6/Towers")
+properties:
+  note.category:
+    displayName: Category
+  note.cost:
+    displayName: Cost (Medium)
+  note.range:
+    displayName: Range
+  note.damage:
+    displayName: Damage
+  note.pierce:
+    displayName: Pierce
+  note.cooldown:
+    displayName: Cooldown (s)
+  note.camo:
+    displayName: Camo
+  note.cant_damage:
+    displayName: Can't damage
+views:
+  - type: table
+    name: All
+    order:
+      - file.name
+      - category
+      - cost
+      - range
+      - damage
+      - pierce
+      - cooldown
+      - camo
+      - cant_damage
+    sort:
+      - property: category
+        direction: ASC

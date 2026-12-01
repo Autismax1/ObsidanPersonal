@@ -1,0 +1,41 @@
+---
+tags:
+  - btd6/bloon
+  - btd6/bloon/moab
+health: 20000
+rbe: 55760
+speed: 4.5
+layer: 13
+immune_to: []
+children:
+  - Zomg
+  - Zomg
+  - DdtCamo
+  - DdtCamo
+  - DdtCamo
+leak_lives: 55760
+---
+
+# BAD
+
+[[Bloons TD 6]] › [[Bloons]] · MOAB-class · game data v57.4
+
+> [!summary] At a glance
+> **Health** 20000 · **RBE** 55,760 (health of it and everything inside) · **Speed** 4.5 (0.18× red)
+> **Pops into** 2× [[ZOMG]], 3× [[DDT]]
+> **Immune to** nothing ([[Damage and Immunities]]) · **Leak** 55,760 lives
+> **Cash per pop** $1
+
+## Variants
+
+| Variant | Health | RBE | Speed | Pops into | Leak |
+|---|---|---|---|---|---|
+| normal | 20000 | 55,760 | 4.5 | 2× [[ZOMG]], 3× [[DDT]] | 55,760 |
+| Fortified | 40000 | 98,360 | 4.5 | 2× [[ZOMG]], 3× [[DDT]] | 98,360 |
+
+## Properties
+- **Fortified** health 20000 → 40000.
+
+> [!abstract]- Behaviours in the game data
+> - **Bloon** max Health 20000 · leak Damage 20000 · layer Number 13 · speed 4.5
+> - **SpawnChildren** children Zomg, Zomg, DdtCamo, DdtCamo, DdtCamo

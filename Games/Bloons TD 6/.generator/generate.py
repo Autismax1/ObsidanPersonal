@@ -1,0 +1,549 @@
+"""Write the Bloons TD 6 vault notes from the decoded game model.
+
+usage: python3 -I generate.py <flat.json> <English.xml> <vault BTD6 folder> <game version>
+"""
+import json
+import os
+import re
+import sys
+import html
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from render import Flattener, full_lines, diff_lines, fmt, flags, ROOT_LABEL  # noqa: E402
+
+FLAT, LOC_XML, OUT, VERSION = sys.argv[1:5]
+flat = {int(k): v for k, v in json.load(open(FLAT)).items()}
+ROOT = max(i for i, o in flat.items() if isinstance(o, dict) and o.get('$type') == 'GameModel')
+R = flat[ROOT]
+LOC = {m.group(1): html.unescape(m.group(2)).replace('\\n', ' ')
+       for m in re.finditer(r'<T id="([^"]*)">(.*?)</T>', open(LOC_XML, encoding='utf-8').read(), re.S)}
+F = Flattener(flat)
+
+
+def o(v):
+    return flat[v['$ref']] if isinstance(v, dict) and '$ref' in v else v
+
+
+def items(v):
+    v = o(v)
+    return [o(x) for x in (v or []) if x]
+
+
+TOWERS = {t['_name']: t for t in items(R['towers'])}
+UPGRADES = {u['_name']: u for u in items(R['upgrades'])}
+BLOONS = {b['_name']: b for b in items(R['bloons'])}
+CATEGORY = {1: 'Primary', 2: 'Military', 4: 'Magic', 8: 'Support', 16: 'Hero'}
+TIERS = ['Easy', 'Medium', 'Hard', 'Impoppable']
+MULT = [0.85, 1, 1.08, 1.2]
+
+
+def hero_levels(hid):
+    """[(tower model, xp for this level)] for levels 1..20, following each level's upgrade."""
+    cur, out = TOWERS[hid], [(TOWERS[hid], 0)]
+    while items(cur.get('upgrades')):
+        up = items(cur['upgrades'])[0]
+        cur = TOWERS[up['tower']]
+        out.append((cur, UPGRADES[up['upgrade']]['xpCost']))
+    return out
+
+
+BASE_XP = sum(x for _, x in hero_levels('Quincy'))  # Quincy levels at the base rate
+
+
+def round_half_up(x):
+    return int(x + 0.5) if x >= 0 else -int(-x + 0.5)
+
+
+def diff_cost(cost, mult):
+    """Game rounding for difficulty prices: 5 × (round((cost/5 − 1) × mult) + 1)."""
+    return 5 * (round_half_up((cost / 5 - 1) * mult) + 1)
+
+
+def costs(cost):
+    return [diff_cost(cost, m) for m in MULT]
+
+
+def money(n):
+    return f'${int(n):,}'
+
+
+def cost_line(cost):
+    c = costs(cost)
+    return f'**{money(c[1])}** · E {money(c[0])} · H {money(c[2])} · I {money(c[3])}'
+
+
+def name(tid):
+    return LOC.get(tid, re.sub(r'(?<=[a-z])(?=[A-Z])', ' ', tid))
+
+
+# note names that would clash with other notes in the vault (Brotato has a Druid)
+FILE_NAME = {'Druid': 'Druid (BTD6)'}
+
+
+def safe(s):
+    return re.sub(r'[\\/:*?"<>|#^\[\]]', '', s).strip()
+
+
+def quote(lines):
+    return ['> ' + l if l else '>' for l in lines]
+
+
+def write(rel, text):
+    path = os.path.join(OUT, rel)
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, 'w', encoding='utf-8') as f:
+        f.write(text.rstrip() + '\n')
+
+
+def fm(d):
+    out = ['---']
+    for k, v in d.items():
+        if isinstance(v, float) and v == int(v):
+            v = int(v)
+        if isinstance(v, list) and v:
+            out.append(f'{k}:')
+            out += [f'  - {json.dumps(x, ensure_ascii=False) if isinstance(x, str) and (":" in x or x.startswith("[")) else x}' for x in v]
+        elif isinstance(v, list):
+            out.append(f'{k}: []')
+        elif isinstance(v, bool):
+            out.append(f'{k}: {"true" if v else "false"}')
+        elif isinstance(v, str):
+            out.append(f'{k}: {json.dumps(v, ensure_ascii=False)}')
+        else:
+            out.append(f'{k}: {v}')
+    out.append('---')
+    return '\n'.join(out)
+
+
+def main_stats(t):
+    """Headline numbers of a tower's first real attack, for frontmatter and tables."""
+    fl = F.flatten(t)
+    att = next((p for p in fl if p.startswith('Attack') and p.count(' › ') == 0), None)
+    res = {'range': 'global' if t.get('isGlobalRange') else t.get('range')}
+    if att:
+        res['camo'] = fl[att].get('camo', True)
+        w = next((p for p in fl if p.startswith(att + ' › Weapon') and p.count(' › ') == 1), None)
+        if w:
+            res['cooldown'] = fl[w].get('rate')
+            dmg_path = next((p for p in fl if p.startswith(w + ' ›') and p.endswith(' › Damage')), None)
+            if dmg_path:
+                pr = dmg_path.rsplit(' › ', 1)[0]
+                res['pierce'] = fl.get(pr, {}).get('pierce')
+                dmg = fl[dmg_path]
+                res['damage'] = dmg.get('damage')
+                if 'immuneBloonProperties' in dmg:
+                    res['cant_damage'] = flags(dmg['immuneBloonProperties'])
+    return {k: (round(v, 4) if isinstance(v, float) else v) for k, v in res.items() if v is not None}
+
+
+def placement(t):
+    a = set(o(t.get('areaTypes')) or [])
+    # AreaType enum order in the game code
+    names = {0: 'track', 1: 'water', 2: 'land', 4: 'ice', 6: 'water', 7: 'shallow water'}
+    return sorted({names.get(x, str(x)) for x in a})
+
+
+def stat_block(t):
+    return full_lines(F.flatten(t))
+
+
+# ---------------------------------------------------------------- towers
+def tower_variant(base, tiers):
+    return TOWERS.get(base if tiers == (0, 0, 0) else f'{base}-{"".join(map(str, tiers))}')
+
+
+def upgrade_into(prev, target):
+    for u in items(prev.get('upgrades')):
+        if u.get('tower') == target['_name']:
+            return UPGRADES.get(u.get('upgrade'))
+
+
+def tower_note(tid):
+    t0 = TOWERS[tid]
+    disp = name(tid)
+    cat = CATEGORY.get(t0.get('towerSet'), 'Other')
+    ms = main_stats(t0)
+    base_fl = F.flatten(t0)
+    paths = []
+    for p in range(3):
+        tiers = []
+        prev, prev_fl = t0, base_fl
+        total = t0['cost']
+        for tier in range(1, 6):
+            tt = [0, 0, 0]
+            tt[p] = tier
+            t = tower_variant(tid, tuple(tt))
+            if not t:
+                break
+            up = upgrade_into(prev, t)
+            fl = F.flatten(t)
+            total += up['cost'] if up else 0
+            tiers.append((tier, t, up, diff_lines(prev_fl, fl), fl, total))
+            prev, prev_fl = t, fl
+        paths.append(tiers)
+    para = next((x for x in TOWERS.values() if x.get('isParagon') and x.get('baseId') == tid), None)
+    para_up = UPGRADES.get(f'{tid} Paragon') if para else None
+    para_name = LOC.get(f'{tid} Paragon', '') if para else ''
+
+    front = {
+        'tags': ['btd6/tower', f'btd6/tower/{cat.lower()}'],
+        'category': cat,
+        'cost': int(t0['cost']),
+        'cost_hard': costs(t0['cost'])[2],
+        'range': ms.get('range'),
+        'damage': ms.get('damage'),
+        'pierce': ms.get('pierce'),
+        'cooldown': ms.get('cooldown'),
+        'camo': ms.get('camo', False),
+        'cant_damage': ms.get('cant_damage', []),
+        'path_1': [LOC.get(x[2]['_name'], x[2]['_name']) for x in paths[0] if x[2]],
+        'path_2': [LOC.get(x[2]['_name'], x[2]['_name']) for x in paths[1] if x[2]],
+        'path_3': [LOC.get(x[2]['_name'], x[2]['_name']) for x in paths[2] if x[2]],
+        'paragon': para_name,
+    }
+    front = {k: v for k, v in front.items() if v is not None}
+    L = [fm(front), '', f'# {disp}', '',
+         f'[[Bloons TD 6]] › [[Towers]] · **{cat}** · game data v{VERSION}', '']
+    desc = LOC.get(f'{tid} Description', '')
+    L += ['> [!summary] At a glance']
+    if desc:
+        L += [f'> *{desc}*']
+    L += [f'> **Cost** {cost_line(t0["cost"])} ([[Costs and XP|difficulty prices]])',
+          f'> **Placed on** {", ".join(placement(t0)) or "?"} · **Range** {fmt(ms.get("range"))} · '
+          f'**Damage** {fmt(ms.get("damage", "—"))} · **Pierce** {fmt(ms.get("pierce", "—"))} · '
+          f'**Cooldown** {fmt(ms.get("cooldown", "—"))}s · **Camo** {"✓" if ms.get("camo") else "✗"}'
+          + (f' · **Can\'t damage** {", ".join(ms["cant_damage"])} ([[Damage and Immunities|types]])' if ms.get('cant_damage') else ''), '']
+    L += ['%% col-start %%', '%% col-break:50,b:blue-soft,sb:1,bc:blue %%', '**Base stats** (0-0-0)'] + stat_block(t0)
+    L += ['%% col-break:50,b:green-soft,sb:1,bc:green %%', '**Upgrades** (Medium price, cumulative incl. tower)']
+    for p, tiers in enumerate(paths, 1):
+        names = ' → '.join(f'{LOC.get(up["_name"], up["_name"])} {money(up["cost"])}' for _, _, up, *_ in tiers if up)
+        L += [f'- **Path {p}** {names}', f'  total for {"".join(str(5 if i == p - 1 else 0) for i in range(3))}: {money(tiers[-1][5]) if tiers else "—"}']
+    if para:
+        L += [f'- **Paragon** [[#Paragon|{para_name}]]' + (f' {money(para_up["cost"])}' if para_up else '')]
+    L += ['%% col-end %%', '',
+          'Stats below are each tier on its own path (crosspaths change them further; the game shows those). '
+          'Values: range in game units, cooldown in seconds between attacks, speed in units/s. Read [[Reading Stat Blocks]] for the terms.', '']
+    for p, tiers in enumerate(paths, 1):
+        if not tiers:
+            continue
+        L += [f'## Path {p}', '']
+        for tier, t, up, dl, fl, total in tiers:
+            un = LOC.get(up['_name'], up['_name']) if up else t['_name']
+            ud = LOC.get(f'{up["_name"]} Description', '') if up else ''
+            code = ''.join(str(tier if i == p - 1 else 0) for i in range(3))
+            L += ['%% col-start %%', '%% col-break:32,b:blue-soft,sb:1,bc:blue %%',
+                  f'**Tier {tier} · {un}**', cost_line(up['cost']) if up else '',
+                  f'Total {money(total)} · XP to unlock {up["xpCost"]:,}' if up else '']
+            if ud:
+                L += [f'*{ud}*']
+            L += ['%% col-break:68 %%', f'**Changes** ({code})'] + (dl or ['- no stat change in the model (effect is a crosspath or visual)'])
+            if tier >= 3:
+                L += ['', f'> [!abstract]- Full stats at {code}'] + quote(full_lines(fl))
+            L += ['%% col-end %%', '']
+    if para:
+        L += ['## Paragon', '', f'**{para_name}**' + (f' · {cost_line(para_up["cost"])}' if para_up else '')]
+        pd = LOC.get(f'{para_up["_name"]} Description', '') if para_up else ''
+        if pd:
+            L += [f'*{pd}*']
+        L += ['Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.', '',
+              '> [!abstract]- Full stats (degree 1)'] + quote(stat_block(para))
+    write(f'Towers/{safe(FILE_NAME.get(disp, disp))}.md', '\n'.join(L))
+    row = dict(front, file=FILE_NAME.get(disp, disp))
+    return row
+
+
+# ---------------------------------------------------------------- heroes
+def hero_note(hid):
+    levels = hero_levels(hid)
+    lv = [t for t, _ in levels]
+    t0 = lv[0]
+    disp = name(hid)
+    total_xp = sum(x for _, x in levels)
+    scale = round(total_xp / BASE_XP, 3)
+    ms = main_stats(t0)
+    front = {'tags': ['btd6/hero'], 'cost': int(t0['cost']), 'cost_hard': costs(t0['cost'])[2], 'xp_scale': scale,
+             'range': ms.get('range'), 'damage': ms.get('damage'), 'pierce': ms.get('pierce'),
+             'cooldown': ms.get('cooldown'), 'camo': ms.get('camo', False),
+             'role': LOC.get(f'{hid} Short Description', '')}
+    front = {k: v for k, v in front.items() if v is not None}
+    L = [fm(front), '', f'# {disp}', '', f'[[Bloons TD 6]] › [[Heroes]] · **{front["role"]}** · game data v{VERSION}', '',
+         '> [!summary] At a glance']
+    if LOC.get(f'{hid} Description'):
+        L += [f'> *{LOC[f"{hid} Description"]}*']
+    L += [f'> **Cost** {cost_line(t0["cost"])} · **XP to level 20** {total_xp:,} (×{fmt(scale)} of Quincy, [[Costs and XP#Hero XP|hero XP]])',
+          f'> **Placed on** {", ".join(placement(t0))} · **Range** {fmt(ms.get("range"))} · **Damage** {fmt(ms.get("damage", "—"))} · '
+          f'**Pierce** {fmt(ms.get("pierce", "—"))} · **Cooldown** {fmt(ms.get("cooldown", "—"))}s · **Camo** {"✓" if ms.get("camo") else "✗"}', '',
+          '%% col-start %%', '%% col-break:50,b:blue-soft,sb:1,bc:blue %%', '**Level 1 stats**'] + stat_block(t0)
+    L += ['%% col-break:50,b:green-soft,sb:1,bc:green %%', '**Levels**', '',
+          '| Lvl | XP | What it adds |', '|---|---|---|']
+    total = 0
+    for i, (_, xp) in enumerate(levels, 1):
+        total += xp
+        L.append(f'| {i} | {total:,} | {LOC.get(f"{hid} Level {i} Description", "")} |')
+    L += ['%% col-end %%', '', '## Level by level', '',
+          'Each level compared to the one before. XP in the table is the total from level 1, before Monkey Knowledge.', '']
+    prev = F.flatten(t0)
+    for i, t in enumerate(lv[1:], 2):
+        fl = F.flatten(t)
+        L += [f'### Level {i}', f'*{LOC.get(f"{hid} Level {i} Description", "")}*', ''] + (diff_lines(prev, fl) or ['- no stat change in the model']) + ['']
+        prev = fl
+    L += ['> [!abstract]- Full stats at level 20'] + quote(full_lines(prev))
+    write(f'Heroes/{safe(disp)}.md', '\n'.join(L))
+    xs = [x for _, x in levels]
+    return dict(front, file=disp, xp_lv2=xs[1], xp_lv10=sum(xs[:10]), xp_lv20=sum(xs))
+
+
+# ---------------------------------------------------------------- bloons
+def children(b):
+    for beh in items(b.get('behaviors')):
+        if beh.get('$type') == 'SpawnChildrenModel':
+            return [c for c in (o(beh.get('children')) or [])]
+    return []
+
+
+_rbe = {}
+
+
+def rbe(bid):
+    if bid not in _rbe:
+        b = BLOONS[bid]
+        _rbe[bid] = b.get('maxHealth', 1) + sum(rbe(c) for c in children(b) if c in BLOONS)
+    return _rbe[bid]
+
+
+_leak = {}
+
+
+def leak(bid):
+    if bid not in _leak:
+        b = BLOONS[bid]
+        _leak[bid] = b.get('leakDamage', 0) + sum(leak(c) for c in children(b) if c in BLOONS)
+    return _leak[bid]
+
+
+def child_text(b):
+    from collections import Counter
+    c = Counter(children(b))
+    return ', '.join(f'{n}× [[{bloon_file(x)}]]' if bloon_file(x) else f'{n}× {x}' for x, n in c.items()) or '—'
+
+
+BASE_BLOONS = ['Red', 'Blue', 'Green', 'Yellow', 'Pink', 'Black', 'White', 'Purple', 'Lead', 'Zebra', 'Rainbow', 'Ceramic',
+               'Moab', 'Bfb', 'Zomg', 'Ddt', 'Bad', 'Golden']
+BOSSES = ['Bloonarius', 'Lych', 'Vortex', 'Dreadbloon', 'Phayze', 'Blastapopoulos', 'Diamondback']
+
+
+def bloon_name(base):
+    return LOC.get(base, base)
+
+
+def bloon_file(bid):
+    b = BLOONS.get(bid)
+    if not b:
+        return None
+    base = b.get('baseId')
+    return bloon_name(base) + (' Bloon' if base in BASE_BLOONS[:12] or base == 'Golden' else '') if base in BASE_BLOONS else None
+
+
+def variant_label(b):
+    v = [x for x, f in (('Camo', 'isCamo'), ('Regrow', 'isGrow'), ('Fortified', 'isFortified')) if b.get(f)]
+    extra = b['_name'][len(b['baseId']):]
+    for w in ('Camo', 'Regrow', 'Fortified'):
+        extra = extra.replace(w, '')
+    return ' + '.join(([extra] if extra else []) + v) or 'normal'
+
+
+def speed_text(s):
+    return f'{fmt(s)} ({fmt(s / 25)}× red)'
+
+
+def bloon_note(base):
+    vs = [b for b in BLOONS.values() if b.get('baseId') == base and b.get('legendsType', -1) == -1]
+    vs.sort(key=lambda b: (len(b['_name']), b['_name']))
+    b0 = BLOONS[base]
+    disp = bloon_file(base)
+    imm = flags(b0.get('bloonProperties', 0))
+    moab = bool(b0.get('isMoab'))
+    front = {'tags': ['btd6/bloon', 'btd6/bloon/moab' if moab else 'btd6/bloon/basic'],
+             'health': b0.get('maxHealth'), 'rbe': rbe(base), 'speed': b0.get('speed'),
+             'layer': b0.get('layerNumber'), 'immune_to': imm, 'children': children(b0),
+             'leak_lives': int(leak(base))}
+    L = [fm(front), '', f'# {disp}', '', f'[[Bloons TD 6]] › [[Bloons]] · {"MOAB-class" if moab else "Bloon"} · game data v{VERSION}', '',
+         '> [!summary] At a glance',
+         f'> **Health** {b0.get("maxHealth")} · **RBE** {rbe(base):,} (health of it and everything inside) · **Speed** {speed_text(b0.get("speed", 0))}',
+         f'> **Pops into** {child_text(b0)}',
+         f'> **Immune to** {", ".join(imm) + " damage" if imm else "nothing"} ([[Damage and Immunities]]) · **Leak** {int(leak(base)):,} lives',
+         f'> **Cash per pop** ${fmt(next((x.get("cash", 0) for x in items(b0.get("behaviors")) if x.get("$type") == "DistributeCashModel"), 0))}', '',
+         '## Variants', '', '| Variant | Health | RBE | Speed | Pops into | Leak |', '|---|---|---|---|---|---|']
+    for b in vs:
+        L.append(f'| {variant_label(b)} | {b.get("maxHealth")} | {rbe(b["_name"]):,} | {fmt(b.get("speed"))} | {child_text(b)} | {int(leak(b["_name"])):,} |')
+    grow = next((x for x in items(BLOONS.get(base + 'Regrow', {}).get('behaviors')) if x.get('$type') == 'GrowModel'), None)
+    notes = []
+    if grow:
+        notes.append(f'- **Regrow** grows back one layer every {fmt(grow.get("rate"))}s, up to the layer it started as.')
+    if any(b.get('isFortified') for b in vs):
+        f = next(b for b in vs if b.get('isFortified') and not b.get('isCamo') and not b.get('isGrow'))
+        notes.append(f'- **Fortified** health {b0.get("maxHealth")} → {f.get("maxHealth")}.')
+    if any(b.get('isCamo') for b in vs):
+        notes.append('- **Camo** only towers with camo detection can target it.')
+    if notes:
+        L += ['', '## Properties'] + notes
+    ROOT_LABEL[0] = 'Bloon'
+    L += ['', '> [!abstract]- Behaviours in the game data'] + quote(full_lines(F.flatten(b0)))
+    ROOT_LABEL[0] = 'Tower'
+    write(f'Bloons/{safe(disp)}.md', '\n'.join(L))
+    return dict(front, file=disp, kind='MOAB' if moab else 'Bloon')
+
+
+def boss_note(boss):
+    tiers = [BLOONS.get(f'{boss}{i}') for i in range(1, 6)]
+    elite = [BLOONS.get(f'{boss}Elite{i}') for i in range(1, 6)]
+    if not tiers[0]:
+        return None
+    disp = LOC.get(boss, boss)
+    ROOT_LABEL[0] = 'Boss'
+    front = {'tags': ['btd6/bloon', 'btd6/boss'], 'health_t1': tiers[0].get('maxHealth'),
+             'health_t5': tiers[4].get('maxHealth') if tiers[4] else None,
+             'elite_health_t1': elite[0].get('maxHealth') if elite[0] else None,
+             'elite_health_t5': elite[4].get('maxHealth') if elite[4] else None,
+             'speed': tiers[0].get('speed')}
+    front = {k: v for k, v in front.items() if v is not None}
+    L = [fm(front), '', f'# {disp}', '', f'[[Bloons TD 6]] › [[Bloons#Bosses|Bosses]] · game data v{VERSION}', '']
+    info = LOC.get(f'{boss}InfoPanelDescription')
+    if info:
+        L += ['> [!summary] In-game description'] + [f'> {x.strip()}' for x in info.split('•') if x.strip()] + ['']
+    L += ['| Tier | Health | Speed | Elite health | Elite speed |', '|---|---|---|---|---|']
+    for i, (n, e) in enumerate(zip(tiers, elite), 1):
+        if n:
+            L.append(f'| {i} | {n.get("maxHealth"):,} | {fmt(n.get("speed"))} | {e.get("maxHealth", 0):,} | {fmt(e.get("speed"))} |' if e
+                     else f'| {i} | {n.get("maxHealth"):,} | {fmt(n.get("speed"))} | — | — |')
+    parts = sorted({b['baseId'] for b in BLOONS.values() if b.get('baseId', '').startswith(boss) and b.get('baseId') != boss}
+                   | {b['_name'].rstrip('12345').replace('Elite', '') for b in BLOONS.values()
+                      if b['_name'].startswith(boss) and not re.fullmatch(boss + r'(Elite)?\d', b['_name'])})
+    extra = [p for p in parts if p not in (boss,)]
+    if extra:
+        L += ['', '**Other parts in the data**: ' + ', '.join(extra)]
+    L += ['', '## Tier 1 behaviour', ''] + full_lines(F.flatten(tiers[0]))
+    prev = F.flatten(tiers[0])
+    for i, n in enumerate(tiers[1:], 2):
+        if n:
+            fl = F.flatten(n)
+            L += ['', f'### Tier {i} vs {i - 1}'] + (diff_lines(prev, fl) or ['- only health/speed change'])
+            prev = fl
+    if elite[0]:
+        L += ['', '## Elite vs normal (tier 1)'] + (diff_lines(F.flatten(tiers[0]), F.flatten(elite[0])) or ['- only health/speed change'])
+    ROOT_LABEL[0] = 'Tower'
+    write(f'Bosses/{safe(disp)}.md', '\n'.join(L))
+    return dict(front, file=disp)
+
+
+def base_file(folder, props, order):
+    L = ['filters:', '  and:', f'    - file.inFolder("Games/Bloons TD 6/{folder}")', 'properties:']
+    for k, label in props.items():
+        L += [f'  note.{k}:', f'    displayName: {label}']
+    L += ['views:', '  - type: table', '    name: All', '    order:', '      - file.name'] + [f'      - {k}' for k in props]
+    L += ['    sort:', f'      - property: {order}', '        direction: ASC']
+    write(f'{folder}.base', '\n'.join(L))
+
+
+def link(r):
+    f = r['file']
+    plain = re.sub(r' \(BTD6\)$', '', f)
+    return f'[[{f}|{plain}]]' if plain != f else f'[[{f}]]'
+
+
+def index_notes(trows, hrows, brows, boss_rows):
+    cats = ['Primary', 'Military', 'Magic', 'Support']
+    L = ['---', 'tags:', '  - btd6/index', '---', '# Towers', '',
+         '[[Bloons TD 6]] › Towers · also: [[Heroes]], [[Bloons]], [[Reading Stat Blocks]]', '',
+         f'> [!summary] {len(trows)} towers, one note each',
+         '> Each note has base stats, every upgrade with its price on all four difficulties, XP to unlock, '
+         'the stat changes it makes, and the full stat block from tier 3 on. Paragons at the bottom where the tower has one.',
+         '> ' + ' · '.join(f'{c}: `{sum(r["category"] == c for r in trows)}`' for c in cats), '',
+         '![[Towers.base]]', '', '%% col-start %%']
+    for c, col in zip(cats, ['blue', 'red', 'purple', 'green']):
+        L += [f'%% col-break:25,b:{col}-soft,sb:1,bc:{col} %%', f'## {c}']
+        L += [f'- {link(r)} {money(r["cost"])}' for r in trows if r['category'] == c]
+    L += ['%% col-end %%']
+    write('Towers.md', '\n'.join(L))
+
+    L = ['---', 'tags:', '  - btd6/index', '---', '# Heroes', '',
+         '[[Bloons TD 6]] › Heroes · also: [[Towers]], [[Costs and XP#Hero XP]]', '',
+         f'> [!summary] {len(hrows)} heroes, one note each',
+         '> Level 1 stats, a level table with the total XP each level needs from the game data, and the stat changes of every level.', '',
+         '![[Heroes.base]]', '']
+    L += [f'- {link(r)} · {r.get("role", "")} · {money(r["cost"])} · XP ×{fmt(r["xp_scale"])}' for r in hrows]
+    write('Heroes.md', '\n'.join(L))
+
+    L = ['---', 'tags:', '  - btd6/index', '---', '# Bloons', '',
+         '[[Bloons TD 6]] › Bloons · also: [[Damage and Immunities]]', '',
+         f'> [!summary] {len(brows)} bloon types and {len(boss_rows)} bosses',
+         '> **Health** = hits to pop that layer. **RBE** (red bloon equivalent) = health of the bloon plus everything inside it, '
+         'i.e. total damage to clear it. **Speed** in game units/s; a red is 25. **Leak** = lives lost if it gets through whole.', '',
+         '![[Bloons.base]]', '', '%% col-start %%', '%% col-break:50,b:blue-soft,sb:1,bc:blue %%', '## Bloons',
+         '| Bloon | Health | RBE | Speed | Immune |', '|---|---|---|---|---|']
+    L += [f'| {link(r)} | {r["health"]:,} | {r["rbe"]:,} | {fmt(r["speed"])} | {", ".join(r["immune_to"]) or "—"} |' for r in brows if r['kind'] == 'Bloon']
+    L += ['%% col-break:50,b:red-soft,sb:1,bc:red %%', '## MOAB-class',
+          '| Bloon | Health | RBE | Speed | Leak |', '|---|---|---|---|---|']
+    L += [f'| {link(r)} | {r["health"]:,} | {r["rbe"]:,} | {fmt(r["speed"])} | {r["leak_lives"]:,} |' for r in brows if r['kind'] == 'MOAB']
+    L += ['%% col-end %%', '', '## Bosses', '', '| Boss | Tier 1 HP | Tier 5 HP | Elite 1 HP | Elite 5 HP | Speed |', '|---|---|---|---|---|---|']
+    L += [f'| {link(r)} | {r.get("health_t1", 0):,} | {r.get("health_t5", 0):,} | {r.get("elite_health_t1", 0):,} | {r.get("elite_health_t5", 0):,} | {fmt(r.get("speed"))} |' for r in boss_rows]
+    write('Bloons.md', '\n'.join(L))
+
+    # damage types reference: which bloons have which immunity, which towers start unable to hit them
+    L = ['---', 'tags:', '  - btd6/reference', '---', '# Damage and Immunities', '',
+         '[[Bloons TD 6]] › Damage and Immunities · also: [[Reading Stat Blocks]]', '',
+         '> [!summary] How it works',
+         '> Every damage source lists bloon properties it **can\'t damage**. Every bloon has properties. '
+         'If they overlap, that hit does not damage the bloon. '
+         'Upgrades often remove a property from the list, e.g. Juggernaut can then pop Lead.', '',
+         '| Property | Bloons that have it | Base towers that can\'t damage it |', '|---|---|---|']
+    for flag in ['Lead', 'Black', 'White', 'Purple', 'Frozen']:
+        bl = [link(r).replace('|', '\\|') for r in brows if flag in r['immune_to']]
+        if flag == 'Frozen':
+            bl = ['any bloon frozen by an ice attack']
+        tw = [link(r).replace('|', '\\|') for r in trows if flag in r.get('cant_damage', [])]
+        L.append(f'| **{flag}** | {", ".join(bl) or "—"} | {", ".join(tw) or "—"} |')
+    L += ['', 'Black bloons are immune to explosions, White to cold, Purple to energy, fire and plasma, Lead to sharp. '
+          'The game stores only the property flags above; names like "Sharp" are the community labels for common combinations '
+          '(Sharp = can\'t damage Lead and Frozen).', '',
+          '**Camo** is not a damage property: a tower needs camo detection to target camo bloons at all '
+          '(shown as `camo ✓/✗` on each attack). **Fortified** raises a bloon\'s health (see each bloon note).']
+    write('Reference/Damage and Immunities.md', '\n'.join(L))
+
+    L = ['---', 'tags:', '  - btd6/reference', '---', '# Costs and XP', '',
+         '[[Bloons TD 6]] › Costs and XP', '', '## Difficulty prices', '',
+         'The game stores the **Medium** price. Other difficulties use a multiplier and round to $5:', '',
+         '`price = 5 × (round((medium / 5 − 1) × multiplier) + 1)`', '',
+         '| Difficulty | Multiplier | $200 tower | $1,000 upgrade |', '|---|---|---|---|']
+    for d, m in zip(TIERS, MULT):
+        L.append(f'| {d} | ×{m} | {money(diff_cost(200, m))} | {money(diff_cost(1000, m))} |')
+    L += ['', 'Formula from Blooncyclopedia (it matches the in-game prices, e.g. $140 → $165 on Impoppable); not checked in the game code. '
+          'Monkey Knowledge and hero discounts come on top.', '',
+          '## Hero XP', '', 'XP each hero level needs, from the game data (each level is an upgrade with an XP cost). '
+          'Heroes share one curve scaled up or down; **XP scale** compares a hero\'s total to Quincy\'s (above 1 levels slower).', '',
+          '| Hero | XP scale | Level 2 | Level 10 (total) | Level 20 (total) |', '|---|---|---|---|---|']
+    for r in sorted(hrows, key=lambda r: r['xp_scale']):
+        L.append(f'| {link(r)} | ×{fmt(r["xp_scale"])} | {r["xp_lv2"]:,} | {r["xp_lv10"]:,} | {r["xp_lv20"]:,} |')
+    write('Reference/Costs and XP.md', '\n'.join(L))
+
+
+if __name__ == '__main__':
+    shop = [o(x)['towerId'] for x in items(R['towerSet'])]
+    heroes = [o(x)['towerId'] for x in items(R['heroSet'])]
+    skipped = [t for t in shop + heroes if f'{t} Description' not in LOC]
+    shop = [t for t in shop if t not in skipped]
+    heroes = [h for h in heroes if h not in skipped]
+    trows = [tower_note(t) for t in shop]
+    hrows = [hero_note(h) for h in heroes]
+    brows = [bloon_note(b) for b in BASE_BLOONS if b in BLOONS]
+    boss_rows = [r for r in (boss_note(b) for b in BOSSES) if r]
+    json.dump({'towers': trows, 'heroes': hrows, 'bloons': brows, 'bosses': boss_rows, 'skipped': skipped},
+              open(os.path.join(OUT, '.generator', 'index.json'), 'w'), indent=1, default=str)
+    base_file('Towers', {'category': 'Category', 'cost': 'Cost (Medium)', 'range': 'Range', 'damage': 'Damage',
+                         'pierce': 'Pierce', 'cooldown': 'Cooldown (s)', 'camo': 'Camo', 'cant_damage': "Can't damage"}, 'category')
+    base_file('Heroes', {'role': 'Role', 'cost': 'Cost (Medium)', 'xp_scale': 'XP scale', 'range': 'Range',
+                         'damage': 'Damage', 'pierce': 'Pierce', 'cooldown': 'Cooldown (s)', 'camo': 'Camo'}, 'cost')
+    base_file('Bloons', {'health': 'Health', 'rbe': 'RBE', 'speed': 'Speed', 'immune_to': 'Immune to',
+                         'leak_lives': 'Leak (lives)'}, 'rbe')
+    index_notes(trows, hrows, brows, boss_rows)
+    print('towers', len(trows), 'heroes', len(hrows), 'bloons', len(brows), 'bosses', len(boss_rows), 'skipped', skipped)
