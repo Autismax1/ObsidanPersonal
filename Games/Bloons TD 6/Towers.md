@@ -7,7 +7,7 @@ tags:
 [[Bloons TD 6]] › Towers · also: [[Heroes]], [[Bloons]], [[Reading Stat Blocks]]
 
 > [!summary] 26 towers, one note each
-> Each note has base stats, every upgrade with its price on all four difficulties, XP to unlock, the stat changes it makes, and the full stat block from tier 3 on. Paragons at the bottom where the tower has one.
+> Each note has a stats-by-tier table, every upgrade with its price on all four difficulties, XP to unlock, the stat changes, full stats, and what every crosspath adds. Paragons at the bottom where the tower has one.
 > Primary: `7` · Military: `7` · Magic: `7` · Support: `5`
 
 ![[Towers.base]]

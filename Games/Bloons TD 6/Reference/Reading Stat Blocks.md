@@ -28,8 +28,8 @@ Tower, hero and boss notes list the game's own models as nested bullets. Each bu
 - **∞** = the game's "no limit" value (9,999,999).
 - **multiplier**: the game's raw factor. For buffs (village range, Turbo attack speed) read it with the buff's description: `Attack speed boost multiplier 0.33` means cooldowns × 0.33, i.e. 3× faster.
 - **lasts** in seconds; **every** is an interval in seconds unless the line says shots.
-- **Changes** lists only what differs from the tier before on the same path: `old → new`, `new` for added parts, ~~struck~~ for removed values.
+- **Changes** (tier cards and crosspath tables) list only what differs: `pierce +1 (2→3)`, `cooldown -15% (0.95→0.8075s)` (negative = faster), `new …` for added parts, `loses …` or ~~struck~~ for removed ones. Changes are compared with the tier before on the same path; crosspath cells with the same tier without the crosspath.
 - **Full stats** (collapsed) show the whole tower at that tier.
 
-Stats are for one tier on its own path. Crosspaths (e.g. 2-0-4) change values further; the in-game upgrade screen shows those.
+**Tower note layout:** *Stats by tier* gives the main attack of every tier in one table. *Upgrades* has one collapsed card per tier, the three paths side by side; open a card for description, prices, changes and the full stats. *Crosspaths* shows, per path, what tiers 1–2 of each other path add on top of each tier (x-2 includes x-1); very long cells are cut to 5 items with the rest in a collapsed box under the table.
 %% col-end %%

@@ -43,348 +43,383 @@ paragon: "Apex Plasma Master"
 > **Cost** **$200** · E $170 · H $215 · I $240 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 32 · **Damage** 1 · **Pierce** 2 · **Cooldown** 0.95s · **Camo** ✗ · **Can't damage** Lead, Frozen ([[Damage and Immunities|types]])
 
-%% col-start %%
-%% col-break:50,b:blue-soft,sb:1,bc:blue %%
-**Base stats** (0-0-0)
-- **Tower** range 32
-- **Attack** camo ✗
-  - **Weapon** cooldown 0.95s
-    - **Projectile** pierce 2
-      - **Damage** damage 1 · can't damage Lead, Frozen
-      - **Travel** speed 300 · lasts 0.25s
-%% col-break:50,b:green-soft,sb:1,bc:green %%
-**Upgrades** (Medium price, cumulative incl. tower)
-- **Path 1** Sharp Shots $140 → Razor Sharp Shots $200 → Spike-o-pult $320 → Juggernaut $1,800 → Ultra-Juggernaut $15,000
-  total for 500: $17,660
-- **Path 2** Quick Shots $100 → Very Quick Shots $190 → Triple Shot $450 → Super Monkey Fan Club $7,200 → Plasma Monkey Fan Club $45,000
-  total for 050: $53,140
-- **Path 3** Long Range Darts $90 → Enhanced Eyesight $200 → Crossbow $575 → Sharp Shooter $2,050 → Crossbow Master $21,500
-  total for 005: $24,615
-- **Paragon** [[#Paragon|Apex Plasma Master]] $150,000
-%% col-end %%
+## Stats by tier
 
-Stats below are each tier on its own path (crosspaths change them further; the game shows those). Values: range in game units, cooldown in seconds between attacks, speed in units/s. Read [[Reading Stat Blocks]] for the terms.
+Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
 
-## Path 1
+| Tier | Upgrade | Cost | Total | Damage | Pierce | Cooldown (s) | Range | Camo | Can't damage |
+|---|---|---|---|---|---|---|---|---|---|
+| 0-0-0 | base | $200 | $200 | 1 | 2 | 0.95 | 32 | ✗ | Lead, Frozen |
+| **1-0-0** | Sharp Shots | $140 | $340 | 1 | 3 | 0.95 | 32 | ✗ | Lead, Frozen |
+| **2-0-0** | Razor Sharp Shots | $200 | $540 | 1 | 5 | 0.95 | 32 | ✗ | Lead, Frozen |
+| **3-0-0** | Spike-o-pult | $320 | $860 | 2 | 18 | 1.15 | 36.8 | ✗ | Lead |
+| **4-0-0** | Juggernaut | $1,800 | $2,660 | 2 | 60 | 1 | 36.8 | ✗ | — |
+| **5-0-0** | Ultra-Juggernaut | $15,000 | $17,660 | 5 | 210 | 1 | 36.8 | ✗ | — |
+| **0-1-0** | Quick Shots | $100 | $300 | 1 | 2 | 0.8075 | 32 | ✗ | Lead, Frozen |
+| **0-2-0** | Very Quick Shots | $190 | $490 | 1 | 2 | 0.6365 | 32 | ✗ | Lead, Frozen |
+| **0-3-0** | Triple Shot | $450 | $940 | 1 | 2 | 0.4774 | 32 | ✗ | Lead, Frozen |
+| **0-4-0** | Super Monkey Fan Club | $7,200 | $8,140 | 1 | 2 | 0.2387 | 32 | ✗ | Lead, Frozen |
+| **0-5-0** | Plasma Monkey Fan Club | $45,000 | $53,140 | 1 | 2 | 0.2387 | 32 | ✗ | Lead, Frozen |
+| **0-0-1** | Long Range Darts | $90 | $290 | 1 | 2 | 0.95 | 40 | ✗ | Lead, Frozen |
+| **0-0-2** | Enhanced Eyesight | $200 | $490 | 1 | 2 | 0.95 | 48 | ✓ | Lead, Frozen |
+| **0-0-3** | Crossbow | $575 | $1,065 | 3 | 5 | 0.95 | 60 | ✓ | Lead, Frozen |
+| **0-0-4** | Sharp Shooter | $2,050 | $3,115 | 6 | 5 | 0.475 | 60 | ✓ | Lead, Frozen |
+| **0-0-5** | Crossbow Master | $21,500 | $24,615 | 8 | 8 | 0.475 | 80 | ✓ | — |
+| Paragon | Apex Plasma Master | $150,000 |  | 25 | 210 | 0.5 | 85 | ✓ | — |
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Sharp Shots**
-**$140** · E $120 · H $150 · I $165
-Total $340 · XP to unlock 0
-*Can pop 1 extra Bloon per shot.*
-%% col-break:68 %%
-**Changes** (100)
-- **Attack › Weapon › Projectile**: pierce 2 → pierce 3
-%% col-end %%
+## Upgrades
 
 %% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · Razor Sharp Shots**
-**$200** · E $170 · H $215 · I $240
-Total $540 · XP to unlock 100
-*Can pop 2 more Bloons per shot.*
-%% col-break:68 %%
-**Changes** (200)
-- **Attack › Weapon › Projectile**: pierce 3 → pierce 5
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 1**
+
+> [!info]- 1 · Sharp Shots · $140
+> *Can pop 1 extra Bloon per shot.*
+> E $120 · H $150 · I $165 · XP 0 · total $340
+>
+> **Changes**
+> - pierce +1 (2→3)
+>
+> > [!abstract]- Full stats 1-0-0
+> > - **Tower** range 32
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 0.95s
+> >     - **Projectile** pierce 3
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Travel** speed 300 · lasts 0.25s
+
+> [!info]- 2 · Razor Sharp Shots · $200
+> *Can pop 2 more Bloons per shot.*
+> E $170 · H $215 · I $240 · XP 100 · total $540
+>
+> **Changes**
+> - pierce +2 (3→5)
+>
+> > [!abstract]- Full stats 2-0-0
+> > - **Tower** range 32
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 0.95s
+> >     - **Projectile** pierce 5
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Travel** speed 300 · lasts 0.25s
+
+> [!info]- 3 · Spike-o-pult · $320
+> *Converts the Dart Monkey into a slower attacking Spike-o-pult that hurls large spiked balls. Each ball can pop lots of Bloons and rebounds off obstacles.*
+> E $275 · H $345 · I $385 · XP 2,100 · total $860
+>
+> **Changes**
+> - range +4.8 (32→36.8)
+> - cooldown +21% (0.95→1.15s)
+> - pierce +13 (5→18)
+> - damage +1 (1→2)
+> - can't damage Lead
+> - speed −150 (300→150)
+> - lifespan +0.75 (0.25→1)
+>
+> > [!abstract]- Full stats 3-0-0
+> > - **Tower** range 36.8
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 1.15s
+> >     - **Projectile** pierce 18
+> >       - **Damage** damage 2 · can't damage Lead
+> >       - **Travel** speed 150 · lasts 1s
+
+> [!info]- 4 · Juggernaut · $1,800
+> *Hurls a giant spiked ball that pops Lead and excels at crushing Ceramic and Fortified Bloons.*
+> E $1,530 · H $1,945 · I $2,160 · XP 7,500 · total $2,660
+>
+> **Changes**
+> - cooldown -13% (1.15→1s)
+> - pierce +42 (18→60)
+> - ~~can't damage Lead~~
+> - speed +150 (150→300)
+> - new Bonus damage (Ceramic): +3 damage vs Ceramic
+> - new Knockback: lasts 0.15s
+> - new Bonus damage (Fortified): +2 damage vs Fortified
+>
+> > [!abstract]- Full stats 4-0-0
+> > - **Tower** range 36.8
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 1s
+> >     - **Projectile** pierce 60
+> >       - **Damage** damage 2
+> >       - **Travel** speed 300 · lasts 1s
+> >       - **Bonus damage (Ceramic)** +3 damage vs Ceramic
+> >       - **Knockback** lasts 0.15s
+> >       - **Bonus damage (Fortified)** +2 damage vs Fortified
+
+> [!info]- 5 · Ultra-Juggernaut · $15,000
+> *Gigantic spiked ball splits twice into 6 Juggernaut balls for even more destructive power against Ceramic, Fortified and Lead Bloons.*
+> E $12,750 · H $16,200 · I $18,000 · XP 22,000 · total $17,660
+>
+> **Changes**
+> - pierce +150 (60→210)
+> - damage +3 (2→5)
+> - new Splits into (halfArc): fraction 0.5
+> - new Projectile (JuggernautProjectile): pierce 50
+> - new Damage: damage 2
+> - new Travel: speed 150 · lasts 1s
+> - new Bonus damage (Ceramic): +3 damage vs Ceramic
+> - new Bonus damage (Fortified): +2 damage vs Fortified
+> - new Emission: spread 360° · offset 30 · count 6
+> - new Splits into: fraction 1
+> - new Emission: spread 360° · count 6
+> - Bonus damage (Ceramic): +8 damage vs Ceramic (was +3)
+> - Bonus damage (Fortified): +5 damage vs Fortified (was +2)
+> - new Bonus damage (Lead): +20 damage vs Lead
+>
+> > [!abstract]- Full stats 5-0-0
+> > - **Tower** range 36.8
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 1s
+> >     - **Projectile** pierce 210
+> >       - **Damage** damage 5
+> >       - **Travel** speed 300 · lasts 1s
+> >       - **Splits into (halfArc)** fraction 0.5
+> >         - **Projectile (JuggernautProjectile)** pierce 50
+> >           - **Damage** damage 2
+> >           - **Travel** speed 150 · lasts 1s
+> >           - **Bonus damage (Ceramic)** +3 damage vs Ceramic
+> >           - **Bonus damage (Fortified)** +2 damage vs Fortified
+> >         - **Emission** spread 360° · offset 30 · count 6
+> >       - **Splits into** fraction 1
+> >         - **Projectile (JuggernautProjectile)** pierce 50
+> >           - **Damage** damage 2
+> >           - **Travel** speed 150 · lasts 1s
+> >           - **Bonus damage (Ceramic)** +3 damage vs Ceramic
+> >           - **Bonus damage (Fortified)** +2 damage vs Fortified
+> >         - **Emission** spread 360° · count 6
+> >       - **Bonus damage (Ceramic)** +8 damage vs Ceramic
+> >       - **Knockback** lasts 0.15s
+> >       - **Bonus damage (Fortified)** +5 damage vs Fortified
+> >       - **Bonus damage (Lead)** +20 damage vs Lead
+
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 2**
+
+> [!info]- 1 · Quick Shots · $100
+> *Shoots 15% faster.*
+> E $85 · H $110 · I $120 · XP 0 · total $300
+>
+> **Changes**
+> - cooldown -15% (0.95→0.8075s)
+>
+> > [!abstract]- Full stats 0-1-0
+> > - **Tower** range 32
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 0.8075s
+> >     - **Projectile** pierce 2
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Travel** speed 300 · lasts 0.25s
+
+> [!info]- 2 · Very Quick Shots · $190
+> *Shoots 33% faster!*
+> E $160 · H $205 · I $225 · XP 100 · total $490
+>
+> **Changes**
+> - cooldown -21% (0.8075→0.6365s)
+>
+> > [!abstract]- Full stats 0-2-0
+> > - **Tower** range 32
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 0.6365s
+> >     - **Projectile** pierce 2
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Travel** speed 300 · lasts 0.25s
+
+> [!info]- 3 · Triple Shot · $450
+> *Throws 3 darts at a time instead of 1.*
+> E $385 · H $485 · I $540 · XP 2,000 · total $940
+>
+> **Changes**
+> - cooldown -25% (0.6365→0.4774s)
+> - new Emission: spread 30° · count 3
+>
+> > [!abstract]- Full stats 0-3-0
+> > - **Tower** range 32
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 0.4774s
+> >     - **Emission** spread 30° · count 3
+> >     - **Projectile** pierce 2
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Travel** speed 300 · lasts 0.25s
+
+> [!info]- 4 · Super Monkey Fan Club · $7,200
+> *Super Monkey Fan Club Ability: Converts up to 10 nearby Dart Monkeys including itself into Super Monkeys for 15 seconds. Regular attack speed also increased.*
+> E $6,120 · H $7,775 · I $8,640 · XP 9,500 · total $8,140
+>
+> **Changes**
+> - cooldown -50% (0.4774→0.2387s)
+> - new Ability (Super Monkey Fan Club): cooldown 50s
+> - new MonkeyFanClub: lasts 15s · max Tier 2 · tower Count 10 · range 40 · reload Modifier 0.0632 · projectile Radius 2 · ignore With Mutators morph_mutator · ignore With Mutators List morph_mutator
+>
+> > [!abstract]- Full stats 0-4-0
+> > - **Tower** range 32
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 0.2387s
+> >     - **Emission** spread 30° · count 3
+> >     - **Projectile** pierce 2
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Travel** speed 300 · lasts 0.25s
+> > - **Ability (Super Monkey Fan Club)** cooldown 50s
+> >   - **MonkeyFanClub** lasts 15s · max Tier 2 · tower Count 10 · range 40 · reload Modifier 0.0632 · projectile Radius 2 · ignore With Mutators morph_mutator · ignore With Mutators List morph_mutator
+
+> [!info]- 5 · Plasma Monkey Fan Club · $45,000
+> *Elite membership of this club grants the Dart Monkeys even more power!*
+> E $38,250 · H $48,600 · I $54,000 · XP 30,000 · total $53,140
+>
+> **Changes**
+> - new Ability (Plasma Monkey Fan Club): cooldown 50s
+> - new MonkeyFanClub: lasts 15s · max Tier 2 · tower Count 20 · range 40 · reload Modifier 0.0316 · can't damage Purple · bonus Pierce 3 · projectile Radius 6 · bonus Damage 1 · ignore With Mutators morph_mutator · ignore With Mutators List morph_mutator
+> - loses Ability (Super Monkey Fan Club)
+> - loses MonkeyFanClub
+>
+> > [!abstract]- Full stats 0-5-0
+> > - **Tower** range 32
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 0.2387s
+> >     - **Emission** spread 30° · count 3
+> >     - **Projectile** pierce 2
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Travel** speed 300 · lasts 0.25s
+> > - **Ability (Plasma Monkey Fan Club)** cooldown 50s
+> >   - **MonkeyFanClub** lasts 15s · max Tier 2 · tower Count 20 · range 40 · reload Modifier 0.0316 · can't damage Purple · bonus Pierce 3 · projectile Radius 6 · bonus Damage 1 · ignore With Mutators morph_mutator · ignore With Mutators List morph_mutator
+
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 3**
+
+> [!info]- 1 · Long Range Darts · $90
+> *Makes the Dart Monkey shoot further than normal.*
+> E $75 · H $95 · I $105 · XP 0 · total $290
+>
+> **Changes**
+> - range +8 (32→40)
+> - lifespan +0.0875 (0.25→0.3375)
+>
+> > [!abstract]- Full stats 0-0-1
+> > - **Tower** range 40
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 0.95s
+> >     - **Projectile** pierce 2
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Travel** speed 300 · lasts 0.3375s
+
+> [!info]- 2 · Enhanced Eyesight · $200
+> *Shoots even further and can detect Camo Bloons.*
+> E $170 · H $215 · I $240 · XP 100 · total $490
+>
+> **Changes**
+> - range +8 (40→48)
+> - camo ✓
+> - speed +50 (300→350)
+> - lifespan +0.0241 (0.3375→0.3616)
+>
+> > [!abstract]- Full stats 0-0-2
+> > - **Tower** range 48
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.95s
+> >     - **Projectile** pierce 2
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Travel** speed 350 · lasts 0.3616s
+
+> [!info]- 3 · Crossbow · $575
+> *Uses a long range Crossbow that can pop 3 layers of Bloon for every hit.*
+> E $490 · H $620 · I $690 · XP 1,900 · total $1,065
+>
+> **Changes**
+> - range +12 (48→60)
+> - pierce +3 (2→5)
+> - damage +2 (1→3)
+> - speed +50 (350→400)
+> - lifespan −0.0452 (0.3616→0.3164)
+>
+> > [!abstract]- Full stats 0-0-3
+> > - **Tower** range 60
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.95s
+> >     - **Projectile** pierce 5
+> >       - **Damage** damage 3 · can't damage Lead, Frozen
+> >       - **Travel** speed 400 · lasts 0.3164s
+
+> [!info]- 4 · Sharp Shooter · $2,050
+> *Sharp Shooter attacks faster and does powerful Crit shots every few shots that do a lot more damage.*
+> E $1,745 · H $2,215 · I $2,460 · XP 12,000 · total $3,115
+>
+> **Changes**
+> - cooldown -50% (0.95→0.475s)
+> - damage +3 (3→6)
+> - speed +200 (400→600)
+> - lifespan −0.1055 (0.3164→0.2109)
+> - new CritMultiplier: damage 60 · lower 10 · upper 10
+>
+> > [!abstract]- Full stats 0-0-4
+> > - **Tower** range 60
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.475s
+> >     - **Projectile** pierce 5
+> >       - **Damage** damage 6 · can't damage Lead, Frozen
+> >       - **Travel** speed 600 · lasts 0.2109s
+> >     - **CritMultiplier** damage 60 · lower 10 · upper 10
+
+> [!info]- 5 · Crossbow Master · $21,500
+> *Crossbow Master shoots really fast and devastates most Bloon types with ease.*
+> E $18,275 · H $23,220 · I $25,800 · XP 35,000 · total $24,615
+>
+> **Changes**
+> - range +20 (60→80)
+> - new ParallelEmission: spread Length 3 · count 2 · offset Start -1.5
+> - pierce +3 (5→8)
+> - damage +2 (6→8)
+> - ~~can't damage Lead, Frozen~~
+> - CritMultiplier: damage +20 (60→80)
+> - CritMultiplier: lower −5 (10→5)
+> - CritMultiplier: upper −5 (10→5)
+>
+> > [!abstract]- Full stats 0-0-5
+> > - **Tower** range 80
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.475s
+> >     - **ParallelEmission** spread Length 3 · count 2 · offset Start -1.5
+> >     - **Projectile** pierce 8
+> >       - **Damage** damage 8
+> >       - **Travel** speed 600 · lasts 0.2109s
+> >     - **CritMultiplier** damage 80 · lower 5 · upper 5
+
 %% col-end %%
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · Spike-o-pult**
-**$320** · E $275 · H $345 · I $385
-Total $860 · XP to unlock 2,100
-*Converts the Dart Monkey into a slower attacking Spike-o-pult that hurls large spiked balls. Each ball can pop lots of Bloons and rebounds off obstacles.*
-%% col-break:68 %%
-**Changes** (300)
-- **Tower**: range 32 → range 36.8
-- **Attack › Weapon**: cooldown 0.95s → cooldown 1.15s
-- **Attack › Weapon › Projectile**: pierce 5 → pierce 18
-- **Attack › Weapon › Projectile › Damage**: damage 1 → damage 2 · can't damage Lead, Frozen → can't damage Lead
-- **Attack › Weapon › Projectile › Travel**: speed 300 → speed 150 · lasts 0.25s → lasts 1s
+## Crosspaths
 
-> [!abstract]- Full stats at 300
-> - **Tower** range 36.8
-> - **Attack** camo ✗
->   - **Weapon** cooldown 1.15s
->     - **Projectile** pierce 18
->       - **Damage** damage 2 · can't damage Lead
->       - **Travel** speed 150 · lasts 1s
-%% col-end %%
+What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · Juggernaut**
-**$1,800** · E $1,530 · H $1,945 · I $2,160
-Total $2,660 · XP to unlock 7,500
-*Hurls a giant spiked ball that pops Lead and excels at crushing Ceramic and Fortified Bloons.*
-%% col-break:68 %%
-**Changes** (400)
-- **Attack › Weapon**: cooldown 1.15s → cooldown 1s
-- **Attack › Weapon › Projectile**: pierce 18 → pierce 60
-- **Attack › Weapon › Projectile › Damage**: ~~can't damage Lead~~
-- **Attack › Weapon › Projectile › Travel**: speed 150 → speed 300
-- new **Attack › Weapon › Projectile › Bonus damage (Ceramic)**: +3 damage vs Ceramic
-- new **Attack › Weapon › Projectile › Knockback**: lasts 0.15s
-- new **Attack › Weapon › Projectile › Bonus damage (Fortified)**: +2 damage vs Fortified
+### Path 1 · Sharp Shots → Razor Sharp Shots → Spike-o-pult → Juggernaut → Ultra-Juggernaut
 
-> [!abstract]- Full stats at 400
-> - **Tower** range 36.8
-> - **Attack** camo ✗
->   - **Weapon** cooldown 1s
->     - **Projectile** pierce 60
->       - **Damage** damage 2
->       - **Travel** speed 300 · lasts 1s
->       - **Bonus damage (Ceramic)** +3 damage vs Ceramic
->       - **Knockback** lasts 0.15s
->       - **Bonus damage (Fortified)** +2 damage vs Fortified
-%% col-end %%
+| Tier | + Quick Shots (x-1-0) | + Very Quick Shots (x-2-0) | + Long Range Darts (x-0-1) | + Enhanced Eyesight (x-0-2) |
+|---|---|---|---|---|
+| **1** Sharp Shots | cooldown -15% (0.95→0.8075s) | cooldown -33% (0.95→0.6365s) | range +8 (32→40)<br>lifespan +0.0875 (0.25→0.3375) | range +16 (32→48)<br>camo ✓<br>speed +50 (300→350)<br>lifespan +0.1116 (0.25→0.3616) |
+| **2** Razor Sharp Shots | cooldown -15% (0.95→0.8075s) | cooldown -33% (0.95→0.6365s) | range +8 (32→40)<br>lifespan +0.0875 (0.25→0.3375) | range +16 (32→48)<br>camo ✓<br>speed +50 (300→350)<br>lifespan +0.1116 (0.25→0.3616) |
+| **3** Spike-o-pult | cooldown -15% (1.15→0.9775s) | cooldown -33% (1.15→0.7705s) | range +8 (36.8→44.8)<br>lifespan +0.35 (1→1.35) | range +16 (36.8→52.8)<br>camo ✓<br>speed +50 (150→200)<br>lifespan +0.2656 (1→1.266) |
+| **4** Juggernaut | cooldown -15% (1→0.85s) | cooldown -33% (1→0.67s) | range +8 (36.8→44.8)<br>lifespan +0.35 (1→1.35) | range +16 (36.8→52.8)<br>camo ✓<br>speed +100 (300→400)<br>lifespan +0.2656 (1→1.266) |
+| **5** Ultra-Juggernaut | cooldown -15% (1→0.85s) | cooldown -33% (1→0.67s) | range +8 (36.8→44.8)<br>lifespan +0.35 (1→1.35) | range +16 (36.8→52.8)<br>camo ✓<br>speed +100 (300→400)<br>lifespan +0.2656 (1→1.266)<br>speed +50 (150→200) |
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · Ultra-Juggernaut**
-**$15,000** · E $12,750 · H $16,200 · I $18,000
-Total $17,660 · XP to unlock 22,000
-*Gigantic spiked ball splits twice into 6 Juggernaut balls for even more destructive power against Ceramic, Fortified and Lead Bloons.*
-%% col-break:68 %%
-**Changes** (500)
-- **Attack › Weapon › Projectile**: pierce 60 → pierce 210
-- **Attack › Weapon › Projectile › Damage**: damage 2 → damage 5
-- new **Attack › Weapon › Projectile › Splits into (halfArc)**: fraction 0.5
-- new **Attack › Weapon › Projectile › Splits into (halfArc) › Projectile (JuggernautProjectile)**: pierce 50
-- new **Attack › Weapon › Projectile › Splits into (halfArc) › Projectile (JuggernautProjectile) › Damage**: damage 2
-- new **Attack › Weapon › Projectile › Splits into (halfArc) › Projectile (JuggernautProjectile) › Travel**: speed 150 · lasts 1s
-- new **Attack › Weapon › Projectile › Splits into (halfArc) › Projectile (JuggernautProjectile) › Bonus damage (Ceramic)**: +3 damage vs Ceramic
-- new **Attack › Weapon › Projectile › Splits into (halfArc) › Projectile (JuggernautProjectile) › Bonus damage (Fortified)**: +2 damage vs Fortified
-- new **Attack › Weapon › Projectile › Splits into (halfArc) › Emission**: spread 360° · offset 30 · count 6
-- new **Attack › Weapon › Projectile › Splits into**: fraction 1
-- new **Attack › Weapon › Projectile › Splits into › Projectile (JuggernautProjectile)**: pierce 50
-- new **Attack › Weapon › Projectile › Splits into › Projectile (JuggernautProjectile) › Damage**: damage 2
-- new **Attack › Weapon › Projectile › Splits into › Projectile (JuggernautProjectile) › Travel**: speed 150 · lasts 1s
-- new **Attack › Weapon › Projectile › Splits into › Projectile (JuggernautProjectile) › Bonus damage (Ceramic)**: +3 damage vs Ceramic
-- new **Attack › Weapon › Projectile › Splits into › Projectile (JuggernautProjectile) › Bonus damage (Fortified)**: +2 damage vs Fortified
-- new **Attack › Weapon › Projectile › Splits into › Emission**: spread 360° · count 6
-- **Attack › Weapon › Projectile › Bonus damage (Ceramic)**: +3 damage vs Ceramic → +8 damage vs Ceramic
-- **Attack › Weapon › Projectile › Bonus damage (Fortified)**: +2 damage vs Fortified → +5 damage vs Fortified
-- new **Attack › Weapon › Projectile › Bonus damage (Lead)**: +20 damage vs Lead
+### Path 2 · Quick Shots → Very Quick Shots → Triple Shot → Super Monkey Fan Club → Plasma Monkey Fan Club
 
-> [!abstract]- Full stats at 500
-> - **Tower** range 36.8
-> - **Attack** camo ✗
->   - **Weapon** cooldown 1s
->     - **Projectile** pierce 210
->       - **Damage** damage 5
->       - **Travel** speed 300 · lasts 1s
->       - **Splits into (halfArc)** fraction 0.5
->         - **Projectile (JuggernautProjectile)** pierce 50
->           - **Damage** damage 2
->           - **Travel** speed 150 · lasts 1s
->           - **Bonus damage (Ceramic)** +3 damage vs Ceramic
->           - **Bonus damage (Fortified)** +2 damage vs Fortified
->         - **Emission** spread 360° · offset 30 · count 6
->       - **Splits into** fraction 1
->         - **Projectile (JuggernautProjectile)** pierce 50
->           - **Damage** damage 2
->           - **Travel** speed 150 · lasts 1s
->           - **Bonus damage (Ceramic)** +3 damage vs Ceramic
->           - **Bonus damage (Fortified)** +2 damage vs Fortified
->         - **Emission** spread 360° · count 6
->       - **Bonus damage (Ceramic)** +8 damage vs Ceramic
->       - **Knockback** lasts 0.15s
->       - **Bonus damage (Fortified)** +5 damage vs Fortified
->       - **Bonus damage (Lead)** +20 damage vs Lead
-%% col-end %%
+| Tier | + Sharp Shots (1-x-0) | + Razor Sharp Shots (2-x-0) | + Long Range Darts (0-x-1) | + Enhanced Eyesight (0-x-2) |
+|---|---|---|---|---|
+| **1** Quick Shots | pierce +1 (2→3) | pierce +3 (2→5) | range +8 (32→40)<br>lifespan +0.0875 (0.25→0.3375) | range +16 (32→48)<br>camo ✓<br>speed +50 (300→350)<br>lifespan +0.1116 (0.25→0.3616) |
+| **2** Very Quick Shots | pierce +1 (2→3) | pierce +3 (2→5) | range +8 (32→40)<br>lifespan +0.0875 (0.25→0.3375) | range +16 (32→48)<br>camo ✓<br>speed +50 (300→350)<br>lifespan +0.1116 (0.25→0.3616) |
+| **3** Triple Shot | pierce +1 (2→3) | pierce +3 (2→5) | range +8 (32→40)<br>lifespan +0.0875 (0.25→0.3375) | range +16 (32→48)<br>camo ✓<br>speed +50 (300→350)<br>lifespan +0.1116 (0.25→0.3616) |
+| **4** Super Monkey Fan Club | pierce +1 (2→3) | pierce +3 (2→5) | range +8 (32→40)<br>lifespan +0.0875 (0.25→0.3375) | range +16 (32→48)<br>camo ✓<br>speed +50 (300→350)<br>lifespan +0.1116 (0.25→0.3616) |
+| **5** Plasma Monkey Fan Club | pierce +1 (2→3) | pierce +3 (2→5) | range +8 (32→40)<br>lifespan +0.0875 (0.25→0.3375) | range +16 (32→48)<br>camo ✓<br>speed +50 (300→350)<br>lifespan +0.1116 (0.25→0.3616) |
 
-## Path 2
+### Path 3 · Long Range Darts → Enhanced Eyesight → Crossbow → Sharp Shooter → Crossbow Master
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Quick Shots**
-**$100** · E $85 · H $110 · I $120
-Total $300 · XP to unlock 0
-*Shoots 15% faster.*
-%% col-break:68 %%
-**Changes** (010)
-- **Attack › Weapon**: cooldown 0.95s → cooldown 0.8075s
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · Very Quick Shots**
-**$190** · E $160 · H $205 · I $225
-Total $490 · XP to unlock 100
-*Shoots 33% faster!*
-%% col-break:68 %%
-**Changes** (020)
-- **Attack › Weapon**: cooldown 0.8075s → cooldown 0.6365s
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · Triple Shot**
-**$450** · E $385 · H $485 · I $540
-Total $940 · XP to unlock 2,000
-*Throws 3 darts at a time instead of 1.*
-%% col-break:68 %%
-**Changes** (030)
-- **Attack › Weapon**: cooldown 0.6365s → cooldown 0.4774s
-- new **Attack › Weapon › Emission**: spread 30° · count 3
-
-> [!abstract]- Full stats at 030
-> - **Tower** range 32
-> - **Attack** camo ✗
->   - **Weapon** cooldown 0.4774s
->     - **Emission** spread 30° · count 3
->     - **Projectile** pierce 2
->       - **Damage** damage 1 · can't damage Lead, Frozen
->       - **Travel** speed 300 · lasts 0.25s
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · Super Monkey Fan Club**
-**$7,200** · E $6,120 · H $7,775 · I $8,640
-Total $8,140 · XP to unlock 9,500
-*Super Monkey Fan Club Ability: Converts up to 10 nearby Dart Monkeys including itself into Super Monkeys for 15 seconds. Regular attack speed also increased.*
-%% col-break:68 %%
-**Changes** (040)
-- **Attack › Weapon**: cooldown 0.4774s → cooldown 0.2387s
-- new **Ability (Super Monkey Fan Club)**: cooldown 50s
-- new **Ability (Super Monkey Fan Club) › MonkeyFanClub**: lasts 15s · max Tier 2 · tower Count 10 · range 40 · reload Modifier 0.0632 · projectile Radius 2 · ignore With Mutators morph_mutator · ignore With Mutators List morph_mutator
-
-> [!abstract]- Full stats at 040
-> - **Tower** range 32
-> - **Attack** camo ✗
->   - **Weapon** cooldown 0.2387s
->     - **Emission** spread 30° · count 3
->     - **Projectile** pierce 2
->       - **Damage** damage 1 · can't damage Lead, Frozen
->       - **Travel** speed 300 · lasts 0.25s
-> - **Ability (Super Monkey Fan Club)** cooldown 50s
->   - **MonkeyFanClub** lasts 15s · max Tier 2 · tower Count 10 · range 40 · reload Modifier 0.0632 · projectile Radius 2 · ignore With Mutators morph_mutator · ignore With Mutators List morph_mutator
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · Plasma Monkey Fan Club**
-**$45,000** · E $38,250 · H $48,600 · I $54,000
-Total $53,140 · XP to unlock 30,000
-*Elite membership of this club grants the Dart Monkeys even more power!*
-%% col-break:68 %%
-**Changes** (050)
-- new **Ability (Plasma Monkey Fan Club)**: cooldown 50s
-- new **Ability (Plasma Monkey Fan Club) › MonkeyFanClub**: lasts 15s · max Tier 2 · tower Count 20 · range 40 · reload Modifier 0.0316 · can't damage Purple · bonus Pierce 3 · projectile Radius 6 · bonus Damage 1 · ignore With Mutators morph_mutator · ignore With Mutators List morph_mutator
-- removed **Ability (Super Monkey Fan Club)**
-- removed **Ability (Super Monkey Fan Club) › MonkeyFanClub**
-
-> [!abstract]- Full stats at 050
-> - **Tower** range 32
-> - **Attack** camo ✗
->   - **Weapon** cooldown 0.2387s
->     - **Emission** spread 30° · count 3
->     - **Projectile** pierce 2
->       - **Damage** damage 1 · can't damage Lead, Frozen
->       - **Travel** speed 300 · lasts 0.25s
-> - **Ability (Plasma Monkey Fan Club)** cooldown 50s
->   - **MonkeyFanClub** lasts 15s · max Tier 2 · tower Count 20 · range 40 · reload Modifier 0.0316 · can't damage Purple · bonus Pierce 3 · projectile Radius 6 · bonus Damage 1 · ignore With Mutators morph_mutator · ignore With Mutators List morph_mutator
-%% col-end %%
-
-## Path 3
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Long Range Darts**
-**$90** · E $75 · H $95 · I $105
-Total $290 · XP to unlock 0
-*Makes the Dart Monkey shoot further than normal.*
-%% col-break:68 %%
-**Changes** (001)
-- **Tower**: range 32 → range 40
-- **Attack › Weapon › Projectile › Travel**: lasts 0.25s → lasts 0.3375s
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · Enhanced Eyesight**
-**$200** · E $170 · H $215 · I $240
-Total $490 · XP to unlock 100
-*Shoots even further and can detect Camo Bloons.*
-%% col-break:68 %%
-**Changes** (002)
-- **Tower**: range 40 → range 48
-- **Attack**: camo ✗ → camo ✓
-- **Attack › Weapon › Projectile › Travel**: speed 300 → speed 350 · lasts 0.3375s → lasts 0.3616s
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · Crossbow**
-**$575** · E $490 · H $620 · I $690
-Total $1,065 · XP to unlock 1,900
-*Uses a long range Crossbow that can pop 3 layers of Bloon for every hit.*
-%% col-break:68 %%
-**Changes** (003)
-- **Tower**: range 48 → range 60
-- **Attack › Weapon › Projectile**: pierce 2 → pierce 5
-- **Attack › Weapon › Projectile › Damage**: damage 1 → damage 3
-- **Attack › Weapon › Projectile › Travel**: speed 350 → speed 400 · lasts 0.3616s → lasts 0.3164s
-
-> [!abstract]- Full stats at 003
-> - **Tower** range 60
-> - **Attack** camo ✓
->   - **Weapon** cooldown 0.95s
->     - **Projectile** pierce 5
->       - **Damage** damage 3 · can't damage Lead, Frozen
->       - **Travel** speed 400 · lasts 0.3164s
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · Sharp Shooter**
-**$2,050** · E $1,745 · H $2,215 · I $2,460
-Total $3,115 · XP to unlock 12,000
-*Sharp Shooter attacks faster and does powerful Crit shots every few shots that do a lot more damage.*
-%% col-break:68 %%
-**Changes** (004)
-- **Attack › Weapon**: cooldown 0.95s → cooldown 0.475s
-- **Attack › Weapon › Projectile › Damage**: damage 3 → damage 6
-- **Attack › Weapon › Projectile › Travel**: speed 400 → speed 600 · lasts 0.3164s → lasts 0.2109s
-- new **Attack › Weapon › CritMultiplier**: damage 60 · lower 10 · upper 10
-
-> [!abstract]- Full stats at 004
-> - **Tower** range 60
-> - **Attack** camo ✓
->   - **Weapon** cooldown 0.475s
->     - **Projectile** pierce 5
->       - **Damage** damage 6 · can't damage Lead, Frozen
->       - **Travel** speed 600 · lasts 0.2109s
->     - **CritMultiplier** damage 60 · lower 10 · upper 10
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · Crossbow Master**
-**$21,500** · E $18,275 · H $23,220 · I $25,800
-Total $24,615 · XP to unlock 35,000
-*Crossbow Master shoots really fast and devastates most Bloon types with ease.*
-%% col-break:68 %%
-**Changes** (005)
-- **Tower**: range 60 → range 80
-- new **Attack › Weapon › ParallelEmission**: spread Length 3 · count 2 · offset Start -1.5
-- **Attack › Weapon › Projectile**: pierce 5 → pierce 8
-- **Attack › Weapon › Projectile › Damage**: damage 6 → damage 8 · ~~can't damage Lead, Frozen~~
-- **Attack › Weapon › CritMultiplier**: damage 60 → damage 80 · lower 10 → lower 5 · upper 10 → upper 5
-
-> [!abstract]- Full stats at 005
-> - **Tower** range 80
-> - **Attack** camo ✓
->   - **Weapon** cooldown 0.475s
->     - **ParallelEmission** spread Length 3 · count 2 · offset Start -1.5
->     - **Projectile** pierce 8
->       - **Damage** damage 8
->       - **Travel** speed 600 · lasts 0.2109s
->     - **CritMultiplier** damage 80 · lower 5 · upper 5
-%% col-end %%
+| Tier | + Sharp Shots (1-0-x) | + Razor Sharp Shots (2-0-x) | + Quick Shots (0-1-x) | + Very Quick Shots (0-2-x) |
+|---|---|---|---|---|
+| **1** Long Range Darts | pierce +1 (2→3) | pierce +3 (2→5) | cooldown -15% (0.95→0.8075s) | cooldown -33% (0.95→0.6365s) |
+| **2** Enhanced Eyesight | pierce +1 (2→3) | pierce +3 (2→5) | cooldown -15% (0.95→0.8075s) | cooldown -33% (0.95→0.6365s) |
+| **3** Crossbow | pierce +3 (5→8) | pierce +8 (5→13) | cooldown -15% (0.95→0.8075s) | cooldown -33% (0.95→0.6365s) |
+| **4** Sharp Shooter | pierce +3 (5→8) | pierce +8 (5→13) | cooldown -15% (0.475→0.4038s) | cooldown -33% (0.475→0.3183s) |
+| **5** Crossbow Master | pierce +8 (8→16) | pierce +16 (8→24) | cooldown -15% (0.475→0.4038s) | cooldown -33% (0.475→0.3183s) |
 
 ## Paragon
 

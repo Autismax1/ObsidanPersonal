@@ -9,7 +9,7 @@ import sys
 import html
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from render import Flattener, full_lines, diff_lines, fmt, flags, ROOT_LABEL  # noqa: E402
+from render import Flattener, full_lines, diff_lines, delta_bits, fmt, flags, ROOT_LABEL  # noqa: E402
 
 FLAT, LOC_XML, OUT, VERSION = sys.argv[1:5]
 flat = {int(k): v for k, v in json.load(open(FLAT)).items()}
@@ -213,33 +213,80 @@ def tower_note(tid):
           f'**Damage** {fmt(ms.get("damage", "—"))} · **Pierce** {fmt(ms.get("pierce", "—"))} · '
           f'**Cooldown** {fmt(ms.get("cooldown", "—"))}s · **Camo** {"✓" if ms.get("camo") else "✗"}'
           + (f' · **Can\'t damage** {", ".join(ms["cant_damage"])} ([[Damage and Immunities|types]])' if ms.get('cant_damage') else ''), '']
-    L += ['%% col-start %%', '%% col-break:50,b:blue-soft,sb:1,bc:blue %%', '**Base stats** (0-0-0)'] + stat_block(t0)
-    L += ['%% col-break:50,b:green-soft,sb:1,bc:green %%', '**Upgrades** (Medium price, cumulative incl. tower)']
-    for p, tiers in enumerate(paths, 1):
-        names = ' → '.join(f'{LOC.get(up["_name"], up["_name"])} {money(up["cost"])}' for _, _, up, *_ in tiers if up)
-        L += [f'- **Path {p}** {names}', f'  total for {"".join(str(5 if i == p - 1 else 0) for i in range(3))}: {money(tiers[-1][5]) if tiers else "—"}']
-    if para:
-        L += [f'- **Paragon** [[#Paragon|{para_name}]]' + (f' {money(para_up["cost"])}' if para_up else '')]
-    L += ['%% col-end %%', '',
-          'Stats below are each tier on its own path (crosspaths change them further; the game shows those). '
-          'Values: range in game units, cooldown in seconds between attacks, speed in units/s. Read [[Reading Stat Blocks]] for the terms.', '']
-    for p, tiers in enumerate(paths, 1):
-        if not tiers:
-            continue
-        L += [f'## Path {p}', '']
+    up_name = lambda up: LOC.get(up['_name'], up['_name'])  # noqa: E731
+
+    def code(tt):
+        return '-'.join(map(str, tt))
+
+    def stat_row(label, upname, cost, total, t):
+        m = main_stats(t)
+        return (f'| {label} | {upname} | {cost} | {total} | {fmt(m.get("damage", "—"))} | {fmt(m.get("pierce", "—"))} | '
+                f'{fmt(m.get("cooldown", "—"))} | {fmt(m.get("range", "—"))} | {"✓" if m.get("camo") else "✗"} | '
+                f'{", ".join(m.get("cant_damage", [])) or "—"} |')
+
+    # 1. one table with the headline stats of every tier
+    L += ['## Stats by tier', '',
+          'Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. '
+          'Terms: [[Reading Stat Blocks]].', '',
+          '| Tier | Upgrade | Cost | Total | Damage | Pierce | Cooldown (s) | Range | Camo | Can\'t damage |',
+          '|---|---|---|---|---|---|---|---|---|---|',
+          stat_row('0-0-0', 'base', money(t0['cost']), money(t0['cost']), t0)]
+    for p, tiers in enumerate(paths):
         for tier, t, up, dl, fl, total in tiers:
-            un = LOC.get(up['_name'], up['_name']) if up else t['_name']
+            tt = [0, 0, 0]
+            tt[p] = tier
+            L.append(stat_row(f'**{code(tt)}**', up_name(up) if up else '', money(up['cost']) if up else '', money(total), t))
+    if para:
+        L.append(stat_row('Paragon', para_name, money(para_up['cost']) if para_up else '', '', para))
+    L += ['']
+
+    # 2. the three paths side by side, one collapsed card per tier
+    L += ['## Upgrades', '', '%% col-start %%']
+    for p, tiers in enumerate(paths):
+        L += ['%% col-break:33,b:blue-soft,sb:1,bc:blue %%', f'**Path {p + 1}**', '']
+        prev_fl = base_fl
+        for tier, t, up, dl, fl, total in tiers:
+            tt = [0, 0, 0]
+            tt[p] = tier
+            body = []
             ud = LOC.get(f'{up["_name"]} Description', '') if up else ''
-            code = ''.join(str(tier if i == p - 1 else 0) for i in range(3))
-            L += ['%% col-start %%', '%% col-break:32,b:blue-soft,sb:1,bc:blue %%',
-                  f'**Tier {tier} · {un}**', cost_line(up['cost']) if up else '',
-                  f'Total {money(total)} · XP to unlock {up["xpCost"]:,}' if up else '']
             if ud:
-                L += [f'*{ud}*']
-            L += ['%% col-break:68 %%', f'**Changes** ({code})'] + (dl or ['- no stat change in the model (effect is a crosspath or visual)'])
-            if tier >= 3:
-                L += ['', f'> [!abstract]- Full stats at {code}'] + quote(full_lines(fl))
-            L += ['%% col-end %%', '']
+                body.append(f'*{ud}*')
+            if up:
+                c = costs(up['cost'])
+                body.append(f'E {money(c[0])} · H {money(c[2])} · I {money(c[3])} · XP {up["xpCost"]:,} · total {money(total)}')
+            body += ['', '**Changes**'] + ([f'- {b}' for b in delta_bits(prev_fl, fl)] or ['- none in the model (visual, or only with a crosspath)'])
+            body += ['', f'> [!abstract]- Full stats {code(tt)}'] + quote(full_lines(fl))
+            L += [f'> [!info]- {tier} · {up_name(up) if up else t["_name"]} · {money(up["cost"]) if up else ""}'] + quote(body) + ['']
+            prev_fl = fl
+    L += ['%% col-end %%', '']
+
+    # 3. crosspaths: what the first two tiers of another path add on top of each tier
+    L += ['## Crosspaths', '',
+          'What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 '
+          '(e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.', '']
+    for p, tiers in enumerate(paths):
+        others = [q for q in range(3) if q != p and paths[q]]
+        cols = [(q, k) for q in others for k in (1, 2) if len(paths[q]) >= k]
+        head = [f'+ {up_name(paths[q][k - 1][2])} ({code([k if i == q else ("x" if i == p else 0) for i in range(3)])})' for q, k in cols]
+        L += [f'### Path {p + 1} · {" → ".join(up_name(x[2]) for x in tiers if x[2])}', '',
+              '| Tier | ' + ' | '.join(head) + ' |', '|---|' + '---|' * len(cols)]
+        more = []
+        for tier, t, up, dl, fl, total in tiers:
+            cells = []
+            for q, k in cols:
+                tt = [0, 0, 0]
+                tt[p], tt[q] = tier, k
+                x = tower_variant(tid, tuple(tt))
+                bits = delta_bits(fl, F.flatten(x)) if x else ['not available']
+                if len(bits) > 6:  # long ones go to the box below the table
+                    more += [f'**{code(tt)}** vs {code([tier if i == p else 0 for i in range(3)])}'] + [f'- {b}' for b in bits] + ['']
+                    bits = bits[:5] + [f'*… +{len(bits) - 5} more, see below*']
+                cells.append('<br>'.join(b.replace('|', '\\|') for b in bits) or '—')
+            L.append(f'| **{tier}** {up_name(up) if up else ""} | ' + ' | '.join(cells) + ' |')
+        L += ['']
+        if more:
+            L += [f'> [!abstract]- All changes of the long crosspaths · path {p + 1}'] + quote(more[:-1]) + ['']
     if para:
         L += ['## Paragon', '', f'**{para_name}**' + (f' · {cost_line(para_up["cost"])}' if para_up else '')]
         pd = LOC.get(f'{para_up["_name"]} Description', '') if para_up else ''
@@ -456,8 +503,8 @@ def index_notes(trows, hrows, brows, boss_rows):
     L = ['---', 'tags:', '  - btd6/index', '---', '# Towers', '',
          '[[Bloons TD 6]] › Towers · also: [[Heroes]], [[Bloons]], [[Reading Stat Blocks]]', '',
          f'> [!summary] {len(trows)} towers, one note each',
-         '> Each note has base stats, every upgrade with its price on all four difficulties, XP to unlock, '
-         'the stat changes it makes, and the full stat block from tier 3 on. Paragons at the bottom where the tower has one.',
+         '> Each note has a stats-by-tier table, every upgrade with its price on all four difficulties, XP to unlock, '
+         'the stat changes, full stats, and what every crosspath adds. Paragons at the bottom where the tower has one.',
          '> ' + ' · '.join(f'{c}: `{sum(r["category"] == c for r in trows)}`' for c in cats), '',
          '![[Towers.base]]', '', '%% col-start %%']
     for c, col in zip(cats, ['blue', 'red', 'purple', 'green']):

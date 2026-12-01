@@ -291,3 +291,56 @@ def diff_lines(old, new):
         if p not in new and node_text(old[p]):
             lines.append(f'- removed **{path_label(p)}**')
     return lines
+
+
+SHORT = {'pierce': 'pierce', 'damage': 'damage', 'range': 'range', 'speed': 'speed', 'lifespan': 'lifespan',
+         'Count': 'count', 'count': 'count', 'maxPierce': 'max pierce', 'maxDamage': 'max damage', 'angle': 'spread'}
+
+
+def _delta_field(k, a, b, node):
+    if k == 'camo':
+        return 'camo ✓' if b else 'camo ✗'
+    if k == 'immuneBloonProperties':
+        return 'now ' + immune_text(b) if not flags(b) else immune_text(b)
+    if k in ('rate', 'cooldown', 'interval') and isinstance(a, (int, float)) and isinstance(b, (int, float)) and a:
+        pct = (b / a - 1) * 100
+        lab = 'cooldown' if k == 'rate' else words(k)
+        return f'{lab} {pct:+.0f}% ({fmt(a)}→{fmt(b)}s)'
+    if k == 'damageAddative':
+        return field_text(k, b, node) + f' (was +{fmt(a)})' if a is not None else field_text(k, b, node)
+    if isinstance(a, (int, float)) and isinstance(b, (int, float)) and not isinstance(a, bool) and not isinstance(b, bool):
+        if abs(b) >= BIG or abs(a) >= BIG:
+            return f'{SHORT.get(k, words(k))} {fmt(b)}'
+        d = b - a
+        return f'{SHORT.get(k, words(k))} {"+" if d > 0 else "−"}{fmt(abs(d))} ({fmt(a)}→{fmt(b)})'
+    return field_text(k, b, node)
+
+
+def delta_bits(old, new):
+    """Short, position-free change list (for crosspath cells): 'pierce +1', 'cooldown −15%'."""
+    bits = []
+    for p, b in new.items():
+        a = old.get(p)
+        lab = p.split(' › ')[-1] if p else ROOT_LABEL[0]
+        if a is None:
+            t = node_text(b)
+            if t:
+                bits.append(f'new {lab}: {t}')
+            continue
+        for k, v in b.items():
+            if a.get(k) == v:
+                continue
+            if k in ('tags', 'tag') and ('damageAddative' in b or 'damageMultiplier' in b):
+                continue
+            t = _delta_field(k, a.get(k), v, b) if k in a else field_text(k, v, b)
+            if t:
+                bits.append(t if lab in ('Projectile', 'Weapon', 'Attack', 'Tower', 'Damage', 'Travel') else f'{lab}: {t}')
+        for k in a:
+            if k not in b:
+                t = field_text(k, a[k], a)
+                if t and k != 'camo':
+                    bits.append(f'~~{t}~~')
+    for p in old:
+        if p not in new and node_text(old[p]):
+            bits.append(f'loses {p.split(" › ")[-1]}')
+    return list(dict.fromkeys(bits))

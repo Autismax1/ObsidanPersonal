@@ -43,684 +43,1000 @@ paragon: "Nautic Siege Core"
 > **Cost** **$325** · E $275 · H $350 · I $390 ([[Costs and XP|difficulty prices]])
 > **Placed on** water · **Range** 42 · **Damage** 1 · **Pierce** 2 · **Cooldown** 0.75s · **Camo** ✓ · **Can't damage** Lead, Frozen ([[Damage and Immunities|types]])
 
-%% col-start %%
-%% col-break:50,b:blue-soft,sb:1,bc:blue %%
-**Base stats** (0-0-0)
-- **Tower** range 42
-- **Attack** camo ✓
-  - **Weapon** cooldown 0.75s
-    - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
-    - **Projectile** pierce 2
-      - **Travel** speed 170 · lasts 1.5s
-      - **Damage** damage 1 · can't damage Lead, Frozen
-      - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
-    - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
-%% col-break:50,b:green-soft,sb:1,bc:green %%
-**Upgrades** (Medium price, cumulative incl. tower)
-- **Path 1** Longer Range $130 → Advanced Intel $500 → Submerge and Support $700 → Bloontonium Reactor $2,400 → Energizer $28,000
-  total for 500: $32,055
-- **Path 2** Barbed Darts $450 → Heat-tipped Darts $300 → Ballistic Missile $1,350 → First Strike Capability $13,000 → Pre-emptive Strike $29,000
-  total for 050: $44,425
-- **Path 3** Twin Guns $450 → Airburst Darts $1,000 → Triple Guns $1,100 → Armor Piercing Darts $2,500 → Sub Commander $25,000
-  total for 005: $30,375
-- **Paragon** [[#Paragon|Nautic Siege Core]] $400,000
-%% col-end %%
+## Stats by tier
 
-Stats below are each tier on its own path (crosspaths change them further; the game shows those). Values: range in game units, cooldown in seconds between attacks, speed in units/s. Read [[Reading Stat Blocks]] for the terms.
+Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
 
-## Path 1
+| Tier | Upgrade | Cost | Total | Damage | Pierce | Cooldown (s) | Range | Camo | Can't damage |
+|---|---|---|---|---|---|---|---|---|---|
+| 0-0-0 | base | $325 | $325 | 1 | 2 | 0.75 | 42 | ✓ | Lead, Frozen |
+| **1-0-0** | Longer Range | $130 | $455 | 1 | 2 | 0.75 | 52 | ✓ | Lead, Frozen |
+| **2-0-0** | Advanced Intel | $500 | $955 | 1 | 2 | 0.75 | global | ✓ | Lead, Frozen |
+| **3-0-0** | Submerge and Support | $700 | $1,655 | 1 | 2 | 0.75 | global | ✓ | Lead, Frozen |
+| **4-0-0** | Bloontonium Reactor | $2,400 | $4,055 | 2 | 2 | 0.75 | global | ✓ | Lead, Frozen |
+| **5-0-0** | Energizer | $28,000 | $32,055 | 5 | 2 | 0.75 | global | ✓ | Lead, Frozen |
+| **0-1-0** | Barbed Darts | $450 | $775 | 1 | 5 | 0.75 | 42 | ✓ | Lead, Frozen |
+| **0-2-0** | Heat-tipped Darts | $300 | $1,075 | 1 | 5 | 0.75 | 42 | ✓ | — |
+| **0-3-0** | Ballistic Missile | $1,350 | $2,425 | 1 | 5 | 0.75 | 50 | ✓ | — |
+| **0-4-0** | First Strike Capability | $13,000 | $15,425 | 1 | 5 | 0.75 | 50 | ✓ | — |
+| **0-5-0** | Pre-emptive Strike | $29,000 | $44,425 | 1 | 5 | 0.75 | 50 | ✓ | — |
+| **0-0-1** | Twin Guns | $450 | $775 | 1 | 2 | 0.375 | 42 | ✓ | Lead, Frozen |
+| **0-0-2** | Airburst Darts | $1,000 | $1,775 | 1 | 2 | 0.375 | 42 | ✓ | Lead, Frozen |
+| **0-0-3** | Triple Guns | $1,100 | $2,875 | 1 | 2 | 0.2512 | 42 | ✓ | Lead, Frozen |
+| **0-0-4** | Armor Piercing Darts | $2,500 | $5,375 | 1 | 5 | 0.2512 | 42 | ✓ | Lead, Frozen |
+| **0-0-5** | Sub Commander | $25,000 | $30,375 | 1 | 5 | 0.1256 | 42 | ✓ | Lead, Frozen |
+| Paragon | Nautic Siege Core | $400,000 |  | 40 | 9 | 0.15 | global | ✓ | — |
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Longer Range**
-**$130** · E $110 · H $140 · I $155
-Total $455 · XP to unlock 125
-*Increases attack range.*
-%% col-break:68 %%
-**Changes** (100)
-- **Tower**: range 42 → range 52
-%% col-end %%
+## Upgrades
 
 %% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · Advanced Intel**
-**$500** · E $425 · H $540 · I $600
-Total $955 · XP to unlock 750
-*Allows long range targeting of Bloons in radius of your other towers.*
-%% col-break:68 %%
-**Changes** (200)
-- **Attack › Weapon › Projectile › Travel**: lasts 1.5s → lasts 2.941s
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 1**
+
+> [!info]- 1 · Longer Range · $130
+> *Increases attack range.*
+> E $110 · H $140 · I $155 · XP 125 · total $455
+>
+> **Changes**
+> - range +10 (42→52)
+>
+> > [!abstract]- Full stats 1-0-0
+> > - **Tower** range 52
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.75s
+> >     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
+> >     - **Projectile** pierce 2
+> >       - **Travel** speed 170 · lasts 1.5s
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
+> >     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
+
+> [!info]- 2 · Advanced Intel · $500
+> *Allows long range targeting of Bloons in radius of your other towers.*
+> E $425 · H $540 · I $600 · XP 750 · total $955
+>
+> **Changes**
+> - lifespan +1.441 (1.5→2.941)
+>
+> > [!abstract]- Full stats 2-0-0
+> > - **Tower** range 52
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.75s
+> >     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
+> >     - **Projectile** pierce 2
+> >       - **Travel** speed 170 · lasts 2.941s
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
+> >     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
+
+> [!info]- 3 · Submerge and Support · $700
+> *Adds Submerge targeting option that permanently reveals Camo Bloons in its radius but does not attack while submerged.*
+> E $595 · H $755 · I $840 · XP 2,250 · total $1,655
+>
+> **Changes**
+> - new Submerge: ability Cooldown Speed Scale 1 · ability Cooldown Speed Scale Global 1 · submerge Depth 14.2 · submerge Speed 20 · hero Xp Scale 1
+> - new Attack (SubmergedAttack_SubmergeAttack): camo ✓ · range 2000
+> - new Weapon: cooldown 1.35s
+> - new Projectile (Pulse): pierce 100
+> - new Lifetime: rounds 1 · lasts 0.1s
+> - new RemoveBloonModifiers: cleanse Camo yes
+> - new WeaponRateMin: min 1.35
+> - new LinkProjectileRadiusToTowerRange: base Tower Range 52 · display Radius 50
+>
+> > [!abstract]- Full stats 3-0-0
+> > - **Tower** range 52
+> > - **Submerge** ability Cooldown Speed Scale 1 · ability Cooldown Speed Scale Global 1 · submerge Depth 14.2 · submerge Speed 20 · hero Xp Scale 1
+> >   - **Attack (SubmergedAttack_SubmergeAttack)** camo ✓ · range 2000
+> >     - **Weapon** cooldown 1.35s
+> >       - **Projectile (Pulse)** pierce 100
+> >         - **Lifetime** rounds 1 · lasts 0.1s
+> >         - **RemoveBloonModifiers** cleanse Camo yes
+> >       - **WeaponRateMin** min 1.35
+> > - **LinkProjectileRadiusToTowerRange** base Tower Range 52 · display Radius 50
+> >   - **Projectile (Pulse)** pierce 100
+> >     - **Lifetime** rounds 1 · lasts 0.1s
+> >     - **RemoveBloonModifiers** cleanse Camo yes
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.75s
+> >     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
+> >     - **Projectile** pierce 2
+> >       - **Travel** speed 170 · lasts 2.941s
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
+> >     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
+> > - **Attack (SubmergedAttack_SubmergeAttack)** camo ✓ · range 2000
+> >   - **Weapon** cooldown 1.35s
+> >     - **Projectile (Pulse)** pierce 100
+> >       - **Lifetime** rounds 1 · lasts 0.1s
+> >       - **RemoveBloonModifiers** cleanse Camo yes
+> >     - **WeaponRateMin** min 1.35
+
+> [!info]- 4 · Bloontonium Reactor · $2,400
+> *Submerge to detect Camo, pop Bloons and reduce ability cooldowns of nearby water-based Monkeys by 15%.*
+> E $2,040 · H $2,590 · I $2,880 · XP 11,000 · total $4,055
+>
+> **Changes**
+> - Submerge: ability Cooldown Speed Scale +0.15 (1→1.15)
+> - Submerge: submerge Depth −0.4 (14.2→13.8)
+> - Submerge: support Mutator Priority 1
+> - cooldown -79% (1.35→0.28s)
+> - WeaponRateMin: min −1.07 (1.35→0.28)
+> - new Weapon (WeaponDamage): cooldown 0.28s
+> - new Projectile (Pulse): pierce 50
+> - new FilterOutTag: tag ReactorDamage
+> - new FilterBloonIfDamageType: if Cant Hit Bloon Properties 1
+> - new Lifetime: rounds 1 · lasts 0.1s
+> - new Damage: damage 1 · can't damage Lead
+> - new AddTagToBloon: bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
+> - new WeaponRateMin: min 0.28
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-400): base Tower Range 52 · display Radius 50
+> - new Projectile (Pulse): pierce 100
+> - new RemoveBloonModifiers: cleanse Camo yes
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-400) #2: base Tower Range 52 · display Radius 50
+> - damage +1 (1→2)
+> - loses LinkProjectileRadiusToTowerRange
+> - loses Projectile (Pulse)
+> - loses Lifetime
+> - loses RemoveBloonModifiers
+>
+> > [!abstract]- Full stats 4-0-0
+> > - **Tower** range 52
+> > - **Submerge** ability Cooldown Speed Scale 1.15 · ability Cooldown Speed Scale Global 1 · submerge Depth 13.8 · submerge Speed 20 · hero Xp Scale 1 · support Mutator Priority 1
+> >   - **Attack (SubmergedAttack_SubmergeAttack)** camo ✓ · range 2000
+> >     - **Weapon** cooldown 0.28s
+> >       - **Projectile (Pulse)** pierce 100
+> >         - **Lifetime** rounds 1 · lasts 0.1s
+> >         - **RemoveBloonModifiers** cleanse Camo yes
+> >       - **WeaponRateMin** min 0.28
+> >     - **Weapon (WeaponDamage)** cooldown 0.28s
+> >       - **Projectile (Pulse)** pierce 50
+> >         - **FilterOutTag** tag ReactorDamage
+> >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
+> >         - **Lifetime** rounds 1 · lasts 0.1s
+> >         - **Damage** damage 1 · can't damage Lead
+> >           - **FilterOutTag** tag ReactorDamage
+> >           - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
+> >         - **AddTagToBloon** bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
+> >       - **WeaponRateMin** min 0.28
+> > - **LinkProjectileRadiusToTowerRange (MonkeySub-400)** base Tower Range 52 · display Radius 50
+> >   - **Projectile (Pulse)** pierce 100
+> >     - **Lifetime** rounds 1 · lasts 0.1s
+> >     - **RemoveBloonModifiers** cleanse Camo yes
+> > - **LinkProjectileRadiusToTowerRange (MonkeySub-400) #2** base Tower Range 52 · display Radius 50
+> >   - **Projectile (Pulse)** pierce 50
+> >     - **FilterOutTag** tag ReactorDamage
+> >     - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
+> >     - **Lifetime** rounds 1 · lasts 0.1s
+> >     - **Damage** damage 1 · can't damage Lead
+> >       - **FilterOutTag** tag ReactorDamage
+> >       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
+> >     - **AddTagToBloon** bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.75s
+> >     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
+> >     - **Projectile** pierce 2
+> >       - **Travel** speed 170 · lasts 2.941s
+> >       - **Damage** damage 2 · can't damage Lead, Frozen
+> >       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
+> >     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
+> > - **Attack (SubmergedAttack_SubmergeAttack)** camo ✓ · range 2000
+> >   - **Weapon** cooldown 0.28s
+> >     - **Projectile (Pulse)** pierce 100
+> >       - **Lifetime** rounds 1 · lasts 0.1s
+> >       - **RemoveBloonModifiers** cleanse Camo yes
+> >     - **WeaponRateMin** min 0.28
+> >   - **Weapon (WeaponDamage)** cooldown 0.28s
+> >     - **Projectile (Pulse)** pierce 50
+> >       - **FilterOutTag** tag ReactorDamage
+> >       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
+> >       - **Lifetime** rounds 1 · lasts 0.1s
+> >       - **Damage** damage 1 · can't damage Lead
+> >         - **FilterOutTag** tag ReactorDamage
+> >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
+> >       - **AddTagToBloon** bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
+> >     - **WeaponRateMin** min 0.28
+
+> [!info]- 5 · Energizer · $28,000
+> *Reduces ability cooldowns everywhere by 20% and by 40% for Water based Monkeys. While in radius, Heroes earn XP 50% faster.*
+> E $23,800 · H $30,240 · I $33,600 · XP 33,000 · total $32,055
+>
+> **Changes**
+> - Submerge: ability Cooldown Speed Scale +0.05 (1.15→1.2)
+> - Submerge: ability Cooldown Speed Scale Global +0.2 (1→1.2)
+> - Submerge: hero Xp Scale +0.5 (1→1.5)
+> - Submerge: support Mutator Priority +1 (1→2)
+> - Projectile (Pulse): pierce +900 (100→1000)
+> - Projectile (Pulse): pierce +950 (50→1000)
+> - damage +4 (1→5)
+> - new Bonus damage (Ceramic): +5 damage vs Ceramic
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-500): base Tower Range 52 · display Radius 50
+> - new Projectile (Pulse): pierce 1000
+> - new Lifetime: rounds 1 · lasts 0.1s
+> - new RemoveBloonModifiers: cleanse Camo yes
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-500) #2: base Tower Range 52 · display Radius 50
+> - new FilterOutTag: tag ReactorDamage
+> - new FilterBloonIfDamageType: if Cant Hit Bloon Properties 1
+> - new Damage: damage 5 · can't damage Lead
+> - new AddTagToBloon: bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
+> - damage +3 (2→5)
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-400)
+> - loses Projectile (Pulse)
+> - loses Lifetime
+> - loses RemoveBloonModifiers
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-400) #2
+> - loses FilterOutTag
+> - loses FilterBloonIfDamageType
+> - loses Damage
+> - loses AddTagToBloon
+>
+> > [!abstract]- Full stats 5-0-0
+> > - **Tower** range 52
+> > - **Submerge** ability Cooldown Speed Scale 1.2 · ability Cooldown Speed Scale Global 1.2 · submerge Depth 13.8 · submerge Speed 20 · hero Xp Scale 1.5 · support Mutator Priority 2
+> >   - **Attack (SubmergedAttack_SubmergeAttack)** camo ✓ · range 2000
+> >     - **Weapon** cooldown 0.28s
+> >       - **Projectile (Pulse)** pierce 1000
+> >         - **Lifetime** rounds 1 · lasts 0.1s
+> >         - **RemoveBloonModifiers** cleanse Camo yes
+> >       - **WeaponRateMin** min 0.28
+> >     - **Weapon (WeaponDamage)** cooldown 0.28s
+> >       - **Projectile (Pulse)** pierce 1000
+> >         - **FilterOutTag** tag ReactorDamage
+> >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
+> >         - **Lifetime** rounds 1 · lasts 0.1s
+> >         - **Damage** damage 5 · can't damage Lead
+> >         - **Bonus damage (Ceramic)** +5 damage vs Ceramic
+> >           - **FilterOutTag** tag ReactorDamage
+> >           - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
+> >         - **AddTagToBloon** bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
+> >       - **WeaponRateMin** min 0.28
+> > - **LinkProjectileRadiusToTowerRange (MonkeySub-500)** base Tower Range 52 · display Radius 50
+> >   - **Projectile (Pulse)** pierce 1000
+> >     - **Lifetime** rounds 1 · lasts 0.1s
+> >     - **RemoveBloonModifiers** cleanse Camo yes
+> > - **LinkProjectileRadiusToTowerRange (MonkeySub-500) #2** base Tower Range 52 · display Radius 50
+> >   - **Projectile (Pulse)** pierce 1000
+> >     - **FilterOutTag** tag ReactorDamage
+> >     - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
+> >     - **Lifetime** rounds 1 · lasts 0.1s
+> >     - **Damage** damage 5 · can't damage Lead
+> >     - **Bonus damage (Ceramic)** +5 damage vs Ceramic
+> >       - **FilterOutTag** tag ReactorDamage
+> >       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
+> >     - **AddTagToBloon** bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.75s
+> >     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
+> >     - **Projectile** pierce 2
+> >       - **Travel** speed 170 · lasts 2.941s
+> >       - **Damage** damage 5 · can't damage Lead, Frozen
+> >       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
+> >     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
+> > - **Attack (SubmergedAttack_SubmergeAttack)** camo ✓ · range 2000
+> >   - **Weapon** cooldown 0.28s
+> >     - **Projectile (Pulse)** pierce 1000
+> >       - **Lifetime** rounds 1 · lasts 0.1s
+> >       - **RemoveBloonModifiers** cleanse Camo yes
+> >     - **WeaponRateMin** min 0.28
+> >   - **Weapon (WeaponDamage)** cooldown 0.28s
+> >     - **Projectile (Pulse)** pierce 1000
+> >       - **FilterOutTag** tag ReactorDamage
+> >       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
+> >       - **Lifetime** rounds 1 · lasts 0.1s
+> >       - **Damage** damage 5 · can't damage Lead
+> >       - **Bonus damage (Ceramic)** +5 damage vs Ceramic
+> >         - **FilterOutTag** tag ReactorDamage
+> >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
+> >       - **AddTagToBloon** bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
+> >     - **WeaponRateMin** min 0.28
+
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 2**
+
+> [!info]- 1 · Barbed Darts · $450
+> *Sub's darts can pop an additional 3 Bloons. Enhances pierce of other weapons.*
+> E $385 · H $485 · I $540 · XP 130 · total $775
+>
+> **Changes**
+> - pierce +3 (2→5)
+>
+> > [!abstract]- Full stats 0-1-0
+> > - **Tower** range 42
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.75s
+> >     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
+> >     - **Projectile** pierce 5
+> >       - **Travel** speed 170 · lasts 1.5s
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
+> >     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
+
+> [!info]- 2 · Heat-tipped Darts · $300
+> *Heat tipped darts allow the Monkey Sub to pop Frozen and Lead Bloons.*
+> E $255 · H $325 · I $360 · XP 600 · total $1,075
+>
+> **Changes**
+> - ~~can't damage Lead, Frozen~~
+>
+> > [!abstract]- Full stats 0-2-0
+> > - **Tower** range 42
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.75s
+> >     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
+> >     - **Projectile** pierce 5
+> >       - **Travel** speed 170 · lasts 1.5s
+> >       - **Damage** damage 1
+> >       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
+> >     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
+
+> [!info]- 3 · Ballistic Missile · $1,350
+> *Fires missiles at targets within range. Missiles fly over walls and deal extra damage to MOABs and Ceramics.*
+> E $1,150 · H $1,460 · I $1,620 · XP 3,000 · total $2,425
+>
+> **Changes**
+> - range +8 (42→50)
+> - new Attack (BallisticMissile_BallisticMissile): camo ✓ · attack Through Walls yes
+> - new Weapon: cooldown 1s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Lifetime: lasts 0.6s
+> - new On expire: use Target Position yes
+> - new Projectile (MissileExplosion): pierce 40
+> - new Damage: damage 3 · can't damage Black
+> - new Lifetime: rounds 1 · lasts 0.1s
+> - new Bonus damage (Moabs): +3 damage vs Moabs
+> - new DamageModifierForBloonType: bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 3 · include Children yes
+> - new FilterInvisibleSubIntel: filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
+>
+> > [!abstract]- Full stats 0-3-0
+> > - **Tower** range 50
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.75s
+> >     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
+> >     - **Projectile** pierce 5
+> >       - **Travel** speed 170 · lasts 1.5s
+> >       - **Damage** damage 1
+> >       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
+> >     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
+> > - **Attack (BallisticMissile_BallisticMissile)** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 1s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Lifetime** lasts 0.6s
+> >       - **On expire** use Target Position yes
+> >         - **Projectile (MissileExplosion)** pierce 40
+> >           - **Damage** damage 3 · can't damage Black
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> >           - **Bonus damage (Moabs)** +3 damage vs Moabs
+> >           - **DamageModifierForBloonType** bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 3 · include Children yes
+> >     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
+
+> [!info]- 4 · First Strike Capability · $13,000
+> *First Strike Ability: A devastating missile strike targeting the largest Bloon on screen, plus splash damage.*
+> E $11,050 · H $14,040 · I $15,600 · XP 20,000 · total $15,425
+>
+> **Changes**
+> - new Ability (First Strike Capability): cooldown 60s
+> - new Attack: camo ✓ · range 2000 · attack Through Walls yes
+> - new Weapon: cooldown 99999s
+> - new Projectile: max pierce 1 · pierce 1 · ignore Non Targetable yes
+> - new Lifetime: lasts 0.6s
+> - new Projectile (SingleTarget): max pierce 1 · pierce 1 · ignore Non Targetable yes
+> - new Lifetime: lasts 0.1s
+> - new Damage: damage 10000 · override Distribute Blocker yes
+> - new Projectile (Explosion): pierce 80 · ignore Non Targetable yes
+> - new Damage: damage 350 · override Distribute Blocker yes
+>
+> > [!abstract]- Full stats 0-4-0
+> > - **Tower** range 50
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.75s
+> >     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
+> >     - **Projectile** pierce 5
+> >       - **Travel** speed 170 · lasts 1.5s
+> >       - **Damage** damage 1
+> >       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
+> >     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
+> > - **Attack (BallisticMissile_BallisticMissile)** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 1s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Lifetime** lasts 0.6s
+> >       - **On expire** use Target Position yes
+> >         - **Projectile (MissileExplosion)** pierce 40
+> >           - **Damage** damage 3 · can't damage Black
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> >           - **Bonus damage (Moabs)** +3 damage vs Moabs
+> >           - **DamageModifierForBloonType** bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 3 · include Children yes
+> >     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
+> > - **Ability (First Strike Capability)** cooldown 60s
+> >     - **Attack** camo ✓ · range 2000 · attack Through Walls yes
+> >       - **Weapon** cooldown 99999s
+> >         - **Projectile** max pierce 1 · pierce 1 · ignore Non Targetable yes
+> >           - **Lifetime** lasts 0.6s
+> >             - **Projectile (SingleTarget)** max pierce 1 · pierce 1 · ignore Non Targetable yes
+> >               - **Lifetime** lasts 0.1s
+> >               - **Damage** damage 10000 · override Distribute Blocker yes
+> >             - **Projectile (Explosion)** pierce 80 · ignore Non Targetable yes
+> >               - **Lifetime** lasts 0.1s
+> >               - **Damage** damage 350 · override Distribute Blocker yes
+
+> [!info]- 5 · Pre-emptive Strike · $29,000
+> *Automatically triggers a powerful missile attack whenever MOAB-Class Bloon spawns from the Bloon entrance.*
+> E $24,650 · H $31,320 · I $34,800 · XP 45,000 · total $44,425
+>
+> **Changes**
+> - new PreEmptiveStrikeLauncher: throw Offset Y -6 · throw Offset Z 11.2 · animation State 2
+> - new Projectile (PreEmptiveStrikeProjectile): max pierce 1 · pierce 1
+> - new Lifetime: lasts 0.6s
+> - new Projectile (TargetDamage): max pierce 1 · pierce 1 · ignore Non Targetable yes
+> - new FilterWithTag: moab Tag yes · tag Moabs · has Moab Tag yes
+> - new Damage: damage 750
+> - new Lifetime: rounds 1 · lasts 0.1s
+> - new Projectile (Explosion): pierce 100 · ignore Non Targetable yes
+> - new Damage: damage 3 · can't damage Black
+> - cooldown -50% (1→0.5s)
+> - damage +7 (3→10)
+> - Bonus damage (Moabs): +15 damage vs Moabs (was +3)
+> - DamageModifierForBloonType: damage Additive +17 (3→20)
+> - Ability (First Strike Capability): cooldown -25% (60→45s)
+> - damage +10000 (10000→20000)
+> - damage +650 (350→1000)
+>
+> > [!abstract]- Full stats 0-5-0
+> > - **Tower** range 50
+> > - **PreEmptiveStrikeLauncher** throw Offset Y -6 · throw Offset Z 11.2 · animation State 2
+> >   - **Projectile (PreEmptiveStrikeProjectile)** max pierce 1 · pierce 1
+> >     - **Lifetime** lasts 0.6s
+> >       - **Projectile (TargetDamage)** max pierce 1 · pierce 1 · ignore Non Targetable yes
+> >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >         - **Damage** damage 750
+> >         - **Lifetime** rounds 1 · lasts 0.1s
+> >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >           - **Projectile (Explosion)** pierce 100 · ignore Non Targetable yes
+> >             - **Damage** damage 3 · can't damage Black
+> >             - **Lifetime** rounds 1 · lasts 0.1s
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.75s
+> >     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
+> >     - **Projectile** pierce 5
+> >       - **Travel** speed 170 · lasts 1.5s
+> >       - **Damage** damage 1
+> >       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
+> >     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
+> > - **Attack (BallisticMissile_BallisticMissile)** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 0.5s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Lifetime** lasts 0.6s
+> >       - **On expire** use Target Position yes
+> >         - **Projectile (MissileExplosion)** pierce 40
+> >           - **Damage** damage 10 · can't damage Black
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> >           - **Bonus damage (Moabs)** +15 damage vs Moabs
+> >           - **DamageModifierForBloonType** bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 20 · include Children yes
+> >     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
+> > - **Ability (First Strike Capability)** cooldown 45s
+> >     - **Attack** camo ✓ · range 2000 · attack Through Walls yes
+> >       - **Weapon** cooldown 99999s
+> >         - **Projectile** max pierce 1 · pierce 1 · ignore Non Targetable yes
+> >           - **Lifetime** lasts 0.6s
+> >             - **Projectile (SingleTarget)** max pierce 1 · pierce 1 · ignore Non Targetable yes
+> >               - **Lifetime** lasts 0.1s
+> >               - **Damage** damage 20000 · override Distribute Blocker yes
+> >             - **Projectile (Explosion)** pierce 80 · ignore Non Targetable yes
+> >               - **Lifetime** lasts 0.1s
+> >               - **Damage** damage 1000 · override Distribute Blocker yes
+
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 3**
+
+> [!info]- 1 · Twin Guns · $450
+> *Added twin gun doubles attack speed, and enhances attack speed of other weapons.*
+> E $385 · H $485 · I $540 · XP 150 · total $775
+>
+> **Changes**
+> - cooldown -50% (0.75→0.375s)
+>
+> > [!abstract]- Full stats 0-0-1
+> > - **Tower** range 42
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.375s
+> >     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
+> >     - **Projectile** pierce 2
+> >       - **Travel** speed 170 · lasts 1.5s
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
+> >     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
+
+> [!info]- 2 · Airburst Darts · $1,000
+> *Airburst darts split into 3 on impact for massive popping power.*
+> E $850 · H $1,080 · I $1,200 · XP 1,000 · total $1,775
+>
+> **Changes**
+> - new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25 · always Centre yes
+> - max pierce 1
+> - new Splits into: fraction 1
+> - new Projectile (AirburstSplit): pierce 2
+> - new Travel: speed 340 · lasts 0.2794s
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Emission: count 3
+>
+> > [!abstract]- Full stats 0-0-2
+> > - **Tower** range 42
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.375s
+> >     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
+> >       - **EmissionRotationOffProjectileDirection** starting Offset -25 · angle In Between 25 · always Centre yes
+> >     - **Projectile** max pierce 1 · pierce 2
+> >       - **Travel** speed 170 · lasts 1.5s
+> >       - **Splits into** fraction 1
+> >         - **Projectile (AirburstSplit)** pierce 2
+> >           - **Travel** speed 340 · lasts 0.2794s
+> >           - **Damage** damage 1 · can't damage Lead, Frozen
+> >         - **Emission** count 3
+> >           - **EmissionRotationOffProjectileDirection** starting Offset -25 · angle In Between 25 · always Centre yes
+> >         - **Projectile (AirburstSplit)** pierce 2
+> >           - **Travel** speed 340 · lasts 0.2794s
+> >           - **Damage** damage 1 · can't damage Lead, Frozen
+> >         - **Emission** count 3
+> >           - **EmissionRotationOffProjectileDirection** starting Offset -25 · angle In Between 25 · always Centre yes
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
+> >     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
+
+> [!info]- 3 · Triple Guns · $1,100
+> *Adds a third gun for even faster firing.*
+> E $935 · H $1,190 · I $1,320 · XP 2,750 · total $2,875
+>
+> **Changes**
+> - cooldown -33% (0.375→0.2512s)
+>
+> > [!abstract]- Full stats 0-0-3
+> > - **Tower** range 42
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.2512s
+> >     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
+> >       - **EmissionRotationOffProjectileDirection** starting Offset -25 · angle In Between 25 · always Centre yes
+> >     - **Projectile** max pierce 1 · pierce 2
+> >       - **Travel** speed 170 · lasts 1.5s
+> >       - **Splits into** fraction 1
+> >         - **Projectile (AirburstSplit)** pierce 2
+> >           - **Travel** speed 340 · lasts 0.2794s
+> >           - **Damage** damage 1 · can't damage Lead, Frozen
+> >         - **Emission** count 3
+> >           - **EmissionRotationOffProjectileDirection** starting Offset -25 · angle In Between 25 · always Centre yes
+> >         - **Projectile (AirburstSplit)** pierce 2
+> >           - **Travel** speed 340 · lasts 0.2794s
+> >           - **Damage** damage 1 · can't damage Lead, Frozen
+> >         - **Emission** count 3
+> >           - **EmissionRotationOffProjectileDirection** starting Offset -25 · angle In Between 25 · always Centre yes
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
+> >     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
+
+> [!info]- 4 · Armor Piercing Darts · $2,500
+> *Special AP darts gain increased damage and popping power, plus additional damage to Fortified and MOAB class Bloons.*
+> E $2,125 · H $2,700 · I $3,000 · XP 10,000 · total $5,375
+>
+> **Changes**
+> - Projectile (AirburstSplit): pierce +3 (2→5)
+> - new Bonus damage (Moabs): +1 damage vs Moabs · apply Over Max Damage yes
+> - new Bonus damage (Fortified): +1 damage vs Fortified · apply Over Max Damage yes
+> - damage +1 (1→2)
+> - new Bonus damage (Moabs): +2 damage vs Moabs
+> - new Bonus damage (Fortified): +1 damage vs Fortified
+>
+> > [!abstract]- Full stats 0-0-4
+> > - **Tower** range 42
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.2512s
+> >     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
+> >       - **EmissionRotationOffProjectileDirection** starting Offset -25 · angle In Between 25 · always Centre yes
+> >     - **Projectile** max pierce 1 · pierce 2
+> >       - **Travel** speed 170 · lasts 1.5s
+> >       - **Splits into** fraction 1
+> >         - **Projectile (AirburstSplit)** pierce 5
+> >           - **Travel** speed 340 · lasts 0.2794s
+> >           - **Damage** damage 1 · can't damage Lead, Frozen
+> >           - **Bonus damage (Moabs)** +1 damage vs Moabs · apply Over Max Damage yes
+> >           - **Bonus damage (Fortified)** +1 damage vs Fortified · apply Over Max Damage yes
+> >         - **Emission** count 3
+> >           - **EmissionRotationOffProjectileDirection** starting Offset -25 · angle In Between 25 · always Centre yes
+> >         - **Projectile (AirburstSplit)** pierce 5
+> >           - **Travel** speed 340 · lasts 0.2794s
+> >           - **Damage** damage 1 · can't damage Lead, Frozen
+> >           - **Bonus damage (Moabs)** +1 damage vs Moabs · apply Over Max Damage yes
+> >           - **Bonus damage (Fortified)** +1 damage vs Fortified · apply Over Max Damage yes
+> >         - **Emission** count 3
+> >           - **EmissionRotationOffProjectileDirection** starting Offset -25 · angle In Between 25 · always Centre yes
+> >       - **Damage** damage 2 · can't damage Lead, Frozen
+> >       - **Bonus damage (Moabs)** +2 damage vs Moabs
+> >       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
+> >       - **Bonus damage (Fortified)** +1 damage vs Fortified
+> >     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
+
+> [!info]- 5 · Sub Commander · $25,000
+> *Adds extra pierce and damage to Commander and all Subs in its radius.*
+> E $21,250 · H $27,000 · I $30,000 · XP 25,000 · total $30,375
+>
+> **Changes**
+> - new SubCommanderSupport: applies To Owning Tower yes · pierce Increase 4 · damage Scale 2
+> - new FilterInBaseTowerId: base Ids MonkeySub
+> - cooldown -50% (0.2512→0.1256s)
+> - Emission: count +2 (3→5)
+>
+> > [!abstract]- Full stats 0-0-5
+> > - **Tower** range 42
+> > - **SubCommanderSupport** applies To Owning Tower yes · pierce Increase 4 · damage Scale 2
+> >   - **FilterInBaseTowerId** base Ids MonkeySub
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.1256s
+> >     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
+> >       - **EmissionRotationOffProjectileDirection** starting Offset -25 · angle In Between 25 · always Centre yes
+> >     - **Projectile** max pierce 1 · pierce 2
+> >       - **Travel** speed 170 · lasts 1.5s
+> >       - **Splits into** fraction 1
+> >         - **Projectile (AirburstSplit)** pierce 5
+> >           - **Travel** speed 340 · lasts 0.2794s
+> >           - **Damage** damage 1 · can't damage Lead, Frozen
+> >           - **Bonus damage (Moabs)** +1 damage vs Moabs · apply Over Max Damage yes
+> >           - **Bonus damage (Fortified)** +1 damage vs Fortified · apply Over Max Damage yes
+> >         - **Emission** count 5
+> >           - **EmissionRotationOffProjectileDirection** starting Offset -25 · angle In Between 25 · always Centre yes
+> >         - **Projectile (AirburstSplit)** pierce 5
+> >           - **Travel** speed 340 · lasts 0.2794s
+> >           - **Damage** damage 1 · can't damage Lead, Frozen
+> >           - **Bonus damage (Moabs)** +1 damage vs Moabs · apply Over Max Damage yes
+> >           - **Bonus damage (Fortified)** +1 damage vs Fortified · apply Over Max Damage yes
+> >         - **Emission** count 5
+> >           - **EmissionRotationOffProjectileDirection** starting Offset -25 · angle In Between 25 · always Centre yes
+> >       - **Damage** damage 2 · can't damage Lead, Frozen
+> >       - **Bonus damage (Moabs)** +2 damage vs Moabs
+> >       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
+> >       - **Bonus damage (Fortified)** +1 damage vs Fortified
+> >     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
+
 %% col-end %%
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · Submerge and Support**
-**$700** · E $595 · H $755 · I $840
-Total $1,655 · XP to unlock 2,250
-*Adds Submerge targeting option that permanently reveals Camo Bloons in its radius but does not attack while submerged.*
-%% col-break:68 %%
-**Changes** (300)
-- new **Submerge**: ability Cooldown Speed Scale 1 · ability Cooldown Speed Scale Global 1 · submerge Depth 14.2 · submerge Speed 20 · hero Xp Scale 1
-- new **Submerge › Attack (SubmergedAttack_SubmergeAttack)**: camo ✓ · range 2000
-- new **Submerge › Attack (SubmergedAttack_SubmergeAttack) › Weapon**: cooldown 1.35s
-- new **Submerge › Attack (SubmergedAttack_SubmergeAttack) › Weapon › Projectile (Pulse)**: pierce 100
-- new **Submerge › Attack (SubmergedAttack_SubmergeAttack) › Weapon › Projectile (Pulse) › Lifetime**: rounds 1 · lasts 0.1s
-- new **Submerge › Attack (SubmergedAttack_SubmergeAttack) › Weapon › Projectile (Pulse) › RemoveBloonModifiers**: cleanse Camo yes
-- new **Submerge › Attack (SubmergedAttack_SubmergeAttack) › Weapon › WeaponRateMin**: min 1.35
-- new **LinkProjectileRadiusToTowerRange**: base Tower Range 52 · display Radius 50
-- new **LinkProjectileRadiusToTowerRange › Projectile (Pulse)**: pierce 100
-- new **LinkProjectileRadiusToTowerRange › Projectile (Pulse) › Lifetime**: rounds 1 · lasts 0.1s
-- new **LinkProjectileRadiusToTowerRange › Projectile (Pulse) › RemoveBloonModifiers**: cleanse Camo yes
-- new **Attack (SubmergedAttack_SubmergeAttack)**: camo ✓ · range 2000
-- new **Attack (SubmergedAttack_SubmergeAttack) › Weapon**: cooldown 1.35s
-- new **Attack (SubmergedAttack_SubmergeAttack) › Weapon › Projectile (Pulse)**: pierce 100
-- new **Attack (SubmergedAttack_SubmergeAttack) › Weapon › Projectile (Pulse) › Lifetime**: rounds 1 · lasts 0.1s
-- new **Attack (SubmergedAttack_SubmergeAttack) › Weapon › Projectile (Pulse) › RemoveBloonModifiers**: cleanse Camo yes
-- new **Attack (SubmergedAttack_SubmergeAttack) › Weapon › WeaponRateMin**: min 1.35
+## Crosspaths
 
-> [!abstract]- Full stats at 300
-> - **Tower** range 52
-> - **Submerge** ability Cooldown Speed Scale 1 · ability Cooldown Speed Scale Global 1 · submerge Depth 14.2 · submerge Speed 20 · hero Xp Scale 1
->   - **Attack (SubmergedAttack_SubmergeAttack)** camo ✓ · range 2000
->     - **Weapon** cooldown 1.35s
->       - **Projectile (Pulse)** pierce 100
->         - **Lifetime** rounds 1 · lasts 0.1s
->         - **RemoveBloonModifiers** cleanse Camo yes
->       - **WeaponRateMin** min 1.35
-> - **LinkProjectileRadiusToTowerRange** base Tower Range 52 · display Radius 50
->   - **Projectile (Pulse)** pierce 100
->     - **Lifetime** rounds 1 · lasts 0.1s
->     - **RemoveBloonModifiers** cleanse Camo yes
-> - **Attack** camo ✓
->   - **Weapon** cooldown 0.75s
->     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
->     - **Projectile** pierce 2
->       - **Travel** speed 170 · lasts 2.941s
->       - **Damage** damage 1 · can't damage Lead, Frozen
->       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
->     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
-> - **Attack (SubmergedAttack_SubmergeAttack)** camo ✓ · range 2000
->   - **Weapon** cooldown 1.35s
->     - **Projectile (Pulse)** pierce 100
->       - **Lifetime** rounds 1 · lasts 0.1s
->       - **RemoveBloonModifiers** cleanse Camo yes
->     - **WeaponRateMin** min 1.35
-%% col-end %%
+What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · Bloontonium Reactor**
-**$2,400** · E $2,040 · H $2,590 · I $2,880
-Total $4,055 · XP to unlock 11,000
-*Submerge to detect Camo, pop Bloons and reduce ability cooldowns of nearby water-based Monkeys by 15%.*
-%% col-break:68 %%
-**Changes** (400)
-- **Submerge**: ability Cooldown Speed Scale 1 → ability Cooldown Speed Scale 1.15 · submerge Depth 14.2 → submerge Depth 13.8 · support Mutator Priority 1
-- **Submerge › Attack (SubmergedAttack_SubmergeAttack) › Weapon**: cooldown 1.35s → cooldown 0.28s
-- **Submerge › Attack (SubmergedAttack_SubmergeAttack) › Weapon › WeaponRateMin**: min 1.35 → min 0.28
-- new **Submerge › Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage)**: cooldown 0.28s
-- new **Submerge › Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › Projectile (Pulse)**: pierce 50
-- new **Submerge › Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › Projectile (Pulse) › FilterOutTag**: tag ReactorDamage
-- new **Submerge › Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › Projectile (Pulse) › FilterBloonIfDamageType**: if Cant Hit Bloon Properties 1
-- new **Submerge › Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › Projectile (Pulse) › Lifetime**: rounds 1 · lasts 0.1s
-- new **Submerge › Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › Projectile (Pulse) › Damage**: damage 1 · can't damage Lead
-- new **Submerge › Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › Projectile (Pulse) › Filter › FilterOutTag**: tag ReactorDamage
-- new **Submerge › Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › Projectile (Pulse) › Filter › FilterBloonIfDamageType**: if Cant Hit Bloon Properties 1
-- new **Submerge › Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › Projectile (Pulse) › AddTagToBloon**: bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
-- new **Submerge › Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › WeaponRateMin**: min 0.28
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-400)**: base Tower Range 52 · display Radius 50
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-400) › Projectile (Pulse)**: pierce 100
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-400) › Projectile (Pulse) › Lifetime**: rounds 1 · lasts 0.1s
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-400) › Projectile (Pulse) › RemoveBloonModifiers**: cleanse Camo yes
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-400) #2**: base Tower Range 52 · display Radius 50
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-400) #2 › Projectile (Pulse)**: pierce 50
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-400) #2 › Projectile (Pulse) › FilterOutTag**: tag ReactorDamage
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-400) #2 › Projectile (Pulse) › FilterBloonIfDamageType**: if Cant Hit Bloon Properties 1
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-400) #2 › Projectile (Pulse) › Lifetime**: rounds 1 · lasts 0.1s
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-400) #2 › Projectile (Pulse) › Damage**: damage 1 · can't damage Lead
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-400) #2 › Projectile (Pulse) › Filter › FilterOutTag**: tag ReactorDamage
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-400) #2 › Projectile (Pulse) › Filter › FilterBloonIfDamageType**: if Cant Hit Bloon Properties 1
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-400) #2 › Projectile (Pulse) › AddTagToBloon**: bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
-- **Attack › Weapon › Projectile › Damage**: damage 1 → damage 2
-- **Attack (SubmergedAttack_SubmergeAttack) › Weapon**: cooldown 1.35s → cooldown 0.28s
-- **Attack (SubmergedAttack_SubmergeAttack) › Weapon › WeaponRateMin**: min 1.35 → min 0.28
-- new **Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage)**: cooldown 0.28s
-- new **Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › Projectile (Pulse)**: pierce 50
-- new **Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › Projectile (Pulse) › FilterOutTag**: tag ReactorDamage
-- new **Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › Projectile (Pulse) › FilterBloonIfDamageType**: if Cant Hit Bloon Properties 1
-- new **Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › Projectile (Pulse) › Lifetime**: rounds 1 · lasts 0.1s
-- new **Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › Projectile (Pulse) › Damage**: damage 1 · can't damage Lead
-- new **Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › Projectile (Pulse) › Filter › FilterOutTag**: tag ReactorDamage
-- new **Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › Projectile (Pulse) › Filter › FilterBloonIfDamageType**: if Cant Hit Bloon Properties 1
-- new **Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › Projectile (Pulse) › AddTagToBloon**: bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
-- new **Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › WeaponRateMin**: min 0.28
-- removed **LinkProjectileRadiusToTowerRange**
-- removed **LinkProjectileRadiusToTowerRange › Projectile (Pulse)**
-- removed **LinkProjectileRadiusToTowerRange › Projectile (Pulse) › Lifetime**
-- removed **LinkProjectileRadiusToTowerRange › Projectile (Pulse) › RemoveBloonModifiers**
+### Path 1 · Longer Range → Advanced Intel → Submerge and Support → Bloontonium Reactor → Energizer
 
-> [!abstract]- Full stats at 400
-> - **Tower** range 52
-> - **Submerge** ability Cooldown Speed Scale 1.15 · ability Cooldown Speed Scale Global 1 · submerge Depth 13.8 · submerge Speed 20 · hero Xp Scale 1 · support Mutator Priority 1
->   - **Attack (SubmergedAttack_SubmergeAttack)** camo ✓ · range 2000
->     - **Weapon** cooldown 0.28s
->       - **Projectile (Pulse)** pierce 100
->         - **Lifetime** rounds 1 · lasts 0.1s
->         - **RemoveBloonModifiers** cleanse Camo yes
->       - **WeaponRateMin** min 0.28
->     - **Weapon (WeaponDamage)** cooldown 0.28s
->       - **Projectile (Pulse)** pierce 50
->         - **FilterOutTag** tag ReactorDamage
->         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
->         - **Lifetime** rounds 1 · lasts 0.1s
->         - **Damage** damage 1 · can't damage Lead
->           - **FilterOutTag** tag ReactorDamage
->           - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
->         - **AddTagToBloon** bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
->       - **WeaponRateMin** min 0.28
-> - **LinkProjectileRadiusToTowerRange (MonkeySub-400)** base Tower Range 52 · display Radius 50
->   - **Projectile (Pulse)** pierce 100
->     - **Lifetime** rounds 1 · lasts 0.1s
->     - **RemoveBloonModifiers** cleanse Camo yes
-> - **LinkProjectileRadiusToTowerRange (MonkeySub-400) #2** base Tower Range 52 · display Radius 50
->   - **Projectile (Pulse)** pierce 50
->     - **FilterOutTag** tag ReactorDamage
->     - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
->     - **Lifetime** rounds 1 · lasts 0.1s
->     - **Damage** damage 1 · can't damage Lead
->       - **FilterOutTag** tag ReactorDamage
->       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
->     - **AddTagToBloon** bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
-> - **Attack** camo ✓
->   - **Weapon** cooldown 0.75s
->     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
->     - **Projectile** pierce 2
->       - **Travel** speed 170 · lasts 2.941s
->       - **Damage** damage 2 · can't damage Lead, Frozen
->       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
->     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
-> - **Attack (SubmergedAttack_SubmergeAttack)** camo ✓ · range 2000
->   - **Weapon** cooldown 0.28s
->     - **Projectile (Pulse)** pierce 100
->       - **Lifetime** rounds 1 · lasts 0.1s
->       - **RemoveBloonModifiers** cleanse Camo yes
->     - **WeaponRateMin** min 0.28
->   - **Weapon (WeaponDamage)** cooldown 0.28s
->     - **Projectile (Pulse)** pierce 50
->       - **FilterOutTag** tag ReactorDamage
->       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
->       - **Lifetime** rounds 1 · lasts 0.1s
->       - **Damage** damage 1 · can't damage Lead
->         - **FilterOutTag** tag ReactorDamage
->         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
->       - **AddTagToBloon** bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
->     - **WeaponRateMin** min 0.28
-%% col-end %%
+| Tier | + Barbed Darts (x-1-0) | + Heat-tipped Darts (x-2-0) | + Twin Guns (x-0-1) | + Airburst Darts (x-0-2) |
+|---|---|---|---|---|
+| **1** Longer Range | pierce +3 (2→5) | pierce +3 (2→5)<br>~~can't damage Lead, Frozen~~ | cooldown -50% (0.75→0.375s) | cooldown -50% (0.75→0.375s)<br>new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25<br>max pierce 1<br>new Splits into: fraction 1<br>new Projectile (AirburstSplit): pierce 2<br>*… +3 more, see below* |
+| **2** Advanced Intel | pierce +3 (2→5)<br>lifespan −1.441 (2.941→1.5) | pierce +3 (2→5)<br>lifespan −1.441 (2.941→1.5)<br>~~can't damage Lead, Frozen~~ | cooldown -50% (0.75→0.375s) | cooldown -50% (0.75→0.375s)<br>new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25<br>max pierce 1<br>new Splits into: fraction 1<br>new Projectile (AirburstSplit): pierce 2<br>*… +3 more, see below* |
+| **3** Submerge and Support | Projectile (Pulse): pierce +50 (100→150)<br>pierce +3 (2→5) | Projectile (Pulse): pierce +50 (100→150)<br>pierce +3 (2→5)<br>~~can't damage Lead, Frozen~~ | cooldown -30% (1.35→0.945s)<br>WeaponRateMin: min −0.405 (1.35→0.945)<br>cooldown -50% (0.75→0.375s) | cooldown -30% (1.35→0.945s)<br>WeaponRateMin: min −0.405 (1.35→0.945)<br>cooldown -50% (0.75→0.375s)<br>new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25<br>max pierce 1<br>*… +5 more, see below* |
+| **4** Bloontonium Reactor | Projectile (Pulse): pierce +50 (100→150)<br>Projectile (Pulse): pierce +50 (50→100)<br>new LinkProjectileRadiusToTowerRange (MonkeySub-410): base Tower Range 52 · display Radius 50<br>new Projectile (Pulse): pierce 150<br>new Lifetime: rounds 1 · lasts 0.1s<br>*… +17 more, see below* | Projectile (Pulse): pierce +50 (100→150)<br>Projectile (Pulse): pierce +50 (50→100)<br>~~can't damage Lead~~<br>new Bonus damage (Lead, Ddt): +1 damage vs Lead, Ddt<br>new LinkProjectileRadiusToTowerRange (MonkeySub-420): base Tower Range 52 · display Radius 50<br>*… +20 more, see below* | cooldown -30% (0.28→0.196s)<br>WeaponRateMin: min −0.084 (0.28→0.196)<br>Weapon (WeaponDamage): cooldown -30% (0.28→0.196s)<br>AddTagToBloon: lifespan −0.084 (0.28→0.196)<br>new LinkProjectileRadiusToTowerRange (MonkeySub-401): base Tower Range 52 · display Radius 50<br>*… +19 more, see below* | cooldown -30% (0.28→0.196s)<br>WeaponRateMin: min −0.084 (0.28→0.196)<br>Weapon (WeaponDamage): cooldown -30% (0.28→0.196s)<br>AddTagToBloon: lifespan −0.084 (0.28→0.196)<br>new LinkProjectileRadiusToTowerRange (MonkeySub-402): base Tower Range 52 · display Radius 50<br>*… +26 more, see below* |
+| **5** Energizer | Projectile (Pulse): pierce +50 (1000→1050)<br>new LinkProjectileRadiusToTowerRange (MonkeySub-510): base Tower Range 52 · display Radius 50<br>new Projectile (Pulse): pierce 1050<br>new Lifetime: rounds 1 · lasts 0.1s<br>new RemoveBloonModifiers: cleanse Camo yes<br>*… +17 more, see below* | Projectile (Pulse): pierce +50 (1000→1050)<br>~~can't damage Lead~~<br>new Bonus damage (Lead, Ddt): +5 damage vs Lead, Ddt<br>new LinkProjectileRadiusToTowerRange (MonkeySub-520): base Tower Range 52 · display Radius 50<br>new Projectile (Pulse): pierce 1050<br>*… +20 more, see below* | cooldown -30% (0.28→0.196s)<br>WeaponRateMin: min −0.084 (0.28→0.196)<br>Weapon (WeaponDamage): cooldown -30% (0.28→0.196s)<br>AddTagToBloon: lifespan −0.084 (0.28→0.196)<br>new LinkProjectileRadiusToTowerRange (MonkeySub-501): base Tower Range 52 · display Radius 50<br>*… +20 more, see below* | cooldown -30% (0.28→0.196s)<br>WeaponRateMin: min −0.084 (0.28→0.196)<br>Weapon (WeaponDamage): cooldown -30% (0.28→0.196s)<br>AddTagToBloon: lifespan −0.084 (0.28→0.196)<br>new LinkProjectileRadiusToTowerRange (MonkeySub-502): base Tower Range 52 · display Radius 50<br>*… +27 more, see below* |
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · Energizer**
-**$28,000** · E $23,800 · H $30,240 · I $33,600
-Total $32,055 · XP to unlock 33,000
-*Reduces ability cooldowns everywhere by 20% and by 40% for Water based Monkeys. While in radius, Heroes earn XP 50% faster.*
-%% col-break:68 %%
-**Changes** (500)
-- **Submerge**: ability Cooldown Speed Scale 1.15 → ability Cooldown Speed Scale 1.2 · ability Cooldown Speed Scale Global 1 → ability Cooldown Speed Scale Global 1.2 · hero Xp Scale 1 → hero Xp Scale 1.5 · support Mutator Priority 1 → support Mutator Priority 2
-- **Submerge › Attack (SubmergedAttack_SubmergeAttack) › Weapon › Projectile (Pulse)**: pierce 100 → pierce 1000
-- **Submerge › Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › Projectile (Pulse)**: pierce 50 → pierce 1000
-- **Submerge › Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › Projectile (Pulse) › Damage**: damage 1 → damage 5
-- new **Submerge › Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › Projectile (Pulse) › Bonus damage (Ceramic)**: +5 damage vs Ceramic
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-500)**: base Tower Range 52 · display Radius 50
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-500) › Projectile (Pulse)**: pierce 1000
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-500) › Projectile (Pulse) › Lifetime**: rounds 1 · lasts 0.1s
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-500) › Projectile (Pulse) › RemoveBloonModifiers**: cleanse Camo yes
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-500) #2**: base Tower Range 52 · display Radius 50
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-500) #2 › Projectile (Pulse)**: pierce 1000
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-500) #2 › Projectile (Pulse) › FilterOutTag**: tag ReactorDamage
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-500) #2 › Projectile (Pulse) › FilterBloonIfDamageType**: if Cant Hit Bloon Properties 1
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-500) #2 › Projectile (Pulse) › Lifetime**: rounds 1 · lasts 0.1s
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-500) #2 › Projectile (Pulse) › Damage**: damage 5 · can't damage Lead
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-500) #2 › Projectile (Pulse) › Bonus damage (Ceramic)**: +5 damage vs Ceramic
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-500) #2 › Projectile (Pulse) › Filter › FilterOutTag**: tag ReactorDamage
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-500) #2 › Projectile (Pulse) › Filter › FilterBloonIfDamageType**: if Cant Hit Bloon Properties 1
-- new **LinkProjectileRadiusToTowerRange (MonkeySub-500) #2 › Projectile (Pulse) › AddTagToBloon**: bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
-- **Attack › Weapon › Projectile › Damage**: damage 2 → damage 5
-- **Attack (SubmergedAttack_SubmergeAttack) › Weapon › Projectile (Pulse)**: pierce 100 → pierce 1000
-- **Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › Projectile (Pulse)**: pierce 50 → pierce 1000
-- **Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › Projectile (Pulse) › Damage**: damage 1 → damage 5
-- new **Attack (SubmergedAttack_SubmergeAttack) › Weapon (WeaponDamage) › Projectile (Pulse) › Bonus damage (Ceramic)**: +5 damage vs Ceramic
-- removed **LinkProjectileRadiusToTowerRange (MonkeySub-400)**
-- removed **LinkProjectileRadiusToTowerRange (MonkeySub-400) › Projectile (Pulse)**
-- removed **LinkProjectileRadiusToTowerRange (MonkeySub-400) › Projectile (Pulse) › Lifetime**
-- removed **LinkProjectileRadiusToTowerRange (MonkeySub-400) › Projectile (Pulse) › RemoveBloonModifiers**
-- removed **LinkProjectileRadiusToTowerRange (MonkeySub-400) #2**
-- removed **LinkProjectileRadiusToTowerRange (MonkeySub-400) #2 › Projectile (Pulse)**
-- removed **LinkProjectileRadiusToTowerRange (MonkeySub-400) #2 › Projectile (Pulse) › FilterOutTag**
-- removed **LinkProjectileRadiusToTowerRange (MonkeySub-400) #2 › Projectile (Pulse) › FilterBloonIfDamageType**
-- removed **LinkProjectileRadiusToTowerRange (MonkeySub-400) #2 › Projectile (Pulse) › Lifetime**
-- removed **LinkProjectileRadiusToTowerRange (MonkeySub-400) #2 › Projectile (Pulse) › Damage**
-- removed **LinkProjectileRadiusToTowerRange (MonkeySub-400) #2 › Projectile (Pulse) › Filter › FilterOutTag**
-- removed **LinkProjectileRadiusToTowerRange (MonkeySub-400) #2 › Projectile (Pulse) › Filter › FilterBloonIfDamageType**
-- removed **LinkProjectileRadiusToTowerRange (MonkeySub-400) #2 › Projectile (Pulse) › AddTagToBloon**
+> [!abstract]- All changes of the long crosspaths · path 1
+> **1-0-2** vs 1-0-0
+> - cooldown -50% (0.75→0.375s)
+> - new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25
+> - max pierce 1
+> - new Splits into: fraction 1
+> - new Projectile (AirburstSplit): pierce 2
+> - new Travel: speed 340 · lasts 0.2794s
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Emission: count 3
+>
+> **2-0-2** vs 2-0-0
+> - cooldown -50% (0.75→0.375s)
+> - new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25
+> - max pierce 1
+> - new Splits into: fraction 1
+> - new Projectile (AirburstSplit): pierce 2
+> - new Travel: speed 340 · lasts 0.2794s
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Emission: count 3
+>
+> **3-0-2** vs 3-0-0
+> - cooldown -30% (1.35→0.945s)
+> - WeaponRateMin: min −0.405 (1.35→0.945)
+> - cooldown -50% (0.75→0.375s)
+> - new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25
+> - max pierce 1
+> - new Splits into: fraction 1
+> - new Projectile (AirburstSplit): pierce 2
+> - new Travel: speed 340 · lasts 0.2794s
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Emission: count 3
+>
+> **4-1-0** vs 4-0-0
+> - Projectile (Pulse): pierce +50 (100→150)
+> - Projectile (Pulse): pierce +50 (50→100)
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-410): base Tower Range 52 · display Radius 50
+> - new Projectile (Pulse): pierce 150
+> - new Lifetime: rounds 1 · lasts 0.1s
+> - new RemoveBloonModifiers: cleanse Camo yes
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-410) #2: base Tower Range 52 · display Radius 50
+> - new Projectile (Pulse): pierce 100
+> - new FilterOutTag: tag ReactorDamage
+> - new FilterBloonIfDamageType: if Cant Hit Bloon Properties 1
+> - new Damage: damage 1 · can't damage Lead
+> - new AddTagToBloon: bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
+> - pierce +3 (2→5)
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-400)
+> - loses Projectile (Pulse)
+> - loses Lifetime
+> - loses RemoveBloonModifiers
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-400) #2
+> - loses FilterOutTag
+> - loses FilterBloonIfDamageType
+> - loses Damage
+> - loses AddTagToBloon
+>
+> **4-2-0** vs 4-0-0
+> - Projectile (Pulse): pierce +50 (100→150)
+> - Projectile (Pulse): pierce +50 (50→100)
+> - ~~can't damage Lead~~
+> - new Bonus damage (Lead, Ddt): +1 damage vs Lead, Ddt
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-420): base Tower Range 52 · display Radius 50
+> - new Projectile (Pulse): pierce 150
+> - new Lifetime: rounds 1 · lasts 0.1s
+> - new RemoveBloonModifiers: cleanse Camo yes
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-420) #2: base Tower Range 52 · display Radius 50
+> - new Projectile (Pulse): pierce 100
+> - new FilterOutTag: tag ReactorDamage
+> - new FilterBloonIfDamageType: if Cant Hit Bloon Properties 1
+> - new Damage: damage 1
+> - new AddTagToBloon: bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
+> - pierce +3 (2→5)
+> - ~~can't damage Lead, Frozen~~
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-400)
+> - loses Projectile (Pulse)
+> - loses Lifetime
+> - loses RemoveBloonModifiers
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-400) #2
+> - loses FilterOutTag
+> - loses FilterBloonIfDamageType
+> - loses Damage
+> - loses AddTagToBloon
+>
+> **4-0-1** vs 4-0-0
+> - cooldown -30% (0.28→0.196s)
+> - WeaponRateMin: min −0.084 (0.28→0.196)
+> - Weapon (WeaponDamage): cooldown -30% (0.28→0.196s)
+> - AddTagToBloon: lifespan −0.084 (0.28→0.196)
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-401): base Tower Range 52 · display Radius 50
+> - new Projectile (Pulse): pierce 100
+> - new Lifetime: rounds 1 · lasts 0.1s
+> - new RemoveBloonModifiers: cleanse Camo yes
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-401) #2: base Tower Range 52 · display Radius 50
+> - new Projectile (Pulse): pierce 50
+> - new FilterOutTag: tag ReactorDamage
+> - new FilterBloonIfDamageType: if Cant Hit Bloon Properties 1
+> - new Damage: damage 1 · can't damage Lead
+> - new AddTagToBloon: bloon Tag ReactorDamage · layers ∞ · lasts 0.196s
+> - cooldown -50% (0.75→0.375s)
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-400)
+> - loses Projectile (Pulse)
+> - loses Lifetime
+> - loses RemoveBloonModifiers
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-400) #2
+> - loses FilterOutTag
+> - loses FilterBloonIfDamageType
+> - loses Damage
+> - loses AddTagToBloon
+>
+> **4-0-2** vs 4-0-0
+> - cooldown -30% (0.28→0.196s)
+> - WeaponRateMin: min −0.084 (0.28→0.196)
+> - Weapon (WeaponDamage): cooldown -30% (0.28→0.196s)
+> - AddTagToBloon: lifespan −0.084 (0.28→0.196)
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-402): base Tower Range 52 · display Radius 50
+> - new Projectile (Pulse): pierce 100
+> - new Lifetime: rounds 1 · lasts 0.1s
+> - new RemoveBloonModifiers: cleanse Camo yes
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-402) #2: base Tower Range 52 · display Radius 50
+> - new Projectile (Pulse): pierce 50
+> - new FilterOutTag: tag ReactorDamage
+> - new FilterBloonIfDamageType: if Cant Hit Bloon Properties 1
+> - new Damage: damage 1 · can't damage Lead
+> - new AddTagToBloon: bloon Tag ReactorDamage · layers ∞ · lasts 0.196s
+> - cooldown -50% (0.75→0.375s)
+> - new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25
+> - max pierce 1
+> - new Splits into: fraction 1
+> - new Projectile (AirburstSplit): pierce 2
+> - new Travel: speed 340 · lasts 0.2794s
+> - new Damage: damage 2 · can't damage Lead, Frozen
+> - new Emission: count 3
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-400)
+> - loses Projectile (Pulse)
+> - loses Lifetime
+> - loses RemoveBloonModifiers
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-400) #2
+> - loses FilterOutTag
+> - loses FilterBloonIfDamageType
+> - loses Damage
+> - loses AddTagToBloon
+>
+> **5-1-0** vs 5-0-0
+> - Projectile (Pulse): pierce +50 (1000→1050)
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-510): base Tower Range 52 · display Radius 50
+> - new Projectile (Pulse): pierce 1050
+> - new Lifetime: rounds 1 · lasts 0.1s
+> - new RemoveBloonModifiers: cleanse Camo yes
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-510) #2: base Tower Range 52 · display Radius 50
+> - new FilterOutTag: tag ReactorDamage
+> - new FilterBloonIfDamageType: if Cant Hit Bloon Properties 1
+> - new Damage: damage 5 · can't damage Lead
+> - new Bonus damage (Ceramic): +5 damage vs Ceramic
+> - new AddTagToBloon: bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
+> - pierce +3 (2→5)
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-500)
+> - loses Projectile (Pulse)
+> - loses Lifetime
+> - loses RemoveBloonModifiers
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-500) #2
+> - loses FilterOutTag
+> - loses FilterBloonIfDamageType
+> - loses Damage
+> - loses Bonus damage (Ceramic)
+> - loses AddTagToBloon
+>
+> **5-2-0** vs 5-0-0
+> - Projectile (Pulse): pierce +50 (1000→1050)
+> - ~~can't damage Lead~~
+> - new Bonus damage (Lead, Ddt): +5 damage vs Lead, Ddt
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-520): base Tower Range 52 · display Radius 50
+> - new Projectile (Pulse): pierce 1050
+> - new Lifetime: rounds 1 · lasts 0.1s
+> - new RemoveBloonModifiers: cleanse Camo yes
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-520) #2: base Tower Range 52 · display Radius 50
+> - new FilterOutTag: tag ReactorDamage
+> - new FilterBloonIfDamageType: if Cant Hit Bloon Properties 1
+> - new Damage: damage 5
+> - new Bonus damage (Ceramic): +5 damage vs Ceramic
+> - new AddTagToBloon: bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
+> - pierce +3 (2→5)
+> - ~~can't damage Lead, Frozen~~
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-500)
+> - loses Projectile (Pulse)
+> - loses Lifetime
+> - loses RemoveBloonModifiers
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-500) #2
+> - loses FilterOutTag
+> - loses FilterBloonIfDamageType
+> - loses Damage
+> - loses Bonus damage (Ceramic)
+> - loses AddTagToBloon
+>
+> **5-0-1** vs 5-0-0
+> - cooldown -30% (0.28→0.196s)
+> - WeaponRateMin: min −0.084 (0.28→0.196)
+> - Weapon (WeaponDamage): cooldown -30% (0.28→0.196s)
+> - AddTagToBloon: lifespan −0.084 (0.28→0.196)
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-501): base Tower Range 52 · display Radius 50
+> - new Projectile (Pulse): pierce 1000
+> - new Lifetime: rounds 1 · lasts 0.1s
+> - new RemoveBloonModifiers: cleanse Camo yes
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-501) #2: base Tower Range 52 · display Radius 50
+> - new FilterOutTag: tag ReactorDamage
+> - new FilterBloonIfDamageType: if Cant Hit Bloon Properties 1
+> - new Damage: damage 5 · can't damage Lead
+> - new Bonus damage (Ceramic): +5 damage vs Ceramic
+> - new AddTagToBloon: bloon Tag ReactorDamage · layers ∞ · lasts 0.196s
+> - cooldown -50% (0.75→0.375s)
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-500)
+> - loses Projectile (Pulse)
+> - loses Lifetime
+> - loses RemoveBloonModifiers
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-500) #2
+> - loses FilterOutTag
+> - loses FilterBloonIfDamageType
+> - loses Damage
+> - loses Bonus damage (Ceramic)
+> - loses AddTagToBloon
+>
+> **5-0-2** vs 5-0-0
+> - cooldown -30% (0.28→0.196s)
+> - WeaponRateMin: min −0.084 (0.28→0.196)
+> - Weapon (WeaponDamage): cooldown -30% (0.28→0.196s)
+> - AddTagToBloon: lifespan −0.084 (0.28→0.196)
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-502): base Tower Range 52 · display Radius 50
+> - new Projectile (Pulse): pierce 1000
+> - new Lifetime: rounds 1 · lasts 0.1s
+> - new RemoveBloonModifiers: cleanse Camo yes
+> - new LinkProjectileRadiusToTowerRange (MonkeySub-502) #2: base Tower Range 52 · display Radius 50
+> - new FilterOutTag: tag ReactorDamage
+> - new FilterBloonIfDamageType: if Cant Hit Bloon Properties 1
+> - new Damage: damage 5 · can't damage Lead
+> - new Bonus damage (Ceramic): +5 damage vs Ceramic
+> - new AddTagToBloon: bloon Tag ReactorDamage · layers ∞ · lasts 0.196s
+> - cooldown -50% (0.75→0.375s)
+> - new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25
+> - max pierce 1
+> - new Splits into: fraction 1
+> - new Projectile (AirburstSplit): pierce 2
+> - new Travel: speed 340 · lasts 0.2794s
+> - new Damage: damage 5 · can't damage Lead, Frozen
+> - new Emission: count 3
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-500)
+> - loses Projectile (Pulse)
+> - loses Lifetime
+> - loses RemoveBloonModifiers
+> - loses LinkProjectileRadiusToTowerRange (MonkeySub-500) #2
+> - loses FilterOutTag
+> - loses FilterBloonIfDamageType
+> - loses Damage
+> - loses Bonus damage (Ceramic)
+> - loses AddTagToBloon
 
-> [!abstract]- Full stats at 500
-> - **Tower** range 52
-> - **Submerge** ability Cooldown Speed Scale 1.2 · ability Cooldown Speed Scale Global 1.2 · submerge Depth 13.8 · submerge Speed 20 · hero Xp Scale 1.5 · support Mutator Priority 2
->   - **Attack (SubmergedAttack_SubmergeAttack)** camo ✓ · range 2000
->     - **Weapon** cooldown 0.28s
->       - **Projectile (Pulse)** pierce 1000
->         - **Lifetime** rounds 1 · lasts 0.1s
->         - **RemoveBloonModifiers** cleanse Camo yes
->       - **WeaponRateMin** min 0.28
->     - **Weapon (WeaponDamage)** cooldown 0.28s
->       - **Projectile (Pulse)** pierce 1000
->         - **FilterOutTag** tag ReactorDamage
->         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
->         - **Lifetime** rounds 1 · lasts 0.1s
->         - **Damage** damage 5 · can't damage Lead
->         - **Bonus damage (Ceramic)** +5 damage vs Ceramic
->           - **FilterOutTag** tag ReactorDamage
->           - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
->         - **AddTagToBloon** bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
->       - **WeaponRateMin** min 0.28
-> - **LinkProjectileRadiusToTowerRange (MonkeySub-500)** base Tower Range 52 · display Radius 50
->   - **Projectile (Pulse)** pierce 1000
->     - **Lifetime** rounds 1 · lasts 0.1s
->     - **RemoveBloonModifiers** cleanse Camo yes
-> - **LinkProjectileRadiusToTowerRange (MonkeySub-500) #2** base Tower Range 52 · display Radius 50
->   - **Projectile (Pulse)** pierce 1000
->     - **FilterOutTag** tag ReactorDamage
->     - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
->     - **Lifetime** rounds 1 · lasts 0.1s
->     - **Damage** damage 5 · can't damage Lead
->     - **Bonus damage (Ceramic)** +5 damage vs Ceramic
->       - **FilterOutTag** tag ReactorDamage
->       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
->     - **AddTagToBloon** bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
-> - **Attack** camo ✓
->   - **Weapon** cooldown 0.75s
->     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
->     - **Projectile** pierce 2
->       - **Travel** speed 170 · lasts 2.941s
->       - **Damage** damage 5 · can't damage Lead, Frozen
->       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
->     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
-> - **Attack (SubmergedAttack_SubmergeAttack)** camo ✓ · range 2000
->   - **Weapon** cooldown 0.28s
->     - **Projectile (Pulse)** pierce 1000
->       - **Lifetime** rounds 1 · lasts 0.1s
->       - **RemoveBloonModifiers** cleanse Camo yes
->     - **WeaponRateMin** min 0.28
->   - **Weapon (WeaponDamage)** cooldown 0.28s
->     - **Projectile (Pulse)** pierce 1000
->       - **FilterOutTag** tag ReactorDamage
->       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
->       - **Lifetime** rounds 1 · lasts 0.1s
->       - **Damage** damage 5 · can't damage Lead
->       - **Bonus damage (Ceramic)** +5 damage vs Ceramic
->         - **FilterOutTag** tag ReactorDamage
->         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
->       - **AddTagToBloon** bloon Tag ReactorDamage · layers ∞ · lasts 0.28s
->     - **WeaponRateMin** min 0.28
-%% col-end %%
+### Path 2 · Barbed Darts → Heat-tipped Darts → Ballistic Missile → First Strike Capability → Pre-emptive Strike
 
-## Path 2
+| Tier | + Longer Range (1-x-0) | + Advanced Intel (2-x-0) | + Twin Guns (0-x-1) | + Airburst Darts (0-x-2) |
+|---|---|---|---|---|
+| **1** Barbed Darts | range +10 (42→52) | range +10 (42→52) | cooldown -50% (0.75→0.375s) | cooldown -50% (0.75→0.375s)<br>new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25<br>max pierce 1<br>new Splits into: fraction 1<br>new Projectile (AirburstSplit): pierce 5<br>*… +3 more, see below* |
+| **2** Heat-tipped Darts | range +10 (42→52) | range +10 (42→52) | cooldown -50% (0.75→0.375s) | cooldown -50% (0.75→0.375s)<br>new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25<br>max pierce 1<br>new Splits into: fraction 1<br>new Projectile (AirburstSplit): pierce 5<br>*… +3 more, see below* |
+| **3** Ballistic Missile | range +10 (50→60) | range +10 (50→60) | cooldown -50% (0.75→0.375s)<br>cooldown -12% (1→0.875s) | cooldown -50% (0.75→0.375s)<br>new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25<br>max pierce 1<br>new Splits into: fraction 1<br>new Projectile (AirburstSplit): pierce 5<br>*… +4 more, see below* |
+| **4** First Strike Capability | range +10 (50→60) | range +10 (50→60) | cooldown -50% (0.75→0.375s)<br>cooldown -12% (1→0.875s) | cooldown -50% (0.75→0.375s)<br>new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25<br>max pierce 1<br>new Splits into: fraction 1<br>new Projectile (AirburstSplit): pierce 5<br>*… +4 more, see below* |
+| **5** Pre-emptive Strike | range +10 (50→60) | range +10 (50→60) | PreEmptiveStrikeLauncher: animation State +2 (2→4)<br>cooldown -50% (0.75→0.375s)<br>cooldown -12% (0.5→0.4375s) | PreEmptiveStrikeLauncher: animation State +2 (2→4)<br>cooldown -50% (0.75→0.375s)<br>new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25<br>max pierce 1<br>new Splits into: fraction 1<br>*… +5 more, see below* |
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Barbed Darts**
-**$450** · E $385 · H $485 · I $540
-Total $775 · XP to unlock 130
-*Sub's darts can pop an additional 3 Bloons. Enhances pierce of other weapons.*
-%% col-break:68 %%
-**Changes** (010)
-- **Attack › Weapon › Projectile**: pierce 2 → pierce 5
-%% col-end %%
+> [!abstract]- All changes of the long crosspaths · path 2
+> **0-1-2** vs 0-1-0
+> - cooldown -50% (0.75→0.375s)
+> - new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25
+> - max pierce 1
+> - new Splits into: fraction 1
+> - new Projectile (AirburstSplit): pierce 5
+> - new Travel: speed 340 · lasts 0.2794s
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Emission: count 3
+>
+> **0-2-2** vs 0-2-0
+> - cooldown -50% (0.75→0.375s)
+> - new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25
+> - max pierce 1
+> - new Splits into: fraction 1
+> - new Projectile (AirburstSplit): pierce 5
+> - new Travel: speed 340 · lasts 0.2794s
+> - new Damage: damage 1
+> - new Emission: count 3
+>
+> **0-3-2** vs 0-3-0
+> - cooldown -50% (0.75→0.375s)
+> - new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25
+> - max pierce 1
+> - new Splits into: fraction 1
+> - new Projectile (AirburstSplit): pierce 5
+> - new Travel: speed 340 · lasts 0.2794s
+> - new Damage: damage 1
+> - new Emission: count 3
+> - cooldown -12% (1→0.875s)
+>
+> **0-4-2** vs 0-4-0
+> - cooldown -50% (0.75→0.375s)
+> - new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25
+> - max pierce 1
+> - new Splits into: fraction 1
+> - new Projectile (AirburstSplit): pierce 5
+> - new Travel: speed 340 · lasts 0.2794s
+> - new Damage: damage 1
+> - new Emission: count 3
+> - cooldown -12% (1→0.875s)
+>
+> **0-5-2** vs 0-5-0
+> - PreEmptiveStrikeLauncher: animation State +2 (2→4)
+> - cooldown -50% (0.75→0.375s)
+> - new EmissionRotationOffProjectileDirection: starting Offset -25 · angle In Between 25
+> - max pierce 1
+> - new Splits into: fraction 1
+> - new Projectile (AirburstSplit): pierce 5
+> - new Travel: speed 340 · lasts 0.2794s
+> - new Damage: damage 1
+> - new Emission: count 3
+> - cooldown -12% (0.5→0.4375s)
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · Heat-tipped Darts**
-**$300** · E $255 · H $325 · I $360
-Total $1,075 · XP to unlock 600
-*Heat tipped darts allow the Monkey Sub to pop Frozen and Lead Bloons.*
-%% col-break:68 %%
-**Changes** (020)
-- **Attack › Weapon › Projectile › Damage**: ~~can't damage Lead, Frozen~~
-%% col-end %%
+### Path 3 · Twin Guns → Airburst Darts → Triple Guns → Armor Piercing Darts → Sub Commander
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · Ballistic Missile**
-**$1,350** · E $1,150 · H $1,460 · I $1,620
-Total $2,425 · XP to unlock 3,000
-*Fires missiles at targets within range. Missiles fly over walls and deal extra damage to MOABs and Ceramics.*
-%% col-break:68 %%
-**Changes** (030)
-- **Tower**: range 42 → range 50
-- new **Attack (BallisticMissile_BallisticMissile)**: camo ✓ · attack Through Walls yes
-- new **Attack (BallisticMissile_BallisticMissile) › Weapon**: cooldown 1s
-- new **Attack (BallisticMissile_BallisticMissile) › Weapon › Projectile**: max pierce 1 · pierce 1
-- new **Attack (BallisticMissile_BallisticMissile) › Weapon › Projectile › Lifetime**: lasts 0.6s
-- new **Attack (BallisticMissile_BallisticMissile) › Weapon › Projectile › On expire**: use Target Position yes
-- new **Attack (BallisticMissile_BallisticMissile) › Weapon › Projectile › On expire › Projectile (MissileExplosion)**: pierce 40
-- new **Attack (BallisticMissile_BallisticMissile) › Weapon › Projectile › On expire › Projectile (MissileExplosion) › Damage**: damage 3 · can't damage Black
-- new **Attack (BallisticMissile_BallisticMissile) › Weapon › Projectile › On expire › Projectile (MissileExplosion) › Lifetime**: rounds 1 · lasts 0.1s
-- new **Attack (BallisticMissile_BallisticMissile) › Weapon › Projectile › On expire › Projectile (MissileExplosion) › Bonus damage (Moabs)**: +3 damage vs Moabs
-- new **Attack (BallisticMissile_BallisticMissile) › Weapon › Projectile › On expire › Projectile (MissileExplosion) › DamageModifierForBloonType**: bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 3 · include Children yes
-- new **Attack (BallisticMissile_BallisticMissile) › Filter › FilterInvisibleSubIntel**: filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
-
-> [!abstract]- Full stats at 030
-> - **Tower** range 50
-> - **Attack** camo ✓
->   - **Weapon** cooldown 0.75s
->     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
->     - **Projectile** pierce 5
->       - **Travel** speed 170 · lasts 1.5s
->       - **Damage** damage 1
->       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
->     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
-> - **Attack (BallisticMissile_BallisticMissile)** camo ✓ · attack Through Walls yes
->   - **Weapon** cooldown 1s
->     - **Projectile** max pierce 1 · pierce 1
->       - **Lifetime** lasts 0.6s
->       - **On expire** use Target Position yes
->         - **Projectile (MissileExplosion)** pierce 40
->           - **Damage** damage 3 · can't damage Black
->           - **Lifetime** rounds 1 · lasts 0.1s
->           - **Bonus damage (Moabs)** +3 damage vs Moabs
->           - **DamageModifierForBloonType** bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 3 · include Children yes
->     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · First Strike Capability**
-**$13,000** · E $11,050 · H $14,040 · I $15,600
-Total $15,425 · XP to unlock 20,000
-*First Strike Ability: A devastating missile strike targeting the largest Bloon on screen, plus splash damage.*
-%% col-break:68 %%
-**Changes** (040)
-- new **Ability (First Strike Capability)**: cooldown 60s
-- new **Ability (First Strike Capability) › Activates attack › Attack**: camo ✓ · range 2000 · attack Through Walls yes
-- new **Ability (First Strike Capability) › Activates attack › Attack › Weapon**: cooldown 99999s
-- new **Ability (First Strike Capability) › Activates attack › Attack › Weapon › Projectile**: max pierce 1 · pierce 1 · ignore Non Targetable yes
-- new **Ability (First Strike Capability) › Activates attack › Attack › Weapon › Projectile › Lifetime**: lasts 0.6s
-- new **Ability (First Strike Capability) › Activates attack › Attack › Weapon › Projectile › On expire (SingleTarget) › Projectile (SingleTarget)**: max pierce 1 · pierce 1 · ignore Non Targetable yes
-- new **Ability (First Strike Capability) › Activates attack › Attack › Weapon › Projectile › On expire (SingleTarget) › Projectile (SingleTarget) › Lifetime**: lasts 0.1s
-- new **Ability (First Strike Capability) › Activates attack › Attack › Weapon › Projectile › On expire (SingleTarget) › Projectile (SingleTarget) › Damage**: damage 10000 · override Distribute Blocker yes
-- new **Ability (First Strike Capability) › Activates attack › Attack › Weapon › Projectile › On expire (Explosion) › Projectile (Explosion)**: pierce 80 · ignore Non Targetable yes
-- new **Ability (First Strike Capability) › Activates attack › Attack › Weapon › Projectile › On expire (Explosion) › Projectile (Explosion) › Lifetime**: lasts 0.1s
-- new **Ability (First Strike Capability) › Activates attack › Attack › Weapon › Projectile › On expire (Explosion) › Projectile (Explosion) › Damage**: damage 350 · override Distribute Blocker yes
-
-> [!abstract]- Full stats at 040
-> - **Tower** range 50
-> - **Attack** camo ✓
->   - **Weapon** cooldown 0.75s
->     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
->     - **Projectile** pierce 5
->       - **Travel** speed 170 · lasts 1.5s
->       - **Damage** damage 1
->       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
->     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
-> - **Attack (BallisticMissile_BallisticMissile)** camo ✓ · attack Through Walls yes
->   - **Weapon** cooldown 1s
->     - **Projectile** max pierce 1 · pierce 1
->       - **Lifetime** lasts 0.6s
->       - **On expire** use Target Position yes
->         - **Projectile (MissileExplosion)** pierce 40
->           - **Damage** damage 3 · can't damage Black
->           - **Lifetime** rounds 1 · lasts 0.1s
->           - **Bonus damage (Moabs)** +3 damage vs Moabs
->           - **DamageModifierForBloonType** bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 3 · include Children yes
->     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
-> - **Ability (First Strike Capability)** cooldown 60s
->     - **Attack** camo ✓ · range 2000 · attack Through Walls yes
->       - **Weapon** cooldown 99999s
->         - **Projectile** max pierce 1 · pierce 1 · ignore Non Targetable yes
->           - **Lifetime** lasts 0.6s
->             - **Projectile (SingleTarget)** max pierce 1 · pierce 1 · ignore Non Targetable yes
->               - **Lifetime** lasts 0.1s
->               - **Damage** damage 10000 · override Distribute Blocker yes
->             - **Projectile (Explosion)** pierce 80 · ignore Non Targetable yes
->               - **Lifetime** lasts 0.1s
->               - **Damage** damage 350 · override Distribute Blocker yes
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · Pre-emptive Strike**
-**$29,000** · E $24,650 · H $31,320 · I $34,800
-Total $44,425 · XP to unlock 45,000
-*Automatically triggers a powerful missile attack whenever MOAB-Class Bloon spawns from the Bloon entrance.*
-%% col-break:68 %%
-**Changes** (050)
-- new **PreEmptiveStrikeLauncher**: throw Offset Y -6 · throw Offset Z 11.2 · animation State 2
-- new **PreEmptiveStrikeLauncher › Projectile (PreEmptiveStrikeProjectile)**: max pierce 1 · pierce 1
-- new **PreEmptiveStrikeLauncher › Projectile (PreEmptiveStrikeProjectile) › Lifetime**: lasts 0.6s
-- new **PreEmptiveStrikeLauncher › Projectile (PreEmptiveStrikeProjectile) › On expire › Projectile (TargetDamage)**: max pierce 1 · pierce 1 · ignore Non Targetable yes
-- new **PreEmptiveStrikeLauncher › Projectile (PreEmptiveStrikeProjectile) › On expire › Projectile (TargetDamage) › FilterWithTag**: moab Tag yes · tag Moabs · has Moab Tag yes
-- new **PreEmptiveStrikeLauncher › Projectile (PreEmptiveStrikeProjectile) › On expire › Projectile (TargetDamage) › Damage**: damage 750
-- new **PreEmptiveStrikeLauncher › Projectile (PreEmptiveStrikeProjectile) › On expire › Projectile (TargetDamage) › Lifetime**: rounds 1 · lasts 0.1s
-- new **PreEmptiveStrikeLauncher › Projectile (PreEmptiveStrikeProjectile) › On expire › Projectile (TargetDamage) › Filter › FilterWithTag**: moab Tag yes · tag Moabs · has Moab Tag yes
-- new **PreEmptiveStrikeLauncher › Projectile (PreEmptiveStrikeProjectile) › On expire › Projectile (TargetDamage) › On expire › Projectile (Explosion)**: pierce 100 · ignore Non Targetable yes
-- new **PreEmptiveStrikeLauncher › Projectile (PreEmptiveStrikeProjectile) › On expire › Projectile (TargetDamage) › On expire › Projectile (Explosion) › Damage**: damage 3 · can't damage Black
-- new **PreEmptiveStrikeLauncher › Projectile (PreEmptiveStrikeProjectile) › On expire › Projectile (TargetDamage) › On expire › Projectile (Explosion) › Lifetime**: rounds 1 · lasts 0.1s
-- **Attack (BallisticMissile_BallisticMissile) › Weapon**: cooldown 1s → cooldown 0.5s
-- **Attack (BallisticMissile_BallisticMissile) › Weapon › Projectile › On expire › Projectile (MissileExplosion) › Damage**: damage 3 → damage 10
-- **Attack (BallisticMissile_BallisticMissile) › Weapon › Projectile › On expire › Projectile (MissileExplosion) › Bonus damage (Moabs)**: +3 damage vs Moabs → +15 damage vs Moabs
-- **Attack (BallisticMissile_BallisticMissile) › Weapon › Projectile › On expire › Projectile (MissileExplosion) › DamageModifierForBloonType**: damage Additive 3 → damage Additive 20
-- **Ability (First Strike Capability)**: cooldown 60s → cooldown 45s
-- **Ability (First Strike Capability) › Activates attack › Attack › Weapon › Projectile › On expire (SingleTarget) › Projectile (SingleTarget) › Damage**: damage 10000 → damage 20000
-- **Ability (First Strike Capability) › Activates attack › Attack › Weapon › Projectile › On expire (Explosion) › Projectile (Explosion) › Damage**: damage 350 → damage 1000
-
-> [!abstract]- Full stats at 050
-> - **Tower** range 50
-> - **PreEmptiveStrikeLauncher** throw Offset Y -6 · throw Offset Z 11.2 · animation State 2
->   - **Projectile (PreEmptiveStrikeProjectile)** max pierce 1 · pierce 1
->     - **Lifetime** lasts 0.6s
->       - **Projectile (TargetDamage)** max pierce 1 · pierce 1 · ignore Non Targetable yes
->         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
->         - **Damage** damage 750
->         - **Lifetime** rounds 1 · lasts 0.1s
->           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
->           - **Projectile (Explosion)** pierce 100 · ignore Non Targetable yes
->             - **Damage** damage 3 · can't damage Black
->             - **Lifetime** rounds 1 · lasts 0.1s
-> - **Attack** camo ✓
->   - **Weapon** cooldown 0.75s
->     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
->     - **Projectile** pierce 5
->       - **Travel** speed 170 · lasts 1.5s
->       - **Damage** damage 1
->       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
->     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
-> - **Attack (BallisticMissile_BallisticMissile)** camo ✓ · attack Through Walls yes
->   - **Weapon** cooldown 0.5s
->     - **Projectile** max pierce 1 · pierce 1
->       - **Lifetime** lasts 0.6s
->       - **On expire** use Target Position yes
->         - **Projectile (MissileExplosion)** pierce 40
->           - **Damage** damage 10 · can't damage Black
->           - **Lifetime** rounds 1 · lasts 0.1s
->           - **Bonus damage (Moabs)** +15 damage vs Moabs
->           - **DamageModifierForBloonType** bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 20 · include Children yes
->     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
-> - **Ability (First Strike Capability)** cooldown 45s
->     - **Attack** camo ✓ · range 2000 · attack Through Walls yes
->       - **Weapon** cooldown 99999s
->         - **Projectile** max pierce 1 · pierce 1 · ignore Non Targetable yes
->           - **Lifetime** lasts 0.6s
->             - **Projectile (SingleTarget)** max pierce 1 · pierce 1 · ignore Non Targetable yes
->               - **Lifetime** lasts 0.1s
->               - **Damage** damage 20000 · override Distribute Blocker yes
->             - **Projectile (Explosion)** pierce 80 · ignore Non Targetable yes
->               - **Lifetime** lasts 0.1s
->               - **Damage** damage 1000 · override Distribute Blocker yes
-%% col-end %%
-
-## Path 3
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Twin Guns**
-**$450** · E $385 · H $485 · I $540
-Total $775 · XP to unlock 150
-*Added twin gun doubles attack speed, and enhances attack speed of other weapons.*
-%% col-break:68 %%
-**Changes** (001)
-- **Attack › Weapon**: cooldown 0.75s → cooldown 0.375s
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · Airburst Darts**
-**$1,000** · E $850 · H $1,080 · I $1,200
-Total $1,775 · XP to unlock 1,000
-*Airburst darts split into 3 on impact for massive popping power.*
-%% col-break:68 %%
-**Changes** (002)
-- new **Attack › Weapon › Emission › EmissionRotationOffProjectileDirection**: starting Offset -25 · angle In Between 25 · always Centre yes
-- **Attack › Weapon › Projectile**: max pierce 1
-- new **Attack › Weapon › Projectile › Splits into**: fraction 1
-- new **Attack › Weapon › Projectile › Splits into › Projectile (AirburstSplit)**: pierce 2
-- new **Attack › Weapon › Projectile › Splits into › Projectile (AirburstSplit) › Travel**: speed 340 · lasts 0.2794s
-- new **Attack › Weapon › Projectile › Splits into › Projectile (AirburstSplit) › Damage**: damage 1 · can't damage Lead, Frozen
-- new **Attack › Weapon › Projectile › Splits into › Emission**: count 3
-- new **Attack › Weapon › Projectile › Splits into › Emission › EmissionRotationOffProjectileDirection**: starting Offset -25 · angle In Between 25 · always Centre yes
-- new **Attack › Weapon › Projectile › On expire › Projectile (AirburstSplit)**: pierce 2
-- new **Attack › Weapon › Projectile › On expire › Projectile (AirburstSplit) › Travel**: speed 340 · lasts 0.2794s
-- new **Attack › Weapon › Projectile › On expire › Projectile (AirburstSplit) › Damage**: damage 1 · can't damage Lead, Frozen
-- new **Attack › Weapon › Projectile › On expire › Emission**: count 3
-- new **Attack › Weapon › Projectile › On expire › Emission › EmissionRotationOffProjectileDirection**: starting Offset -25 · angle In Between 25 · always Centre yes
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · Triple Guns**
-**$1,100** · E $935 · H $1,190 · I $1,320
-Total $2,875 · XP to unlock 2,750
-*Adds a third gun for even faster firing.*
-%% col-break:68 %%
-**Changes** (003)
-- **Attack › Weapon**: cooldown 0.375s → cooldown 0.2512s
-
-> [!abstract]- Full stats at 003
-> - **Tower** range 42
-> - **Attack** camo ✓
->   - **Weapon** cooldown 0.2512s
->     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
->       - **EmissionRotationOffProjectileDirection** starting Offset -25 · angle In Between 25 · always Centre yes
->     - **Projectile** max pierce 1 · pierce 2
->       - **Travel** speed 170 · lasts 1.5s
->       - **Splits into** fraction 1
->         - **Projectile (AirburstSplit)** pierce 2
->           - **Travel** speed 340 · lasts 0.2794s
->           - **Damage** damage 1 · can't damage Lead, Frozen
->         - **Emission** count 3
->           - **EmissionRotationOffProjectileDirection** starting Offset -25 · angle In Between 25 · always Centre yes
->         - **Projectile (AirburstSplit)** pierce 2
->           - **Travel** speed 340 · lasts 0.2794s
->           - **Damage** damage 1 · can't damage Lead, Frozen
->         - **Emission** count 3
->           - **EmissionRotationOffProjectileDirection** starting Offset -25 · angle In Between 25 · always Centre yes
->       - **Damage** damage 1 · can't damage Lead, Frozen
->       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
->     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · Armor Piercing Darts**
-**$2,500** · E $2,125 · H $2,700 · I $3,000
-Total $5,375 · XP to unlock 10,000
-*Special AP darts gain increased damage and popping power, plus additional damage to Fortified and MOAB class Bloons.*
-%% col-break:68 %%
-**Changes** (004)
-- **Attack › Weapon › Projectile › Splits into › Projectile (AirburstSplit)**: pierce 2 → pierce 5
-- new **Attack › Weapon › Projectile › Splits into › Projectile (AirburstSplit) › Bonus damage (Moabs)**: +1 damage vs Moabs · apply Over Max Damage yes
-- new **Attack › Weapon › Projectile › Splits into › Projectile (AirburstSplit) › Bonus damage (Fortified)**: +1 damage vs Fortified · apply Over Max Damage yes
-- **Attack › Weapon › Projectile › On expire › Projectile (AirburstSplit)**: pierce 2 → pierce 5
-- new **Attack › Weapon › Projectile › On expire › Projectile (AirburstSplit) › Bonus damage (Moabs)**: +1 damage vs Moabs · apply Over Max Damage yes
-- new **Attack › Weapon › Projectile › On expire › Projectile (AirburstSplit) › Bonus damage (Fortified)**: +1 damage vs Fortified · apply Over Max Damage yes
-- **Attack › Weapon › Projectile › Damage**: damage 1 → damage 2
-- new **Attack › Weapon › Projectile › Bonus damage (Moabs)**: +2 damage vs Moabs
-- new **Attack › Weapon › Projectile › Bonus damage (Fortified)**: +1 damage vs Fortified
-
-> [!abstract]- Full stats at 004
-> - **Tower** range 42
-> - **Attack** camo ✓
->   - **Weapon** cooldown 0.2512s
->     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
->       - **EmissionRotationOffProjectileDirection** starting Offset -25 · angle In Between 25 · always Centre yes
->     - **Projectile** max pierce 1 · pierce 2
->       - **Travel** speed 170 · lasts 1.5s
->       - **Splits into** fraction 1
->         - **Projectile (AirburstSplit)** pierce 5
->           - **Travel** speed 340 · lasts 0.2794s
->           - **Damage** damage 1 · can't damage Lead, Frozen
->           - **Bonus damage (Moabs)** +1 damage vs Moabs · apply Over Max Damage yes
->           - **Bonus damage (Fortified)** +1 damage vs Fortified · apply Over Max Damage yes
->         - **Emission** count 3
->           - **EmissionRotationOffProjectileDirection** starting Offset -25 · angle In Between 25 · always Centre yes
->         - **Projectile (AirburstSplit)** pierce 5
->           - **Travel** speed 340 · lasts 0.2794s
->           - **Damage** damage 1 · can't damage Lead, Frozen
->           - **Bonus damage (Moabs)** +1 damage vs Moabs · apply Over Max Damage yes
->           - **Bonus damage (Fortified)** +1 damage vs Fortified · apply Over Max Damage yes
->         - **Emission** count 3
->           - **EmissionRotationOffProjectileDirection** starting Offset -25 · angle In Between 25 · always Centre yes
->       - **Damage** damage 2 · can't damage Lead, Frozen
->       - **Bonus damage (Moabs)** +2 damage vs Moabs
->       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
->       - **Bonus damage (Fortified)** +1 damage vs Fortified
->     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · Sub Commander**
-**$25,000** · E $21,250 · H $27,000 · I $30,000
-Total $30,375 · XP to unlock 25,000
-*Adds extra pierce and damage to Commander and all Subs in its radius.*
-%% col-break:68 %%
-**Changes** (005)
-- new **SubCommanderSupport**: applies To Owning Tower yes · pierce Increase 4 · damage Scale 2
-- new **SubCommanderSupport › FilterInBaseTowerId**: base Ids MonkeySub
-- **Attack › Weapon**: cooldown 0.2512s → cooldown 0.1256s
-- **Attack › Weapon › Projectile › Splits into › Emission**: count 3 → count 5
-- **Attack › Weapon › Projectile › On expire › Emission**: count 3 → count 5
-
-> [!abstract]- Full stats at 005
-> - **Tower** range 42
-> - **SubCommanderSupport** applies To Owning Tower yes · pierce Increase 4 · damage Scale 2
->   - **FilterInBaseTowerId** base Ids MonkeySub
-> - **Attack** camo ✓
->   - **Weapon** cooldown 0.1256s
->     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
->       - **EmissionRotationOffProjectileDirection** starting Offset -25 · angle In Between 25 · always Centre yes
->     - **Projectile** max pierce 1 · pierce 2
->       - **Travel** speed 170 · lasts 1.5s
->       - **Splits into** fraction 1
->         - **Projectile (AirburstSplit)** pierce 5
->           - **Travel** speed 340 · lasts 0.2794s
->           - **Damage** damage 1 · can't damage Lead, Frozen
->           - **Bonus damage (Moabs)** +1 damage vs Moabs · apply Over Max Damage yes
->           - **Bonus damage (Fortified)** +1 damage vs Fortified · apply Over Max Damage yes
->         - **Emission** count 5
->           - **EmissionRotationOffProjectileDirection** starting Offset -25 · angle In Between 25 · always Centre yes
->         - **Projectile (AirburstSplit)** pierce 5
->           - **Travel** speed 340 · lasts 0.2794s
->           - **Damage** damage 1 · can't damage Lead, Frozen
->           - **Bonus damage (Moabs)** +1 damage vs Moabs · apply Over Max Damage yes
->           - **Bonus damage (Fortified)** +1 damage vs Fortified · apply Over Max Damage yes
->         - **Emission** count 5
->           - **EmissionRotationOffProjectileDirection** starting Offset -25 · angle In Between 25 · always Centre yes
->       - **Damage** damage 2 · can't damage Lead, Frozen
->       - **Bonus damage (Moabs)** +2 damage vs Moabs
->       - **Seeking** distance 9999 · track New Targets yes · max Seek Angle 180 · turn Rate 360
->       - **Bonus damage (Fortified)** +1 damage vs Fortified
->     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
-%% col-end %%
+| Tier | + Longer Range (1-0-x) | + Advanced Intel (2-0-x) | + Barbed Darts (0-1-x) | + Heat-tipped Darts (0-2-x) |
+|---|---|---|---|---|
+| **1** Twin Guns | range +10 (42→52) | range +10 (42→52)<br>lifespan +1.441 (1.5→2.941) | pierce +3 (2→5) | pierce +3 (2→5)<br>~~can't damage Lead, Frozen~~ |
+| **2** Airburst Darts | range +10 (42→52)<br>~~always Centre yes~~ | range +10 (42→52)<br>~~always Centre yes~~<br>lifespan +1.441 (1.5→2.941) | ~~always Centre yes~~<br>pierce +3 (2→5)<br>Projectile (AirburstSplit): pierce +3 (2→5) | ~~always Centre yes~~<br>pierce +3 (2→5)<br>Projectile (AirburstSplit): pierce +3 (2→5)<br>~~can't damage Lead, Frozen~~ |
+| **3** Triple Guns | range +10 (42→52) | range +10 (42→52) | pierce +3 (2→5)<br>Projectile (AirburstSplit): pierce +3 (2→5) | pierce +3 (2→5)<br>Projectile (AirburstSplit): pierce +3 (2→5)<br>~~can't damage Lead, Frozen~~ |
+| **4** Armor Piercing Darts | range +10 (42→52) | range +10 (42→52) | pierce +3 (2→5)<br>Projectile (AirburstSplit): pierce +3 (5→8) | pierce +3 (2→5)<br>Projectile (AirburstSplit): pierce +3 (5→8)<br>~~can't damage Lead, Frozen~~ |
+| **5** Sub Commander | range +10 (42→52) | range +10 (42→52) | pierce +3 (2→5)<br>Projectile (AirburstSplit): pierce +3 (5→8) | pierce +3 (2→5)<br>Projectile (AirburstSplit): pierce +3 (5→8)<br>~~can't damage Lead, Frozen~~ |
 
 ## Paragon
 

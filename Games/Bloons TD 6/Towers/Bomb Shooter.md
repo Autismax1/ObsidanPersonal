@@ -42,551 +42,680 @@ paragon: "Ballistic Obliteration Missile Bunker"
 > **Cost** **$375** · E $320 · H $405 · I $450 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 40 · **Damage** 1 · **Pierce** 22 · **Cooldown** 1.5s · **Camo** ✗ · **Can't damage** Black ([[Damage and Immunities|types]])
 
-%% col-start %%
-%% col-break:50,b:blue-soft,sb:1,bc:blue %%
-**Base stats** (0-0-0)
-- **Tower** range 40
-- **Attack** camo ✗
-  - **Weapon** cooldown 1.5s
-    - **Projectile** max pierce 1 · pierce 1
-      - **Travel** speed 180 · lasts 0.6s
-        - **Projectile (Explosion)** pierce 22 · can Collision Be Blocked By Map Los yes
-          - **Damage** damage 1 · can't damage Black
-          - **Lifetime** rounds 1 · lasts 0.1s
-%% col-break:50,b:green-soft,sb:1,bc:green %%
-**Upgrades** (Medium price, cumulative incl. tower)
-- **Path 1** Bigger Bombs $250 → Heavy Bombs $650 → Really Big Bombs $1,100 → Bloon Impact $2,800 → Bloon Crush $55,000
-  total for 500: $60,175
-- **Path 2** Faster Reload $250 → Missile Launcher $400 → MOAB Mauler $1,000 → MOAB Assassin $3,450 → MOAB Eliminator $26,000
-  total for 050: $31,475
-- **Path 3** Extra Range $200 → Frag Bombs $300 → Cluster Bombs $700 → Recursive Cluster $2,500 → Bomb Blitz $30,000
-  total for 005: $34,075
-- **Paragon** [[#Paragon|Ballistic Obliteration Missile Bunker]] $650,000
-%% col-end %%
+## Stats by tier
 
-Stats below are each tier on its own path (crosspaths change them further; the game shows those). Values: range in game units, cooldown in seconds between attacks, speed in units/s. Read [[Reading Stat Blocks]] for the terms.
+Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
 
-## Path 1
+| Tier | Upgrade | Cost | Total | Damage | Pierce | Cooldown (s) | Range | Camo | Can't damage |
+|---|---|---|---|---|---|---|---|---|---|
+| 0-0-0 | base | $375 | $375 | 1 | 22 | 1.5 | 40 | ✗ | Black |
+| **1-0-0** | Bigger Bombs | $250 | $625 | 1 | 28 | 1.5 | 40 | ✗ | Black |
+| **2-0-0** | Heavy Bombs | $650 | $1,275 | 2 | 38 | 1.5 | 40 | ✗ | Black |
+| **3-0-0** | Really Big Bombs | $1,100 | $2,375 | 4 | 80 | 1.5 | 40 | ✗ | Black |
+| **4-0-0** | Bloon Impact | $2,800 | $5,175 | 4 | 80 | 1.5 | 43 | ✗ | Black |
+| **5-0-0** | Bloon Crush | $55,000 | $60,175 | 24 | 80 | 1.5 | 43 | ✗ | — |
+| **0-1-0** | Faster Reload | $250 | $625 | 1 | 22 | 1.125 | 40 | ✗ | Black |
+| **0-2-0** | Missile Launcher | $400 | $1,025 | 1 | 22 | 0.825 | 44 | ✗ | Black |
+| **0-3-0** | MOAB Mauler | $1,000 | $2,025 | 1 | 22 | 0.825 | 49 | ✗ | Black |
+| **0-4-0** | MOAB Assassin | $3,450 | $5,475 | 1 | 22 | 0.825 | 54 | ✗ | Black |
+| **0-5-0** | MOAB Eliminator | $26,000 | $31,475 | 1 | 22 | 0.825 | 54 | ✗ | Black |
+| **0-0-1** | Extra Range | $200 | $575 | 1 | 22 | 1.5 | 52 | ✗ | Black |
+| **0-0-2** | Frag Bombs | $300 | $875 | 1 | 22 | 1.5 | 54 | ✗ | Black |
+| **0-0-3** | Cluster Bombs | $700 | $1,575 | 1 | 22 | 1.5 | 54 | ✗ | Black |
+| **0-0-4** | Recursive Cluster | $2,500 | $4,075 | 2 | 22 | 1.5 | 54 | ✗ | Black |
+| **0-0-5** | Bomb Blitz | $30,000 | $34,075 | 5 | 18 | 0.9 | 54 | ✗ | Black |
+| Paragon | Ballistic Obliteration Missile Bunker | $650,000 |  | 250 | 80 | 4.3 | 68 | ✗ | — |
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Bigger Bombs**
-**$250** · E $215 · H $270 · I $300
-Total $625 · XP to unlock 200
-*Shoots larger bombs, they have a larger blast area and more popping power.*
-%% col-break:68 %%
-**Changes** (100)
-- **Attack › Weapon › Projectile › On hit › Projectile (Explosion)**: pierce 22 → pierce 28
-%% col-end %%
+## Upgrades
 
 %% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · Heavy Bombs**
-**$650** · E $555 · H $700 · I $780
-Total $1,275 · XP to unlock 1,000
-*Heavy duty bombs can smash through 2 layers of Bloon at once and pop more Bloons.*
-%% col-break:68 %%
-**Changes** (200)
-- **Attack › Weapon › Projectile › On hit › Projectile (Explosion)**: pierce 28 → pierce 38
-- **Attack › Weapon › Projectile › On hit › Projectile (Explosion) › Damage**: damage 1 → damage 2
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 1**
+
+> [!info]- 1 · Bigger Bombs · $250
+> *Shoots larger bombs, they have a larger blast area and more popping power.*
+> E $215 · H $270 · I $300 · XP 200 · total $625
+>
+> **Changes**
+> - Projectile (Explosion): pierce +6 (22→28)
+>
+> > [!abstract]- Full stats 1-0-0
+> > - **Tower** range 40
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 1.5s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Travel** speed 180 · lasts 0.6s
+> >         - **Projectile (Explosion)** pierce 28 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 1 · can't damage Black
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+
+> [!info]- 2 · Heavy Bombs · $650
+> *Heavy duty bombs can smash through 2 layers of Bloon at once and pop more Bloons.*
+> E $555 · H $700 · I $780 · XP 1,000 · total $1,275
+>
+> **Changes**
+> - Projectile (Explosion): pierce +10 (28→38)
+> - damage +1 (1→2)
+>
+> > [!abstract]- Full stats 2-0-0
+> > - **Tower** range 40
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 1.5s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Travel** speed 180 · lasts 0.6s
+> >         - **Projectile (Explosion)** pierce 38 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 2 · can't damage Black
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+
+> [!info]- 3 · Really Big Bombs · $1,100
+> *Huge bombs deal greater damage in a large area and knock Bloons back along the path.*
+> E $935 · H $1,190 · I $1,320 · XP 3,000 · total $2,375
+>
+> **Changes**
+> - Projectile (Explosion): pierce +42 (38→80)
+> - damage +2 (2→4)
+> - new PushBack: push Amount 20 · only If Damaged yes
+>
+> > [!abstract]- Full stats 3-0-0
+> > - **Tower** range 40
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 1.5s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Travel** speed 180 · lasts 0.6s
+> >         - **Projectile (Explosion)** pierce 80 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 4 · can't damage Black
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> >           - **PushBack** push Amount 20 · only If Damaged yes
+
+> [!info]- 4 · Bloon Impact · $2,800
+> *Explosions become so violent Bloons are stunned for a short time when they are hit. Range is increased and frags are even more effective.*
+> E $2,380 · H $3,025 · I $3,360 · XP 10,000 · total $5,175
+>
+> **Changes**
+> - range +3 (40→43)
+> - new FilterBloonIfDamageType: if Cant Hit Bloon Properties 2
+> - new Slow: layers ∞ · lasts 1.4s
+> - new SlowModifierForTag: tag Moabs · slow Id Stun:Weak · slow Multiplier 1 · prevent Mutation yes
+>
+> > [!abstract]- Full stats 4-0-0
+> > - **Tower** range 43
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 1.5s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Travel** speed 180 · lasts 0.6s
+> >         - **Projectile (Explosion)** pierce 80 · can Collision Be Blocked By Map Los yes
+> >           - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 2
+> >           - **Slow** layers ∞ · lasts 1.4s
+> >           - **Damage** damage 4 · can't damage Black
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> >             - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 2
+> >           - **SlowModifierForTag** tag Moabs · slow Id Stun:Weak · slow Multiplier 1 · prevent Mutation yes
+> >           - **PushBack** push Amount 20 · only If Damaged yes
+
+> [!info]- 5 · Bloon Crush · $55,000
+> *Bloon shattering explosions do massive damage and can stun MOAB-Class Bloons.*
+> E $46,750 · H $59,400 · I $66,000 · XP 37,500 · total $60,175
+>
+> **Changes**
+> - Slow: lifespan +0.6 (1.4→2)
+> - damage +20 (4→24)
+> - ~~can't damage Black~~
+> - PushBack: multiplier MOAB 0.25
+> - PushBack: multiplier BFB 0.25
+> - PushBack: multiplier DDT 0.25
+> - PushBack: multiplier ZOMG 0.25
+> - loses FilterBloonIfDamageType
+> - loses SlowModifierForTag
+>
+> > [!abstract]- Full stats 5-0-0
+> > - **Tower** range 43
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 1.5s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Travel** speed 180 · lasts 0.6s
+> >         - **Projectile (Explosion)** pierce 80 · can Collision Be Blocked By Map Los yes
+> >           - **Slow** layers ∞ · lasts 2s
+> >           - **Damage** damage 24
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> >           - **PushBack** push Amount 20 · multiplier MOAB 0.25 · multiplier BFB 0.25 · multiplier DDT 0.25 · multiplier ZOMG 0.25 · only If Damaged yes
+
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 2**
+
+> [!info]- 1 · Faster Reload · $250
+> *Reloads faster.*
+> E $215 · H $270 · I $300 · XP 180 · total $625
+>
+> **Changes**
+> - cooldown -25% (1.5→1.125s)
+>
+> > [!abstract]- Full stats 0-1-0
+> > - **Tower** range 40
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 1.125s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Travel** speed 180 · lasts 0.6s
+> >         - **Projectile (Explosion)** pierce 22 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 1 · can't damage Black
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+
+> [!info]- 2 · Missile Launcher · $400
+> *Exchanges bombs for missiles, which fire faster, fly faster, and increase range.*
+> E $340 · H $430 · I $480 · XP 650 · total $1,025
+>
+> **Changes**
+> - range +4 (40→44)
+> - cooldown -27% (1.125→0.825s)
+> - speed +90 (180→270)
+>
+> > [!abstract]- Full stats 0-2-0
+> > - **Tower** range 44
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 0.825s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Travel** speed 270 · lasts 0.6s
+> >         - **Projectile (Explosion)** pierce 22 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 1 · can't damage Black
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+
+> [!info]- 3 · MOAB Mauler · $1,000
+> *MOAB Maulers do much more damage to MOAB-Class Bloons.*
+> E $850 · H $1,080 · I $1,200 · XP 2,700 · total $2,025
+>
+> **Changes**
+> - range +5 (44→49)
+> - new Bonus damage (Moabs): +15 damage vs Moabs
+>
+> > [!abstract]- Full stats 0-3-0
+> > - **Tower** range 49
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 0.825s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Travel** speed 270 · lasts 0.6s
+> >         - **Projectile (Explosion)** pierce 22 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 1 · can't damage Black
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> >           - **Bonus damage (Moabs)** +15 damage vs Moabs
+
+> [!info]- 4 · MOAB Assassin · $3,450
+> *Assassinate MOAB Ability: Special missile flies out and does massive damage to MOAB class Bloons. Regular attack range and MOAB-class damage also increased.*
+> E $2,935 · H $3,725 · I $4,140 · XP 10,000 · total $5,475
+>
+> **Changes**
+> - range +5 (49→54)
+> - Bonus damage (Moabs): +30 damage vs Moabs (was +15)
+> - new Ability (Assassinate MOAB): cooldown 30s
+> - new Attack (Boom): camo ✗ · range 400 · attack Through Walls yes
+> - new Weapon: cooldown 99999s
+> - new Projectile: max pierce 1 · pierce 1
+> - new FilterWithTag: moab Tag yes · tag Moabs · has Moab Tag yes
+> - new Travel: speed 500 · lasts 1.8s
+> - new On hit: pass On Collided With yes
+> - new Projectile (Explosion): pierce 100 · can Collision Be Blocked By Map Los yes
+> - new Damage: damage 3 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - new Bonus damage (): damage Multiplier 1
+> - new Seeking: distance 2000 · track New Targets yes · max Seek Angle 360 · ignore Seek Angle yes · turn Rate 360
+> - new Damage: damage 750 · override Distribute Blocker yes · can't damage Black
+> - new FilterBloonIfDamageType: if Cant Hit Bloon Properties 2
+>
+> > [!abstract]- Full stats 0-4-0
+> > - **Tower** range 54
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 0.825s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Travel** speed 270 · lasts 0.6s
+> >         - **Projectile (Explosion)** pierce 22 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 1 · can't damage Black
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> >           - **Bonus damage (Moabs)** +30 damage vs Moabs
+> > - **Ability (Assassinate MOAB)** cooldown 30s
+> >     - **Attack (Boom)** camo ✗ · range 400 · attack Through Walls yes
+> >       - **Weapon** cooldown 99999s
+> >         - **Projectile** max pierce 1 · pierce 1
+> >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >           - **Travel** speed 500 · lasts 1.8s
+> >           - **On hit** pass On Collided With yes
+> >             - **Projectile (Explosion)** pierce 100 · can Collision Be Blocked By Map Los yes
+> >               - **Damage** damage 3 · can't damage Black
+> >               - **Lifetime** lasts 0.1s
+> >               - **Bonus damage ()** damage Multiplier 1
+> >           - **Seeking** distance 2000 · track New Targets yes · max Seek Angle 360 · ignore Seek Angle yes · turn Rate 360
+> >             - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >           - **Damage** damage 750 · override Distribute Blocker yes · can't damage Black
+> >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 2
+> >           - **Damage** damage 750 · override Distribute Blocker yes · can't damage Black
+
+> [!info]- 5 · MOAB Eliminator · $26,000
+> *Massive damage to MOABs and Assassinate ability deals 6x damage with a short cooldown.*
+> E $22,100 · H $28,080 · I $31,200 · XP 35,000 · total $31,475
+>
+> **Changes**
+> - Bonus damage (Moabs): +99 damage vs Moabs (was +30)
+> - new Ability (Moab Eliminator): cooldown 10s
+> - new Attack (Boom): camo ✗ · range 400 · attack Through Walls yes
+> - new Weapon: cooldown 99999s
+> - new Projectile: max pierce 1 · pierce 1
+> - new FilterWithTag: moab Tag yes · tag Moabs · has Moab Tag yes
+> - new Travel: speed 500 · lasts 1.8s
+> - new On hit: pass On Collided With yes
+> - new Projectile (Explosion): pierce 100 · can Collision Be Blocked By Map Los yes
+> - new Damage: damage 3 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - new Bonus damage (): damage Multiplier 1
+> - new Seeking: distance 2000 · track New Targets yes · max Seek Angle 360 · ignore Seek Angle yes · turn Rate 360
+> - new Damage: damage 4500 · override Distribute Blocker yes · can't damage Black
+> - new FilterBloonIfDamageType: if Cant Hit Bloon Properties 2
+> - loses Ability (Assassinate MOAB)
+> - loses Attack (Boom)
+> - loses Weapon
+> - loses Projectile
+> - loses FilterWithTag
+> - loses Travel
+> - loses On hit
+> - loses Projectile (Explosion)
+> - loses Damage
+> - loses Lifetime
+> - loses Bonus damage ()
+> - loses Seeking
+> - loses FilterBloonIfDamageType
+>
+> > [!abstract]- Full stats 0-5-0
+> > - **Tower** range 54
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 0.825s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Travel** speed 270 · lasts 0.6s
+> >         - **Projectile (Explosion)** pierce 22 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 1 · can't damage Black
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> >           - **Bonus damage (Moabs)** +99 damage vs Moabs
+> > - **Ability (Moab Eliminator)** cooldown 10s
+> >     - **Attack (Boom)** camo ✗ · range 400 · attack Through Walls yes
+> >       - **Weapon** cooldown 99999s
+> >         - **Projectile** max pierce 1 · pierce 1
+> >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >           - **Travel** speed 500 · lasts 1.8s
+> >           - **On hit** pass On Collided With yes
+> >             - **Projectile (Explosion)** pierce 100 · can Collision Be Blocked By Map Los yes
+> >               - **Damage** damage 3 · can't damage Black
+> >               - **Lifetime** lasts 0.1s
+> >               - **Bonus damage ()** damage Multiplier 1
+> >           - **Seeking** distance 2000 · track New Targets yes · max Seek Angle 360 · ignore Seek Angle yes · turn Rate 360
+> >             - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >           - **Damage** damage 4500 · override Distribute Blocker yes · can't damage Black
+> >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 2
+> >           - **Damage** damage 4500 · override Distribute Blocker yes · can't damage Black
+
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 3**
+
+> [!info]- 1 · Extra Range · $200
+> *Increases attack range.*
+> E $170 · H $215 · I $240 · XP 150 · total $575
+>
+> **Changes**
+> - range +12 (40→52)
+>
+> > [!abstract]- Full stats 0-0-1
+> > - **Tower** range 52
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 1.5s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Travel** speed 180 · lasts 0.6s
+> >         - **Projectile (Explosion)** pierce 22 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 1 · can't damage Black
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+
+> [!info]- 2 · Frag Bombs · $300
+> *Explosions throw out sharp fragments that can pop more Bloons.*
+> E $255 · H $325 · I $360 · XP 600 · total $875
+>
+> **Changes**
+> - range +2 (52→54)
+> - new On hit (frag): pass On Collided With yes
+> - new Projectile (Frag): pierce 2
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Travel: speed 300 · lasts 0.1667s
+> - new CollideExtraPierceReduction: extra Amount 1 · destroy Projectile If Pierce Not Enough yes
+> - new Emission: spread 360° · count 8
+>
+> > [!abstract]- Full stats 0-0-2
+> > - **Tower** range 54
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 1.5s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Travel** speed 180 · lasts 0.6s
+> >         - **Projectile (Explosion)** pierce 22 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 1 · can't damage Black
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> >       - **On hit (frag)** pass On Collided With yes
+> >         - **Projectile (Frag)** pierce 2
+> >           - **Damage** damage 1 · can't damage Lead, Frozen
+> >           - **Travel** speed 300 · lasts 0.1667s
+> >           - **CollideExtraPierceReduction** extra Amount 1 · destroy Projectile If Pierce Not Enough yes
+> >         - **Emission** spread 360° · count 8
+
+> [!info]- 3 · Cluster Bombs · $700
+> *Throws out secondary bombs instead of sharp fragments every shot.*
+> E $595 · H $755 · I $840 · XP 2,500 · total $1,575
+>
+> **Changes**
+> - new Projectile (Cluster): max pierce 1 · pierce 1
+> - new Splits into: fraction 1
+> - new Projectile (Explosion): pierce 8 · can Collision Be Blocked By Map Los yes
+> - new Damage: damage 1 · can't damage Black
+> - new Lifetime: rounds 1 · lasts 0.1s
+> - new RandomRangeTravelStrait: min Range 22 · max Range 40 · speed 130
+> - loses Projectile (Frag)
+> - loses Damage
+> - loses Travel
+> - loses CollideExtraPierceReduction
+>
+> > [!abstract]- Full stats 0-0-3
+> > - **Tower** range 54
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 1.5s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Travel** speed 180 · lasts 0.6s
+> >         - **Projectile (Explosion)** pierce 22 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 1 · can't damage Black
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> >       - **On hit (frag)** pass On Collided With yes
+> >         - **Projectile (Cluster)** max pierce 1 · pierce 1
+> >           - **Splits into** fraction 1
+> >             - **Projectile (Explosion)** pierce 8 · can Collision Be Blocked By Map Los yes
+> >               - **Damage** damage 1 · can't damage Black
+> >               - **Lifetime** rounds 1 · lasts 0.1s
+> >           - **RandomRangeTravelStrait** min Range 22 · max Range 40 · speed 130
+> >         - **Emission** spread 360° · count 8
+
+> [!info]- 4 · Recursive Cluster · $2,500
+> *Every second shot the cluster bombs send out more cluster bombs for even more destruction.*
+> E $2,125 · H $2,700 · I $3,000 · XP 10,000 · total $4,075
+>
+> **Changes**
+> - damage +1 (1→2)
+> - new AlternateProjectile: every 2
+> - new Projectile (Recursive): max pierce 1 · pierce 1
+> - new Travel: speed 180 · lasts 0.6s
+> - new Splits into: fraction 1
+> - new Projectile (Explosion): pierce 18
+> - new Damage: damage 2 · can't damage Black
+> - new Lifetime: rounds 1 · lasts 0.05s
+> - new Splits into (frag): fraction 1
+> - new Projectile (Cluster): max pierce 1 · pierce 1
+> - new RandomRangeTravelStrait: min Range 20 · max Range 30 · speed 130
+> - new Splits into (explo): fraction 1
+> - new Projectile (Explosion): pierce 8
+> - new Splits into (fragExploProj): fraction 1
+> - new Projectile (SecondCluster): max pierce 1 · pierce 1
+> - new Lifetime: rounds 1 · lasts 0.45s
+> - new Projectile (Explosion): pierce 24
+> - new Emission: spread 360° · count 8
+>
+> > [!abstract]- Full stats 0-0-4
+> > - **Tower** range 54
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 1.5s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Travel** speed 180 · lasts 0.6s
+> >         - **Projectile (Explosion)** pierce 22 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 2 · can't damage Black
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> >       - **On hit (frag)** pass On Collided With yes
+> >         - **Projectile (Cluster)** max pierce 1 · pierce 1
+> >           - **Splits into** fraction 1
+> >             - **Projectile (Explosion)** pierce 8 · can Collision Be Blocked By Map Los yes
+> >               - **Damage** damage 2 · can't damage Black
+> >               - **Lifetime** rounds 1 · lasts 0.1s
+> >           - **RandomRangeTravelStrait** min Range 22 · max Range 40 · speed 130
+> >         - **Emission** spread 360° · count 8
+> >     - **AlternateProjectile** every 2
+> >       - **Projectile (Recursive)** max pierce 1 · pierce 1
+> >         - **Travel** speed 180 · lasts 0.6s
+> >         - **Splits into** fraction 1
+> >           - **Projectile (Explosion)** pierce 18
+> >             - **Damage** damage 2 · can't damage Black
+> >             - **Lifetime** rounds 1 · lasts 0.05s
+> >         - **Splits into (frag)** fraction 1
+> >           - **Projectile (Cluster)** max pierce 1 · pierce 1
+> >             - **RandomRangeTravelStrait** min Range 20 · max Range 30 · speed 130
+> >             - **Splits into (explo)** fraction 1
+> >               - **Projectile (Explosion)** pierce 8
+> >                 - **Damage** damage 2 · can't damage Black
+> >                 - **Lifetime** rounds 1 · lasts 0.05s
+> >             - **Splits into (fragExploProj)** fraction 1
+> >               - **Projectile (SecondCluster)** max pierce 1 · pierce 1
+> >                 - **Lifetime** rounds 1 · lasts 0.45s
+> >                 - **Splits into** fraction 1
+> >                   - **Projectile (Explosion)** pierce 24
+> >                     - **Damage** damage 2 · can't damage Black
+> >                     - **Lifetime** rounds 1 · lasts 0.05s
+> >           - **Emission** spread 360° · count 8
+
+> [!info]- 5 · Bomb Blitz · $30,000
+> *Deals much more damage and gains the passive Bomb Storm Ability - when lives would be lost, the Bomb Storm automatically triggers, which destroys all but the biggest of Bloons.*
+> E $25,500 · H $32,400 · I $36,000 · XP 25,000 · total $34,075
+>
+> **Changes**
+> - cooldown -40% (1.5→0.9s)
+> - new Projectile (Recursive): max pierce 1 · pierce 1
+> - new Travel: speed 180 · lasts 0.6s
+> - new Splits into: fraction 1
+> - new Projectile (Explosion): pierce 18
+> - new Damage: damage 5 · can't damage Black
+> - new Lifetime: rounds 1 · lasts 0.05s
+> - new Splits into (frag): fraction 1
+> - new Projectile (Cluster): max pierce 1 · pierce 1
+> - new RandomRangeTravelStrait: min Range 20 · max Range 30 · speed 130
+> - new Splits into (explo): fraction 1
+> - new Projectile (Explosion): pierce 8
+> - new Splits into (fragExploProj): fraction 1
+> - new Projectile (SecondCluster): max pierce 1 · pierce 1
+> - new Lifetime: rounds 1 · lasts 0.45s
+> - new Projectile (Explosion): pierce 24
+> - new Emission: spread 360° · count 8
+> - new Ability (Bomb Blitz): activate On Pre Leak yes · activate On Lives Lost yes · cooldown 60s
+> - new AbilityDamageAll (DamageAllBfbUp): damage 2000 · inclusive yes
+> - new AbilityDamageAll (DamageAllBelowBfb): damage ∞
+> - loses Projectile
+> - loses Travel
+> - loses Projectile (Explosion)
+> - loses Damage
+> - loses Lifetime
+> - loses On hit (frag)
+> - loses Projectile (Cluster)
+> - loses Splits into
+> - loses RandomRangeTravelStrait
+> - loses Emission
+> - loses AlternateProjectile
+> - loses Projectile (Recursive)
+> - loses Splits into (frag)
+> - loses Splits into (explo)
+> - loses Splits into (fragExploProj)
+> - loses Projectile (SecondCluster)
+>
+> > [!abstract]- Full stats 0-0-5
+> > - **Tower** range 54
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 0.9s
+> >     - **Projectile (Recursive)** max pierce 1 · pierce 1
+> >       - **Travel** speed 180 · lasts 0.6s
+> >       - **Splits into** fraction 1
+> >         - **Projectile (Explosion)** pierce 18
+> >           - **Damage** damage 5 · can't damage Black
+> >           - **Lifetime** rounds 1 · lasts 0.05s
+> >       - **Splits into (frag)** fraction 1
+> >         - **Projectile (Cluster)** max pierce 1 · pierce 1
+> >           - **RandomRangeTravelStrait** min Range 20 · max Range 30 · speed 130
+> >           - **Splits into (explo)** fraction 1
+> >             - **Projectile (Explosion)** pierce 8
+> >               - **Damage** damage 5 · can't damage Black
+> >               - **Lifetime** rounds 1 · lasts 0.05s
+> >           - **Splits into (fragExploProj)** fraction 1
+> >             - **Projectile (SecondCluster)** max pierce 1 · pierce 1
+> >               - **Lifetime** rounds 1 · lasts 0.45s
+> >               - **Splits into** fraction 1
+> >                 - **Projectile (Explosion)** pierce 24
+> >                   - **Damage** damage 5 · can't damage Black
+> >                   - **Lifetime** rounds 1 · lasts 0.05s
+> >         - **Emission** spread 360° · count 8
+> > - **Ability (Bomb Blitz)** activate On Pre Leak yes · activate On Lives Lost yes · cooldown 60s
+> >   - **AbilityDamageAll (DamageAllBfbUp)** damage 2000 · inclusive yes
+> >   - **AbilityDamageAll (DamageAllBelowBfb)** damage ∞
+
 %% col-end %%
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · Really Big Bombs**
-**$1,100** · E $935 · H $1,190 · I $1,320
-Total $2,375 · XP to unlock 3,000
-*Huge bombs deal greater damage in a large area and knock Bloons back along the path.*
-%% col-break:68 %%
-**Changes** (300)
-- **Attack › Weapon › Projectile › On hit › Projectile (Explosion)**: pierce 38 → pierce 80
-- **Attack › Weapon › Projectile › On hit › Projectile (Explosion) › Damage**: damage 2 → damage 4
-- new **Attack › Weapon › Projectile › On hit › Projectile (Explosion) › PushBack**: push Amount 20 · only If Damaged yes
+## Crosspaths
 
-> [!abstract]- Full stats at 300
-> - **Tower** range 40
-> - **Attack** camo ✗
->   - **Weapon** cooldown 1.5s
->     - **Projectile** max pierce 1 · pierce 1
->       - **Travel** speed 180 · lasts 0.6s
->         - **Projectile (Explosion)** pierce 80 · can Collision Be Blocked By Map Los yes
->           - **Damage** damage 4 · can't damage Black
->           - **Lifetime** rounds 1 · lasts 0.1s
->           - **PushBack** push Amount 20 · only If Damaged yes
-%% col-end %%
+What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · Bloon Impact**
-**$2,800** · E $2,380 · H $3,025 · I $3,360
-Total $5,175 · XP to unlock 10,000
-*Explosions become so violent Bloons are stunned for a short time when they are hit. Range is increased and frags are even more effective.*
-%% col-break:68 %%
-**Changes** (400)
-- **Tower**: range 40 → range 43
-- new **Attack › Weapon › Projectile › On hit › Projectile (Explosion) › FilterBloonIfDamageType**: if Cant Hit Bloon Properties 2
-- new **Attack › Weapon › Projectile › On hit › Projectile (Explosion) › Slow**: layers ∞ · lasts 1.4s
-- new **Attack › Weapon › Projectile › On hit › Projectile (Explosion) › Filter › FilterBloonIfDamageType**: if Cant Hit Bloon Properties 2
-- new **Attack › Weapon › Projectile › On hit › Projectile (Explosion) › SlowModifierForTag**: tag Moabs · slow Id Stun:Weak · slow Multiplier 1 · prevent Mutation yes
+### Path 1 · Bigger Bombs → Heavy Bombs → Really Big Bombs → Bloon Impact → Bloon Crush
 
-> [!abstract]- Full stats at 400
-> - **Tower** range 43
-> - **Attack** camo ✗
->   - **Weapon** cooldown 1.5s
->     - **Projectile** max pierce 1 · pierce 1
->       - **Travel** speed 180 · lasts 0.6s
->         - **Projectile (Explosion)** pierce 80 · can Collision Be Blocked By Map Los yes
->           - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 2
->           - **Slow** layers ∞ · lasts 1.4s
->           - **Damage** damage 4 · can't damage Black
->           - **Lifetime** rounds 1 · lasts 0.1s
->             - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 2
->           - **SlowModifierForTag** tag Moabs · slow Id Stun:Weak · slow Multiplier 1 · prevent Mutation yes
->           - **PushBack** push Amount 20 · only If Damaged yes
-%% col-end %%
+| Tier | + Faster Reload (x-1-0) | + Missile Launcher (x-2-0) | + Extra Range (x-0-1) | + Frag Bombs (x-0-2) |
+|---|---|---|---|---|
+| **1** Bigger Bombs | cooldown -25% (1.5→1.125s) | range +4 (40→44)<br>cooldown -45% (1.5→0.825s)<br>speed +90 (180→270) | range +12 (40→52) | range +14 (40→54)<br>new On hit (frag): pass On Collided With yes<br>new Projectile (Frag): pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 300 · lasts 0.1667s<br>*… +2 more, see below* |
+| **2** Heavy Bombs | cooldown -25% (1.5→1.125s) | range +4 (40→44)<br>cooldown -45% (1.5→0.825s)<br>speed +90 (180→270) | range +12 (40→52) | range +14 (40→54)<br>new On hit (frag): pass On Collided With yes<br>new Projectile (Frag): pierce 2<br>new Damage: damage 2 · can't damage Lead, Frozen<br>new Travel: speed 300 · lasts 0.1667s<br>*… +2 more, see below* |
+| **3** Really Big Bombs | cooldown -25% (1.5→1.125s) | range +4 (40→44)<br>cooldown -45% (1.5→0.825s)<br>speed +90 (180→270) | range +12 (40→52) | range +14 (40→54)<br>new On hit (frag): pass On Collided With yes<br>new Projectile (Frag): pierce 3<br>new Damage: damage 6 · can't damage Lead, Frozen<br>new Travel: speed 300 · lasts 0.2233s<br>*… +2 more, see below* |
+| **4** Bloon Impact | cooldown -25% (1.5→1.125s) | range +4 (43→47)<br>cooldown -45% (1.5→0.825s)<br>speed +90 (180→270) | range +12 (43→55) | range +14 (43→57)<br>new On hit (frag): pass On Collided With yes<br>new Projectile (Frag): pierce 4<br>new Damage: damage 6 · can't damage Lead, Frozen<br>new Travel: speed 300 · lasts 0.28s<br>*… +2 more, see below* |
+| **5** Bloon Crush | cooldown -25% (1.5→1.125s) | range +4 (43→47)<br>cooldown -45% (1.5→0.825s)<br>speed +90 (180→270) | range +12 (43→55) | range +14 (43→57)<br>new On hit (frag): pass On Collided With yes<br>new Projectile (Frag): pierce 21<br>new Damage: damage 36 · can't damage Lead, Frozen<br>new Travel: speed 300 · lasts 0.28s<br>*… +2 more, see below* |
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · Bloon Crush**
-**$55,000** · E $46,750 · H $59,400 · I $66,000
-Total $60,175 · XP to unlock 37,500
-*Bloon shattering explosions do massive damage and can stun MOAB-Class Bloons.*
-%% col-break:68 %%
-**Changes** (500)
-- **Attack › Weapon › Projectile › On hit › Projectile (Explosion) › Slow**: lasts 1.4s → lasts 2s
-- **Attack › Weapon › Projectile › On hit › Projectile (Explosion) › Damage**: damage 4 → damage 24 · ~~can't damage Black~~
-- **Attack › Weapon › Projectile › On hit › Projectile (Explosion) › PushBack**: multiplier MOAB 0.25 · multiplier BFB 0.25 · multiplier DDT 0.25 · multiplier ZOMG 0.25
-- removed **Attack › Weapon › Projectile › On hit › Projectile (Explosion) › FilterBloonIfDamageType**
-- removed **Attack › Weapon › Projectile › On hit › Projectile (Explosion) › Filter › FilterBloonIfDamageType**
-- removed **Attack › Weapon › Projectile › On hit › Projectile (Explosion) › SlowModifierForTag**
+> [!abstract]- All changes of the long crosspaths · path 1
+> **1-0-2** vs 1-0-0
+> - range +14 (40→54)
+> - new On hit (frag): pass On Collided With yes
+> - new Projectile (Frag): pierce 2
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Travel: speed 300 · lasts 0.1667s
+> - new CollideExtraPierceReduction: extra Amount 1 · destroy Projectile If Pierce Not Enough yes
+> - new Emission: spread 360° · count 8
+>
+> **2-0-2** vs 2-0-0
+> - range +14 (40→54)
+> - new On hit (frag): pass On Collided With yes
+> - new Projectile (Frag): pierce 2
+> - new Damage: damage 2 · can't damage Lead, Frozen
+> - new Travel: speed 300 · lasts 0.1667s
+> - new CollideExtraPierceReduction: extra Amount 1 · destroy Projectile If Pierce Not Enough yes
+> - new Emission: spread 360° · count 8
+>
+> **3-0-2** vs 3-0-0
+> - range +14 (40→54)
+> - new On hit (frag): pass On Collided With yes
+> - new Projectile (Frag): pierce 3
+> - new Damage: damage 6 · can't damage Lead, Frozen
+> - new Travel: speed 300 · lasts 0.2233s
+> - new CollideExtraPierceReduction: destroy Projectile If Pierce Not Enough yes
+> - new Emission: spread 360° · count 12
+>
+> **4-0-2** vs 4-0-0
+> - range +14 (43→57)
+> - new On hit (frag): pass On Collided With yes
+> - new Projectile (Frag): pierce 4
+> - new Damage: damage 6 · can't damage Lead, Frozen
+> - new Travel: speed 300 · lasts 0.28s
+> - new CollideExtraPierceReduction: destroy Projectile If Pierce Not Enough yes
+> - new Emission: spread 360° · count 16
+>
+> **5-0-2** vs 5-0-0
+> - range +14 (43→57)
+> - new On hit (frag): pass On Collided With yes
+> - new Projectile (Frag): pierce 21
+> - new Damage: damage 36 · can't damage Lead, Frozen
+> - new Travel: speed 300 · lasts 0.28s
+> - new CollideExtraPierceReduction: destroy Projectile If Pierce Not Enough yes
+> - new Emission: spread 360° · count 16
 
-> [!abstract]- Full stats at 500
-> - **Tower** range 43
-> - **Attack** camo ✗
->   - **Weapon** cooldown 1.5s
->     - **Projectile** max pierce 1 · pierce 1
->       - **Travel** speed 180 · lasts 0.6s
->         - **Projectile (Explosion)** pierce 80 · can Collision Be Blocked By Map Los yes
->           - **Slow** layers ∞ · lasts 2s
->           - **Damage** damage 24
->           - **Lifetime** rounds 1 · lasts 0.1s
->           - **PushBack** push Amount 20 · multiplier MOAB 0.25 · multiplier BFB 0.25 · multiplier DDT 0.25 · multiplier ZOMG 0.25 · only If Damaged yes
-%% col-end %%
+### Path 2 · Faster Reload → Missile Launcher → MOAB Mauler → MOAB Assassin → MOAB Eliminator
 
-## Path 2
+| Tier | + Bigger Bombs (1-x-0) | + Heavy Bombs (2-x-0) | + Extra Range (0-x-1) | + Frag Bombs (0-x-2) |
+|---|---|---|---|---|
+| **1** Faster Reload | Projectile (Explosion): pierce +6 (22→28) | Projectile (Explosion): pierce +16 (22→38)<br>damage +1 (1→2) | range +12 (40→52) | range +14 (40→54)<br>new On hit (frag): pass On Collided With yes<br>new Projectile (Frag): pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 300 · lasts 0.1667s<br>*… +2 more, see below* |
+| **2** Missile Launcher | Projectile (Explosion): pierce +6 (22→28) | Projectile (Explosion): pierce +16 (22→38)<br>damage +1 (1→2) | range +12 (44→56) | range +14 (44→58)<br>new On hit (frag): pass On Collided With yes<br>new Projectile (Frag): pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 300 · lasts 0.1667s<br>*… +2 more, see below* |
+| **3** MOAB Mauler | Projectile (Explosion): pierce +6 (22→28) | Projectile (Explosion): pierce +16 (22→38)<br>damage +1 (1→2) | range +12 (49→61) | range +14 (49→63)<br>new On hit (frag): pass On Collided With yes<br>new Projectile (Frag): pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 300 · lasts 0.1667s<br>*… +3 more, see below* |
+| **4** MOAB Assassin | Projectile (Explosion): pierce +6 (22→28) | Projectile (Explosion): pierce +16 (22→38)<br>damage +1 (1→2) | range +12 (54→66) | range +14 (54→68)<br>new On hit (frag): pass On Collided With yes<br>new Projectile (Frag): pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 300 · lasts 0.1667s<br>*… +4 more, see below* |
+| **5** MOAB Eliminator | Projectile (Explosion): pierce +6 (22→28) | Projectile (Explosion): pierce +16 (22→38)<br>damage +1 (1→2) | range +12 (54→66) | range +14 (54→68)<br>new On hit (frag): pass On Collided With yes<br>new Projectile (Frag): pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 300 · lasts 0.1667s<br>*… +4 more, see below* |
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Faster Reload**
-**$250** · E $215 · H $270 · I $300
-Total $625 · XP to unlock 180
-*Reloads faster.*
-%% col-break:68 %%
-**Changes** (010)
-- **Attack › Weapon**: cooldown 1.5s → cooldown 1.125s
-%% col-end %%
+> [!abstract]- All changes of the long crosspaths · path 2
+> **0-1-2** vs 0-1-0
+> - range +14 (40→54)
+> - new On hit (frag): pass On Collided With yes
+> - new Projectile (Frag): pierce 2
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Travel: speed 300 · lasts 0.1667s
+> - new CollideExtraPierceReduction: extra Amount 1 · destroy Projectile If Pierce Not Enough yes
+> - new Emission: spread 360° · count 8
+>
+> **0-2-2** vs 0-2-0
+> - range +14 (44→58)
+> - new On hit (frag): pass On Collided With yes
+> - new Projectile (Frag): pierce 2
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Travel: speed 300 · lasts 0.1667s
+> - new CollideExtraPierceReduction: extra Amount 1 · destroy Projectile If Pierce Not Enough yes
+> - new Emission: spread 360° · count 8
+>
+> **0-3-2** vs 0-3-0
+> - range +14 (49→63)
+> - new On hit (frag): pass On Collided With yes
+> - new Projectile (Frag): pierce 2
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Travel: speed 300 · lasts 0.1667s
+> - new Bonus damage (Moabs): +4 damage vs Moabs
+> - new CollideExtraPierceReduction: extra Amount 1 · destroy Projectile If Pierce Not Enough yes
+> - new Emission: spread 360° · count 8
+>
+> **0-4-2** vs 0-4-0
+> - range +14 (54→68)
+> - new On hit (frag): pass On Collided With yes
+> - new Projectile (Frag): pierce 2
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Travel: speed 300 · lasts 0.1667s
+> - new Bonus damage (Moabs): +9 damage vs Moabs
+> - new CollideExtraPierceReduction: extra Amount 1 · destroy Projectile If Pierce Not Enough yes
+> - new Emission: spread 360° · count 8
+> - new Projectile (Frag): pierce 3
+>
+> **0-5-2** vs 0-5-0
+> - range +14 (54→68)
+> - new On hit (frag): pass On Collided With yes
+> - new Projectile (Frag): pierce 2
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Travel: speed 300 · lasts 0.1667s
+> - new Bonus damage (Moabs): +29 damage vs Moabs
+> - new CollideExtraPierceReduction: extra Amount 1 · destroy Projectile If Pierce Not Enough yes
+> - new Emission: spread 360° · count 8
+> - new Projectile (Frag): pierce 3
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · Missile Launcher**
-**$400** · E $340 · H $430 · I $480
-Total $1,025 · XP to unlock 650
-*Exchanges bombs for missiles, which fire faster, fly faster, and increase range.*
-%% col-break:68 %%
-**Changes** (020)
-- **Tower**: range 40 → range 44
-- **Attack › Weapon**: cooldown 1.125s → cooldown 0.825s
-- **Attack › Weapon › Projectile › Travel**: speed 180 → speed 270
-%% col-end %%
+### Path 3 · Extra Range → Frag Bombs → Cluster Bombs → Recursive Cluster → Bomb Blitz
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · MOAB Mauler**
-**$1,000** · E $850 · H $1,080 · I $1,200
-Total $2,025 · XP to unlock 2,700
-*MOAB Maulers do much more damage to MOAB-Class Bloons.*
-%% col-break:68 %%
-**Changes** (030)
-- **Tower**: range 44 → range 49
-- new **Attack › Weapon › Projectile › On hit › Projectile (Explosion) › Bonus damage (Moabs)**: +15 damage vs Moabs
+| Tier | + Bigger Bombs (1-0-x) | + Heavy Bombs (2-0-x) | + Faster Reload (0-1-x) | + Missile Launcher (0-2-x) |
+|---|---|---|---|---|
+| **1** Extra Range | Projectile (Explosion): pierce +6 (22→28) | Projectile (Explosion): pierce +16 (22→38)<br>damage +1 (1→2) | cooldown -25% (1.5→1.125s) | range +4 (52→56)<br>cooldown -45% (1.5→0.825s)<br>speed +90 (180→270) |
+| **2** Frag Bombs | Projectile (Explosion): pierce +6 (22→28) | Projectile (Explosion): pierce +16 (22→38)<br>damage +1 (1→2) | cooldown -25% (1.5→1.125s) | range +4 (54→58)<br>cooldown -45% (1.5→0.825s)<br>speed +90 (180→270) |
+| **3** Cluster Bombs | Projectile (Explosion): pierce +6 (22→28)<br>Projectile (Explosion): pierce +6 (8→14) | Projectile (Explosion): pierce +16 (22→38)<br>damage +1 (1→2)<br>Projectile (Explosion): pierce +16 (8→24) | cooldown -25% (1.5→1.125s) | range +4 (54→58)<br>cooldown -45% (1.5→0.825s)<br>speed +90 (180→270) |
+| **4** Recursive Cluster | Projectile (Explosion): pierce +6 (22→28)<br>Projectile (Explosion): pierce +6 (8→14)<br>Projectile (Explosion): pierce +18 (24→42) | Projectile (Explosion): pierce +16 (22→38)<br>damage +1 (2→3)<br>Projectile (Explosion): pierce +16 (8→24)<br>Projectile (Explosion): pierce +48 (24→72) | cooldown -25% (1.5→1.125s) | range +4 (54→58)<br>cooldown -45% (1.5→0.825s)<br>speed +90 (180→270)<br>lifespan −0.2 (0.6→0.4)<br>RandomRangeTravelStrait: min Range +10 (20→30)<br>*… +2 more, see below* |
+| **5** Bomb Blitz | Projectile (Explosion): pierce +6 (8→14)<br>Projectile (Explosion): pierce +18 (24→42) | damage +1 (5→6)<br>Projectile (Explosion): pierce +16 (8→24)<br>Projectile (Explosion): pierce +48 (24→72) | cooldown -25% (0.9→0.675s) | range +4 (54→58)<br>cooldown -45% (0.9→0.495s)<br>speed +90 (180→270)<br>lifespan −0.2 (0.6→0.4)<br>RandomRangeTravelStrait: min Range +10 (20→30)<br>*… +2 more, see below* |
 
-> [!abstract]- Full stats at 030
-> - **Tower** range 49
-> - **Attack** camo ✗
->   - **Weapon** cooldown 0.825s
->     - **Projectile** max pierce 1 · pierce 1
->       - **Travel** speed 270 · lasts 0.6s
->         - **Projectile (Explosion)** pierce 22 · can Collision Be Blocked By Map Los yes
->           - **Damage** damage 1 · can't damage Black
->           - **Lifetime** rounds 1 · lasts 0.1s
->           - **Bonus damage (Moabs)** +15 damage vs Moabs
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · MOAB Assassin**
-**$3,450** · E $2,935 · H $3,725 · I $4,140
-Total $5,475 · XP to unlock 10,000
-*Assassinate MOAB Ability: Special missile flies out and does massive damage to MOAB class Bloons. Regular attack range and MOAB-class damage also increased.*
-%% col-break:68 %%
-**Changes** (040)
-- **Tower**: range 49 → range 54
-- **Attack › Weapon › Projectile › On hit › Projectile (Explosion) › Bonus damage (Moabs)**: +15 damage vs Moabs → +30 damage vs Moabs
-- new **Ability (Assassinate MOAB)**: cooldown 30s
-- new **Ability (Assassinate MOAB) › Activates attack › Attack (Boom)**: camo ✗ · range 400 · attack Through Walls yes
-- new **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon**: cooldown 99999s
-- new **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon › Projectile**: max pierce 1 · pierce 1
-- new **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon › Projectile › FilterWithTag**: moab Tag yes · tag Moabs · has Moab Tag yes
-- new **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon › Projectile › Travel**: speed 500 · lasts 1.8s
-- new **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon › Projectile › On hit**: pass On Collided With yes
-- new **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon › Projectile › On hit › Projectile (Explosion)**: pierce 100 · can Collision Be Blocked By Map Los yes
-- new **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon › Projectile › On hit › Projectile (Explosion) › Damage**: damage 3 · can't damage Black
-- new **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon › Projectile › On hit › Projectile (Explosion) › Lifetime**: lasts 0.1s
-- new **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon › Projectile › On hit › Projectile (Explosion) › Bonus damage ()**: damage Multiplier 1
-- new **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon › Projectile › Seeking**: distance 2000 · track New Targets yes · max Seek Angle 360 · ignore Seek Angle yes · turn Rate 360
-- new **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon › Projectile › Filter › FilterWithTag**: moab Tag yes · tag Moabs · has Moab Tag yes
-- new **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon › Projectile › Damage**: damage 750 · override Distribute Blocker yes · can't damage Black
-- new **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Filter › FilterBloonIfDamageType**: if Cant Hit Bloon Properties 2
-- new **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Filter › FilterBloonIfDamageType › Damage**: damage 750 · override Distribute Blocker yes · can't damage Black
-
-> [!abstract]- Full stats at 040
-> - **Tower** range 54
-> - **Attack** camo ✗
->   - **Weapon** cooldown 0.825s
->     - **Projectile** max pierce 1 · pierce 1
->       - **Travel** speed 270 · lasts 0.6s
->         - **Projectile (Explosion)** pierce 22 · can Collision Be Blocked By Map Los yes
->           - **Damage** damage 1 · can't damage Black
->           - **Lifetime** rounds 1 · lasts 0.1s
->           - **Bonus damage (Moabs)** +30 damage vs Moabs
-> - **Ability (Assassinate MOAB)** cooldown 30s
->     - **Attack (Boom)** camo ✗ · range 400 · attack Through Walls yes
->       - **Weapon** cooldown 99999s
->         - **Projectile** max pierce 1 · pierce 1
->           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
->           - **Travel** speed 500 · lasts 1.8s
->           - **On hit** pass On Collided With yes
->             - **Projectile (Explosion)** pierce 100 · can Collision Be Blocked By Map Los yes
->               - **Damage** damage 3 · can't damage Black
->               - **Lifetime** lasts 0.1s
->               - **Bonus damage ()** damage Multiplier 1
->           - **Seeking** distance 2000 · track New Targets yes · max Seek Angle 360 · ignore Seek Angle yes · turn Rate 360
->             - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
->           - **Damage** damage 750 · override Distribute Blocker yes · can't damage Black
->         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 2
->           - **Damage** damage 750 · override Distribute Blocker yes · can't damage Black
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · MOAB Eliminator**
-**$26,000** · E $22,100 · H $28,080 · I $31,200
-Total $31,475 · XP to unlock 35,000
-*Massive damage to MOABs and Assassinate ability deals 6x damage with a short cooldown.*
-%% col-break:68 %%
-**Changes** (050)
-- **Attack › Weapon › Projectile › On hit › Projectile (Explosion) › Bonus damage (Moabs)**: +30 damage vs Moabs → +99 damage vs Moabs
-- new **Ability (Moab Eliminator)**: cooldown 10s
-- new **Ability (Moab Eliminator) › Activates attack › Attack (Boom)**: camo ✗ · range 400 · attack Through Walls yes
-- new **Ability (Moab Eliminator) › Activates attack › Attack (Boom) › Weapon**: cooldown 99999s
-- new **Ability (Moab Eliminator) › Activates attack › Attack (Boom) › Weapon › Projectile**: max pierce 1 · pierce 1
-- new **Ability (Moab Eliminator) › Activates attack › Attack (Boom) › Weapon › Projectile › FilterWithTag**: moab Tag yes · tag Moabs · has Moab Tag yes
-- new **Ability (Moab Eliminator) › Activates attack › Attack (Boom) › Weapon › Projectile › Travel**: speed 500 · lasts 1.8s
-- new **Ability (Moab Eliminator) › Activates attack › Attack (Boom) › Weapon › Projectile › On hit**: pass On Collided With yes
-- new **Ability (Moab Eliminator) › Activates attack › Attack (Boom) › Weapon › Projectile › On hit › Projectile (Explosion)**: pierce 100 · can Collision Be Blocked By Map Los yes
-- new **Ability (Moab Eliminator) › Activates attack › Attack (Boom) › Weapon › Projectile › On hit › Projectile (Explosion) › Damage**: damage 3 · can't damage Black
-- new **Ability (Moab Eliminator) › Activates attack › Attack (Boom) › Weapon › Projectile › On hit › Projectile (Explosion) › Lifetime**: lasts 0.1s
-- new **Ability (Moab Eliminator) › Activates attack › Attack (Boom) › Weapon › Projectile › On hit › Projectile (Explosion) › Bonus damage ()**: damage Multiplier 1
-- new **Ability (Moab Eliminator) › Activates attack › Attack (Boom) › Weapon › Projectile › Seeking**: distance 2000 · track New Targets yes · max Seek Angle 360 · ignore Seek Angle yes · turn Rate 360
-- new **Ability (Moab Eliminator) › Activates attack › Attack (Boom) › Weapon › Projectile › Filter › FilterWithTag**: moab Tag yes · tag Moabs · has Moab Tag yes
-- new **Ability (Moab Eliminator) › Activates attack › Attack (Boom) › Weapon › Projectile › Damage**: damage 4500 · override Distribute Blocker yes · can't damage Black
-- new **Ability (Moab Eliminator) › Activates attack › Attack (Boom) › Filter › FilterBloonIfDamageType**: if Cant Hit Bloon Properties 2
-- new **Ability (Moab Eliminator) › Activates attack › Attack (Boom) › Filter › FilterBloonIfDamageType › Damage**: damage 4500 · override Distribute Blocker yes · can't damage Black
-- removed **Ability (Assassinate MOAB)**
-- removed **Ability (Assassinate MOAB) › Activates attack › Attack (Boom)**
-- removed **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon**
-- removed **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon › Projectile**
-- removed **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon › Projectile › FilterWithTag**
-- removed **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon › Projectile › Travel**
-- removed **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon › Projectile › On hit**
-- removed **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon › Projectile › On hit › Projectile (Explosion)**
-- removed **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon › Projectile › On hit › Projectile (Explosion) › Damage**
-- removed **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon › Projectile › On hit › Projectile (Explosion) › Lifetime**
-- removed **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon › Projectile › On hit › Projectile (Explosion) › Bonus damage ()**
-- removed **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon › Projectile › Seeking**
-- removed **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon › Projectile › Filter › FilterWithTag**
-- removed **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Weapon › Projectile › Damage**
-- removed **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Filter › FilterBloonIfDamageType**
-- removed **Ability (Assassinate MOAB) › Activates attack › Attack (Boom) › Filter › FilterBloonIfDamageType › Damage**
-
-> [!abstract]- Full stats at 050
-> - **Tower** range 54
-> - **Attack** camo ✗
->   - **Weapon** cooldown 0.825s
->     - **Projectile** max pierce 1 · pierce 1
->       - **Travel** speed 270 · lasts 0.6s
->         - **Projectile (Explosion)** pierce 22 · can Collision Be Blocked By Map Los yes
->           - **Damage** damage 1 · can't damage Black
->           - **Lifetime** rounds 1 · lasts 0.1s
->           - **Bonus damage (Moabs)** +99 damage vs Moabs
-> - **Ability (Moab Eliminator)** cooldown 10s
->     - **Attack (Boom)** camo ✗ · range 400 · attack Through Walls yes
->       - **Weapon** cooldown 99999s
->         - **Projectile** max pierce 1 · pierce 1
->           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
->           - **Travel** speed 500 · lasts 1.8s
->           - **On hit** pass On Collided With yes
->             - **Projectile (Explosion)** pierce 100 · can Collision Be Blocked By Map Los yes
->               - **Damage** damage 3 · can't damage Black
->               - **Lifetime** lasts 0.1s
->               - **Bonus damage ()** damage Multiplier 1
->           - **Seeking** distance 2000 · track New Targets yes · max Seek Angle 360 · ignore Seek Angle yes · turn Rate 360
->             - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
->           - **Damage** damage 4500 · override Distribute Blocker yes · can't damage Black
->         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 2
->           - **Damage** damage 4500 · override Distribute Blocker yes · can't damage Black
-%% col-end %%
-
-## Path 3
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Extra Range**
-**$200** · E $170 · H $215 · I $240
-Total $575 · XP to unlock 150
-*Increases attack range.*
-%% col-break:68 %%
-**Changes** (001)
-- **Tower**: range 40 → range 52
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · Frag Bombs**
-**$300** · E $255 · H $325 · I $360
-Total $875 · XP to unlock 600
-*Explosions throw out sharp fragments that can pop more Bloons.*
-%% col-break:68 %%
-**Changes** (002)
-- **Tower**: range 52 → range 54
-- new **Attack › Weapon › Projectile › On hit (frag)**: pass On Collided With yes
-- new **Attack › Weapon › Projectile › On hit (frag) › Projectile (Frag)**: pierce 2
-- new **Attack › Weapon › Projectile › On hit (frag) › Projectile (Frag) › Damage**: damage 1 · can't damage Lead, Frozen
-- new **Attack › Weapon › Projectile › On hit (frag) › Projectile (Frag) › Travel**: speed 300 · lasts 0.1667s
-- new **Attack › Weapon › Projectile › On hit (frag) › Projectile (Frag) › CollideExtraPierceReduction**: extra Amount 1 · destroy Projectile If Pierce Not Enough yes
-- new **Attack › Weapon › Projectile › On hit (frag) › Emission**: spread 360° · count 8
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · Cluster Bombs**
-**$700** · E $595 · H $755 · I $840
-Total $1,575 · XP to unlock 2,500
-*Throws out secondary bombs instead of sharp fragments every shot.*
-%% col-break:68 %%
-**Changes** (003)
-- new **Attack › Weapon › Projectile › On hit (frag) › Projectile (Cluster)**: max pierce 1 · pierce 1
-- new **Attack › Weapon › Projectile › On hit (frag) › Projectile (Cluster) › Splits into**: fraction 1
-- new **Attack › Weapon › Projectile › On hit (frag) › Projectile (Cluster) › Splits into › Projectile (Explosion)**: pierce 8 · can Collision Be Blocked By Map Los yes
-- new **Attack › Weapon › Projectile › On hit (frag) › Projectile (Cluster) › Splits into › Projectile (Explosion) › Damage**: damage 1 · can't damage Black
-- new **Attack › Weapon › Projectile › On hit (frag) › Projectile (Cluster) › Splits into › Projectile (Explosion) › Lifetime**: rounds 1 · lasts 0.1s
-- new **Attack › Weapon › Projectile › On hit (frag) › Projectile (Cluster) › RandomRangeTravelStrait**: min Range 22 · max Range 40 · speed 130
-- removed **Attack › Weapon › Projectile › On hit (frag) › Projectile (Frag)**
-- removed **Attack › Weapon › Projectile › On hit (frag) › Projectile (Frag) › Damage**
-- removed **Attack › Weapon › Projectile › On hit (frag) › Projectile (Frag) › Travel**
-- removed **Attack › Weapon › Projectile › On hit (frag) › Projectile (Frag) › CollideExtraPierceReduction**
-
-> [!abstract]- Full stats at 003
-> - **Tower** range 54
-> - **Attack** camo ✗
->   - **Weapon** cooldown 1.5s
->     - **Projectile** max pierce 1 · pierce 1
->       - **Travel** speed 180 · lasts 0.6s
->         - **Projectile (Explosion)** pierce 22 · can Collision Be Blocked By Map Los yes
->           - **Damage** damage 1 · can't damage Black
->           - **Lifetime** rounds 1 · lasts 0.1s
->       - **On hit (frag)** pass On Collided With yes
->         - **Projectile (Cluster)** max pierce 1 · pierce 1
->           - **Splits into** fraction 1
->             - **Projectile (Explosion)** pierce 8 · can Collision Be Blocked By Map Los yes
->               - **Damage** damage 1 · can't damage Black
->               - **Lifetime** rounds 1 · lasts 0.1s
->           - **RandomRangeTravelStrait** min Range 22 · max Range 40 · speed 130
->         - **Emission** spread 360° · count 8
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · Recursive Cluster**
-**$2,500** · E $2,125 · H $2,700 · I $3,000
-Total $4,075 · XP to unlock 10,000
-*Every second shot the cluster bombs send out more cluster bombs for even more destruction.*
-%% col-break:68 %%
-**Changes** (004)
-- **Attack › Weapon › Projectile › On hit › Projectile (Explosion) › Damage**: damage 1 → damage 2
-- **Attack › Weapon › Projectile › On hit (frag) › Projectile (Cluster) › Splits into › Projectile (Explosion) › Damage**: damage 1 → damage 2
-- new **Attack › Weapon › AlternateProjectile**: every 2
-- new **Attack › Weapon › AlternateProjectile › Projectile (Recursive)**: max pierce 1 · pierce 1
-- new **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Travel**: speed 180 · lasts 0.6s
-- new **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into**: fraction 1
-- new **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into › Projectile (Explosion)**: pierce 18
-- new **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into › Projectile (Explosion) › Damage**: damage 2 · can't damage Black
-- new **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into › Projectile (Explosion) › Lifetime**: rounds 1 · lasts 0.05s
-- new **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag)**: fraction 1
-- new **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster)**: max pierce 1 · pierce 1
-- new **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › RandomRangeTravelStrait**: min Range 20 · max Range 30 · speed 130
-- new **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (explo)**: fraction 1
-- new **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (explo) › Projectile (Explosion)**: pierce 8
-- new **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (explo) › Projectile (Explosion) › Damage**: damage 2 · can't damage Black
-- new **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (explo) › Projectile (Explosion) › Lifetime**: rounds 1 · lasts 0.05s
-- new **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (fragExploProj)**: fraction 1
-- new **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (fragExploProj) › Projectile (SecondCluster)**: max pierce 1 · pierce 1
-- new **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (fragExploProj) › Projectile (SecondCluster) › Lifetime**: rounds 1 · lasts 0.45s
-- new **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (fragExploProj) › Projectile (SecondCluster) › Splits into**: fraction 1
-- new **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (fragExploProj) › Projectile (SecondCluster) › Splits into › Projectile (Explosion)**: pierce 24
-- new **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (fragExploProj) › Projectile (SecondCluster) › Splits into › Projectile (Explosion) › Damage**: damage 2 · can't damage Black
-- new **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (fragExploProj) › Projectile (SecondCluster) › Splits into › Projectile (Explosion) › Lifetime**: rounds 1 · lasts 0.05s
-- new **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Emission**: spread 360° · count 8
-
-> [!abstract]- Full stats at 004
-> - **Tower** range 54
-> - **Attack** camo ✗
->   - **Weapon** cooldown 1.5s
->     - **Projectile** max pierce 1 · pierce 1
->       - **Travel** speed 180 · lasts 0.6s
->         - **Projectile (Explosion)** pierce 22 · can Collision Be Blocked By Map Los yes
->           - **Damage** damage 2 · can't damage Black
->           - **Lifetime** rounds 1 · lasts 0.1s
->       - **On hit (frag)** pass On Collided With yes
->         - **Projectile (Cluster)** max pierce 1 · pierce 1
->           - **Splits into** fraction 1
->             - **Projectile (Explosion)** pierce 8 · can Collision Be Blocked By Map Los yes
->               - **Damage** damage 2 · can't damage Black
->               - **Lifetime** rounds 1 · lasts 0.1s
->           - **RandomRangeTravelStrait** min Range 22 · max Range 40 · speed 130
->         - **Emission** spread 360° · count 8
->     - **AlternateProjectile** every 2
->       - **Projectile (Recursive)** max pierce 1 · pierce 1
->         - **Travel** speed 180 · lasts 0.6s
->         - **Splits into** fraction 1
->           - **Projectile (Explosion)** pierce 18
->             - **Damage** damage 2 · can't damage Black
->             - **Lifetime** rounds 1 · lasts 0.05s
->         - **Splits into (frag)** fraction 1
->           - **Projectile (Cluster)** max pierce 1 · pierce 1
->             - **RandomRangeTravelStrait** min Range 20 · max Range 30 · speed 130
->             - **Splits into (explo)** fraction 1
->               - **Projectile (Explosion)** pierce 8
->                 - **Damage** damage 2 · can't damage Black
->                 - **Lifetime** rounds 1 · lasts 0.05s
->             - **Splits into (fragExploProj)** fraction 1
->               - **Projectile (SecondCluster)** max pierce 1 · pierce 1
->                 - **Lifetime** rounds 1 · lasts 0.45s
->                 - **Splits into** fraction 1
->                   - **Projectile (Explosion)** pierce 24
->                     - **Damage** damage 2 · can't damage Black
->                     - **Lifetime** rounds 1 · lasts 0.05s
->           - **Emission** spread 360° · count 8
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · Bomb Blitz**
-**$30,000** · E $25,500 · H $32,400 · I $36,000
-Total $34,075 · XP to unlock 25,000
-*Deals much more damage and gains the passive Bomb Storm Ability - when lives would be lost, the Bomb Storm automatically triggers, which destroys all but the biggest of Bloons.*
-%% col-break:68 %%
-**Changes** (005)
-- **Attack › Weapon**: cooldown 1.5s → cooldown 0.9s
-- new **Attack › Weapon › Projectile (Recursive)**: max pierce 1 · pierce 1
-- new **Attack › Weapon › Projectile (Recursive) › Travel**: speed 180 · lasts 0.6s
-- new **Attack › Weapon › Projectile (Recursive) › Splits into**: fraction 1
-- new **Attack › Weapon › Projectile (Recursive) › Splits into › Projectile (Explosion)**: pierce 18
-- new **Attack › Weapon › Projectile (Recursive) › Splits into › Projectile (Explosion) › Damage**: damage 5 · can't damage Black
-- new **Attack › Weapon › Projectile (Recursive) › Splits into › Projectile (Explosion) › Lifetime**: rounds 1 · lasts 0.05s
-- new **Attack › Weapon › Projectile (Recursive) › Splits into (frag)**: fraction 1
-- new **Attack › Weapon › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster)**: max pierce 1 · pierce 1
-- new **Attack › Weapon › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › RandomRangeTravelStrait**: min Range 20 · max Range 30 · speed 130
-- new **Attack › Weapon › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (explo)**: fraction 1
-- new **Attack › Weapon › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (explo) › Projectile (Explosion)**: pierce 8
-- new **Attack › Weapon › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (explo) › Projectile (Explosion) › Damage**: damage 5 · can't damage Black
-- new **Attack › Weapon › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (explo) › Projectile (Explosion) › Lifetime**: rounds 1 · lasts 0.05s
-- new **Attack › Weapon › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (fragExploProj)**: fraction 1
-- new **Attack › Weapon › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (fragExploProj) › Projectile (SecondCluster)**: max pierce 1 · pierce 1
-- new **Attack › Weapon › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (fragExploProj) › Projectile (SecondCluster) › Lifetime**: rounds 1 · lasts 0.45s
-- new **Attack › Weapon › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (fragExploProj) › Projectile (SecondCluster) › Splits into**: fraction 1
-- new **Attack › Weapon › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (fragExploProj) › Projectile (SecondCluster) › Splits into › Projectile (Explosion)**: pierce 24
-- new **Attack › Weapon › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (fragExploProj) › Projectile (SecondCluster) › Splits into › Projectile (Explosion) › Damage**: damage 5 · can't damage Black
-- new **Attack › Weapon › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (fragExploProj) › Projectile (SecondCluster) › Splits into › Projectile (Explosion) › Lifetime**: rounds 1 · lasts 0.05s
-- new **Attack › Weapon › Projectile (Recursive) › Splits into (frag) › Emission**: spread 360° · count 8
-- new **Ability (Bomb Blitz)**: activate On Pre Leak yes · activate On Lives Lost yes · cooldown 60s
-- new **Ability (Bomb Blitz) › AbilityDamageAll (DamageAllBfbUp)**: damage 2000 · inclusive yes
-- new **Ability (Bomb Blitz) › AbilityDamageAll (DamageAllBelowBfb)**: damage ∞
-- removed **Attack › Weapon › Projectile**
-- removed **Attack › Weapon › Projectile › Travel**
-- removed **Attack › Weapon › Projectile › On hit › Projectile (Explosion)**
-- removed **Attack › Weapon › Projectile › On hit › Projectile (Explosion) › Damage**
-- removed **Attack › Weapon › Projectile › On hit › Projectile (Explosion) › Lifetime**
-- removed **Attack › Weapon › Projectile › On hit (frag)**
-- removed **Attack › Weapon › Projectile › On hit (frag) › Projectile (Cluster)**
-- removed **Attack › Weapon › Projectile › On hit (frag) › Projectile (Cluster) › Splits into**
-- removed **Attack › Weapon › Projectile › On hit (frag) › Projectile (Cluster) › Splits into › Projectile (Explosion)**
-- removed **Attack › Weapon › Projectile › On hit (frag) › Projectile (Cluster) › Splits into › Projectile (Explosion) › Damage**
-- removed **Attack › Weapon › Projectile › On hit (frag) › Projectile (Cluster) › Splits into › Projectile (Explosion) › Lifetime**
-- removed **Attack › Weapon › Projectile › On hit (frag) › Projectile (Cluster) › RandomRangeTravelStrait**
-- removed **Attack › Weapon › Projectile › On hit (frag) › Emission**
-- removed **Attack › Weapon › AlternateProjectile**
-- removed **Attack › Weapon › AlternateProjectile › Projectile (Recursive)**
-- removed **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Travel**
-- removed **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into**
-- removed **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into › Projectile (Explosion)**
-- removed **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into › Projectile (Explosion) › Damage**
-- removed **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into › Projectile (Explosion) › Lifetime**
-- removed **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag)**
-- removed **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster)**
-- removed **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › RandomRangeTravelStrait**
-- removed **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (explo)**
-- removed **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (explo) › Projectile (Explosion)**
-- removed **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (explo) › Projectile (Explosion) › Damage**
-- removed **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (explo) › Projectile (Explosion) › Lifetime**
-- removed **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (fragExploProj)**
-- removed **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (fragExploProj) › Projectile (SecondCluster)**
-- removed **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (fragExploProj) › Projectile (SecondCluster) › Lifetime**
-- removed **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (fragExploProj) › Projectile (SecondCluster) › Splits into**
-- removed **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (fragExploProj) › Projectile (SecondCluster) › Splits into › Projectile (Explosion)**
-- removed **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (fragExploProj) › Projectile (SecondCluster) › Splits into › Projectile (Explosion) › Damage**
-- removed **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Projectile (Cluster) › Splits into (fragExploProj) › Projectile (SecondCluster) › Splits into › Projectile (Explosion) › Lifetime**
-- removed **Attack › Weapon › AlternateProjectile › Projectile (Recursive) › Splits into (frag) › Emission**
-
-> [!abstract]- Full stats at 005
-> - **Tower** range 54
-> - **Attack** camo ✗
->   - **Weapon** cooldown 0.9s
->     - **Projectile (Recursive)** max pierce 1 · pierce 1
->       - **Travel** speed 180 · lasts 0.6s
->       - **Splits into** fraction 1
->         - **Projectile (Explosion)** pierce 18
->           - **Damage** damage 5 · can't damage Black
->           - **Lifetime** rounds 1 · lasts 0.05s
->       - **Splits into (frag)** fraction 1
->         - **Projectile (Cluster)** max pierce 1 · pierce 1
->           - **RandomRangeTravelStrait** min Range 20 · max Range 30 · speed 130
->           - **Splits into (explo)** fraction 1
->             - **Projectile (Explosion)** pierce 8
->               - **Damage** damage 5 · can't damage Black
->               - **Lifetime** rounds 1 · lasts 0.05s
->           - **Splits into (fragExploProj)** fraction 1
->             - **Projectile (SecondCluster)** max pierce 1 · pierce 1
->               - **Lifetime** rounds 1 · lasts 0.45s
->               - **Splits into** fraction 1
->                 - **Projectile (Explosion)** pierce 24
->                   - **Damage** damage 5 · can't damage Black
->                   - **Lifetime** rounds 1 · lasts 0.05s
->         - **Emission** spread 360° · count 8
-> - **Ability (Bomb Blitz)** activate On Pre Leak yes · activate On Lives Lost yes · cooldown 60s
->   - **AbilityDamageAll (DamageAllBfbUp)** damage 2000 · inclusive yes
->   - **AbilityDamageAll (DamageAllBelowBfb)** damage ∞
-%% col-end %%
+> [!abstract]- All changes of the long crosspaths · path 3
+> **0-2-4** vs 0-0-4
+> - range +4 (54→58)
+> - cooldown -45% (1.5→0.825s)
+> - speed +90 (180→270)
+> - lifespan −0.2 (0.6→0.4)
+> - RandomRangeTravelStrait: min Range +10 (20→30)
+> - RandomRangeTravelStrait: max Range +15 (30→45)
+> - RandomRangeTravelStrait: speed +90 (130→220)
+>
+> **0-2-5** vs 0-0-5
+> - range +4 (54→58)
+> - cooldown -45% (0.9→0.495s)
+> - speed +90 (180→270)
+> - lifespan −0.2 (0.6→0.4)
+> - RandomRangeTravelStrait: min Range +10 (20→30)
+> - RandomRangeTravelStrait: max Range +15 (30→45)
+> - RandomRangeTravelStrait: speed +90 (130→220)
 
 ## Paragon
 

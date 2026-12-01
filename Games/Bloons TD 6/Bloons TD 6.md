@@ -19,7 +19,7 @@ Stats read from the game's own data file (version 57.4): every tower, upgrade, h
 %% col-break:33,b:blue-soft,sb:1,bc:blue %%
 ## Towers
 - [[Towers]]: all 26, sortable table plus one note each
-- Each note: base stats, every upgrade with price on all difficulties, XP to unlock, stat changes, full stats from tier 3, paragon
+- Each note: a stats-by-tier table, the three paths side by side as cards (price on all difficulties, XP, changes, full stats), a crosspath table per path, paragon
 - [[Reading Stat Blocks]]: what the terms in the stat lists mean
 %% col-break:33,b:green-soft,sb:1,bc:green %%
 ## Heroes

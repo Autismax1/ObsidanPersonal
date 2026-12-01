@@ -43,496 +43,699 @@ paragon: "Ascended Shadow"
 > **Cost** **$400** · E $340 · H $430 · I $480 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 40 · **Damage** 1 · **Pierce** 2 · **Cooldown** 0.62s · **Camo** ✓ · **Can't damage** Lead, Frozen ([[Damage and Immunities|types]])
 
-%% col-start %%
-%% col-break:50,b:blue-soft,sb:1,bc:blue %%
-**Base stats** (0-0-0)
-- **Tower** range 40
-- **Attack** camo ✓
-  - **Weapon** cooldown 0.62s
-    - **Emission** count 1
-    - **Projectile** pierce 2
-      - **Damage** damage 1 · can't damage Lead, Frozen
-      - **Travel** speed 300 · lasts 0.62s
-%% col-break:50,b:green-soft,sb:1,bc:green %%
-**Upgrades** (Medium price, cumulative incl. tower)
-- **Path 1** Ninja Discipline $350 → Sharp Shurikens $350 → Double Shot $900 → Bloonjitsu $2,750 → Grandmaster Ninja $35,000
-  total for 500: $39,750
-- **Path 2** Distraction $250 → Counter-Espionage $400 → Shinobi Tactics $1,200 → Bloon Sabotage $5,200 → Grand Saboteur $22,000
-  total for 050: $29,450
-- **Path 3** Seeking Shuriken $300 → Caltrops $450 → Flash Bomb $2,250 → Sticky Bomb $5,000 → Master Bomber $40,000
-  total for 005: $48,400
-- **Paragon** [[#Paragon|Ascended Shadow]] $500,000
-%% col-end %%
+## Stats by tier
 
-Stats below are each tier on its own path (crosspaths change them further; the game shows those). Values: range in game units, cooldown in seconds between attacks, speed in units/s. Read [[Reading Stat Blocks]] for the terms.
+Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
 
-## Path 1
+| Tier | Upgrade | Cost | Total | Damage | Pierce | Cooldown (s) | Range | Camo | Can't damage |
+|---|---|---|---|---|---|---|---|---|---|
+| 0-0-0 | base | $400 | $400 | 1 | 2 | 0.62 | 40 | ✓ | Lead, Frozen |
+| **1-0-0** | Ninja Discipline | $350 | $750 | 1 | 2 | 0.434 | 40 | ✓ | Lead, Frozen |
+| **2-0-0** | Sharp Shurikens | $350 | $1,100 | 1 | 4 | 0.434 | 40 | ✓ | Lead, Frozen |
+| **3-0-0** | Double Shot | $900 | $2,000 | 1 | 4 | 0.434 | 40 | ✓ | Lead, Frozen |
+| **4-0-0** | Bloonjitsu | $2,750 | $4,750 | 1 | 4 | 0.434 | 40 | ✓ | Lead, Frozen |
+| **5-0-0** | Grandmaster Ninja | $35,000 | $39,750 | 2 | 4 | 0.217 | 50 | ✓ | Lead, Frozen |
+| **0-1-0** | Distraction | $250 | $650 | 1 | 2 | 0.62 | 40 | ✓ | Lead, Frozen |
+| **0-2-0** | Counter-Espionage | $400 | $1,050 | 1 | 2 | 0.62 | 40 | ✓ | Lead, Frozen |
+| **0-3-0** | Shinobi Tactics | $1,200 | $2,250 | 1 | 2 | 0.62 | 40 | ✓ | Lead, Frozen |
+| **0-4-0** | Bloon Sabotage | $5,200 | $7,450 | 1 | 2 | 0.62 | 40 | ✓ | Lead, Frozen |
+| **0-5-0** | Grand Saboteur | $22,000 | $29,450 | 1 | 2 | 0.62 | 40 | ✓ | Lead, Frozen |
+| **0-0-1** | Seeking Shuriken | $300 | $700 | 1 | 2 | 0.62 | 47 | ✓ | Lead, Frozen |
+| **0-0-2** | Caltrops | $450 | $1,150 | 1 | 2 | 0.62 | 47 | ✓ | Lead, Frozen |
+| **0-0-3** | Flash Bomb | $2,250 | $3,400 | 1 | 4 | 0.62 | 47 | ✓ | Lead, Frozen |
+| **0-0-4** | Sticky Bomb | $5,000 | $8,400 | 1 | 4 | 0.62 | 47 | ✓ | Lead, Frozen |
+| **0-0-5** | Master Bomber | $40,000 | $48,400 | 1 | 4 | 0.62 | 47 | ✓ | Lead, Frozen |
+| Paragon | Ascended Shadow | $500,000 |  | 32 | 4 | 0.217 | 70 | ✓ | — |
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Ninja Discipline**
-**$350** · E $300 · H $380 · I $420
-Total $750 · XP to unlock 150
-*Increases attack speed.*
-%% col-break:68 %%
-**Changes** (100)
-- **Attack › Weapon**: cooldown 0.62s → cooldown 0.434s
-%% col-end %%
+## Upgrades
 
 %% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · Sharp Shurikens**
-**$350** · E $300 · H $380 · I $420
-Total $1,100 · XP to unlock 550
-*Shurikens can pop 4 Bloons each.*
-%% col-break:68 %%
-**Changes** (200)
-- **Attack › Weapon › Projectile**: pierce 2 → pierce 4
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 1**
+
+> [!info]- 1 · Ninja Discipline · $350
+> *Increases attack speed.*
+> E $300 · H $380 · I $420 · XP 150 · total $750
+>
+> **Changes**
+> - cooldown -30% (0.62→0.434s)
+>
+> > [!abstract]- Full stats 1-0-0
+> > - **Tower** range 40
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.434s
+> >     - **Emission** count 1
+> >     - **Projectile** pierce 2
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Travel** speed 300 · lasts 0.62s
+
+> [!info]- 2 · Sharp Shurikens · $350
+> *Shurikens can pop 4 Bloons each.*
+> E $300 · H $380 · I $420 · XP 550 · total $1,100
+>
+> **Changes**
+> - pierce +2 (2→4)
+>
+> > [!abstract]- Full stats 2-0-0
+> > - **Tower** range 40
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.434s
+> >     - **Emission** count 1
+> >     - **Projectile** pierce 4
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Travel** speed 300 · lasts 0.62s
+
+> [!info]- 3 · Double Shot · $900
+> *Throws 2 shurikens at once.*
+> E $765 · H $970 · I $1,080 · XP 2,000 · total $2,000
+>
+> **Changes**
+> - Emission: spread 18°
+> - Emission: count +1 (1→2)
+> - new RandomAngleOffset: min Offset -5 · max Offset 5
+>
+> > [!abstract]- Full stats 3-0-0
+> > - **Tower** range 40
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.434s
+> >     - **Emission** spread 18° · count 2
+> >     - **Projectile** pierce 4
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Travel** speed 300 · lasts 0.62s
+> >     - **RandomAngleOffset** min Offset -5 · max Offset 5
+
+> [!info]- 4 · Bloonjitsu · $2,750
+> *Throws 5 shurikens at once!*
+> E $2,340 · H $2,970 · I $3,300 · XP 16,000 · total $4,750
+>
+> **Changes**
+> - Emission: spread +27 (18→45)
+> - Emission: count +3 (2→5)
+>
+> > [!abstract]- Full stats 4-0-0
+> > - **Tower** range 40
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.434s
+> >     - **Emission** spread 45° · count 5
+> >     - **Projectile** pierce 4
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Travel** speed 300 · lasts 0.62s
+> >     - **RandomAngleOffset** min Offset -5 · max Offset 5
+
+> [!info]- 5 · Grandmaster Ninja · $35,000
+> *Throws incredibly fast, 8 shurikens per shot!*
+> E $29,750 · H $37,800 · I $42,000 · XP 50,000 · total $39,750
+>
+> **Changes**
+> - range +10 (40→50)
+> - cooldown -50% (0.434→0.217s)
+> - Emission: spread +27 (45→72)
+> - Emission: count +3 (5→8)
+> - damage +1 (1→2)
+>
+> > [!abstract]- Full stats 5-0-0
+> > - **Tower** range 50
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.217s
+> >     - **Emission** spread 72° · count 8
+> >     - **Projectile** pierce 4
+> >       - **Damage** damage 2 · can't damage Lead, Frozen
+> >       - **Travel** speed 300 · lasts 0.62s
+> >     - **RandomAngleOffset** min Offset -5 · max Offset 5
+
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 2**
+
+> [!info]- 1 · Distraction · $250
+> *Some Bloons will become distracted and move backwards.*
+> E $215 · H $270 · I $300 · XP 200 · total $650
+>
+> **Changes**
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+>
+> > [!abstract]- Full stats 0-1-0
+> > - **Tower** range 40
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.62s
+> >     - **Emission** count 1
+> >     - **Projectile** pierce 2
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Travel** speed 300 · lasts 0.62s
+> >       - **Wind** distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+
+> [!info]- 2 · Counter-Espionage · $400
+> *Ninja attacks can strip camo from Bloons they damage.*
+> E $340 · H $430 · I $480 · XP 600 · total $1,050
+>
+> **Changes**
+> - new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes
+> - Bonus damage (Camo): +2 damage vs Camo
+>
+> > [!abstract]- Full stats 0-2-0
+> > - **Tower** range 40
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.62s
+> >     - **Emission** count 1
+> >     - **Projectile** pierce 2
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Travel** speed 300 · lasts 0.62s
+> >       - **Wind** distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> >       - **RemoveBloonModifiers** cleanse Camo yes · cleanse Only If Damaged yes
+> >       - **Bonus damage (Camo)** +2 damage vs Camo
+
+> [!info]- 3 · Shinobi Tactics · $1,200
+> *Increases attack speed and pierce of nearby Ninjas. Stacks 20 times.*
+> E $1,020 · H $1,295 · I $1,440 · XP 2,000 · total $2,250
+>
+> **Changes**
+> - new SupportShinobiTactics: max Stack Size 20 · max Stacks 20 · multiplier 0.92
+> - new FilterInBaseTowerId: base Ids NinjaMonkey
+>
+> > [!abstract]- Full stats 0-3-0
+> > - **Tower** range 40
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.62s
+> >     - **Emission** count 1
+> >     - **Projectile** pierce 2
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Travel** speed 300 · lasts 0.62s
+> >       - **Wind** distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> >       - **RemoveBloonModifiers** cleanse Camo yes · cleanse Only If Damaged yes
+> >       - **Bonus damage (Camo)** +2 damage vs Camo
+> > - **SupportShinobiTactics** max Stack Size 20 · max Stacks 20 · multiplier 0.92
+> >   - **FilterInBaseTowerId** base Ids NinjaMonkey
+
+> [!info]- 4 · Bloon Sabotage · $5,200
+> *Sabotage ability: Lasts 15 seconds. During the sabotage, all Bloons move at half speed.*
+> E $4,420 · H $5,615 · I $6,240 · XP 14,000 · total $7,450
+>
+> **Changes**
+> - new Ability (Sabotage): cooldown 60s
+> - new Attack: camo ✓ · range 999 · attack Through Walls yes
+> - new Weapon: fire Between Rounds yes · cooldown 99999s
+> - new Projectile: pierce ∞
+> - new Lifetime: rounds ∞ · use Round Time yes · lasts 15s
+> - new SlowMinusAbilityDuration: layers ∞ · lasts 15s · multiplier 0.5 · ability Id Sabotage
+> - new SlowModifierForTag: tag Bad · slow Id Sabotage · slow Multiplier 1 · reset To Unmodified yes
+> - new SlowModifierForTag (Miniboss): tag Miniboss · slow Id Sabotage · slow Multiplier 1 · reset To Unmodified yes
+>
+> > [!abstract]- Full stats 0-4-0
+> > - **Tower** range 40
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.62s
+> >     - **Emission** count 1
+> >     - **Projectile** pierce 2
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Travel** speed 300 · lasts 0.62s
+> >       - **Wind** distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> >       - **RemoveBloonModifiers** cleanse Camo yes · cleanse Only If Damaged yes
+> >       - **Bonus damage (Camo)** +2 damage vs Camo
+> > - **SupportShinobiTactics** max Stack Size 20 · max Stacks 20 · multiplier 0.92
+> >   - **FilterInBaseTowerId** base Ids NinjaMonkey
+> > - **Ability (Sabotage)** cooldown 60s
+> >     - **Attack** camo ✓ · range 999 · attack Through Walls yes
+> >       - **Weapon** fire Between Rounds yes · cooldown 99999s
+> >         - **Projectile** pierce ∞
+> >           - **Lifetime** rounds ∞ · use Round Time yes · lasts 15s
+> >           - **SlowMinusAbilityDuration** layers ∞ · lasts 15s · multiplier 0.5 · ability Id Sabotage
+> >           - **SlowModifierForTag** tag Bad · slow Id Sabotage · slow Multiplier 1 · reset To Unmodified yes
+> >           - **SlowModifierForTag (Miniboss)** tag Miniboss · slow Id Sabotage · slow Multiplier 1 · reset To Unmodified yes
+
+> [!info]- 5 · Grand Saboteur · $22,000
+> *Ability duration is longer and buffs Shinobi while active, and MOAB-Class Bloons spawn with less health during the sabotage.*
+> E $18,700 · H $23,760 · I $26,400 · XP 35,000 · total $29,450
+>
+> **Changes**
+> - new Ability (Grand Sabotage): cooldown 60s
+> - new Attack: camo ✓ · range 999 · attack Through Walls yes
+> - new Weapon: fire Between Rounds yes · cooldown 99999s
+> - new Projectile: pierce ∞ · ignore Non Targetable yes
+> - new FilterMutatedTarget: mutation Ids Sabotage
+> - new FilterWithTags: inclusive yes
+> - new Lifetime: rounds ∞ · use Round Time yes · lasts 30s
+> - new DamagePercentOfMax: percent 0.25 · damage Bloons Offscreen Only yes
+> - new SlowMinusAbilityDuration: layers ∞ · lasts 30s · multiplier 0.5 · ability Id Grand Sabotage
+> - new SlowModifierForTag: tag Bad · slow Id Sabotage · slow Multiplier 1 · reset To Unmodified yes
+> - new SlowModifierForTag (Miniboss): tag Miniboss · slow Id Sabotage · slow Multiplier 1 · reset To Unmodified yes
+> - new ActivateRangeSupportZone: additive 10 · range ∞ · max Num Towers Modified ∞ · can Affect This Tower yes · lasts 30s
+> - new FilterInBaseTowerId: base Ids NinjaMonkey
+> - new FilterInTowerTiers: path1 Max Tier 2 · path2 Min Tier 3 · path2 Max Tier 5 · path3 Max Tier 2
+> - new ActivateDamageModifierSupportZone: range ∞ · max Num Towers Modified ∞ · can Affect This Tower yes · lasts 30s
+> - new Bonus damage: +2 damage vs Moabs
+> - loses Ability (Sabotage)
+> - loses Attack
+> - loses Weapon
+> - loses Projectile
+> - loses Lifetime
+> - loses SlowMinusAbilityDuration
+> - loses SlowModifierForTag
+> - loses SlowModifierForTag (Miniboss)
+>
+> > [!abstract]- Full stats 0-5-0
+> > - **Tower** range 40
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.62s
+> >     - **Emission** count 1
+> >     - **Projectile** pierce 2
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Travel** speed 300 · lasts 0.62s
+> >       - **Wind** distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> >       - **RemoveBloonModifiers** cleanse Camo yes · cleanse Only If Damaged yes
+> >       - **Bonus damage (Camo)** +2 damage vs Camo
+> > - **SupportShinobiTactics** max Stack Size 20 · max Stacks 20 · multiplier 0.92
+> >   - **FilterInBaseTowerId** base Ids NinjaMonkey
+> > - **Ability (Grand Sabotage)** cooldown 60s
+> >     - **Attack** camo ✓ · range 999 · attack Through Walls yes
+> >       - **Weapon** fire Between Rounds yes · cooldown 99999s
+> >         - **Projectile** pierce ∞ · ignore Non Targetable yes
+> >           - **FilterMutatedTarget** mutation Ids Sabotage
+> >           - **FilterWithTags** inclusive yes
+> >           - **Lifetime** rounds ∞ · use Round Time yes · lasts 30s
+> >             - **FilterMutatedTarget** mutation Ids Sabotage
+> >             - **FilterWithTags** inclusive yes
+> >           - **DamagePercentOfMax** percent 0.25 · damage Bloons Offscreen Only yes
+> >           - **SlowMinusAbilityDuration** layers ∞ · lasts 30s · multiplier 0.5 · ability Id Grand Sabotage
+> >           - **SlowModifierForTag** tag Bad · slow Id Sabotage · slow Multiplier 1 · reset To Unmodified yes
+> >           - **SlowModifierForTag (Miniboss)** tag Miniboss · slow Id Sabotage · slow Multiplier 1 · reset To Unmodified yes
+> >   - **ActivateRangeSupportZone** additive 10 · range ∞ · max Num Towers Modified ∞ · can Affect This Tower yes · lasts 30s
+> >     - **FilterInBaseTowerId** base Ids NinjaMonkey
+> >     - **FilterInTowerTiers** path1 Max Tier 2 · path2 Min Tier 3 · path2 Max Tier 5 · path3 Max Tier 2
+> >   - **ActivateDamageModifierSupportZone** range ∞ · max Num Towers Modified ∞ · can Affect This Tower yes · lasts 30s
+> >     - **Bonus damage** +2 damage vs Moabs
+> >     - **FilterInBaseTowerId** base Ids NinjaMonkey
+> >     - **FilterInTowerTiers** path1 Max Tier 2 · path2 Min Tier 3 · path2 Max Tier 5 · path3 Max Tier 2
+
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 3**
+
+> [!info]- 1 · Seeking Shuriken · $300
+> *Increases attack range and shurikens will seek out and pop Bloons automatically.*
+> E $255 · H $325 · I $360 · XP 140 · total $700
+>
+> **Changes**
+> - range +7 (40→47)
+> - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
+>
+> > [!abstract]- Full stats 0-0-1
+> > - **Tower** range 47
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.62s
+> >     - **Emission** count 1
+> >     - **Projectile** pierce 2
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Travel** speed 300 · lasts 0.62s
+> >       - **TrackTargetWithinTime** distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
+
+> [!info]- 2 · Caltrops · $450
+> *Throws out spiked caltrops onto the track nearby.*
+> E $385 · H $485 · I $540 · XP 500 · total $1,150
+>
+> **Changes**
+> - new Attack (Caltrops): camo ✓
+> - new Weapon: cooldown 3.9s
+> - new Projectile: pierce 6
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Lifetime: use Round Time yes · lasts 35s
+> - new ClearHitBloons: every 0.001
+> - new ArriveAtTarget: time To Take 0.6
+> - new TargetTrack: max Offset 2
+>
+> > [!abstract]- Full stats 0-0-2
+> > - **Tower** range 47
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.62s
+> >     - **Emission** count 1
+> >     - **Projectile** pierce 2
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Travel** speed 300 · lasts 0.62s
+> >       - **TrackTargetWithinTime** distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
+> > - **Attack (Caltrops)** camo ✓
+> >   - **Weapon** cooldown 3.9s
+> >     - **Projectile** pierce 6
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Lifetime** use Round Time yes · lasts 35s
+> >       - **ClearHitBloons** every 0.001
+> >       - **ArriveAtTarget** time To Take 0.6
+> >   - **TargetTrack** max Offset 2
+
+> [!info]- 3 · Flash Bomb · $2,250
+> *Combination attack! Alternates flash bombs that stun many Bloons and shuriken deal increased damage to stunned targets.*
+> E $1,915 · H $2,430 · I $2,700 · XP 2,500 · total $3,400
+>
+> **Changes**
+> - pierce +2 (2→4)
+> - new DamageModifierForBloonState: bloon State Stun · bloon States Stun · damage Multiplier 1 · damage Additive 4 · must Be Modified yes
+> - new AlternateProjectile: every 4
+> - new Projectile (FlashBomb): max pierce 1 · pierce 1
+> - new Travel: speed 300 · lasts 0.57s
+> - new Projectile (Explosion): pierce 30 · can Collision Be Blocked By Map Los yes
+> - new Damage: damage 3
+> - new Lifetime: lasts 0.1s
+> - new Slow: layers 1 · match Layers With Damage yes · lasts 1.3s
+> - new SlowModifierForTag: tag Moabs · slow Id Stun:Weak · slow Multiplier 1 · reset To Unmodified yes · prevent Mutation yes
+>
+> > [!abstract]- Full stats 0-0-3
+> > - **Tower** range 47
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.62s
+> >     - **Emission** count 1
+> >     - **Projectile** pierce 4
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Travel** speed 300 · lasts 0.62s
+> >       - **TrackTargetWithinTime** distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
+> >       - **DamageModifierForBloonState** bloon State Stun · bloon States Stun · damage Multiplier 1 · damage Additive 4 · must Be Modified yes
+> >     - **AlternateProjectile** every 4
+> >       - **Projectile (FlashBomb)** max pierce 1 · pierce 1
+> >         - **Travel** speed 300 · lasts 0.57s
+> >           - **Projectile (Explosion)** pierce 30 · can Collision Be Blocked By Map Los yes
+> >             - **Damage** damage 3
+> >             - **Lifetime** lasts 0.1s
+> >             - **Slow** layers 1 · match Layers With Damage yes · lasts 1.3s
+> >             - **SlowModifierForTag** tag Moabs · slow Id Stun:Weak · slow Multiplier 1 · reset To Unmodified yes · prevent Mutation yes
+> > - **Attack (Caltrops)** camo ✓
+> >   - **Weapon** cooldown 3.9s
+> >     - **Projectile** pierce 6
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Lifetime** use Round Time yes · lasts 35s
+> >       - **ClearHitBloons** every 0.001
+> >       - **ArriveAtTarget** time To Take 0.6
+> >   - **TargetTrack** max Offset 2
+
+> [!info]- 4 · Sticky Bomb · $5,000
+> *Throws powerful timed charges at MOAB-Class Bloons.*
+> E $4,250 · H $5,400 · I $6,000 · XP 15,500 · total $8,400
+>
+> **Changes**
+> - new DamageModifierForBloonState (stickyBonus): bloon State StickyBomb · bloon States StickyBomb · damage Multiplier 1 · damage Additive 4 · must Be Modified yes
+> - new Attack (StickyBombAttack): camo ✓
+> - new Weapon: cooldown 4.5s
+> - new Projectile: max pierce 1 · pierce 1
+> - new FilterMutatedTarget: mutation Ids StickyBomb
+> - new Travel: speed 300 · lasts 1s
+> - new Applies to bloon: layers 1 · lasts 3s
+> - new Damage over time: damage 450 · every 2.95 · rotate Effect With Bloon yes
+> - new Applies to bloon (StickyBombSplash): layers 1 · lasts 3s
+> - new ProjectileOverTime: every 2.95
+> - new Projectile (StickyBombExplosion): pierce 10
+> - new Damage: damage 100
+> - new Lifetime: lasts 0.05s
+>
+> > [!abstract]- Full stats 0-0-4
+> > - **Tower** range 47
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.62s
+> >     - **Emission** count 1
+> >     - **Projectile** pierce 4
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Travel** speed 300 · lasts 0.62s
+> >       - **TrackTargetWithinTime** distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
+> >       - **DamageModifierForBloonState** bloon State Stun · bloon States Stun · damage Multiplier 1 · damage Additive 4 · must Be Modified yes
+> >       - **DamageModifierForBloonState (stickyBonus)** bloon State StickyBomb · bloon States StickyBomb · damage Multiplier 1 · damage Additive 4 · must Be Modified yes
+> >     - **AlternateProjectile** every 4
+> >       - **Projectile (FlashBomb)** max pierce 1 · pierce 1
+> >         - **Travel** speed 300 · lasts 0.57s
+> >           - **Projectile (Explosion)** pierce 30 · can Collision Be Blocked By Map Los yes
+> >             - **Damage** damage 3
+> >             - **Lifetime** lasts 0.1s
+> >             - **Slow** layers 1 · match Layers With Damage yes · lasts 1.3s
+> >             - **SlowModifierForTag** tag Moabs · slow Id Stun:Weak · slow Multiplier 1 · reset To Unmodified yes · prevent Mutation yes
+> > - **Attack (Caltrops)** camo ✓
+> >   - **Weapon** cooldown 3.9s
+> >     - **Projectile** pierce 6
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Lifetime** use Round Time yes · lasts 35s
+> >       - **ClearHitBloons** every 0.001
+> >       - **ArriveAtTarget** time To Take 0.6
+> >   - **TargetTrack** max Offset 2
+> > - **Attack (StickyBombAttack)** camo ✓
+> >   - **Weapon** cooldown 4.5s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **FilterMutatedTarget** mutation Ids StickyBomb
+> >       - **Travel** speed 300 · lasts 1s
+> >         - **FilterMutatedTarget** mutation Ids StickyBomb
+> >       - **Applies to bloon** layers 1 · lasts 3s
+> >         - **Damage over time** damage 450 · every 2.95 · rotate Effect With Bloon yes
+> >       - **Applies to bloon (StickyBombSplash)** layers 1 · lasts 3s
+> >         - **ProjectileOverTime** every 2.95
+> >           - **Projectile (StickyBombExplosion)** pierce 10
+> >             - **Damage** damage 100
+> >             - **Lifetime** lasts 0.05s
+> >     - **FilterMutatedTarget** mutation Ids StickyBomb
+
+> [!info]- 5 · Master Bomber · $40,000
+> *One Monkey MOAB demolition machine.*
+> E $34,000 · H $43,200 · I $48,000 · XP 37,500 · total $48,400
+>
+> **Changes**
+> - DamageModifierForBloonState: damage Additive +15 (4→19)
+> - DamageModifierForBloonState (stickyBonus): damage Additive +15 (4→19)
+> - damage +7 (3→10)
+> - SlowModifierForTag: lifespan Override 0.325
+> - ~~slow Multiplier 1~~
+> - ~~reset To Unmodified yes~~
+> - ~~prevent Mutation yes~~
+> - damage +4 (1→5)
+> - new Bonus damage (Ceramic): +5 damage vs Ceramic
+> - Attack (StickyBombAttack): range ∞
+> - cooldown -50% (4.5→2.25s)
+> - FilterMutatedTarget: mutation Ids MasterSticky
+> - Damage over time: damage +2550 (450→3000)
+> - new Slow: layers 1 · lasts 1s
+> - damage +500 (100→600)
+>
+> > [!abstract]- Full stats 0-0-5
+> > - **Tower** range 47
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.62s
+> >     - **Emission** count 1
+> >     - **Projectile** pierce 4
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Travel** speed 300 · lasts 0.62s
+> >       - **TrackTargetWithinTime** distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
+> >       - **DamageModifierForBloonState** bloon State Stun · bloon States Stun · damage Multiplier 1 · damage Additive 19 · must Be Modified yes
+> >       - **DamageModifierForBloonState (stickyBonus)** bloon State StickyBomb · bloon States StickyBomb · damage Multiplier 1 · damage Additive 19 · must Be Modified yes
+> >     - **AlternateProjectile** every 4
+> >       - **Projectile (FlashBomb)** max pierce 1 · pierce 1
+> >         - **Travel** speed 300 · lasts 0.57s
+> >           - **Projectile (Explosion)** pierce 30 · can Collision Be Blocked By Map Los yes
+> >             - **Damage** damage 10
+> >             - **Lifetime** lasts 0.1s
+> >             - **Slow** layers 1 · match Layers With Damage yes · lasts 1.3s
+> >             - **SlowModifierForTag** tag Moabs · slow Id Stun:Weak · lifespan Override 0.325
+> > - **Attack (Caltrops)** camo ✓
+> >   - **Weapon** cooldown 3.9s
+> >     - **Projectile** pierce 6
+> >       - **Damage** damage 5 · can't damage Lead, Frozen
+> >       - **Lifetime** use Round Time yes · lasts 35s
+> >       - **ClearHitBloons** every 0.001
+> >       - **ArriveAtTarget** time To Take 0.6
+> >       - **Bonus damage (Ceramic)** +5 damage vs Ceramic
+> >   - **TargetTrack** max Offset 2
+> > - **Attack (StickyBombAttack)** camo ✓ · range ∞
+> >   - **Weapon** cooldown 2.25s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **FilterMutatedTarget** mutation Ids MasterSticky
+> >       - **Travel** speed 300 · lasts 1s
+> >         - **FilterMutatedTarget** mutation Ids MasterSticky
+> >       - **Applies to bloon** layers 1 · lasts 3s
+> >         - **Damage over time** damage 3000 · every 2.95 · rotate Effect With Bloon yes
+> >       - **Slow** layers 1 · lasts 1s
+> >       - **Applies to bloon (StickyBombSplash)** layers 1 · lasts 3s
+> >         - **ProjectileOverTime** every 2.95
+> >           - **Projectile (StickyBombExplosion)** pierce 10
+> >             - **Damage** damage 600
+> >             - **Lifetime** lasts 0.05s
+> >     - **FilterMutatedTarget** mutation Ids MasterSticky
+
 %% col-end %%
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · Double Shot**
-**$900** · E $765 · H $970 · I $1,080
-Total $2,000 · XP to unlock 2,000
-*Throws 2 shurikens at once.*
-%% col-break:68 %%
-**Changes** (300)
-- **Attack › Weapon › Emission**: spread 18° · count 1 → count 2
-- new **Attack › Weapon › RandomAngleOffset**: min Offset -5 · max Offset 5
+## Crosspaths
 
-> [!abstract]- Full stats at 300
-> - **Tower** range 40
-> - **Attack** camo ✓
->   - **Weapon** cooldown 0.434s
->     - **Emission** spread 18° · count 2
->     - **Projectile** pierce 4
->       - **Damage** damage 1 · can't damage Lead, Frozen
->       - **Travel** speed 300 · lasts 0.62s
->     - **RandomAngleOffset** min Offset -5 · max Offset 5
-%% col-end %%
+What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · Bloonjitsu**
-**$2,750** · E $2,340 · H $2,970 · I $3,300
-Total $4,750 · XP to unlock 16,000
-*Throws 5 shurikens at once!*
-%% col-break:68 %%
-**Changes** (400)
-- **Attack › Weapon › Emission**: spread 18° → spread 45° · count 2 → count 5
+### Path 1 · Ninja Discipline → Sharp Shurikens → Double Shot → Bloonjitsu → Grandmaster Ninja
 
-> [!abstract]- Full stats at 400
-> - **Tower** range 40
-> - **Attack** camo ✓
->   - **Weapon** cooldown 0.434s
->     - **Emission** spread 45° · count 5
->     - **Projectile** pierce 4
->       - **Damage** damage 1 · can't damage Lead, Frozen
->       - **Travel** speed 300 · lasts 0.62s
->     - **RandomAngleOffset** min Offset -5 · max Offset 5
-%% col-end %%
+| Tier | + Distraction (x-1-0) | + Counter-Espionage (x-2-0) | + Seeking Shuriken (x-0-1) | + Caltrops (x-0-2) |
+|---|---|---|---|---|
+| **1** Ninja Discipline | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1 | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes<br>Bonus damage (Camo): +2 damage vs Camo | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48 | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48<br>new Attack (Caltrops): camo ✓<br>new Weapon: cooldown 2.73s<br>new Projectile: pierce 6<br>*… +5 more, see below* |
+| **2** Sharp Shurikens | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1 | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes<br>Bonus damage (Camo): +2 damage vs Camo | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48 | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48<br>new Attack (Caltrops): camo ✓<br>new Weapon: cooldown 2.73s<br>new Projectile: pierce 6<br>*… +5 more, see below* |
+| **3** Double Shot | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1 | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes<br>Bonus damage (Camo): +2 damage vs Camo | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48 | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48<br>new Attack (Caltrops): camo ✓<br>new Weapon: cooldown 2.73s<br>new Projectile: pierce 6<br>*… +5 more, see below* |
+| **4** Bloonjitsu | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1 | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes<br>Bonus damage (Camo): +2 damage vs Camo | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48 | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48<br>new Attack (Caltrops): camo ✓<br>new Weapon: cooldown 2.73s<br>new Projectile: pierce 6<br>*… +5 more, see below* |
+| **5** Grandmaster Ninja | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1 | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes<br>Bonus damage (Camo): +4 damage vs Camo | range +7 (50→57)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48 | range +7 (50→57)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48<br>new Attack (Caltrops): camo ✓<br>new Weapon: cooldown 2.73s<br>new Projectile: pierce 6<br>*… +5 more, see below* |
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · Grandmaster Ninja**
-**$35,000** · E $29,750 · H $37,800 · I $42,000
-Total $39,750 · XP to unlock 50,000
-*Throws incredibly fast, 8 shurikens per shot!*
-%% col-break:68 %%
-**Changes** (500)
-- **Tower**: range 40 → range 50
-- **Attack › Weapon**: cooldown 0.434s → cooldown 0.217s
-- **Attack › Weapon › Emission**: spread 45° → spread 72° · count 5 → count 8
-- **Attack › Weapon › Projectile › Damage**: damage 1 → damage 2
+> [!abstract]- All changes of the long crosspaths · path 1
+> **1-0-2** vs 1-0-0
+> - range +7 (40→47)
+> - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
+> - new Attack (Caltrops): camo ✓
+> - new Weapon: cooldown 2.73s
+> - new Projectile: pierce 6
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Lifetime: use Round Time yes · lasts 35s
+> - new ClearHitBloons: every 0.001
+> - new ArriveAtTarget: time To Take 0.6
+> - new TargetTrack: max Offset 2
+>
+> **2-0-2** vs 2-0-0
+> - range +7 (40→47)
+> - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
+> - new Attack (Caltrops): camo ✓
+> - new Weapon: cooldown 2.73s
+> - new Projectile: pierce 6
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Lifetime: use Round Time yes · lasts 35s
+> - new ClearHitBloons: every 0.001
+> - new ArriveAtTarget: time To Take 0.6
+> - new TargetTrack: max Offset 2
+>
+> **3-0-2** vs 3-0-0
+> - range +7 (40→47)
+> - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
+> - new Attack (Caltrops): camo ✓
+> - new Weapon: cooldown 2.73s
+> - new Projectile: pierce 6
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Lifetime: use Round Time yes · lasts 35s
+> - new ClearHitBloons: every 0.001
+> - new ArriveAtTarget: time To Take 0.6
+> - new TargetTrack: max Offset 2
+>
+> **4-0-2** vs 4-0-0
+> - range +7 (40→47)
+> - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
+> - new Attack (Caltrops): camo ✓
+> - new Weapon: cooldown 2.73s
+> - new Projectile: pierce 6
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Lifetime: use Round Time yes · lasts 35s
+> - new ClearHitBloons: every 0.001
+> - new ArriveAtTarget: time To Take 0.6
+> - new TargetTrack: max Offset 2
+>
+> **5-0-2** vs 5-0-0
+> - range +7 (50→57)
+> - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
+> - new Attack (Caltrops): camo ✓
+> - new Weapon: cooldown 2.73s
+> - new Projectile: pierce 6
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Lifetime: use Round Time yes · lasts 35s
+> - new ClearHitBloons: every 0.001
+> - new ArriveAtTarget: time To Take 0.6
+> - new TargetTrack: max Offset 2
 
-> [!abstract]- Full stats at 500
-> - **Tower** range 50
-> - **Attack** camo ✓
->   - **Weapon** cooldown 0.217s
->     - **Emission** spread 72° · count 8
->     - **Projectile** pierce 4
->       - **Damage** damage 2 · can't damage Lead, Frozen
->       - **Travel** speed 300 · lasts 0.62s
->     - **RandomAngleOffset** min Offset -5 · max Offset 5
-%% col-end %%
+### Path 2 · Distraction → Counter-Espionage → Shinobi Tactics → Bloon Sabotage → Grand Saboteur
 
-## Path 2
+| Tier | + Ninja Discipline (1-x-0) | + Sharp Shurikens (2-x-0) | + Seeking Shuriken (0-x-1) | + Caltrops (0-x-2) |
+|---|---|---|---|---|
+| **1** Distraction | cooldown -30% (0.62→0.434s) | cooldown -30% (0.62→0.434s)<br>pierce +2 (2→4) | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48 | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48<br>new Attack (Caltrops): camo ✓<br>new Weapon: cooldown 3.9s<br>new Projectile: pierce 6<br>*… +6 more, see below* |
+| **2** Counter-Espionage | cooldown -30% (0.62→0.434s) | cooldown -30% (0.62→0.434s)<br>pierce +2 (2→4) | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48 | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48<br>new Attack (Caltrops): camo ✓<br>new Weapon: cooldown 3.9s<br>new Projectile: pierce 6<br>*… +8 more, see below* |
+| **3** Shinobi Tactics | cooldown -30% (0.62→0.434s) | cooldown -30% (0.62→0.434s)<br>pierce +2 (2→4) | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48 | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48<br>new Attack (Caltrops): camo ✓<br>new Weapon: cooldown 3.9s<br>new Projectile: pierce 6<br>*… +8 more, see below* |
+| **4** Bloon Sabotage | cooldown -30% (0.62→0.434s) | cooldown -30% (0.62→0.434s)<br>pierce +2 (2→4) | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48 | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48<br>new Attack (Caltrops): camo ✓<br>new Weapon: cooldown 3.9s<br>new Projectile: pierce 6<br>*… +8 more, see below* |
+| **5** Grand Saboteur | cooldown -30% (0.62→0.434s) | cooldown -30% (0.62→0.434s)<br>pierce +2 (2→4) | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48 | range +7 (40→47)<br>new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48<br>new Attack (Caltrops): camo ✓<br>new Weapon: cooldown 3.9s<br>new Projectile: pierce 6<br>*… +8 more, see below* |
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Distraction**
-**$250** · E $215 · H $270 · I $300
-Total $650 · XP to unlock 200
-*Some Bloons will become distracted and move backwards.*
-%% col-break:68 %%
-**Changes** (010)
-- new **Attack › Weapon › Projectile › Wind**: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
-%% col-end %%
+> [!abstract]- All changes of the long crosspaths · path 2
+> **0-1-2** vs 0-1-0
+> - range +7 (40→47)
+> - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
+> - new Attack (Caltrops): camo ✓
+> - new Weapon: cooldown 3.9s
+> - new Projectile: pierce 6
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Lifetime: use Round Time yes · lasts 35s
+> - new ClearHitBloons: every 0.001
+> - new ArriveAtTarget: time To Take 0.6
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> - new TargetTrack: max Offset 2
+>
+> **0-2-2** vs 0-2-0
+> - range +7 (40→47)
+> - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
+> - new Attack (Caltrops): camo ✓
+> - new Weapon: cooldown 3.9s
+> - new Projectile: pierce 6
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Lifetime: use Round Time yes · lasts 35s
+> - new ClearHitBloons: every 0.001
+> - new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes
+> - new ArriveAtTarget: time To Take 0.6
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> - new Bonus damage (Camo): +2 damage vs Camo
+> - new TargetTrack: max Offset 2
+>
+> **0-3-2** vs 0-3-0
+> - range +7 (40→47)
+> - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
+> - new Attack (Caltrops): camo ✓
+> - new Weapon: cooldown 3.9s
+> - new Projectile: pierce 6
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Lifetime: use Round Time yes · lasts 35s
+> - new ClearHitBloons: every 0.001
+> - new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes
+> - new ArriveAtTarget: time To Take 0.6
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> - new Bonus damage (Camo): +2 damage vs Camo
+> - new TargetTrack: max Offset 2
+>
+> **0-4-2** vs 0-4-0
+> - range +7 (40→47)
+> - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
+> - new Attack (Caltrops): camo ✓
+> - new Weapon: cooldown 3.9s
+> - new Projectile: pierce 6
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Lifetime: use Round Time yes · lasts 35s
+> - new ClearHitBloons: every 0.001
+> - new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes
+> - new ArriveAtTarget: time To Take 0.6
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> - new Bonus damage (Camo): +2 damage vs Camo
+> - new TargetTrack: max Offset 2
+>
+> **0-5-2** vs 0-5-0
+> - range +7 (40→47)
+> - new TrackTargetWithinTime: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
+> - new Attack (Caltrops): camo ✓
+> - new Weapon: cooldown 3.9s
+> - new Projectile: pierce 6
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Lifetime: use Round Time yes · lasts 35s
+> - new ClearHitBloons: every 0.001
+> - new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes
+> - new ArriveAtTarget: time To Take 0.6
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> - new Bonus damage (Camo): +2 damage vs Camo
+> - new TargetTrack: max Offset 2
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · Counter-Espionage**
-**$400** · E $340 · H $430 · I $480
-Total $1,050 · XP to unlock 600
-*Ninja attacks can strip camo from Bloons they damage.*
-%% col-break:68 %%
-**Changes** (020)
-- new **Attack › Weapon › Projectile › RemoveBloonModifiers**: cleanse Camo yes · cleanse Only If Damaged yes
-- **Attack › Weapon › Projectile › Bonus damage (Camo)**: +2 damage vs Camo
-%% col-end %%
+### Path 3 · Seeking Shuriken → Caltrops → Flash Bomb → Sticky Bomb → Master Bomber
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · Shinobi Tactics**
-**$1,200** · E $1,020 · H $1,295 · I $1,440
-Total $2,250 · XP to unlock 2,000
-*Increases attack speed and pierce of nearby Ninjas. Stacks 20 times.*
-%% col-break:68 %%
-**Changes** (030)
-- new **SupportShinobiTactics**: max Stack Size 20 · max Stacks 20 · multiplier 0.92
-- new **SupportShinobiTactics › FilterInBaseTowerId**: base Ids NinjaMonkey
+| Tier | + Ninja Discipline (1-0-x) | + Sharp Shurikens (2-0-x) | + Distraction (0-1-x) | + Counter-Espionage (0-2-x) |
+|---|---|---|---|---|
+| **1** Seeking Shuriken | cooldown -30% (0.62→0.434s) | cooldown -30% (0.62→0.434s)<br>pierce +2 (2→4) | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1 | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes<br>Bonus damage (Camo): +2 damage vs Camo |
+| **2** Caltrops | cooldown -30% (0.62→0.434s)<br>cooldown -30% (3.9→2.73s) | cooldown -30% (0.62→0.434s)<br>pierce +2 (2→4)<br>cooldown -30% (3.9→2.73s) | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1 | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes<br>Bonus damage (Camo): +2 damage vs Camo<br>new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1 |
+| **3** Flash Bomb | cooldown -30% (0.62→0.434s)<br>cooldown -30% (3.9→2.73s) | cooldown -30% (0.62→0.434s)<br>pierce +2 (4→6)<br>cooldown -30% (3.9→2.73s) | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new Wind: distance Min 100 · distance Max 150 · chance 0.3 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1 | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes<br>Bonus damage (Camo): +2 damage vs Camo<br>new Wind: distance Min 100 · distance Max 150 · chance 0.3 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>Bonus damage (Camo): +4 damage vs Camo<br>new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1 |
+| **4** Sticky Bomb | cooldown -30% (0.62→0.434s)<br>cooldown -30% (3.9→2.73s)<br>cooldown -30% (4.5→3.15s) | cooldown -30% (0.62→0.434s)<br>pierce +2 (4→6)<br>cooldown -30% (3.9→2.73s)<br>cooldown -30% (4.5→3.15s) | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new Wind: distance Min 100 · distance Max 150 · chance 0.3 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new Wind: distance Min 100 · distance Max 150 · chance 0.15 · speed Multiplier 1 | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes<br>Bonus damage (Camo): +2 damage vs Camo<br>new Wind: distance Min 100 · distance Max 150 · chance 0.3 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>Bonus damage (Camo): +4 damage vs Camo<br>*… +2 more, see below* |
+| **5** Master Bomber | cooldown -30% (0.62→0.434s)<br>cooldown -30% (3.9→2.73s)<br>cooldown -30% (2.25→1.575s) | cooldown -30% (0.62→0.434s)<br>pierce +2 (4→6)<br>cooldown -30% (3.9→2.73s)<br>cooldown -30% (2.25→1.575s) | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new Wind: distance Min 100 · distance Max 150 · chance 0.3 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new Wind: distance Min 100 · distance Max 150 · chance 0.15 · speed Multiplier 1 | new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes<br>Bonus damage (Camo): +2 damage vs Camo<br>new Wind: distance Min 100 · distance Max 150 · chance 0.3 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1<br>Bonus damage (Camo): +4 damage vs Camo<br>*… +2 more, see below* |
 
-> [!abstract]- Full stats at 030
-> - **Tower** range 40
-> - **Attack** camo ✓
->   - **Weapon** cooldown 0.62s
->     - **Emission** count 1
->     - **Projectile** pierce 2
->       - **Damage** damage 1 · can't damage Lead, Frozen
->       - **Travel** speed 300 · lasts 0.62s
->       - **Wind** distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
->       - **RemoveBloonModifiers** cleanse Camo yes · cleanse Only If Damaged yes
->       - **Bonus damage (Camo)** +2 damage vs Camo
-> - **SupportShinobiTactics** max Stack Size 20 · max Stacks 20 · multiplier 0.92
->   - **FilterInBaseTowerId** base Ids NinjaMonkey
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · Bloon Sabotage**
-**$5,200** · E $4,420 · H $5,615 · I $6,240
-Total $7,450 · XP to unlock 14,000
-*Sabotage ability: Lasts 15 seconds. During the sabotage, all Bloons move at half speed.*
-%% col-break:68 %%
-**Changes** (040)
-- new **Ability (Sabotage)**: cooldown 60s
-- new **Ability (Sabotage) › Activates attack › Attack**: camo ✓ · range 999 · attack Through Walls yes
-- new **Ability (Sabotage) › Activates attack › Attack › Weapon**: fire Between Rounds yes · cooldown 99999s
-- new **Ability (Sabotage) › Activates attack › Attack › Weapon › Projectile**: pierce ∞
-- new **Ability (Sabotage) › Activates attack › Attack › Weapon › Projectile › Lifetime**: rounds ∞ · use Round Time yes · lasts 15s
-- new **Ability (Sabotage) › Activates attack › Attack › Weapon › Projectile › SlowMinusAbilityDuration**: layers ∞ · lasts 15s · multiplier 0.5 · ability Id Sabotage
-- new **Ability (Sabotage) › Activates attack › Attack › Weapon › Projectile › SlowModifierForTag**: tag Bad · slow Id Sabotage · slow Multiplier 1 · reset To Unmodified yes
-- new **Ability (Sabotage) › Activates attack › Attack › Weapon › Projectile › SlowModifierForTag (Miniboss)**: tag Miniboss · slow Id Sabotage · slow Multiplier 1 · reset To Unmodified yes
-
-> [!abstract]- Full stats at 040
-> - **Tower** range 40
-> - **Attack** camo ✓
->   - **Weapon** cooldown 0.62s
->     - **Emission** count 1
->     - **Projectile** pierce 2
->       - **Damage** damage 1 · can't damage Lead, Frozen
->       - **Travel** speed 300 · lasts 0.62s
->       - **Wind** distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
->       - **RemoveBloonModifiers** cleanse Camo yes · cleanse Only If Damaged yes
->       - **Bonus damage (Camo)** +2 damage vs Camo
-> - **SupportShinobiTactics** max Stack Size 20 · max Stacks 20 · multiplier 0.92
->   - **FilterInBaseTowerId** base Ids NinjaMonkey
-> - **Ability (Sabotage)** cooldown 60s
->     - **Attack** camo ✓ · range 999 · attack Through Walls yes
->       - **Weapon** fire Between Rounds yes · cooldown 99999s
->         - **Projectile** pierce ∞
->           - **Lifetime** rounds ∞ · use Round Time yes · lasts 15s
->           - **SlowMinusAbilityDuration** layers ∞ · lasts 15s · multiplier 0.5 · ability Id Sabotage
->           - **SlowModifierForTag** tag Bad · slow Id Sabotage · slow Multiplier 1 · reset To Unmodified yes
->           - **SlowModifierForTag (Miniboss)** tag Miniboss · slow Id Sabotage · slow Multiplier 1 · reset To Unmodified yes
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · Grand Saboteur**
-**$22,000** · E $18,700 · H $23,760 · I $26,400
-Total $29,450 · XP to unlock 35,000
-*Ability duration is longer and buffs Shinobi while active, and MOAB-Class Bloons spawn with less health during the sabotage.*
-%% col-break:68 %%
-**Changes** (050)
-- new **Ability (Grand Sabotage)**: cooldown 60s
-- new **Ability (Grand Sabotage) › Activates attack › Attack**: camo ✓ · range 999 · attack Through Walls yes
-- new **Ability (Grand Sabotage) › Activates attack › Attack › Weapon**: fire Between Rounds yes · cooldown 99999s
-- new **Ability (Grand Sabotage) › Activates attack › Attack › Weapon › Projectile**: pierce ∞ · ignore Non Targetable yes
-- new **Ability (Grand Sabotage) › Activates attack › Attack › Weapon › Projectile › FilterMutatedTarget**: mutation Ids Sabotage
-- new **Ability (Grand Sabotage) › Activates attack › Attack › Weapon › Projectile › FilterWithTags**: inclusive yes
-- new **Ability (Grand Sabotage) › Activates attack › Attack › Weapon › Projectile › Lifetime**: rounds ∞ · use Round Time yes · lasts 30s
-- new **Ability (Grand Sabotage) › Activates attack › Attack › Weapon › Projectile › Filter › FilterMutatedTarget**: mutation Ids Sabotage
-- new **Ability (Grand Sabotage) › Activates attack › Attack › Weapon › Projectile › Filter › FilterWithTags**: inclusive yes
-- new **Ability (Grand Sabotage) › Activates attack › Attack › Weapon › Projectile › DamagePercentOfMax**: percent 0.25 · damage Bloons Offscreen Only yes
-- new **Ability (Grand Sabotage) › Activates attack › Attack › Weapon › Projectile › SlowMinusAbilityDuration**: layers ∞ · lasts 30s · multiplier 0.5 · ability Id Grand Sabotage
-- new **Ability (Grand Sabotage) › Activates attack › Attack › Weapon › Projectile › SlowModifierForTag**: tag Bad · slow Id Sabotage · slow Multiplier 1 · reset To Unmodified yes
-- new **Ability (Grand Sabotage) › Activates attack › Attack › Weapon › Projectile › SlowModifierForTag (Miniboss)**: tag Miniboss · slow Id Sabotage · slow Multiplier 1 · reset To Unmodified yes
-- new **Ability (Grand Sabotage) › ActivateRangeSupportZone**: additive 10 · range ∞ · max Num Towers Modified ∞ · can Affect This Tower yes · lasts 30s
-- new **Ability (Grand Sabotage) › ActivateRangeSupportZone › FilterInBaseTowerId**: base Ids NinjaMonkey
-- new **Ability (Grand Sabotage) › ActivateRangeSupportZone › FilterInTowerTiers**: path1 Max Tier 2 · path2 Min Tier 3 · path2 Max Tier 5 · path3 Max Tier 2
-- new **Ability (Grand Sabotage) › ActivateDamageModifierSupportZone**: range ∞ · max Num Towers Modified ∞ · can Affect This Tower yes · lasts 30s
-- new **Ability (Grand Sabotage) › ActivateDamageModifierSupportZone › Bonus damage**: +2 damage vs Moabs
-- new **Ability (Grand Sabotage) › ActivateDamageModifierSupportZone › FilterInBaseTowerId**: base Ids NinjaMonkey
-- new **Ability (Grand Sabotage) › ActivateDamageModifierSupportZone › FilterInTowerTiers**: path1 Max Tier 2 · path2 Min Tier 3 · path2 Max Tier 5 · path3 Max Tier 2
-- removed **Ability (Sabotage)**
-- removed **Ability (Sabotage) › Activates attack › Attack**
-- removed **Ability (Sabotage) › Activates attack › Attack › Weapon**
-- removed **Ability (Sabotage) › Activates attack › Attack › Weapon › Projectile**
-- removed **Ability (Sabotage) › Activates attack › Attack › Weapon › Projectile › Lifetime**
-- removed **Ability (Sabotage) › Activates attack › Attack › Weapon › Projectile › SlowMinusAbilityDuration**
-- removed **Ability (Sabotage) › Activates attack › Attack › Weapon › Projectile › SlowModifierForTag**
-- removed **Ability (Sabotage) › Activates attack › Attack › Weapon › Projectile › SlowModifierForTag (Miniboss)**
-
-> [!abstract]- Full stats at 050
-> - **Tower** range 40
-> - **Attack** camo ✓
->   - **Weapon** cooldown 0.62s
->     - **Emission** count 1
->     - **Projectile** pierce 2
->       - **Damage** damage 1 · can't damage Lead, Frozen
->       - **Travel** speed 300 · lasts 0.62s
->       - **Wind** distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
->       - **RemoveBloonModifiers** cleanse Camo yes · cleanse Only If Damaged yes
->       - **Bonus damage (Camo)** +2 damage vs Camo
-> - **SupportShinobiTactics** max Stack Size 20 · max Stacks 20 · multiplier 0.92
->   - **FilterInBaseTowerId** base Ids NinjaMonkey
-> - **Ability (Grand Sabotage)** cooldown 60s
->     - **Attack** camo ✓ · range 999 · attack Through Walls yes
->       - **Weapon** fire Between Rounds yes · cooldown 99999s
->         - **Projectile** pierce ∞ · ignore Non Targetable yes
->           - **FilterMutatedTarget** mutation Ids Sabotage
->           - **FilterWithTags** inclusive yes
->           - **Lifetime** rounds ∞ · use Round Time yes · lasts 30s
->             - **FilterMutatedTarget** mutation Ids Sabotage
->             - **FilterWithTags** inclusive yes
->           - **DamagePercentOfMax** percent 0.25 · damage Bloons Offscreen Only yes
->           - **SlowMinusAbilityDuration** layers ∞ · lasts 30s · multiplier 0.5 · ability Id Grand Sabotage
->           - **SlowModifierForTag** tag Bad · slow Id Sabotage · slow Multiplier 1 · reset To Unmodified yes
->           - **SlowModifierForTag (Miniboss)** tag Miniboss · slow Id Sabotage · slow Multiplier 1 · reset To Unmodified yes
->   - **ActivateRangeSupportZone** additive 10 · range ∞ · max Num Towers Modified ∞ · can Affect This Tower yes · lasts 30s
->     - **FilterInBaseTowerId** base Ids NinjaMonkey
->     - **FilterInTowerTiers** path1 Max Tier 2 · path2 Min Tier 3 · path2 Max Tier 5 · path3 Max Tier 2
->   - **ActivateDamageModifierSupportZone** range ∞ · max Num Towers Modified ∞ · can Affect This Tower yes · lasts 30s
->     - **Bonus damage** +2 damage vs Moabs
->     - **FilterInBaseTowerId** base Ids NinjaMonkey
->     - **FilterInTowerTiers** path1 Max Tier 2 · path2 Min Tier 3 · path2 Max Tier 5 · path3 Max Tier 2
-%% col-end %%
-
-## Path 3
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Seeking Shuriken**
-**$300** · E $255 · H $325 · I $360
-Total $700 · XP to unlock 140
-*Increases attack range and shurikens will seek out and pop Bloons automatically.*
-%% col-break:68 %%
-**Changes** (001)
-- **Tower**: range 40 → range 47
-- new **Attack › Weapon › Projectile › TrackTargetWithinTime**: distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · Caltrops**
-**$450** · E $385 · H $485 · I $540
-Total $1,150 · XP to unlock 500
-*Throws out spiked caltrops onto the track nearby.*
-%% col-break:68 %%
-**Changes** (002)
-- new **Attack (Caltrops)**: camo ✓
-- new **Attack (Caltrops) › Weapon**: cooldown 3.9s
-- new **Attack (Caltrops) › Weapon › Projectile**: pierce 6
-- new **Attack (Caltrops) › Weapon › Projectile › Damage**: damage 1 · can't damage Lead, Frozen
-- new **Attack (Caltrops) › Weapon › Projectile › Lifetime**: use Round Time yes · lasts 35s
-- new **Attack (Caltrops) › Weapon › Projectile › ClearHitBloons**: every 0.001
-- new **Attack (Caltrops) › Weapon › Projectile › ArriveAtTarget**: time To Take 0.6
-- new **Attack (Caltrops) › TargetTrack**: max Offset 2
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · Flash Bomb**
-**$2,250** · E $1,915 · H $2,430 · I $2,700
-Total $3,400 · XP to unlock 2,500
-*Combination attack! Alternates flash bombs that stun many Bloons and shuriken deal increased damage to stunned targets.*
-%% col-break:68 %%
-**Changes** (003)
-- **Attack › Weapon › Projectile**: pierce 2 → pierce 4
-- new **Attack › Weapon › Projectile › DamageModifierForBloonState**: bloon State Stun · bloon States Stun · damage Multiplier 1 · damage Additive 4 · must Be Modified yes
-- new **Attack › Weapon › AlternateProjectile**: every 4
-- new **Attack › Weapon › AlternateProjectile › Projectile (FlashBomb)**: max pierce 1 · pierce 1
-- new **Attack › Weapon › AlternateProjectile › Projectile (FlashBomb) › Travel**: speed 300 · lasts 0.57s
-- new **Attack › Weapon › AlternateProjectile › Projectile (FlashBomb) › On hit › Projectile (Explosion)**: pierce 30 · can Collision Be Blocked By Map Los yes
-- new **Attack › Weapon › AlternateProjectile › Projectile (FlashBomb) › On hit › Projectile (Explosion) › Damage**: damage 3
-- new **Attack › Weapon › AlternateProjectile › Projectile (FlashBomb) › On hit › Projectile (Explosion) › Lifetime**: lasts 0.1s
-- new **Attack › Weapon › AlternateProjectile › Projectile (FlashBomb) › On hit › Projectile (Explosion) › Slow**: layers 1 · match Layers With Damage yes · lasts 1.3s
-- new **Attack › Weapon › AlternateProjectile › Projectile (FlashBomb) › On hit › Projectile (Explosion) › SlowModifierForTag**: tag Moabs · slow Id Stun:Weak · slow Multiplier 1 · reset To Unmodified yes · prevent Mutation yes
-
-> [!abstract]- Full stats at 003
-> - **Tower** range 47
-> - **Attack** camo ✓
->   - **Weapon** cooldown 0.62s
->     - **Emission** count 1
->     - **Projectile** pierce 4
->       - **Damage** damage 1 · can't damage Lead, Frozen
->       - **Travel** speed 300 · lasts 0.62s
->       - **TrackTargetWithinTime** distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
->       - **DamageModifierForBloonState** bloon State Stun · bloon States Stun · damage Multiplier 1 · damage Additive 4 · must Be Modified yes
->     - **AlternateProjectile** every 4
->       - **Projectile (FlashBomb)** max pierce 1 · pierce 1
->         - **Travel** speed 300 · lasts 0.57s
->           - **Projectile (Explosion)** pierce 30 · can Collision Be Blocked By Map Los yes
->             - **Damage** damage 3
->             - **Lifetime** lasts 0.1s
->             - **Slow** layers 1 · match Layers With Damage yes · lasts 1.3s
->             - **SlowModifierForTag** tag Moabs · slow Id Stun:Weak · slow Multiplier 1 · reset To Unmodified yes · prevent Mutation yes
-> - **Attack (Caltrops)** camo ✓
->   - **Weapon** cooldown 3.9s
->     - **Projectile** pierce 6
->       - **Damage** damage 1 · can't damage Lead, Frozen
->       - **Lifetime** use Round Time yes · lasts 35s
->       - **ClearHitBloons** every 0.001
->       - **ArriveAtTarget** time To Take 0.6
->   - **TargetTrack** max Offset 2
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · Sticky Bomb**
-**$5,000** · E $4,250 · H $5,400 · I $6,000
-Total $8,400 · XP to unlock 15,500
-*Throws powerful timed charges at MOAB-Class Bloons.*
-%% col-break:68 %%
-**Changes** (004)
-- new **Attack › Weapon › Projectile › DamageModifierForBloonState (stickyBonus)**: bloon State StickyBomb · bloon States StickyBomb · damage Multiplier 1 · damage Additive 4 · must Be Modified yes
-- new **Attack (StickyBombAttack)**: camo ✓
-- new **Attack (StickyBombAttack) › Weapon**: cooldown 4.5s
-- new **Attack (StickyBombAttack) › Weapon › Projectile**: max pierce 1 · pierce 1
-- new **Attack (StickyBombAttack) › Weapon › Projectile › FilterMutatedTarget**: mutation Ids StickyBomb
-- new **Attack (StickyBombAttack) › Weapon › Projectile › Travel**: speed 300 · lasts 1s
-- new **Attack (StickyBombAttack) › Weapon › Projectile › Filter › FilterMutatedTarget**: mutation Ids StickyBomb
-- new **Attack (StickyBombAttack) › Weapon › Projectile › Applies to bloon**: layers 1 · lasts 3s
-- new **Attack (StickyBombAttack) › Weapon › Projectile › Applies to bloon › Damage over time**: damage 450 · every 2.95 · rotate Effect With Bloon yes
-- new **Attack (StickyBombAttack) › Weapon › Projectile › Applies to bloon (StickyBombSplash)**: layers 1 · lasts 3s
-- new **Attack (StickyBombAttack) › Weapon › Projectile › Applies to bloon (StickyBombSplash) › ProjectileOverTime**: every 2.95
-- new **Attack (StickyBombAttack) › Weapon › Projectile › Applies to bloon (StickyBombSplash) › ProjectileOverTime › Projectile (StickyBombExplosion)**: pierce 10
-- new **Attack (StickyBombAttack) › Weapon › Projectile › Applies to bloon (StickyBombSplash) › ProjectileOverTime › Projectile (StickyBombExplosion) › Damage**: damage 100
-- new **Attack (StickyBombAttack) › Weapon › Projectile › Applies to bloon (StickyBombSplash) › ProjectileOverTime › Projectile (StickyBombExplosion) › Lifetime**: lasts 0.05s
-- new **Attack (StickyBombAttack) › Filter › FilterMutatedTarget**: mutation Ids StickyBomb
-
-> [!abstract]- Full stats at 004
-> - **Tower** range 47
-> - **Attack** camo ✓
->   - **Weapon** cooldown 0.62s
->     - **Emission** count 1
->     - **Projectile** pierce 4
->       - **Damage** damage 1 · can't damage Lead, Frozen
->       - **Travel** speed 300 · lasts 0.62s
->       - **TrackTargetWithinTime** distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
->       - **DamageModifierForBloonState** bloon State Stun · bloon States Stun · damage Multiplier 1 · damage Additive 4 · must Be Modified yes
->       - **DamageModifierForBloonState (stickyBonus)** bloon State StickyBomb · bloon States StickyBomb · damage Multiplier 1 · damage Additive 4 · must Be Modified yes
->     - **AlternateProjectile** every 4
->       - **Projectile (FlashBomb)** max pierce 1 · pierce 1
->         - **Travel** speed 300 · lasts 0.57s
->           - **Projectile (Explosion)** pierce 30 · can Collision Be Blocked By Map Los yes
->             - **Damage** damage 3
->             - **Lifetime** lasts 0.1s
->             - **Slow** layers 1 · match Layers With Damage yes · lasts 1.3s
->             - **SlowModifierForTag** tag Moabs · slow Id Stun:Weak · slow Multiplier 1 · reset To Unmodified yes · prevent Mutation yes
-> - **Attack (Caltrops)** camo ✓
->   - **Weapon** cooldown 3.9s
->     - **Projectile** pierce 6
->       - **Damage** damage 1 · can't damage Lead, Frozen
->       - **Lifetime** use Round Time yes · lasts 35s
->       - **ClearHitBloons** every 0.001
->       - **ArriveAtTarget** time To Take 0.6
->   - **TargetTrack** max Offset 2
-> - **Attack (StickyBombAttack)** camo ✓
->   - **Weapon** cooldown 4.5s
->     - **Projectile** max pierce 1 · pierce 1
->       - **FilterMutatedTarget** mutation Ids StickyBomb
->       - **Travel** speed 300 · lasts 1s
->         - **FilterMutatedTarget** mutation Ids StickyBomb
->       - **Applies to bloon** layers 1 · lasts 3s
->         - **Damage over time** damage 450 · every 2.95 · rotate Effect With Bloon yes
->       - **Applies to bloon (StickyBombSplash)** layers 1 · lasts 3s
->         - **ProjectileOverTime** every 2.95
->           - **Projectile (StickyBombExplosion)** pierce 10
->             - **Damage** damage 100
->             - **Lifetime** lasts 0.05s
->     - **FilterMutatedTarget** mutation Ids StickyBomb
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · Master Bomber**
-**$40,000** · E $34,000 · H $43,200 · I $48,000
-Total $48,400 · XP to unlock 37,500
-*One Monkey MOAB demolition machine.*
-%% col-break:68 %%
-**Changes** (005)
-- **Attack › Weapon › Projectile › DamageModifierForBloonState**: damage Additive 4 → damage Additive 19
-- **Attack › Weapon › Projectile › DamageModifierForBloonState (stickyBonus)**: damage Additive 4 → damage Additive 19
-- **Attack › Weapon › AlternateProjectile › Projectile (FlashBomb) › On hit › Projectile (Explosion) › Damage**: damage 3 → damage 10
-- **Attack › Weapon › AlternateProjectile › Projectile (FlashBomb) › On hit › Projectile (Explosion) › SlowModifierForTag**: lifespan Override 0.325 · ~~slow Multiplier 1~~ · ~~reset To Unmodified yes~~ · ~~prevent Mutation yes~~
-- **Attack (Caltrops) › Weapon › Projectile › Damage**: damage 1 → damage 5
-- new **Attack (Caltrops) › Weapon › Projectile › Bonus damage (Ceramic)**: +5 damage vs Ceramic
-- **Attack (StickyBombAttack)**: range ∞
-- **Attack (StickyBombAttack) › Weapon**: cooldown 4.5s → cooldown 2.25s
-- **Attack (StickyBombAttack) › Weapon › Projectile › FilterMutatedTarget**: mutation Ids StickyBomb → mutation Ids MasterSticky
-- **Attack (StickyBombAttack) › Weapon › Projectile › Filter › FilterMutatedTarget**: mutation Ids StickyBomb → mutation Ids MasterSticky
-- **Attack (StickyBombAttack) › Weapon › Projectile › Applies to bloon › Damage over time**: damage 450 → damage 3000
-- new **Attack (StickyBombAttack) › Weapon › Projectile › Slow**: layers 1 · lasts 1s
-- **Attack (StickyBombAttack) › Weapon › Projectile › Applies to bloon (StickyBombSplash) › ProjectileOverTime › Projectile (StickyBombExplosion) › Damage**: damage 100 → damage 600
-- **Attack (StickyBombAttack) › Filter › FilterMutatedTarget**: mutation Ids StickyBomb → mutation Ids MasterSticky
-
-> [!abstract]- Full stats at 005
-> - **Tower** range 47
-> - **Attack** camo ✓
->   - **Weapon** cooldown 0.62s
->     - **Emission** count 1
->     - **Projectile** pierce 4
->       - **Damage** damage 1 · can't damage Lead, Frozen
->       - **Travel** speed 300 · lasts 0.62s
->       - **TrackTargetWithinTime** distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
->       - **DamageModifierForBloonState** bloon State Stun · bloon States Stun · damage Multiplier 1 · damage Additive 19 · must Be Modified yes
->       - **DamageModifierForBloonState (stickyBonus)** bloon State StickyBomb · bloon States StickyBomb · damage Multiplier 1 · damage Additive 19 · must Be Modified yes
->     - **AlternateProjectile** every 4
->       - **Projectile (FlashBomb)** max pierce 1 · pierce 1
->         - **Travel** speed 300 · lasts 0.57s
->           - **Projectile (Explosion)** pierce 30 · can Collision Be Blocked By Map Los yes
->             - **Damage** damage 10
->             - **Lifetime** lasts 0.1s
->             - **Slow** layers 1 · match Layers With Damage yes · lasts 1.3s
->             - **SlowModifierForTag** tag Moabs · slow Id Stun:Weak · lifespan Override 0.325
-> - **Attack (Caltrops)** camo ✓
->   - **Weapon** cooldown 3.9s
->     - **Projectile** pierce 6
->       - **Damage** damage 5 · can't damage Lead, Frozen
->       - **Lifetime** use Round Time yes · lasts 35s
->       - **ClearHitBloons** every 0.001
->       - **ArriveAtTarget** time To Take 0.6
->       - **Bonus damage (Ceramic)** +5 damage vs Ceramic
->   - **TargetTrack** max Offset 2
-> - **Attack (StickyBombAttack)** camo ✓ · range ∞
->   - **Weapon** cooldown 2.25s
->     - **Projectile** max pierce 1 · pierce 1
->       - **FilterMutatedTarget** mutation Ids MasterSticky
->       - **Travel** speed 300 · lasts 1s
->         - **FilterMutatedTarget** mutation Ids MasterSticky
->       - **Applies to bloon** layers 1 · lasts 3s
->         - **Damage over time** damage 3000 · every 2.95 · rotate Effect With Bloon yes
->       - **Slow** layers 1 · lasts 1s
->       - **Applies to bloon (StickyBombSplash)** layers 1 · lasts 3s
->         - **ProjectileOverTime** every 2.95
->           - **Projectile (StickyBombExplosion)** pierce 10
->             - **Damage** damage 600
->             - **Lifetime** lasts 0.05s
->     - **FilterMutatedTarget** mutation Ids MasterSticky
-%% col-end %%
+> [!abstract]- All changes of the long crosspaths · path 3
+> **0-2-4** vs 0-0-4
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> - new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes
+> - Bonus damage (Camo): +2 damage vs Camo
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.3 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> - Bonus damage (Camo): +4 damage vs Camo
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.15 · speed Multiplier 1
+>
+> **0-2-5** vs 0-0-5
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> - new RemoveBloonModifiers: cleanse Camo yes · cleanse Only If Damaged yes
+> - Bonus damage (Camo): +2 damage vs Camo
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.3 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> - Bonus damage (Camo): +4 damage vs Camo
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.1 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
+> - new Wind: distance Min 100 · distance Max 150 · chance 0.15 · speed Multiplier 1
 
 ## Paragon
 

@@ -43,315 +43,346 @@ paragon: ""
 > **Cost** **$250** · E $215 · H $270 · I $300 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 20 · **Damage** 1 · **Pierce** 4 · **Cooldown** 1.4s · **Camo** ✗ · **Can't damage** Lead, Purple ([[Damage and Immunities|types]])
 
-%% col-start %%
-%% col-break:50,b:blue-soft,sb:1,bc:blue %%
-**Base stats** (0-0-0)
-- **Tower** range 20
-- **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
-- **Attack** camo ✗ · attack Through Walls yes
-  - **Weapon** cooldown 1.4s
-    - **Projectile** max pierce 1 · pierce 1
-        - **Projectile (Splash)** pierce 4
-          - **Lifetime** lasts 0.4s
-          - **Damage** damage 1 · can't damage Lead, Purple
-- **Attack (PetSpawnerAttackPiranha)** camo ✓ · range 60 · attack Through Walls yes
-  - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24
-- **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · range 60 · attack Through Walls yes
-  - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
-- **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · range 60 · attack Through Walls yes
-%% col-break:50,b:green-soft,sb:1,bc:green %%
-**Upgrades** (Medium price, cumulative incl. tower)
-- **Path 1** Piranha $160 → Barracuda $810 → Great White $2,010 → Orca $12,500 → Megalodon $45,000
-  total for 500: $60,730
-- **Path 2** Microraptor $175 → Adasaurus $830 → Velociraptor $2,065 → Tyrannosaurus Rex $9,500 → Giganotosaurus $60,000
-  total for 050: $72,820
-- **Path 3** Gyrfalcon $190 → Horned Owl $860 → Golden Eagle $2,120 → Giant Condor $9,000 → Pouākai $30,000
-  total for 005: $42,420
-%% col-end %%
+## Stats by tier
 
-Stats below are each tier on its own path (crosspaths change them further; the game shows those). Values: range in game units, cooldown in seconds between attacks, speed in units/s. Read [[Reading Stat Blocks]] for the terms.
+Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
 
-## Path 1
+| Tier | Upgrade | Cost | Total | Damage | Pierce | Cooldown (s) | Range | Camo | Can't damage |
+|---|---|---|---|---|---|---|---|---|---|
+| 0-0-0 | base | $250 | $250 | 1 | 4 | 1.4 | 20 | ✗ | Lead, Purple |
+| **1-0-0** | Piranha | $160 | $410 | — | — | — | 60 | ✗ | — |
+| **2-0-0** | Barracuda | $810 | $1,220 | — | — | — | 60 | ✗ | — |
+| **3-0-0** | Great White | $2,010 | $3,230 | — | — | — | 60 | ✗ | — |
+| **4-0-0** | Orca | $12,500 | $15,730 | — | — | — | 60 | ✗ | — |
+| **5-0-0** | Megalodon | $45,000 | $60,730 | — | — | — | 60 | ✗ | — |
+| **0-1-0** | Microraptor | $175 | $425 | — | — | — | 60 | ✗ | — |
+| **0-2-0** | Adasaurus | $830 | $1,255 | — | — | — | 60 | ✗ | — |
+| **0-3-0** | Velociraptor | $2,065 | $3,320 | — | — | — | 60 | ✗ | — |
+| **0-4-0** | Tyrannosaurus Rex | $9,500 | $12,820 | — | — | — | 60 | ✗ | — |
+| **0-5-0** | Giganotosaurus | $60,000 | $72,820 | — | — | — | 60 | ✗ | — |
+| **0-0-1** | Gyrfalcon | $190 | $440 | — | — | — | 60 | ✗ | — |
+| **0-0-2** | Horned Owl | $860 | $1,300 | — | — | — | 60 | ✓ | — |
+| **0-0-3** | Golden Eagle | $2,120 | $3,420 | — | — | — | 60 | ✓ | — |
+| **0-0-4** | Giant Condor | $9,000 | $12,420 | — | — | — | 60 | ✓ | — |
+| **0-0-5** | Pouākai | $30,000 | $42,420 | — | — | — | 60 | ✓ | — |
+
+## Upgrades
 
 %% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Piranha**
-**$160** · E $135 · H $170 · I $190
-Total $410 · XP to unlock 250
-*Command a small but feisty little fish to leap from the water at the Bloons.*
-%% col-break:68 %%
-**Changes** (100)
-- **Tower**: range 20 → range 60
-- **Attack (PetSpawnerAttackPiranha)**: ~~range 60~~
-- **Attack (PetSpawnerAttackMicroraptor)**: ~~range 60~~
-- **Attack (PetSpawnerAttackGyrfalcon)**: ~~range 60~~
-- removed **Attack › Weapon**
-- removed **Attack › Weapon › Projectile**
-- removed **Attack › Weapon › Projectile › On hit › Projectile (Splash)**
-- removed **Attack › Weapon › Projectile › On hit › Projectile (Splash) › Lifetime**
-- removed **Attack › Weapon › Projectile › On hit › Projectile (Splash) › Damage**
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 1**
+
+> [!info]- 1 · Piranha · $160
+> *Command a small but feisty little fish to leap from the water at the Bloons.*
+> E $135 · H $170 · I $190 · XP 250 · total $410
+>
+> **Changes**
+> - range +40 (20→60)
+> - ~~range 60~~
+> - loses Weapon
+> - loses Projectile
+> - loses Projectile (Splash)
+> - loses Lifetime
+> - loses Damage
+>
+> > [!abstract]- Full stats 1-0-0
+> > - **Tower** range 60
+> > - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
+> > - **Attack** camo ✗ · attack Through Walls yes
+> > - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24
+> > - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
+> > - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
+
+> [!info]- 2 · Barracuda · $810
+> *The Barracuda slaps Bloons backwards and pops multiple layers with their razor sharp teeth.*
+> E $690 · H $875 · I $970 · XP 500 · total $1,220
+>
+> **Changes**
+> - RandomPosition: ideal Distance Within Track +4 (24→28)
+>
+> > [!abstract]- Full stats 2-0-0
+> > - **Tower** range 60
+> > - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
+> > - **Attack** camo ✗ · attack Through Walls yes
+> > - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 28
+> > - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
+> > - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
+
+> [!info]- 3 · Great White · $2,010
+> *The Great White will crush Bloons, including Lead Bloons in its jaws, dragging them back to the water if needed. At max Beast Power the Great White can drag down MOABs.*
+> E $1,710 · H $2,170 · I $2,410 · XP 1,000 · total $3,230
+>
+> **Changes**
+> - RandomPosition: ideal Distance Within Track +4 (28→32)
+>
+> > [!abstract]- Full stats 3-0-0
+> > - **Tower** range 60
+> > - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
+> > - **Attack** camo ✗ · attack Through Walls yes
+> > - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 32
+> > - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
+> > - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
+
+> [!info]- 4 · Orca · $12,500
+> *The mighty Orca's huge mouth can grab and drag all but the very largest Bloons into the depths. At max Beast Power the Orca can drag down ZOMGs.*
+> E $10,625 · H $13,500 · I $15,000 · XP 4,250 · total $15,730
+>
+> **Changes**
+> - RandomPosition: ideal Distance Within Track +8 (32→40)
+>
+> > [!abstract]- Full stats 4-0-0
+> > - **Tower** range 60
+> > - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
+> > - **Attack** camo ✗ · attack Through Walls yes
+> > - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 40
+> > - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
+> > - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
+
+> [!info]- 5 · Megalodon · $45,000
+> *A truly colossal shark with a taste for Bloon. Requires 3 additional Orca Handlers to control.*
+> E $38,250 · H $48,600 · I $54,000 · XP 100,000 · total $60,730
+>
+> **Changes**
+> - RandomPosition: ideal Distance Within Track +8 (40→48)
+>
+> > [!abstract]- Full stats 5-0-0
+> > - **Tower** range 60
+> > - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
+> > - **Attack** camo ✗ · attack Through Walls yes
+> > - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 48
+> > - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
+> > - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
+
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 2**
+
+> [!info]- 1 · Microraptor · $175
+> *Command a sharp clawed little dinosaur.*
+> E $150 · H $190 · I $210 · XP 250 · total $425
+>
+> **Changes**
+> - range +40 (20→60)
+> - ~~range 60~~
+> - loses Weapon
+> - loses Projectile
+> - loses Projectile (Splash)
+> - loses Lifetime
+> - loses Damage
+>
+> > [!abstract]- Full stats 0-1-0
+> > - **Tower** range 60
+> > - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
+> > - **Attack** camo ✗ · attack Through Walls yes
+> > - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24
+> > - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
+> > - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
+
+> [!info]- 2 · Adasaurus · $830
+> *The sharp teeth of the Adasaurus deal high short range damage that can tear through Lead.*
+> E $705 · H $895 · I $995 · XP 500 · total $1,255
+>
+> **Changes**
+> - none in the model (visual, or only with a crosspath)
+>
+> > [!abstract]- Full stats 0-2-0
+> > - **Tower** range 60
+> > - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
+> > - **Attack** camo ✗ · attack Through Walls yes
+> > - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24
+> > - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
+> > - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
+
+> [!info]- 3 · Velociraptor · $2,065
+> *Velociraptor viciously slashes and chomps, dealing more damage to stunned Bloons.*
+> E $1,755 · H $2,230 · I $2,475 · XP 1,000 · total $3,320
+>
+> **Changes**
+> - RandomPosition: ideal Distance Within Track +2.8 (14→16.8)
+>
+> > [!abstract]- Full stats 0-3-0
+> > - **Tower** range 60
+> > - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
+> > - **Attack** camo ✗ · attack Through Walls yes
+> > - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24
+> > - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 16.8
+> > - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
+
+> [!info]- 4 · Tyrannosaurus Rex · $9,500
+> *The Tyrannosaurus Rex's huge jaw and sharp teeth deal a ton of damage with each bite. T Rex Stomp ability: Stuns up to ZOMG Bloons in a wide area.*
+> E $8,075 · H $10,260 · I $11,400 · XP 5,000 · total $12,820
+>
+> **Changes**
+> - RandomPosition: ideal Distance Within Track +4.2 (16.8→21)
+>
+> > [!abstract]- Full stats 0-4-0
+> > - **Tower** range 60
+> > - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
+> > - **Attack** camo ✗ · attack Through Walls yes
+> > - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24
+> > - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 21
+> > - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
+
+> [!info]- 5 · Giganotosaurus · $60,000
+> *The biggest and most fierce dinosaur of them all, Giganotosaurus can shred almost any Bloon instantly and with ease. Stomp ability hits the whole map and lasts longer. Requires 3 additional Tyrannosaurus Handlers to control.*
+> E $51,000 · H $64,800 · I $72,000 · XP 90,000 · total $72,820
+>
+> **Changes**
+> - RandomPosition: ideal Distance Within Track +14 (21→35)
+>
+> > [!abstract]- Full stats 0-5-0
+> > - **Tower** range 60
+> > - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
+> > - **Attack** camo ✗ · attack Through Walls yes
+> > - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24
+> > - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 35
+> > - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
+
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 3**
+
+> [!info]- 1 · Gyrfalcon · $190
+> *Command a noble little bird of prey that can grab and move Bloons to the drop-off target. Bloons up-track of the target get scratched.*
+> E $160 · H $205 · I $225 · XP 250 · total $440
+>
+> **Changes**
+> - range +40 (20→60)
+> - ~~range 60~~
+> - loses Weapon
+> - loses Projectile
+> - loses Projectile (Splash)
+> - loses Lifetime
+> - loses Damage
+>
+> > [!abstract]- Full stats 0-0-1
+> > - **Tower** range 60
+> > - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
+> > - **Attack** camo ✗ · attack Through Walls yes
+> > - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24
+> > - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
+> > - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
+
+> [!info]- 2 · Horned Owl · $860
+> *The Horned Owl is strong enough to grab Ceramic Bloons, and has keen eyes that can detect Camo Bloons.*
+> E $730 · H $930 · I $1,030 · XP 550 · total $1,300
+>
+> **Changes**
+> - camo ✓
+>
+> > [!abstract]- Full stats 0-0-2
+> > - **Tower** range 60
+> > - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
+> > - **Attack** camo ✓ · attack Through Walls yes
+> > - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24
+> > - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
+> > - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
+
+> [!info]- 3 · Golden Eagle · $2,120
+> *The Golden Eagle's huge talons make it an expert at grabbing large numbers of Bloons at once. At max Beast Power the Golden Eagle can grab lowest tiers of MOAB.*
+> E $1,805 · H $2,290 · I $2,545 · XP 1,000 · total $3,420
+>
+> **Changes**
+> - none in the model (visual, or only with a crosspath)
+>
+> > [!abstract]- Full stats 0-0-3
+> > - **Tower** range 60
+> > - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
+> > - **Attack** camo ✓ · attack Through Walls yes
+> > - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24
+> > - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
+> > - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
+
+> [!info]- 4 · Giant Condor · $9,000
+> *The huge talons of the fearsome Giant Condor can pick up smaller MOAB-Class Bloons.*
+> E $7,650 · H $9,720 · I $10,800 · XP 5,500 · total $12,420
+>
+> **Changes**
+> - none in the model (visual, or only with a crosspath)
+>
+> > [!abstract]- Full stats 0-0-4
+> > - **Tower** range 60
+> > - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
+> > - **Attack** camo ✓ · attack Through Walls yes
+> > - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24
+> > - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
+> > - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
+
+> [!info]- 5 · Pouākai · $30,000
+> *The legendary Pouākai: a bird so large that it can pick up, carry off and destroy almost any number of Bloons of almost any size. Requires 3 additional Condor Handlers to control.*
+> E $25,500 · H $32,400 · I $36,000 · XP 110,000 · total $42,420
+>
+> **Changes**
+> - none in the model (visual, or only with a crosspath)
+>
+> > [!abstract]- Full stats 0-0-5
+> > - **Tower** range 60
+> > - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
+> > - **Attack** camo ✓ · attack Through Walls yes
+> > - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24
+> > - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
+> >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
+> > - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
+
 %% col-end %%
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · Barracuda**
-**$810** · E $690 · H $875 · I $970
-Total $1,220 · XP to unlock 500
-*The Barracuda slaps Bloons backwards and pops multiple layers with their razor sharp teeth.*
-%% col-break:68 %%
-**Changes** (200)
-- **Attack (PetSpawnerAttackPiranha) › RandomPosition**: ideal Distance Within Track 24 → ideal Distance Within Track 28
-%% col-end %%
+## Crosspaths
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · Great White**
-**$2,010** · E $1,710 · H $2,170 · I $2,410
-Total $3,230 · XP to unlock 1,000
-*The Great White will crush Bloons, including Lead Bloons in its jaws, dragging them back to the water if needed. At max Beast Power the Great White can drag down MOABs.*
-%% col-break:68 %%
-**Changes** (300)
-- **Attack (PetSpawnerAttackPiranha) › RandomPosition**: ideal Distance Within Track 28 → ideal Distance Within Track 32
+What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
 
-> [!abstract]- Full stats at 300
-> - **Tower** range 60
-> - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
-> - **Attack** camo ✗ · attack Through Walls yes
-> - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
->   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 32
-> - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
->   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
-> - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
-%% col-end %%
+### Path 1 · Piranha → Barracuda → Great White → Orca → Megalodon
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · Orca**
-**$12,500** · E $10,625 · H $13,500 · I $15,000
-Total $15,730 · XP to unlock 4,250
-*The mighty Orca's huge mouth can grab and drag all but the very largest Bloons into the depths. At max Beast Power the Orca can drag down ZOMGs.*
-%% col-break:68 %%
-**Changes** (400)
-- **Attack (PetSpawnerAttackPiranha) › RandomPosition**: ideal Distance Within Track 32 → ideal Distance Within Track 40
+| Tier | + Microraptor (x-1-0) | + Adasaurus (x-2-0) | + Gyrfalcon (x-0-1) | + Horned Owl (x-0-2) |
+|---|---|---|---|---|
+| **1** Piranha | — | — | — | — |
+| **2** Barracuda | — | — | — | — |
+| **3** Great White | — | — | — | — |
+| **4** Orca | — | — | — | — |
+| **5** Megalodon | — | — | — | — |
 
-> [!abstract]- Full stats at 400
-> - **Tower** range 60
-> - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
-> - **Attack** camo ✗ · attack Through Walls yes
-> - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
->   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 40
-> - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
->   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
-> - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
-%% col-end %%
+### Path 2 · Microraptor → Adasaurus → Velociraptor → Tyrannosaurus Rex → Giganotosaurus
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · Megalodon**
-**$45,000** · E $38,250 · H $48,600 · I $54,000
-Total $60,730 · XP to unlock 100,000
-*A truly colossal shark with a taste for Bloon. Requires 3 additional Orca Handlers to control.*
-%% col-break:68 %%
-**Changes** (500)
-- **Attack (PetSpawnerAttackPiranha) › RandomPosition**: ideal Distance Within Track 40 → ideal Distance Within Track 48
+| Tier | + Piranha (1-x-0) | + Barracuda (2-x-0) | + Gyrfalcon (0-x-1) | + Horned Owl (0-x-2) |
+|---|---|---|---|---|
+| **1** Microraptor | — | RandomPosition: ideal Distance Within Track +4 (24→28) | — | — |
+| **2** Adasaurus | — | RandomPosition: ideal Distance Within Track +4 (24→28) | — | — |
+| **3** Velociraptor | — | RandomPosition: ideal Distance Within Track +4 (24→28) | — | — |
+| **4** Tyrannosaurus Rex | — | RandomPosition: ideal Distance Within Track +4 (24→28) | — | — |
+| **5** Giganotosaurus | — | RandomPosition: ideal Distance Within Track +4 (24→28) | — | — |
 
-> [!abstract]- Full stats at 500
-> - **Tower** range 60
-> - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
-> - **Attack** camo ✗ · attack Through Walls yes
-> - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
->   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 48
-> - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
->   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
-> - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
-%% col-end %%
+### Path 3 · Gyrfalcon → Horned Owl → Golden Eagle → Giant Condor → Pouākai
 
-## Path 2
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Microraptor**
-**$175** · E $150 · H $190 · I $210
-Total $425 · XP to unlock 250
-*Command a sharp clawed little dinosaur.*
-%% col-break:68 %%
-**Changes** (010)
-- **Tower**: range 20 → range 60
-- **Attack (PetSpawnerAttackPiranha)**: ~~range 60~~
-- **Attack (PetSpawnerAttackMicroraptor)**: ~~range 60~~
-- **Attack (PetSpawnerAttackGyrfalcon)**: ~~range 60~~
-- removed **Attack › Weapon**
-- removed **Attack › Weapon › Projectile**
-- removed **Attack › Weapon › Projectile › On hit › Projectile (Splash)**
-- removed **Attack › Weapon › Projectile › On hit › Projectile (Splash) › Lifetime**
-- removed **Attack › Weapon › Projectile › On hit › Projectile (Splash) › Damage**
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · Adasaurus**
-**$830** · E $705 · H $895 · I $995
-Total $1,255 · XP to unlock 500
-*The sharp teeth of the Adasaurus deal high short range damage that can tear through Lead.*
-%% col-break:68 %%
-**Changes** (020)
-- no stat change in the model (effect is a crosspath or visual)
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · Velociraptor**
-**$2,065** · E $1,755 · H $2,230 · I $2,475
-Total $3,320 · XP to unlock 1,000
-*Velociraptor viciously slashes and chomps, dealing more damage to stunned Bloons.*
-%% col-break:68 %%
-**Changes** (030)
-- **Attack (PetSpawnerAttackMicroraptor) › RandomPosition**: ideal Distance Within Track 14 → ideal Distance Within Track 16.8
-
-> [!abstract]- Full stats at 030
-> - **Tower** range 60
-> - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
-> - **Attack** camo ✗ · attack Through Walls yes
-> - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
->   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24
-> - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
->   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 16.8
-> - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · Tyrannosaurus Rex**
-**$9,500** · E $8,075 · H $10,260 · I $11,400
-Total $12,820 · XP to unlock 5,000
-*The Tyrannosaurus Rex's huge jaw and sharp teeth deal a ton of damage with each bite. T Rex Stomp ability: Stuns up to ZOMG Bloons in a wide area.*
-%% col-break:68 %%
-**Changes** (040)
-- **Attack (PetSpawnerAttackMicroraptor) › RandomPosition**: ideal Distance Within Track 16.8 → ideal Distance Within Track 21
-
-> [!abstract]- Full stats at 040
-> - **Tower** range 60
-> - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
-> - **Attack** camo ✗ · attack Through Walls yes
-> - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
->   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24
-> - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
->   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 21
-> - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · Giganotosaurus**
-**$60,000** · E $51,000 · H $64,800 · I $72,000
-Total $72,820 · XP to unlock 90,000
-*The biggest and most fierce dinosaur of them all, Giganotosaurus can shred almost any Bloon instantly and with ease. Stomp ability hits the whole map and lasts longer. Requires 3 additional Tyrannosaurus Handlers to control.*
-%% col-break:68 %%
-**Changes** (050)
-- **Attack (PetSpawnerAttackMicroraptor) › RandomPosition**: ideal Distance Within Track 21 → ideal Distance Within Track 35
-
-> [!abstract]- Full stats at 050
-> - **Tower** range 60
-> - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
-> - **Attack** camo ✗ · attack Through Walls yes
-> - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
->   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24
-> - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
->   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 35
-> - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
-%% col-end %%
-
-## Path 3
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Gyrfalcon**
-**$190** · E $160 · H $205 · I $225
-Total $440 · XP to unlock 250
-*Command a noble little bird of prey that can grab and move Bloons to the drop-off target. Bloons up-track of the target get scratched.*
-%% col-break:68 %%
-**Changes** (001)
-- **Tower**: range 20 → range 60
-- **Attack (PetSpawnerAttackPiranha)**: ~~range 60~~
-- **Attack (PetSpawnerAttackMicroraptor)**: ~~range 60~~
-- **Attack (PetSpawnerAttackGyrfalcon)**: ~~range 60~~
-- removed **Attack › Weapon**
-- removed **Attack › Weapon › Projectile**
-- removed **Attack › Weapon › Projectile › On hit › Projectile (Splash)**
-- removed **Attack › Weapon › Projectile › On hit › Projectile (Splash) › Lifetime**
-- removed **Attack › Weapon › Projectile › On hit › Projectile (Splash) › Damage**
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · Horned Owl**
-**$860** · E $730 · H $930 · I $1,030
-Total $1,300 · XP to unlock 550
-*The Horned Owl is strong enough to grab Ceramic Bloons, and has keen eyes that can detect Camo Bloons.*
-%% col-break:68 %%
-**Changes** (002)
-- **Attack**: camo ✗ → camo ✓
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · Golden Eagle**
-**$2,120** · E $1,805 · H $2,290 · I $2,545
-Total $3,420 · XP to unlock 1,000
-*The Golden Eagle's huge talons make it an expert at grabbing large numbers of Bloons at once. At max Beast Power the Golden Eagle can grab lowest tiers of MOAB.*
-%% col-break:68 %%
-**Changes** (003)
-- no stat change in the model (effect is a crosspath or visual)
-
-> [!abstract]- Full stats at 003
-> - **Tower** range 60
-> - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
-> - **Attack** camo ✓ · attack Through Walls yes
-> - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
->   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24
-> - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
->   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
-> - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · Giant Condor**
-**$9,000** · E $7,650 · H $9,720 · I $10,800
-Total $12,420 · XP to unlock 5,500
-*The huge talons of the fearsome Giant Condor can pick up smaller MOAB-Class Bloons.*
-%% col-break:68 %%
-**Changes** (004)
-- no stat change in the model (effect is a crosspath or visual)
-
-> [!abstract]- Full stats at 004
-> - **Tower** range 60
-> - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
-> - **Attack** camo ✓ · attack Through Walls yes
-> - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
->   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24
-> - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
->   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
-> - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · Pouākai**
-**$30,000** · E $25,500 · H $32,400 · I $36,000
-Total $42,420 · XP to unlock 110,000
-*The legendary Pouākai: a bird so large that it can pick up, carry off and destroy almost any number of Bloons of almost any size. Requires 3 additional Condor Handlers to control.*
-%% col-break:68 %%
-**Changes** (005)
-- no stat change in the model (effect is a crosspath or visual)
-
-> [!abstract]- Full stats at 005
-> - **Tower** range 60
-> - **SyncTargetPriorityWithSubTowers** target Type Must Exist yes
-> - **Attack** camo ✓ · attack Through Walls yes
-> - **Attack (PetSpawnerAttackPiranha)** camo ✓ · attack Through Walls yes
->   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Water · use Inverted yes · ideal Distance Within Track 24
-> - **Attack (PetSpawnerAttackMicroraptor)** camo ✓ · attack Through Walls yes
->   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 14
-> - **Attack (PetSpawnerAttackGyrfalcon)** camo ✓ · attack Through Walls yes
-%% col-end %%
+| Tier | + Piranha (1-0-x) | + Barracuda (2-0-x) | + Microraptor (0-1-x) | + Adasaurus (0-2-x) |
+|---|---|---|---|---|
+| **1** Gyrfalcon | — | RandomPosition: ideal Distance Within Track +4 (24→28) | — | — |
+| **2** Horned Owl | camo ✗ | camo ✗<br>RandomPosition: ideal Distance Within Track +4 (24→28) | camo ✗ | camo ✗ |
+| **3** Golden Eagle | — | RandomPosition: ideal Distance Within Track +4 (24→28) | — | — |
+| **4** Giant Condor | — | RandomPosition: ideal Distance Within Track +4 (24→28) | — | — |
+| **5** Pouākai | — | RandomPosition: ideal Distance Within Track +4 (24→28) | — | — |

@@ -43,472 +43,528 @@ paragon: "S.P.I.D.E.R. Monkey"
 > **Cost** **$350** · E $300 · H $380 · I $420 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** global · **Damage** 2 · **Pierce** 1 · **Cooldown** 1.59s · **Camo** ✗ · **Can't damage** Lead, Frozen ([[Damage and Immunities|types]])
 
-%% col-start %%
-%% col-break:50,b:blue-soft,sb:1,bc:blue %%
-**Base stats** (0-0-0)
-- **Tower** range 20
-- **Attack** camo ✗ · range ∞
-  - **Weapon** cooldown 1.59s
-    - **Projectile** max pierce 1 · pierce 1
-      - **Lifetime** lasts 0.1s
-      - **Damage** damage 2 · can't damage Lead, Frozen
-%% col-break:50,b:green-soft,sb:1,bc:green %%
-**Upgrades** (Medium price, cumulative incl. tower)
-- **Path 1** Full Metal Jacket $350 → Large Caliber $1,300 → Deadly Precision $2,200 → Maim MOAB $6,300 → Cripple MOAB $32,000
-  total for 500: $42,500
-- **Path 2** Night Vision Goggles $250 → Shrapnel Shot $450 → Bouncing Bullet $2,100 → Supply Drop $7,600 → Elite Sniper $12,000
-  total for 050: $22,750
-- **Path 3** Fast Firing $450 → Even Faster Firing $450 → Semi-Automatic $2,700 → Full Auto Rifle $4,100 → Elite Defender $14,900
-  total for 005: $22,950
-- **Paragon** [[#Paragon|S.P.I.D.E.R. Monkey]] $800,000
-%% col-end %%
+## Stats by tier
 
-Stats below are each tier on its own path (crosspaths change them further; the game shows those). Values: range in game units, cooldown in seconds between attacks, speed in units/s. Read [[Reading Stat Blocks]] for the terms.
+Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
 
-## Path 1
+| Tier | Upgrade | Cost | Total | Damage | Pierce | Cooldown (s) | Range | Camo | Can't damage |
+|---|---|---|---|---|---|---|---|---|---|
+| 0-0-0 | base | $350 | $350 | 2 | 1 | 1.59 | global | ✗ | Lead, Frozen |
+| **1-0-0** | Full Metal Jacket | $350 | $700 | 4 | 1 | 1.59 | global | ✗ | — |
+| **2-0-0** | Large Caliber | $1,300 | $2,000 | 7 | 1 | 1.59 | global | ✗ | — |
+| **3-0-0** | Deadly Precision | $2,200 | $4,200 | 20 | 1 | 1.59 | global | ✗ | — |
+| **4-0-0** | Maim MOAB | $6,300 | $10,500 | 30 | 1 | 1.59 | global | ✗ | — |
+| **5-0-0** | Cripple MOAB | $32,000 | $42,500 | 140 | 1 | 1.59 | global | ✗ | — |
+| **0-1-0** | Night Vision Goggles | $250 | $600 | 2 | 1 | 1.59 | global | ✓ | Lead, Frozen |
+| **0-2-0** | Shrapnel Shot | $450 | $1,050 | 1 | 2 | 1.59 | global | ✓ | Lead, Frozen |
+| **0-3-0** | Bouncing Bullet | $2,100 | $3,150 | 1 | 2 | 1.59 | global | ✓ | Lead, Frozen |
+| **0-4-0** | Supply Drop | $7,600 | $10,750 | 1 | 5 | 1.59 | global | ✓ | Lead, Frozen |
+| **0-5-0** | Elite Sniper | $12,000 | $22,750 | 1 | 5 | 0.636 | global | ✓ | Lead, Frozen |
+| **0-0-1** | Fast Firing | $450 | $800 | 2 | 1 | 1.113 | global | ✗ | Lead, Frozen |
+| **0-0-2** | Even Faster Firing | $450 | $1,250 | 2 | 1 | 0.7791 | global | ✗ | Lead, Frozen |
+| **0-0-3** | Semi-Automatic | $2,700 | $3,950 | 2 | 1 | 0.2597 | global | ✗ | Lead, Frozen |
+| **0-0-4** | Full Auto Rifle | $4,100 | $8,050 | 2 | 1 | 0.1299 | global | ✗ | Lead, Frozen |
+| **0-0-5** | Elite Defender | $14,900 | $22,950 | 2 | 1 | 0.0649 | global | ✗ | Lead, Frozen |
+| Paragon | S.P.I.D.E.R. Monkey | $800,000 |  | 5 | 1 | 7.5 | global | ✓ | — |
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Full Metal Jacket**
-**$350** · E $300 · H $380 · I $420
-Total $700 · XP to unlock 120
-*Shots pop through 4 layers of Bloon, and both bullets and shrapnel can pop Lead and Frozen Bloons.*
-%% col-break:68 %%
-**Changes** (100)
-- **Attack › Weapon › Projectile › Damage**: damage 2 → damage 4 · ~~can't damage Lead, Frozen~~
-%% col-end %%
+## Upgrades
 
 %% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · Large Caliber**
-**$1,300** · E $1,105 · H $1,405 · I $1,560
-Total $2,000 · XP to unlock 800
-*Shots can pop through 7 layers of Bloon.*
-%% col-break:68 %%
-**Changes** (200)
-- **Attack › Weapon › Projectile › Damage**: damage 4 → damage 7
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 1**
+
+> [!info]- 1 · Full Metal Jacket · $350
+> *Shots pop through 4 layers of Bloon, and both bullets and shrapnel can pop Lead and Frozen Bloons.*
+> E $300 · H $380 · I $420 · XP 120 · total $700
+>
+> **Changes**
+> - damage +2 (2→4)
+> - ~~can't damage Lead, Frozen~~
+>
+> > [!abstract]- Full stats 1-0-0
+> > - **Tower** range 20
+> > - **Attack** camo ✗ · range ∞
+> >   - **Weapon** cooldown 1.59s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Lifetime** lasts 0.1s
+> >       - **Damage** damage 4
+
+> [!info]- 2 · Large Caliber · $1,300
+> *Shots can pop through 7 layers of Bloon.*
+> E $1,105 · H $1,405 · I $1,560 · XP 800 · total $2,000
+>
+> **Changes**
+> - damage +3 (4→7)
+>
+> > [!abstract]- Full stats 2-0-0
+> > - **Tower** range 20
+> > - **Attack** camo ✗ · range ∞
+> >   - **Weapon** cooldown 1.59s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Lifetime** lasts 0.1s
+> >       - **Damage** damage 7
+
+> [!info]- 3 · Deadly Precision · $2,200
+> *20 damage per shot, plus bonus damage to ceramics.*
+> E $1,870 · H $2,375 · I $2,640 · XP 3,500 · total $4,200
+>
+> **Changes**
+> - damage +13 (7→20)
+> - new Bonus damage (Ceramic): +50 damage vs Ceramic
+>
+> > [!abstract]- Full stats 3-0-0
+> > - **Tower** range 20
+> > - **Attack** camo ✗ · range ∞
+> >   - **Weapon** cooldown 1.59s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Lifetime** lasts 0.1s
+> >       - **Damage** damage 20
+> >       - **Bonus damage (Ceramic)** +50 damage vs Ceramic
+
+> [!info]- 4 · Maim MOAB · $6,300
+> *Deals much more damage and projectiles immobilize MOAB-Class Bloons for a short time.*
+> E $5,355 · H $6,805 · I $7,560 · XP 10,500 · total $10,500
+>
+> **Changes**
+> - new SlowMaimMoab: moab Duration 3 · bfb Duration 1.5 · zomg Duration 0.75 · ddt Duration 0.75
+> - damage +10 (20→30)
+>
+> > [!abstract]- Full stats 4-0-0
+> > - **Tower** range 20
+> > - **Attack** camo ✗ · range ∞
+> >   - **Weapon** cooldown 1.59s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Lifetime** lasts 0.1s
+> >       - **SlowMaimMoab** moab Duration 3 · bfb Duration 1.5 · zomg Duration 0.75 · ddt Duration 0.75
+> >       - **Damage** damage 30
+> >       - **Bonus damage (Ceramic)** +50 damage vs Ceramic
+
+> [!info]- 5 · Cripple MOAB · $32,000
+> *Crippled MOABs are immobilized for longer and take extra damage from all other attacks.*
+> E $27,200 · H $34,560 · I $38,400 · XP 37,500 · total $42,500
+>
+> **Changes**
+> - SlowMaimMoab: moab Duration +4 (3→7)
+> - SlowMaimMoab: bfb Duration +4.5 (1.5→6)
+> - SlowMaimMoab: zomg Duration +2.25 (0.75→3)
+> - SlowMaimMoab: ddt Duration +3.25 (0.75→4)
+> - SlowMaimMoab: bad Duration 0.75
+> - SlowMaimMoab: bloon Per Hit Damage Addition 5
+> - damage +110 (30→140)
+> - new Projectile (Explosion): pierce 10 · can Collision Be Blocked By Map Los yes
+> - new Damage: damage 28 · can't damage Black
+> - new Lifetime: rounds 1 · lasts 0.1s
+>
+> > [!abstract]- Full stats 5-0-0
+> > - **Tower** range 20
+> > - **Attack** camo ✗ · range ∞
+> >   - **Weapon** cooldown 1.59s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Lifetime** lasts 0.1s
+> >       - **SlowMaimMoab** moab Duration 7 · bfb Duration 6 · zomg Duration 3 · ddt Duration 4 · bad Duration 0.75 · bloon Per Hit Damage Addition 5
+> >       - **Damage** damage 140
+> >       - **Bonus damage (Ceramic)** +50 damage vs Ceramic
+> >         - **Projectile (Explosion)** pierce 10 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 28 · can't damage Black
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 2**
+
+> [!info]- 1 · Night Vision Goggles · $250
+> *Allows Sniper to detect and do an additional 2 damage to Camo Bloons.*
+> E $215 · H $270 · I $300 · XP 200 · total $600
+>
+> **Changes**
+> - camo ✓
+> - new Bonus damage (Camo): +2 damage vs Camo
+>
+> > [!abstract]- Full stats 0-1-0
+> > - **Tower** range 20
+> > - **Attack** camo ✓ · range ∞
+> >   - **Weapon** cooldown 1.59s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Lifetime** lasts 0.1s
+> >       - **Damage** damage 2 · can't damage Lead, Frozen
+> >       - **Bonus damage (Camo)** +2 damage vs Camo
+
+> [!info]- 2 · Shrapnel Shot · $450
+> *Damaged Bloons spray out a cone of sharp shrapnel.*
+> E $385 · H $485 · I $540 · XP 600 · total $1,050
+>
+> **Changes**
+> - new Projectile (Shrapnel): pierce 2
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Travel: speed 160 · lasts 0.2s
+> - new Bonus damage (Camo): +2 damage vs Camo
+> - new Emission: spread 45° · use Projectile Rotation yes · count 5
+>
+> > [!abstract]- Full stats 0-2-0
+> > - **Tower** range 20
+> > - **Attack** camo ✓ · range ∞
+> >   - **Weapon** cooldown 1.59s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Lifetime** lasts 0.1s
+> >         - **Projectile (Shrapnel)** pierce 2
+> >           - **Damage** damage 1 · can't damage Lead, Frozen
+> >           - **Travel** speed 160 · lasts 0.2s
+> >           - **Bonus damage (Camo)** +2 damage vs Camo
+> >         - **Emission** spread 45° · use Projectile Rotation yes · count 5
+> >       - **Damage** damage 2 · can't damage Lead, Frozen
+> >       - **Bonus damage (Camo)** +2 damage vs Camo
+
+> [!info]- 3 · Bouncing Bullet · $2,100
+> *Shots bounce to new targets up to 2 times.*
+> E $1,785 · H $2,270 · I $2,520 · XP 2,500 · total $3,150
+>
+> **Changes**
+> - max pierce +2 (1→3)
+> - pierce +2 (1→3)
+> - Lifetime: lifespan +1.9 (0.1→2)
+> - new Bounces to new target: distance 40 · max Bounces ∞ · delay 0.1 · expire If No Target Found yes
+>
+> > [!abstract]- Full stats 0-3-0
+> > - **Tower** range 20
+> > - **Attack** camo ✓ · range ∞
+> >   - **Weapon** cooldown 1.59s
+> >     - **Projectile** max pierce 3 · pierce 3
+> >       - **Lifetime** lasts 2s
+> >         - **Projectile (Shrapnel)** pierce 2
+> >           - **Damage** damage 1 · can't damage Lead, Frozen
+> >           - **Travel** speed 160 · lasts 0.2s
+> >           - **Bonus damage (Camo)** +2 damage vs Camo
+> >         - **Emission** spread 45° · use Projectile Rotation yes · count 5
+> >       - **Damage** damage 2 · can't damage Lead, Frozen
+> >       - **Bounces to new target** distance 40 · max Bounces ∞ · delay 0.1 · expire If No Target Found yes
+> >       - **Bonus damage (Camo)** +2 damage vs Camo
+
+> [!info]- 4 · Supply Drop · $7,600
+> *Supply Drop Ability: toggles either a crate full of cash, or a special ammo crate that grants improved shrapnel that can pop all Bloon types for the next few shots.*
+> E $6,460 · H $8,210 · I $9,120 · XP 11,000 · total $10,750
+>
+> **Changes**
+> - max pierce +2 (3→5)
+> - pierce +2 (3→5)
+> - Projectile (Shrapnel): pierce +3 (2→5)
+> - new Ability (Supply Drop): cooldown 90s
+> - new Attack: camo ✓ · range 32 · attack Through Walls yes
+> - new Weapon: fire Between Rounds yes · cooldown 99999s
+> - new Projectile (Plane): pierce ∞
+> - new Lifetime: rounds ∞ · lasts 3s
+> - new Splits into: fraction 0.5
+> - new Projectile (Collectable): pierce ∞
+> - new Pickup: collect Radius 100 · delay 1
+> - new Cash: min $1100 · max $1100 · emitted By Cash Earned Multiplier 1
+> - new Lifetime: rounds ∞ · lasts 15s
+> - new Offset: range 360
+> - new RandomPositionBasic: min Radius 7 · max Radius 40 · map Border 10 · use Terrain Height yes
+> - new ActivateAbilitiesOnAbility (Ability): ability To Find Supply Drop · dont Use Highest Tier Ability Icon yes
+> - new ToggleableAbilityBehavior: toggleable Ability Id ammoSwap · starts Toggled On yes · sync Ability Cooldowns yes
+> - new ActivateAbilitiesOnAbility (Ability) #2: ability To Find Supply Drop 5 · dont Use Highest Tier Ability Icon yes
+> - new Ability (AmmoSwap): cooldown 90s
+> - new SniperAmmoSwapBehavior: pierce Increase 3 · life Span Multiplier 2 · damage Multiplier 2 · override Damage Type yes · amt Of Attacks Before Expire 6 · ability Duration -1 · applies To Self yes · effect Range -1 · max Amount Of Towers Effected 1 · tower Base Id To Target SniperMonkey · filter Specific Tower Paths yes · tower Tiers 0, 2, 0 · include Higher Paths yes · initial Delay 3.6
+> - new Lifetime: rounds ∞ · lasts 2.2s
+> - new ToggleableAbilityBehavior: toggleable Ability Id ammoSwap · sync Ability Cooldowns yes
+>
+> > [!abstract]- Full stats 0-4-0
+> > - **Tower** range 20
+> > - **Attack** camo ✓ · range ∞
+> >   - **Weapon** cooldown 1.59s
+> >     - **Projectile** max pierce 5 · pierce 5
+> >       - **Lifetime** lasts 2s
+> >         - **Projectile (Shrapnel)** pierce 5
+> >           - **Damage** damage 1 · can't damage Lead, Frozen
+> >           - **Travel** speed 160 · lasts 0.2s
+> >           - **Bonus damage (Camo)** +2 damage vs Camo
+> >         - **Emission** spread 45° · use Projectile Rotation yes · count 5
+> >       - **Damage** damage 2 · can't damage Lead, Frozen
+> >       - **Bounces to new target** distance 40 · max Bounces ∞ · delay 0.1 · expire If No Target Found yes
+> >       - **Bonus damage (Camo)** +2 damage vs Camo
+> > - **Ability (Supply Drop)** cooldown 90s
+> >     - **Attack** camo ✓ · range 32 · attack Through Walls yes
+> >       - **Weapon** fire Between Rounds yes · cooldown 99999s
+> >         - **Projectile (Plane)** pierce ∞
+> >           - **Lifetime** rounds ∞ · lasts 3s
+> >           - **Splits into** fraction 0.5
+> >             - **Projectile (Collectable)** pierce ∞
+> >               - **Pickup** collect Radius 100 · delay 1
+> >               - **Cash** min $1100 · max $1100 · emitted By Cash Earned Multiplier 1
+> >               - **Lifetime** rounds ∞ · lasts 15s
+> >         - **Offset** range 360
+> >       - **RandomPositionBasic** min Radius 7 · max Radius 40 · map Border 10 · use Terrain Height yes
+> >   - **ActivateAbilitiesOnAbility (Ability)** ability To Find Supply Drop · dont Use Highest Tier Ability Icon yes
+> >   - **ToggleableAbilityBehavior** toggleable Ability Id ammoSwap · starts Toggled On yes · sync Ability Cooldowns yes
+> >   - **ActivateAbilitiesOnAbility (Ability) #2** ability To Find Supply Drop 5 · dont Use Highest Tier Ability Icon yes
+> > - **Ability (AmmoSwap)** cooldown 90s
+> >   - **SniperAmmoSwapBehavior** pierce Increase 3 · life Span Multiplier 2 · damage Multiplier 2 · override Damage Type yes · amt Of Attacks Before Expire 6 · ability Duration -1 · applies To Self yes · effect Range -1 · max Amount Of Towers Effected 1 · tower Base Id To Target SniperMonkey · filter Specific Tower Paths yes · tower Tiers 0, 2, 0 · include Higher Paths yes · initial Delay 3.6
+> >     - **Attack** camo ✓ · range 32 · attack Through Walls yes
+> >       - **Weapon** fire Between Rounds yes · cooldown 99999s
+> >         - **Projectile (Plane)** pierce ∞
+> >           - **Lifetime** rounds ∞ · lasts 3s
+> >           - **Splits into** fraction 0.5
+> >             - **Projectile (Collectable)** pierce ∞
+> >               - **Lifetime** rounds ∞ · lasts 2.2s
+> >         - **Offset** range 360
+> >       - **RandomPositionBasic** min Radius 7 · max Radius 40 · map Border 10 · use Terrain Height yes
+> >   - **ToggleableAbilityBehavior** toggleable Ability Id ammoSwap · sync Ability Cooldowns yes
+
+> [!info]- 5 · Elite Sniper · $12,000
+> *Cash Supply Drop gives much more cash. Ammo Supply Drop buffs up to 2 other nearby Snipers. Grants Elite targeting prio and faster reload to all snipers*
+> E $10,200 · H $12,960 · I $14,400 · XP 35,000 · total $22,750
+>
+> **Changes**
+> - new SwitchTargetSupplierOnUpgrade: target Supplier Name Elite
+> - cooldown -60% (1.59→0.636s)
+> - new TargetEliteTargetting: percentage Through Map 0.75
+> - new Ability (Tier5AmmoSwap): cooldown 90s
+> - new SniperAmmoSwapBehavior: pierce Increase 3 · life Span Multiplier 2 · damage Multiplier 2 · override Damage Type yes · amt Of Attacks Before Expire 6 · ability Duration -1 · applies To Self yes · effect Range -1 · max Amount Of Towers Effected 3 · tower Base Id To Target SniperMonkey · filter Specific Tower Paths yes · tower Tiers 0, 2, 0 · include Higher Paths yes · initial Delay 3.6
+> - new Attack: camo ✓ · range 32 · attack Through Walls yes
+> - new Weapon: fire Between Rounds yes · cooldown 99999s
+> - new Projectile (Plane): pierce ∞
+> - new Lifetime: rounds ∞ · lasts 3s
+> - new Splits into: fraction 0.5
+> - new Projectile (Collectable): pierce ∞
+> - new Lifetime: rounds ∞ · lasts 2.2s
+> - new Offset: range 360
+> - new RandomPositionBasic: min Radius 7 · max Radius 40 · map Border 10 · use Terrain Height yes
+> - new ToggleableAbilityBehavior: toggleable Ability Id ammoSwap · sync Ability Cooldowns yes
+> - new Ability (Supply Drop 5): cooldown 90s
+> - new Pickup: collect Radius 100 · delay 1
+> - new Cash: min $3000 · max $3000 · emitted By Cash Earned Multiplier 1
+> - new Lifetime: rounds ∞ · lasts 15s
+> - new ActivateAbilitiesOnAbility (Ability): ability To Find Supply Drop · dont Use Highest Tier Ability Icon yes
+> - new ToggleableAbilityBehavior: toggleable Ability Id ammoSwap · starts Toggled On yes · sync Ability Cooldowns yes
+> - new ActivateAbilitiesOnAbility (Ability) #2: ability To Find Supply Drop · dont Use Highest Tier Ability Icon yes
+> - new TargetSupplierSupport: is Global yes
+> - new FilterInBaseTowerId: base Ids SniperMonkey
+> - new Attack speed buff: is Global yes · multiplier 0.75
+> - loses Ability (Supply Drop)
+> - loses Attack
+> - loses Weapon
+> - loses Projectile (Plane)
+> - loses Lifetime
+> - loses Splits into
+> - loses Projectile (Collectable)
+> - loses Pickup
+> - loses Cash
+> - loses Offset
+> - loses RandomPositionBasic
+> - loses ActivateAbilitiesOnAbility (Ability)
+> - loses ToggleableAbilityBehavior
+> - loses ActivateAbilitiesOnAbility (Ability) #2
+> - loses Ability (AmmoSwap)
+> - loses SniperAmmoSwapBehavior
+>
+> > [!abstract]- Full stats 0-5-0
+> > - **Tower** range 20
+> > - **SwitchTargetSupplierOnUpgrade** target Supplier Name Elite
+> > - **Attack** camo ✓ · range ∞
+> >   - **Weapon** cooldown 0.636s
+> >     - **Projectile** max pierce 5 · pierce 5
+> >       - **Lifetime** lasts 2s
+> >         - **Projectile (Shrapnel)** pierce 5
+> >           - **Damage** damage 1 · can't damage Lead, Frozen
+> >           - **Travel** speed 160 · lasts 0.2s
+> >           - **Bonus damage (Camo)** +2 damage vs Camo
+> >         - **Emission** spread 45° · use Projectile Rotation yes · count 5
+> >       - **Damage** damage 2 · can't damage Lead, Frozen
+> >       - **Bounces to new target** distance 40 · max Bounces ∞ · delay 0.1 · expire If No Target Found yes
+> >       - **Bonus damage (Camo)** +2 damage vs Camo
+> >   - **TargetEliteTargetting** percentage Through Map 0.75
+> > - **Ability (Tier5AmmoSwap)** cooldown 90s
+> >   - **SniperAmmoSwapBehavior** pierce Increase 3 · life Span Multiplier 2 · damage Multiplier 2 · override Damage Type yes · amt Of Attacks Before Expire 6 · ability Duration -1 · applies To Self yes · effect Range -1 · max Amount Of Towers Effected 3 · tower Base Id To Target SniperMonkey · filter Specific Tower Paths yes · tower Tiers 0, 2, 0 · include Higher Paths yes · initial Delay 3.6
+> >     - **Attack** camo ✓ · range 32 · attack Through Walls yes
+> >       - **Weapon** fire Between Rounds yes · cooldown 99999s
+> >         - **Projectile (Plane)** pierce ∞
+> >           - **Lifetime** rounds ∞ · lasts 3s
+> >           - **Splits into** fraction 0.5
+> >             - **Projectile (Collectable)** pierce ∞
+> >               - **Lifetime** rounds ∞ · lasts 2.2s
+> >         - **Offset** range 360
+> >       - **RandomPositionBasic** min Radius 7 · max Radius 40 · map Border 10 · use Terrain Height yes
+> >   - **ToggleableAbilityBehavior** toggleable Ability Id ammoSwap · sync Ability Cooldowns yes
+> > - **Ability (Supply Drop 5)** cooldown 90s
+> >     - **Attack** camo ✓ · range 32 · attack Through Walls yes
+> >       - **Weapon** fire Between Rounds yes · cooldown 99999s
+> >         - **Projectile (Plane)** pierce ∞
+> >           - **Lifetime** rounds ∞ · lasts 3s
+> >           - **Splits into** fraction 0.5
+> >             - **Projectile (Collectable)** pierce ∞
+> >               - **Pickup** collect Radius 100 · delay 1
+> >               - **Cash** min $3000 · max $3000 · emitted By Cash Earned Multiplier 1
+> >               - **Lifetime** rounds ∞ · lasts 15s
+> >         - **Offset** range 360
+> >       - **RandomPositionBasic** min Radius 7 · max Radius 40 · map Border 10 · use Terrain Height yes
+> >   - **ActivateAbilitiesOnAbility (Ability)** ability To Find Supply Drop · dont Use Highest Tier Ability Icon yes
+> >   - **ToggleableAbilityBehavior** toggleable Ability Id ammoSwap · starts Toggled On yes · sync Ability Cooldowns yes
+> >   - **ActivateAbilitiesOnAbility (Ability) #2** ability To Find Supply Drop · dont Use Highest Tier Ability Icon yes
+> > - **TargetSupplierSupport** is Global yes
+> >   - **FilterInBaseTowerId** base Ids SniperMonkey
+> >   - **TargetEliteTargetting** percentage Through Map 0.75
+> > - **Attack speed buff** is Global yes · multiplier 0.75
+> >   - **FilterInBaseTowerId** base Ids SniperMonkey
+
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 3**
+
+> [!info]- 1 · Fast Firing · $450
+> *Shoots faster than normal.*
+> E $385 · H $485 · I $540 · XP 130 · total $800
+>
+> **Changes**
+> - cooldown -30% (1.59→1.113s)
+>
+> > [!abstract]- Full stats 0-0-1
+> > - **Tower** range 20
+> > - **Attack** camo ✗ · range ∞
+> >   - **Weapon** cooldown 1.113s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Lifetime** lasts 0.1s
+> >       - **Damage** damage 2 · can't damage Lead, Frozen
+
+> [!info]- 2 · Even Faster Firing · $450
+> *Shoots even faster!*
+> E $385 · H $485 · I $540 · XP 600 · total $1,250
+>
+> **Changes**
+> - cooldown -30% (1.113→0.7791s)
+>
+> > [!abstract]- Full stats 0-0-2
+> > - **Tower** range 20
+> > - **Attack** camo ✗ · range ∞
+> >   - **Weapon** cooldown 0.7791s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Lifetime** lasts 0.1s
+> >       - **Damage** damage 2 · can't damage Lead, Frozen
+
+> [!info]- 3 · Semi-Automatic · $2,700
+> *Attacks 3x as fast!*
+> E $2,295 · H $2,915 · I $3,240 · XP 2,750 · total $3,950
+>
+> **Changes**
+> - cooldown -67% (0.7791→0.2597s)
+>
+> > [!abstract]- Full stats 0-0-3
+> > - **Tower** range 20
+> > - **Attack** camo ✗ · range ∞
+> >   - **Weapon** cooldown 0.2597s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Lifetime** lasts 0.1s
+> >       - **Damage** damage 2 · can't damage Lead, Frozen
+
+> [!info]- 4 · Full Auto Rifle · $4,100
+> *Fully automatic weapon with incredible popping power.*
+> E $3,485 · H $4,430 · I $4,920 · XP 10,000 · total $8,050
+>
+> **Changes**
+> - cooldown -50% (0.2597→0.1299s)
+> - new Bonus damage (Moabs): +2 damage vs Moabs
+>
+> > [!abstract]- Full stats 0-0-4
+> > - **Tower** range 20
+> > - **Attack** camo ✗ · range ∞
+> >   - **Weapon** cooldown 0.1299s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Lifetime** lasts 0.1s
+> >       - **Damage** damage 2 · can't damage Lead, Frozen
+> >       - **Bonus damage (Moabs)** +2 damage vs Moabs
+
+> [!info]- 5 · Elite Defender · $14,900
+> *Fires super fast and does more damage to MOAB-class Bloons. Fires faster the further the Bloons are along the track. Gains 4x attack speed briefly on losing lives.*
+> E $12,665 · H $16,090 · I $17,880 · XP 30,000 · total $22,950
+>
+> **Changes**
+> - cooldown -50% (0.1299→0.0649s)
+> - Bonus damage (Moabs): +4 damage vs Moabs (was +2)
+> - new LeakDangerAttackSpeed: max Rate Increase Percent 1
+> - new Ability (Retaliation): activate On Lives Lost yes · cooldown 10s
+> - new Attack speed boost: multiplier 0.25 · lasts 7s
+>
+> > [!abstract]- Full stats 0-0-5
+> > - **Tower** range 20
+> > - **Attack** camo ✗ · range ∞
+> >   - **Weapon** cooldown 0.0649s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Lifetime** lasts 0.1s
+> >       - **Damage** damage 2 · can't damage Lead, Frozen
+> >       - **Bonus damage (Moabs)** +4 damage vs Moabs
+> >     - **LeakDangerAttackSpeed** max Rate Increase Percent 1
+> > - **Ability (Retaliation)** activate On Lives Lost yes · cooldown 10s
+> >   - **Attack speed boost** multiplier 0.25 · lasts 7s
+
 %% col-end %%
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · Deadly Precision**
-**$2,200** · E $1,870 · H $2,375 · I $2,640
-Total $4,200 · XP to unlock 3,500
-*20 damage per shot, plus bonus damage to ceramics.*
-%% col-break:68 %%
-**Changes** (300)
-- **Attack › Weapon › Projectile › Damage**: damage 7 → damage 20
-- new **Attack › Weapon › Projectile › Bonus damage (Ceramic)**: +50 damage vs Ceramic
+## Crosspaths
 
-> [!abstract]- Full stats at 300
-> - **Tower** range 20
-> - **Attack** camo ✗ · range ∞
->   - **Weapon** cooldown 1.59s
->     - **Projectile** max pierce 1 · pierce 1
->       - **Lifetime** lasts 0.1s
->       - **Damage** damage 20
->       - **Bonus damage (Ceramic)** +50 damage vs Ceramic
-%% col-end %%
+What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · Maim MOAB**
-**$6,300** · E $5,355 · H $6,805 · I $7,560
-Total $10,500 · XP to unlock 10,500
-*Deals much more damage and projectiles immobilize MOAB-Class Bloons for a short time.*
-%% col-break:68 %%
-**Changes** (400)
-- new **Attack › Weapon › Projectile › SlowMaimMoab**: moab Duration 3 · bfb Duration 1.5 · zomg Duration 0.75 · ddt Duration 0.75
-- **Attack › Weapon › Projectile › Damage**: damage 20 → damage 30
+### Path 1 · Full Metal Jacket → Large Caliber → Deadly Precision → Maim MOAB → Cripple MOAB
 
-> [!abstract]- Full stats at 400
-> - **Tower** range 20
-> - **Attack** camo ✗ · range ∞
->   - **Weapon** cooldown 1.59s
->     - **Projectile** max pierce 1 · pierce 1
->       - **Lifetime** lasts 0.1s
->       - **SlowMaimMoab** moab Duration 3 · bfb Duration 1.5 · zomg Duration 0.75 · ddt Duration 0.75
->       - **Damage** damage 30
->       - **Bonus damage (Ceramic)** +50 damage vs Ceramic
-%% col-end %%
+| Tier | + Night Vision Goggles (x-1-0) | + Shrapnel Shot (x-2-0) | + Fast Firing (x-0-1) | + Even Faster Firing (x-0-2) |
+|---|---|---|---|---|
+| **1** Full Metal Jacket | camo ✓<br>new Bonus damage (Camo): +2 damage vs Camo | camo ✓<br>new Projectile (Shrapnel): pierce 2<br>new Damage: damage 2<br>new Travel: speed 160 · lasts 0.2s<br>new Bonus damage (Camo): +2 damage vs Camo<br>new Emission: spread 45° · use Projectile Rotation yes · count 5 | cooldown -30% (1.59→1.113s) | cooldown -51% (1.59→0.7791s) |
+| **2** Large Caliber | camo ✓<br>new Bonus damage (Camo): +2 damage vs Camo | camo ✓<br>new Projectile (Shrapnel): pierce 2<br>new Damage: damage 3<br>new Travel: speed 160 · lasts 0.2s<br>new Bonus damage (Camo): +2 damage vs Camo<br>new Emission: spread 45° · use Projectile Rotation yes · count 5 | cooldown -30% (1.59→1.113s) | cooldown -51% (1.59→0.7791s) |
+| **3** Deadly Precision | camo ✓<br>new Bonus damage (Camo): +2 damage vs Camo | camo ✓<br>new Projectile (Shrapnel): pierce 2<br>new Damage: damage 4<br>new Travel: speed 160 · lasts 0.2s<br>new Bonus damage (Camo): +2 damage vs Camo<br>new Emission: spread 45° · use Projectile Rotation yes · count 5 | cooldown -30% (1.59→1.113s) | cooldown -51% (1.59→0.7791s) |
+| **4** Maim MOAB | camo ✓<br>new Bonus damage (Camo): +2 damage vs Camo | camo ✓<br>new Projectile (Shrapnel): pierce 2<br>new Damage: damage 6<br>new Travel: speed 160 · lasts 0.2s<br>new Bonus damage (Camo): +2 damage vs Camo<br>*… +2 more, see below* | cooldown -30% (1.59→1.113s) | cooldown -51% (1.59→0.7791s) |
+| **5** Cripple MOAB | camo ✓<br>new Bonus damage (Camo): +2 damage vs Camo | camo ✓<br>new Projectile (Shrapnel): pierce 6<br>new Damage: damage 12<br>new Travel: speed 320 · lasts 0.25s<br>new Bonus damage (Camo): +2 damage vs Camo<br>*… +2 more, see below* | cooldown -30% (1.59→1.113s) | cooldown -51% (1.59→0.7791s) |
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · Cripple MOAB**
-**$32,000** · E $27,200 · H $34,560 · I $38,400
-Total $42,500 · XP to unlock 37,500
-*Crippled MOABs are immobilized for longer and take extra damage from all other attacks.*
-%% col-break:68 %%
-**Changes** (500)
-- **Attack › Weapon › Projectile › SlowMaimMoab**: moab Duration 3 → moab Duration 7 · bfb Duration 1.5 → bfb Duration 6 · zomg Duration 0.75 → zomg Duration 3 · ddt Duration 0.75 → ddt Duration 4 · bad Duration 0.75 · bloon Per Hit Damage Addition 5
-- **Attack › Weapon › Projectile › Damage**: damage 30 → damage 140
-- new **Attack › Weapon › Projectile › On hit › Projectile (Explosion)**: pierce 10 · can Collision Be Blocked By Map Los yes
-- new **Attack › Weapon › Projectile › On hit › Projectile (Explosion) › Damage**: damage 28 · can't damage Black
-- new **Attack › Weapon › Projectile › On hit › Projectile (Explosion) › Lifetime**: rounds 1 · lasts 0.1s
+> [!abstract]- All changes of the long crosspaths · path 1
+> **4-2-0** vs 4-0-0
+> - camo ✓
+> - new Projectile (Shrapnel): pierce 2
+> - new Damage: damage 6
+> - new Travel: speed 160 · lasts 0.2s
+> - new Bonus damage (Camo): +2 damage vs Camo
+> - new SlowMaimMoab: moab Duration 2 · bfb Duration 1 · zomg Duration 0.5 · ddt Duration 0.5
+> - new Emission: spread 45° · use Projectile Rotation yes · count 5
+>
+> **5-2-0** vs 5-0-0
+> - camo ✓
+> - new Projectile (Shrapnel): pierce 6
+> - new Damage: damage 12
+> - new Travel: speed 320 · lasts 0.25s
+> - new Bonus damage (Camo): +2 damage vs Camo
+> - new SlowMaimMoab: moab Duration 4.5 · bfb Duration 4 · zomg Duration 2 · ddt Duration 2.5 · bad Duration 0.5 · bloon Per Hit Damage Addition 5
+> - new Emission: spread 45° · use Projectile Rotation yes · count 5
 
-> [!abstract]- Full stats at 500
-> - **Tower** range 20
-> - **Attack** camo ✗ · range ∞
->   - **Weapon** cooldown 1.59s
->     - **Projectile** max pierce 1 · pierce 1
->       - **Lifetime** lasts 0.1s
->       - **SlowMaimMoab** moab Duration 7 · bfb Duration 6 · zomg Duration 3 · ddt Duration 4 · bad Duration 0.75 · bloon Per Hit Damage Addition 5
->       - **Damage** damage 140
->       - **Bonus damage (Ceramic)** +50 damage vs Ceramic
->         - **Projectile (Explosion)** pierce 10 · can Collision Be Blocked By Map Los yes
->           - **Damage** damage 28 · can't damage Black
->           - **Lifetime** rounds 1 · lasts 0.1s
-%% col-end %%
+### Path 2 · Night Vision Goggles → Shrapnel Shot → Bouncing Bullet → Supply Drop → Elite Sniper
 
-## Path 2
+| Tier | + Full Metal Jacket (1-x-0) | + Large Caliber (2-x-0) | + Fast Firing (0-x-1) | + Even Faster Firing (0-x-2) |
+|---|---|---|---|---|
+| **1** Night Vision Goggles | damage +2 (2→4)<br>~~can't damage Lead, Frozen~~ | damage +5 (2→7)<br>~~can't damage Lead, Frozen~~ | cooldown -30% (1.59→1.113s) | cooldown -51% (1.59→0.7791s) |
+| **2** Shrapnel Shot | damage +1 (1→2)<br>~~can't damage Lead, Frozen~~<br>damage +2 (2→4) | damage +2 (1→3)<br>~~can't damage Lead, Frozen~~<br>damage +5 (2→7) | cooldown -30% (1.59→1.113s) | cooldown -51% (1.59→0.7791s) |
+| **3** Bouncing Bullet | damage +1 (1→2)<br>~~can't damage Lead, Frozen~~<br>damage +2 (2→4) | damage +2 (1→3)<br>~~can't damage Lead, Frozen~~<br>damage +5 (2→7)<br>Bounces to new target: distance +40 (40→80) | cooldown -30% (1.59→1.113s) | cooldown -51% (1.59→0.7791s) |
+| **4** Supply Drop | damage +1 (1→2)<br>~~can't damage Lead, Frozen~~<br>damage +2 (2→4)<br>Bounces to new target: max Bounces ∞<br>ActivateAbilitiesOnAbility (Ability) #2: ability To Find Supply Drop | damage +2 (1→3)<br>~~can't damage Lead, Frozen~~<br>damage +5 (2→7)<br>Bounces to new target: distance +40 (40→80)<br>Bounces to new target: max Bounces ∞<br>ActivateAbilitiesOnAbility (Ability) #2: ability To Find Supply Drop | cooldown -30% (1.59→1.113s)<br>Bounces to new target: max Bounces ∞<br>ActivateAbilitiesOnAbility (Ability) #2: ability To Find Supply Drop | cooldown -51% (1.59→0.7791s)<br>Bounces to new target: max Bounces ∞<br>ActivateAbilitiesOnAbility (Ability) #2: ability To Find Supply Drop |
+| **5** Elite Sniper | damage +1 (1→2)<br>~~can't damage Lead, Frozen~~<br>damage +2 (2→4) | damage +2 (1→3)<br>~~can't damage Lead, Frozen~~<br>damage +5 (2→7)<br>Bounces to new target: distance +40 (40→80) | cooldown -30% (0.636→0.4452s) | cooldown -51% (0.636→0.3116s) |
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Night Vision Goggles**
-**$250** · E $215 · H $270 · I $300
-Total $600 · XP to unlock 200
-*Allows Sniper to detect and do an additional 2 damage to Camo Bloons.*
-%% col-break:68 %%
-**Changes** (010)
-- **Attack**: camo ✗ → camo ✓
-- new **Attack › Weapon › Projectile › Bonus damage (Camo)**: +2 damage vs Camo
-%% col-end %%
+### Path 3 · Fast Firing → Even Faster Firing → Semi-Automatic → Full Auto Rifle → Elite Defender
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · Shrapnel Shot**
-**$450** · E $385 · H $485 · I $540
-Total $1,050 · XP to unlock 600
-*Damaged Bloons spray out a cone of sharp shrapnel.*
-%% col-break:68 %%
-**Changes** (020)
-- new **Attack › Weapon › Projectile › EmitOnDamage › Projectile (Shrapnel)**: pierce 2
-- new **Attack › Weapon › Projectile › EmitOnDamage › Projectile (Shrapnel) › Damage**: damage 1 · can't damage Lead, Frozen
-- new **Attack › Weapon › Projectile › EmitOnDamage › Projectile (Shrapnel) › Travel**: speed 160 · lasts 0.2s
-- new **Attack › Weapon › Projectile › EmitOnDamage › Projectile (Shrapnel) › Bonus damage (Camo)**: +2 damage vs Camo
-- new **Attack › Weapon › Projectile › EmitOnDamage › Emission**: spread 45° · use Projectile Rotation yes · count 5
-%% col-end %%
+| Tier | + Full Metal Jacket (1-0-x) | + Large Caliber (2-0-x) | + Night Vision Goggles (0-1-x) | + Shrapnel Shot (0-2-x) |
+|---|---|---|---|---|
+| **1** Fast Firing | damage +2 (2→4)<br>~~can't damage Lead, Frozen~~ | damage +5 (2→7)<br>~~can't damage Lead, Frozen~~ | camo ✓<br>new Bonus damage (Camo): +2 damage vs Camo | camo ✓<br>new Projectile (Shrapnel): pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 160 · lasts 0.2s<br>new Bonus damage (Camo): +2 damage vs Camo<br>new Emission: spread 45° · use Projectile Rotation yes · count 5 |
+| **2** Even Faster Firing | damage +2 (2→4)<br>~~can't damage Lead, Frozen~~ | damage +5 (2→7)<br>~~can't damage Lead, Frozen~~ | camo ✓<br>new Bonus damage (Camo): +2 damage vs Camo | camo ✓<br>new Projectile (Shrapnel): pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 160 · lasts 0.2s<br>new Bonus damage (Camo): +2 damage vs Camo<br>new Emission: spread 45° · use Projectile Rotation yes · count 5 |
+| **3** Semi-Automatic | damage +2 (2→4)<br>~~can't damage Lead, Frozen~~ | damage +5 (2→7)<br>~~can't damage Lead, Frozen~~ | camo ✓<br>new Bonus damage (Camo): +2 damage vs Camo | camo ✓<br>new Projectile (Shrapnel): pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 160 · lasts 0.2s<br>new Bonus damage (Camo): +2 damage vs Camo<br>new Emission: spread 45° · use Projectile Rotation yes · count 5 |
+| **4** Full Auto Rifle | damage +2 (2→4)<br>~~can't damage Lead, Frozen~~ | damage +5 (2→7)<br>~~can't damage Lead, Frozen~~ | camo ✓<br>new Bonus damage (Camo): +2 damage vs Camo | camo ✓<br>new Projectile (Shrapnel): pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 160 · lasts 0.2s<br>new Bonus damage (Camo): +2 damage vs Camo<br>*… +2 more, see below* |
+| **5** Elite Defender | damage +2 (2→4)<br>~~can't damage Lead, Frozen~~ | damage +5 (2→7)<br>~~can't damage Lead, Frozen~~ | camo ✓<br>new Bonus damage (Camo): +2 damage vs Camo | camo ✓<br>new Projectile (Shrapnel): pierce 2<br>new Damage: damage 1 · can't damage Lead, Frozen<br>new Travel: speed 160 · lasts 0.2s<br>new Bonus damage (Camo): +2 damage vs Camo<br>*… +2 more, see below* |
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · Bouncing Bullet**
-**$2,100** · E $1,785 · H $2,270 · I $2,520
-Total $3,150 · XP to unlock 2,500
-*Shots bounce to new targets up to 2 times.*
-%% col-break:68 %%
-**Changes** (030)
-- **Attack › Weapon › Projectile**: max pierce 1 → max pierce 3 · pierce 1 → pierce 3
-- **Attack › Weapon › Projectile › Lifetime**: lasts 0.1s → lasts 2s
-- new **Attack › Weapon › Projectile › Bounces to new target**: distance 40 · max Bounces ∞ · delay 0.1 · expire If No Target Found yes
-
-> [!abstract]- Full stats at 030
-> - **Tower** range 20
-> - **Attack** camo ✓ · range ∞
->   - **Weapon** cooldown 1.59s
->     - **Projectile** max pierce 3 · pierce 3
->       - **Lifetime** lasts 2s
->         - **Projectile (Shrapnel)** pierce 2
->           - **Damage** damage 1 · can't damage Lead, Frozen
->           - **Travel** speed 160 · lasts 0.2s
->           - **Bonus damage (Camo)** +2 damage vs Camo
->         - **Emission** spread 45° · use Projectile Rotation yes · count 5
->       - **Damage** damage 2 · can't damage Lead, Frozen
->       - **Bounces to new target** distance 40 · max Bounces ∞ · delay 0.1 · expire If No Target Found yes
->       - **Bonus damage (Camo)** +2 damage vs Camo
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · Supply Drop**
-**$7,600** · E $6,460 · H $8,210 · I $9,120
-Total $10,750 · XP to unlock 11,000
-*Supply Drop Ability: toggles either a crate full of cash, or a special ammo crate that grants improved shrapnel that can pop all Bloon types for the next few shots.*
-%% col-break:68 %%
-**Changes** (040)
-- **Attack › Weapon › Projectile**: max pierce 3 → max pierce 5 · pierce 3 → pierce 5
-- **Attack › Weapon › Projectile › EmitOnDamage › Projectile (Shrapnel)**: pierce 2 → pierce 5
-- new **Ability (Supply Drop)**: cooldown 90s
-- new **Ability (Supply Drop) › Activates attack › Attack**: camo ✓ · range 32 · attack Through Walls yes
-- new **Ability (Supply Drop) › Activates attack › Attack › Weapon**: fire Between Rounds yes · cooldown 99999s
-- new **Ability (Supply Drop) › Activates attack › Attack › Weapon › Projectile (Plane)**: pierce ∞
-- new **Ability (Supply Drop) › Activates attack › Attack › Weapon › Projectile (Plane) › Lifetime**: rounds ∞ · lasts 3s
-- new **Ability (Supply Drop) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into**: fraction 0.5
-- new **Ability (Supply Drop) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into › Projectile (Collectable)**: pierce ∞
-- new **Ability (Supply Drop) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into › Projectile (Collectable) › Pickup**: collect Radius 100 · delay 1
-- new **Ability (Supply Drop) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into › Projectile (Collectable) › Cash**: min $1100 · max $1100 · emitted By Cash Earned Multiplier 1
-- new **Ability (Supply Drop) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into › Projectile (Collectable) › Lifetime**: rounds ∞ · lasts 15s
-- new **Ability (Supply Drop) › Activates attack › Attack › Weapon › Offset**: range 360
-- new **Ability (Supply Drop) › Activates attack › Attack › RandomPositionBasic**: min Radius 7 · max Radius 40 · map Border 10 · use Terrain Height yes
-- new **Ability (Supply Drop) › ActivateAbilitiesOnAbility (Ability)**: ability To Find Supply Drop · dont Use Highest Tier Ability Icon yes
-- new **Ability (Supply Drop) › ToggleableAbilityBehavior**: toggleable Ability Id ammoSwap · starts Toggled On yes · sync Ability Cooldowns yes
-- new **Ability (Supply Drop) › ActivateAbilitiesOnAbility (Ability) #2**: ability To Find Supply Drop 5 · dont Use Highest Tier Ability Icon yes
-- new **Ability (AmmoSwap)**: cooldown 90s
-- new **Ability (AmmoSwap) › SniperAmmoSwapBehavior**: pierce Increase 3 · life Span Multiplier 2 · damage Multiplier 2 · override Damage Type yes · amt Of Attacks Before Expire 6 · ability Duration -1 · applies To Self yes · effect Range -1 · max Amount Of Towers Effected 1 · tower Base Id To Target SniperMonkey · filter Specific Tower Paths yes · tower Tiers 0, 2, 0 · include Higher Paths yes · initial Delay 3.6
-- new **Ability (AmmoSwap) › Activates attack › Attack**: camo ✓ · range 32 · attack Through Walls yes
-- new **Ability (AmmoSwap) › Activates attack › Attack › Weapon**: fire Between Rounds yes · cooldown 99999s
-- new **Ability (AmmoSwap) › Activates attack › Attack › Weapon › Projectile (Plane)**: pierce ∞
-- new **Ability (AmmoSwap) › Activates attack › Attack › Weapon › Projectile (Plane) › Lifetime**: rounds ∞ · lasts 3s
-- new **Ability (AmmoSwap) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into**: fraction 0.5
-- new **Ability (AmmoSwap) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into › Projectile (Collectable)**: pierce ∞
-- new **Ability (AmmoSwap) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into › Projectile (Collectable) › Lifetime**: rounds ∞ · lasts 2.2s
-- new **Ability (AmmoSwap) › Activates attack › Attack › Weapon › Offset**: range 360
-- new **Ability (AmmoSwap) › Activates attack › Attack › RandomPositionBasic**: min Radius 7 · max Radius 40 · map Border 10 · use Terrain Height yes
-- new **Ability (AmmoSwap) › ToggleableAbilityBehavior**: toggleable Ability Id ammoSwap · sync Ability Cooldowns yes
-
-> [!abstract]- Full stats at 040
-> - **Tower** range 20
-> - **Attack** camo ✓ · range ∞
->   - **Weapon** cooldown 1.59s
->     - **Projectile** max pierce 5 · pierce 5
->       - **Lifetime** lasts 2s
->         - **Projectile (Shrapnel)** pierce 5
->           - **Damage** damage 1 · can't damage Lead, Frozen
->           - **Travel** speed 160 · lasts 0.2s
->           - **Bonus damage (Camo)** +2 damage vs Camo
->         - **Emission** spread 45° · use Projectile Rotation yes · count 5
->       - **Damage** damage 2 · can't damage Lead, Frozen
->       - **Bounces to new target** distance 40 · max Bounces ∞ · delay 0.1 · expire If No Target Found yes
->       - **Bonus damage (Camo)** +2 damage vs Camo
-> - **Ability (Supply Drop)** cooldown 90s
->     - **Attack** camo ✓ · range 32 · attack Through Walls yes
->       - **Weapon** fire Between Rounds yes · cooldown 99999s
->         - **Projectile (Plane)** pierce ∞
->           - **Lifetime** rounds ∞ · lasts 3s
->           - **Splits into** fraction 0.5
->             - **Projectile (Collectable)** pierce ∞
->               - **Pickup** collect Radius 100 · delay 1
->               - **Cash** min $1100 · max $1100 · emitted By Cash Earned Multiplier 1
->               - **Lifetime** rounds ∞ · lasts 15s
->         - **Offset** range 360
->       - **RandomPositionBasic** min Radius 7 · max Radius 40 · map Border 10 · use Terrain Height yes
->   - **ActivateAbilitiesOnAbility (Ability)** ability To Find Supply Drop · dont Use Highest Tier Ability Icon yes
->   - **ToggleableAbilityBehavior** toggleable Ability Id ammoSwap · starts Toggled On yes · sync Ability Cooldowns yes
->   - **ActivateAbilitiesOnAbility (Ability) #2** ability To Find Supply Drop 5 · dont Use Highest Tier Ability Icon yes
-> - **Ability (AmmoSwap)** cooldown 90s
->   - **SniperAmmoSwapBehavior** pierce Increase 3 · life Span Multiplier 2 · damage Multiplier 2 · override Damage Type yes · amt Of Attacks Before Expire 6 · ability Duration -1 · applies To Self yes · effect Range -1 · max Amount Of Towers Effected 1 · tower Base Id To Target SniperMonkey · filter Specific Tower Paths yes · tower Tiers 0, 2, 0 · include Higher Paths yes · initial Delay 3.6
->     - **Attack** camo ✓ · range 32 · attack Through Walls yes
->       - **Weapon** fire Between Rounds yes · cooldown 99999s
->         - **Projectile (Plane)** pierce ∞
->           - **Lifetime** rounds ∞ · lasts 3s
->           - **Splits into** fraction 0.5
->             - **Projectile (Collectable)** pierce ∞
->               - **Lifetime** rounds ∞ · lasts 2.2s
->         - **Offset** range 360
->       - **RandomPositionBasic** min Radius 7 · max Radius 40 · map Border 10 · use Terrain Height yes
->   - **ToggleableAbilityBehavior** toggleable Ability Id ammoSwap · sync Ability Cooldowns yes
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · Elite Sniper**
-**$12,000** · E $10,200 · H $12,960 · I $14,400
-Total $22,750 · XP to unlock 35,000
-*Cash Supply Drop gives much more cash. Ammo Supply Drop buffs up to 2 other nearby Snipers. Grants Elite targeting prio and faster reload to all snipers*
-%% col-break:68 %%
-**Changes** (050)
-- new **SwitchTargetSupplierOnUpgrade**: target Supplier Name Elite
-- **Attack › Weapon**: cooldown 1.59s → cooldown 0.636s
-- new **Attack › TargetEliteTargetting**: percentage Through Map 0.75
-- new **Ability (Tier5AmmoSwap)**: cooldown 90s
-- new **Ability (Tier5AmmoSwap) › SniperAmmoSwapBehavior**: pierce Increase 3 · life Span Multiplier 2 · damage Multiplier 2 · override Damage Type yes · amt Of Attacks Before Expire 6 · ability Duration -1 · applies To Self yes · effect Range -1 · max Amount Of Towers Effected 3 · tower Base Id To Target SniperMonkey · filter Specific Tower Paths yes · tower Tiers 0, 2, 0 · include Higher Paths yes · initial Delay 3.6
-- new **Ability (Tier5AmmoSwap) › Activates attack › Attack**: camo ✓ · range 32 · attack Through Walls yes
-- new **Ability (Tier5AmmoSwap) › Activates attack › Attack › Weapon**: fire Between Rounds yes · cooldown 99999s
-- new **Ability (Tier5AmmoSwap) › Activates attack › Attack › Weapon › Projectile (Plane)**: pierce ∞
-- new **Ability (Tier5AmmoSwap) › Activates attack › Attack › Weapon › Projectile (Plane) › Lifetime**: rounds ∞ · lasts 3s
-- new **Ability (Tier5AmmoSwap) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into**: fraction 0.5
-- new **Ability (Tier5AmmoSwap) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into › Projectile (Collectable)**: pierce ∞
-- new **Ability (Tier5AmmoSwap) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into › Projectile (Collectable) › Lifetime**: rounds ∞ · lasts 2.2s
-- new **Ability (Tier5AmmoSwap) › Activates attack › Attack › Weapon › Offset**: range 360
-- new **Ability (Tier5AmmoSwap) › Activates attack › Attack › RandomPositionBasic**: min Radius 7 · max Radius 40 · map Border 10 · use Terrain Height yes
-- new **Ability (Tier5AmmoSwap) › ToggleableAbilityBehavior**: toggleable Ability Id ammoSwap · sync Ability Cooldowns yes
-- new **Ability (Supply Drop 5)**: cooldown 90s
-- new **Ability (Supply Drop 5) › Activates attack › Attack**: camo ✓ · range 32 · attack Through Walls yes
-- new **Ability (Supply Drop 5) › Activates attack › Attack › Weapon**: fire Between Rounds yes · cooldown 99999s
-- new **Ability (Supply Drop 5) › Activates attack › Attack › Weapon › Projectile (Plane)**: pierce ∞
-- new **Ability (Supply Drop 5) › Activates attack › Attack › Weapon › Projectile (Plane) › Lifetime**: rounds ∞ · lasts 3s
-- new **Ability (Supply Drop 5) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into**: fraction 0.5
-- new **Ability (Supply Drop 5) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into › Projectile (Collectable)**: pierce ∞
-- new **Ability (Supply Drop 5) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into › Projectile (Collectable) › Pickup**: collect Radius 100 · delay 1
-- new **Ability (Supply Drop 5) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into › Projectile (Collectable) › Cash**: min $3000 · max $3000 · emitted By Cash Earned Multiplier 1
-- new **Ability (Supply Drop 5) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into › Projectile (Collectable) › Lifetime**: rounds ∞ · lasts 15s
-- new **Ability (Supply Drop 5) › Activates attack › Attack › Weapon › Offset**: range 360
-- new **Ability (Supply Drop 5) › Activates attack › Attack › RandomPositionBasic**: min Radius 7 · max Radius 40 · map Border 10 · use Terrain Height yes
-- new **Ability (Supply Drop 5) › ActivateAbilitiesOnAbility (Ability)**: ability To Find Supply Drop · dont Use Highest Tier Ability Icon yes
-- new **Ability (Supply Drop 5) › ToggleableAbilityBehavior**: toggleable Ability Id ammoSwap · starts Toggled On yes · sync Ability Cooldowns yes
-- new **Ability (Supply Drop 5) › ActivateAbilitiesOnAbility (Ability) #2**: ability To Find Supply Drop · dont Use Highest Tier Ability Icon yes
-- new **TargetSupplierSupport**: is Global yes
-- new **TargetSupplierSupport › FilterInBaseTowerId**: base Ids SniperMonkey
-- new **TargetSupplierSupport › TargetEliteTargetting**: percentage Through Map 0.75
-- new **Attack speed buff**: is Global yes · multiplier 0.75
-- new **Attack speed buff › FilterInBaseTowerId**: base Ids SniperMonkey
-- removed **Ability (Supply Drop)**
-- removed **Ability (Supply Drop) › Activates attack › Attack**
-- removed **Ability (Supply Drop) › Activates attack › Attack › Weapon**
-- removed **Ability (Supply Drop) › Activates attack › Attack › Weapon › Projectile (Plane)**
-- removed **Ability (Supply Drop) › Activates attack › Attack › Weapon › Projectile (Plane) › Lifetime**
-- removed **Ability (Supply Drop) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into**
-- removed **Ability (Supply Drop) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into › Projectile (Collectable)**
-- removed **Ability (Supply Drop) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into › Projectile (Collectable) › Pickup**
-- removed **Ability (Supply Drop) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into › Projectile (Collectable) › Cash**
-- removed **Ability (Supply Drop) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into › Projectile (Collectable) › Lifetime**
-- removed **Ability (Supply Drop) › Activates attack › Attack › Weapon › Offset**
-- removed **Ability (Supply Drop) › Activates attack › Attack › RandomPositionBasic**
-- removed **Ability (Supply Drop) › ActivateAbilitiesOnAbility (Ability)**
-- removed **Ability (Supply Drop) › ToggleableAbilityBehavior**
-- removed **Ability (Supply Drop) › ActivateAbilitiesOnAbility (Ability) #2**
-- removed **Ability (AmmoSwap)**
-- removed **Ability (AmmoSwap) › SniperAmmoSwapBehavior**
-- removed **Ability (AmmoSwap) › Activates attack › Attack**
-- removed **Ability (AmmoSwap) › Activates attack › Attack › Weapon**
-- removed **Ability (AmmoSwap) › Activates attack › Attack › Weapon › Projectile (Plane)**
-- removed **Ability (AmmoSwap) › Activates attack › Attack › Weapon › Projectile (Plane) › Lifetime**
-- removed **Ability (AmmoSwap) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into**
-- removed **Ability (AmmoSwap) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into › Projectile (Collectable)**
-- removed **Ability (AmmoSwap) › Activates attack › Attack › Weapon › Projectile (Plane) › Splits into › Projectile (Collectable) › Lifetime**
-- removed **Ability (AmmoSwap) › Activates attack › Attack › Weapon › Offset**
-- removed **Ability (AmmoSwap) › Activates attack › Attack › RandomPositionBasic**
-- removed **Ability (AmmoSwap) › ToggleableAbilityBehavior**
-
-> [!abstract]- Full stats at 050
-> - **Tower** range 20
-> - **SwitchTargetSupplierOnUpgrade** target Supplier Name Elite
-> - **Attack** camo ✓ · range ∞
->   - **Weapon** cooldown 0.636s
->     - **Projectile** max pierce 5 · pierce 5
->       - **Lifetime** lasts 2s
->         - **Projectile (Shrapnel)** pierce 5
->           - **Damage** damage 1 · can't damage Lead, Frozen
->           - **Travel** speed 160 · lasts 0.2s
->           - **Bonus damage (Camo)** +2 damage vs Camo
->         - **Emission** spread 45° · use Projectile Rotation yes · count 5
->       - **Damage** damage 2 · can't damage Lead, Frozen
->       - **Bounces to new target** distance 40 · max Bounces ∞ · delay 0.1 · expire If No Target Found yes
->       - **Bonus damage (Camo)** +2 damage vs Camo
->   - **TargetEliteTargetting** percentage Through Map 0.75
-> - **Ability (Tier5AmmoSwap)** cooldown 90s
->   - **SniperAmmoSwapBehavior** pierce Increase 3 · life Span Multiplier 2 · damage Multiplier 2 · override Damage Type yes · amt Of Attacks Before Expire 6 · ability Duration -1 · applies To Self yes · effect Range -1 · max Amount Of Towers Effected 3 · tower Base Id To Target SniperMonkey · filter Specific Tower Paths yes · tower Tiers 0, 2, 0 · include Higher Paths yes · initial Delay 3.6
->     - **Attack** camo ✓ · range 32 · attack Through Walls yes
->       - **Weapon** fire Between Rounds yes · cooldown 99999s
->         - **Projectile (Plane)** pierce ∞
->           - **Lifetime** rounds ∞ · lasts 3s
->           - **Splits into** fraction 0.5
->             - **Projectile (Collectable)** pierce ∞
->               - **Lifetime** rounds ∞ · lasts 2.2s
->         - **Offset** range 360
->       - **RandomPositionBasic** min Radius 7 · max Radius 40 · map Border 10 · use Terrain Height yes
->   - **ToggleableAbilityBehavior** toggleable Ability Id ammoSwap · sync Ability Cooldowns yes
-> - **Ability (Supply Drop 5)** cooldown 90s
->     - **Attack** camo ✓ · range 32 · attack Through Walls yes
->       - **Weapon** fire Between Rounds yes · cooldown 99999s
->         - **Projectile (Plane)** pierce ∞
->           - **Lifetime** rounds ∞ · lasts 3s
->           - **Splits into** fraction 0.5
->             - **Projectile (Collectable)** pierce ∞
->               - **Pickup** collect Radius 100 · delay 1
->               - **Cash** min $3000 · max $3000 · emitted By Cash Earned Multiplier 1
->               - **Lifetime** rounds ∞ · lasts 15s
->         - **Offset** range 360
->       - **RandomPositionBasic** min Radius 7 · max Radius 40 · map Border 10 · use Terrain Height yes
->   - **ActivateAbilitiesOnAbility (Ability)** ability To Find Supply Drop · dont Use Highest Tier Ability Icon yes
->   - **ToggleableAbilityBehavior** toggleable Ability Id ammoSwap · starts Toggled On yes · sync Ability Cooldowns yes
->   - **ActivateAbilitiesOnAbility (Ability) #2** ability To Find Supply Drop · dont Use Highest Tier Ability Icon yes
-> - **TargetSupplierSupport** is Global yes
->   - **FilterInBaseTowerId** base Ids SniperMonkey
->   - **TargetEliteTargetting** percentage Through Map 0.75
-> - **Attack speed buff** is Global yes · multiplier 0.75
->   - **FilterInBaseTowerId** base Ids SniperMonkey
-%% col-end %%
-
-## Path 3
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Fast Firing**
-**$450** · E $385 · H $485 · I $540
-Total $800 · XP to unlock 130
-*Shoots faster than normal.*
-%% col-break:68 %%
-**Changes** (001)
-- **Attack › Weapon**: cooldown 1.59s → cooldown 1.113s
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · Even Faster Firing**
-**$450** · E $385 · H $485 · I $540
-Total $1,250 · XP to unlock 600
-*Shoots even faster!*
-%% col-break:68 %%
-**Changes** (002)
-- **Attack › Weapon**: cooldown 1.113s → cooldown 0.7791s
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · Semi-Automatic**
-**$2,700** · E $2,295 · H $2,915 · I $3,240
-Total $3,950 · XP to unlock 2,750
-*Attacks 3x as fast!*
-%% col-break:68 %%
-**Changes** (003)
-- **Attack › Weapon**: cooldown 0.7791s → cooldown 0.2597s
-
-> [!abstract]- Full stats at 003
-> - **Tower** range 20
-> - **Attack** camo ✗ · range ∞
->   - **Weapon** cooldown 0.2597s
->     - **Projectile** max pierce 1 · pierce 1
->       - **Lifetime** lasts 0.1s
->       - **Damage** damage 2 · can't damage Lead, Frozen
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · Full Auto Rifle**
-**$4,100** · E $3,485 · H $4,430 · I $4,920
-Total $8,050 · XP to unlock 10,000
-*Fully automatic weapon with incredible popping power.*
-%% col-break:68 %%
-**Changes** (004)
-- **Attack › Weapon**: cooldown 0.2597s → cooldown 0.1299s
-- new **Attack › Weapon › Projectile › Bonus damage (Moabs)**: +2 damage vs Moabs
-
-> [!abstract]- Full stats at 004
-> - **Tower** range 20
-> - **Attack** camo ✗ · range ∞
->   - **Weapon** cooldown 0.1299s
->     - **Projectile** max pierce 1 · pierce 1
->       - **Lifetime** lasts 0.1s
->       - **Damage** damage 2 · can't damage Lead, Frozen
->       - **Bonus damage (Moabs)** +2 damage vs Moabs
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · Elite Defender**
-**$14,900** · E $12,665 · H $16,090 · I $17,880
-Total $22,950 · XP to unlock 30,000
-*Fires super fast and does more damage to MOAB-class Bloons. Fires faster the further the Bloons are along the track. Gains 4x attack speed briefly on losing lives.*
-%% col-break:68 %%
-**Changes** (005)
-- **Attack › Weapon**: cooldown 0.1299s → cooldown 0.0649s
-- **Attack › Weapon › Projectile › Bonus damage (Moabs)**: +2 damage vs Moabs → +4 damage vs Moabs
-- new **Attack › Weapon › LeakDangerAttackSpeed**: max Rate Increase Percent 1
-- new **Ability (Retaliation)**: activate On Lives Lost yes · cooldown 10s
-- new **Ability (Retaliation) › Attack speed boost**: multiplier 0.25 · lasts 7s
-
-> [!abstract]- Full stats at 005
-> - **Tower** range 20
-> - **Attack** camo ✗ · range ∞
->   - **Weapon** cooldown 0.0649s
->     - **Projectile** max pierce 1 · pierce 1
->       - **Lifetime** lasts 0.1s
->       - **Damage** damage 2 · can't damage Lead, Frozen
->       - **Bonus damage (Moabs)** +4 damage vs Moabs
->     - **LeakDangerAttackSpeed** max Rate Increase Percent 1
-> - **Ability (Retaliation)** activate On Lives Lost yes · cooldown 10s
->   - **Attack speed boost** multiplier 0.25 · lasts 7s
-%% col-end %%
+> [!abstract]- All changes of the long crosspaths · path 3
+> **0-2-4** vs 0-0-4
+> - camo ✓
+> - new Projectile (Shrapnel): pierce 2
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Travel: speed 160 · lasts 0.2s
+> - new Bonus damage (Camo): +2 damage vs Camo
+> - new Bonus damage (Ceramic): +1 damage vs Ceramic
+> - new Emission: spread 45° · use Projectile Rotation yes · count 5
+>
+> **0-2-5** vs 0-0-5
+> - camo ✓
+> - new Projectile (Shrapnel): pierce 2
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new Travel: speed 160 · lasts 0.2s
+> - new Bonus damage (Camo): +2 damage vs Camo
+> - new Bonus damage (Ceramic): +1 damage vs Ceramic
+> - new Emission: spread 45° · use Projectile Rotation yes · count 5
 
 ## Paragon
 

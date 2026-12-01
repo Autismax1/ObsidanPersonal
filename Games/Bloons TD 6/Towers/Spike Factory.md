@@ -43,703 +43,780 @@ paragon: "Mega Massive Munitions Factory"
 > **Cost** **$1,000** · E $850 · H $1,080 · I $1,200 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 34 · **Damage** 1 · **Pierce** 5 · **Cooldown** 1.75s · **Camo** ✗ · **Can't damage** Lead, Frozen ([[Damage and Immunities|types]])
 
-%% col-start %%
-%% col-break:50,b:blue-soft,sb:1,bc:blue %%
-**Base stats** (0-0-0)
-- **Tower** range 34
-- **Attack** camo ✗ · attack Through Walls yes
-  - **Weapon** cooldown 1.75s
-    - **Projectile** pierce 5 · check Collision Interval 0.0833
-      - **Damage** damage 1 · can't damage Lead, Frozen
-      - **Lifetime** use Round Time yes · lasts 50s
-        - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
-      - **ClearHitBloons** every 0.001
-      - **FadeProjectile** start Fading At 48
-      - **ArriveAtTarget** time To Take 0.9
-      - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
-  - **TargetTrack** max Offset 3
-%% col-break:50,b:green-soft,sb:1,bc:green %%
-**Upgrades** (Medium price, cumulative incl. tower)
-- **Path 1** Bigger Stacks $800 → White Hot Spikes $600 → Spiked Balls $2,300 → Spiked Mines $9,500 → Super Mines $125,000
-  total for 500: $139,200
-- **Path 2** Faster Production $600 → Even Faster Production $800 → MOAB SHREDR $2,500 → Spike Storm $7,000 → Carpet of Spikes $41,000
-  total for 050: $52,900
-- **Path 3** Long Reach $150 → Directed Spikes $400 → Long Life Spikes $1,300 → Deadly Spikes $3,600 → Perma-Spike $30,000
-  total for 005: $36,450
-- **Paragon** [[#Paragon|Mega Massive Munitions Factory]] $750,000
-%% col-end %%
+## Stats by tier
 
-Stats below are each tier on its own path (crosspaths change them further; the game shows those). Values: range in game units, cooldown in seconds between attacks, speed in units/s. Read [[Reading Stat Blocks]] for the terms.
+Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
 
-## Path 1
+| Tier | Upgrade | Cost | Total | Damage | Pierce | Cooldown (s) | Range | Camo | Can't damage |
+|---|---|---|---|---|---|---|---|---|---|
+| 0-0-0 | base | $1,000 | $1,000 | 1 | 5 | 1.75 | 34 | ✗ | Lead, Frozen |
+| **1-0-0** | Bigger Stacks | $800 | $1,800 | 1 | 10 | 1.75 | 34 | ✗ | Lead, Frozen |
+| **2-0-0** | White Hot Spikes | $600 | $2,400 | 1 | 10 | 1.75 | 34 | ✗ | — |
+| **3-0-0** | Spiked Balls | $2,300 | $4,700 | 2 | 11 | 1.75 | 34 | ✗ | — |
+| **4-0-0** | Spiked Mines | $9,500 | $14,200 | 2 | 18 | 1.75 | 34 | ✗ | — |
+| **5-0-0** | Super Mines | $125,000 | $139,200 | 50 | 18 | 3.5 | 34 | ✗ | — |
+| **0-1-0** | Faster Production | $600 | $1,600 | 1 | 5 | 1.4 | 34 | ✗ | Lead, Frozen |
+| **0-2-0** | Even Faster Production | $800 | $2,400 | 1 | 5 | 1.05 | 34 | ✗ | Lead, Frozen |
+| **0-3-0** | MOAB SHREDR | $2,500 | $4,900 | 1 | 5 | 1.05 | 34 | ✗ | Lead, Frozen |
+| **0-4-0** | Spike Storm | $7,000 | $11,900 | 1 | 5 | 1.05 | 34 | ✗ | Lead, Frozen |
+| **0-5-0** | Carpet of Spikes | $41,000 | $52,900 | 3 | 10 | 0.525 | 50 | ✗ | Lead, Frozen |
+| **0-0-1** | Long Reach | $150 | $1,150 | 1 | 5 | 1.75 | 42 | ✗ | Lead, Frozen |
+| **0-0-2** | Directed Spikes | $400 | $1,550 | 1 | 5 | 1.75 | 42 | ✗ | Lead, Frozen |
+| **0-0-3** | Long Life Spikes | $1,300 | $2,850 | 1 | 5 | 1.75 | 42 | ✗ | Lead, Frozen |
+| **0-0-4** | Deadly Spikes | $3,600 | $6,450 | 3 | 5 | 1.75 | 42 | ✗ | Lead, Frozen |
+| **0-0-5** | Perma-Spike | $30,000 | $36,450 | 10 | 50 | 6.062 | 42 | ✗ | Lead, Frozen |
+| Paragon | Mega Massive Munitions Factory | $750,000 |  | 100 | 50 | 11 | 42 | ✗ | — |
+
+## Upgrades
 
 %% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Bigger Stacks**
-**$800** · E $680 · H $865 · I $960
-Total $1,800 · XP to unlock 170
-*Creates larger piles of spikes per shot.*
-%% col-break:68 %%
-**Changes** (100)
-- **Attack › Weapon › Projectile**: pierce 5 → pierce 10
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 1**
+
+> [!info]- 1 · Bigger Stacks · $800
+> *Creates larger piles of spikes per shot.*
+> E $680 · H $865 · I $960 · XP 170 · total $1,800
+>
+> **Changes**
+> - pierce +5 (5→10)
+>
+> > [!abstract]- Full stats 1-0-0
+> > - **Tower** range 34
+> > - **Attack** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 1.75s
+> >     - **Projectile** pierce 10 · check Collision Interval 0.0833
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Lifetime** use Round Time yes · lasts 50s
+> >         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >       - **ClearHitBloons** every 0.001
+> >       - **FadeProjectile** start Fading At 48
+> >       - **ArriveAtTarget** time To Take 0.9
+> >       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >   - **TargetTrack** max Offset 3
+
+> [!info]- 2 · White Hot Spikes · $600
+> *Cuts through Lead Bloons and Frozen Bloons.*
+> E $510 · H $650 · I $720 · XP 600 · total $2,400
+>
+> **Changes**
+> - ~~can't damage Lead, Frozen~~
+>
+> > [!abstract]- Full stats 2-0-0
+> > - **Tower** range 34
+> > - **Attack** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 1.75s
+> >     - **Projectile** pierce 10 · check Collision Interval 0.0833
+> >       - **Damage** damage 1
+> >       - **Lifetime** use Round Time yes · lasts 50s
+> >         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >       - **ClearHitBloons** every 0.001
+> >       - **FadeProjectile** start Fading At 48
+> >       - **ArriveAtTarget** time To Take 0.9
+> >       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >   - **TargetTrack** max Offset 3
+
+> [!info]- 3 · Spiked Balls · $2,300
+> *Produces spiked balls that do extra damage to Ceramic and Fortified Bloons.*
+> E $1,955 · H $2,485 · I $2,760 · XP 2,400 · total $4,700
+>
+> **Changes**
+> - pierce +1 (10→11)
+> - damage +1 (1→2)
+> - new DamageModifierForBloonType: bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 3 · include Children yes
+> - new Bonus damage (Fortified): +1 damage vs Fortified
+>
+> > [!abstract]- Full stats 3-0-0
+> > - **Tower** range 34
+> > - **Attack** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 1.75s
+> >     - **Projectile** pierce 11 · check Collision Interval 0.0833
+> >       - **Damage** damage 2
+> >       - **Lifetime** use Round Time yes · lasts 50s
+> >         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >       - **ClearHitBloons** every 0.001
+> >       - **DamageModifierForBloonType** bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 3 · include Children yes
+> >       - **Bonus damage (Fortified)** +1 damage vs Fortified
+> >       - **FadeProjectile** start Fading At 48
+> >       - **ArriveAtTarget** time To Take 0.9
+> >       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >   - **TargetTrack** max Offset 3
+
+> [!info]- 4 · Spiked Mines · $9,500
+> *Spiked mines explode violently when they lose all their spikes.*
+> E $8,075 · H $10,260 · I $11,400 · XP 15,000 · total $14,200
+>
+> **Changes**
+> - pierce +7 (11→18)
+> - new Splits into: fraction 1
+> - new Projectile (Explosion): pierce 30
+> - new Damage: damage 10 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - new Applies to bloon: layers ∞ · lasts 6.05s
+> - new Damage over time: damage 10 · can't damage Purple · every 2 · is Fire Based yes
+> - new DamageModifierForBloonType: bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 2 · include Children yes
+> - new Bonus damage (Fortified): +3 damage vs Fortified
+> - DamageModifierForBloonType: damage Additive +3 (3→6)
+> - Bonus damage (Fortified): +3 damage vs Fortified (was +1)
+>
+> > [!abstract]- Full stats 4-0-0
+> > - **Tower** range 34
+> > - **Attack** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 1.75s
+> >     - **Projectile** pierce 18 · check Collision Interval 0.0833
+> >       - **Damage** damage 2
+> >       - **Lifetime** use Round Time yes · lasts 50s
+> >         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >       - **ClearHitBloons** every 0.001
+> >       - **Splits into** fraction 1
+> >         - **Projectile (Explosion)** pierce 30
+> >           - **Damage** damage 10 · can't damage Black
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon** layers ∞ · lasts 6.05s
+> >             - **Damage over time** damage 10 · can't damage Purple · every 2 · is Fire Based yes
+> >           - **DamageModifierForBloonType** bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 2 · include Children yes
+> >           - **Bonus damage (Fortified)** +3 damage vs Fortified
+> >       - **DamageModifierForBloonType** bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 6 · include Children yes
+> >       - **Bonus damage (Fortified)** +3 damage vs Fortified
+> >         - **Projectile (Explosion)** pierce 30
+> >           - **Damage** damage 10 · can't damage Black
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon** layers ∞ · lasts 6.05s
+> >             - **Damage over time** damage 10 · can't damage Purple · every 2 · is Fire Based yes
+> >           - **DamageModifierForBloonType** bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 2 · include Children yes
+> >           - **Bonus damage (Fortified)** +3 damage vs Fortified
+> >       - **FadeProjectile** start Fading At 48
+> >       - **ArriveAtTarget** time To Take 0.9
+> >       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >   - **TargetTrack** max Offset 3
+
+> [!info]- 5 · Super Mines · $125,000
+> *Creates gigantic exploding spiked mines that can wipe out almost anything.*
+> E $106,250 · H $135,000 · I $150,000 · XP 32,500 · total $139,200
+>
+> **Changes**
+> - cooldown +100% (1.75→3.5s)
+> - damage +48 (2→50)
+> - Projectile (Explosion): pierce +30 (30→60)
+> - damage +990 (10→1000)
+> - ~~can't damage Black~~
+> - Damage over time: damage +2490 (10→2500)
+> - Bonus damage (Fortified): +250 damage vs Fortified (was +3)
+> - DamageModifierForBloonType: damage Additive +498 (2→500)
+> - DamageModifierForBloonType: damage Additive +24 (6→30)
+> - Bonus damage (Fortified): +15 damage vs Fortified (was +3)
+> - new On pierce used up: pierce Interval 1 · count ∞
+> - new Projectile (SmallExplosion): pierce 30
+> - new Damage: damage 20
+> - new Lifetime: lasts 0.1s
+> - new DamageModifierForBloonType: bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 15 · include Children yes
+> - new Bonus damage (Fortified): +5 damage vs Fortified
+>
+> > [!abstract]- Full stats 5-0-0
+> > - **Tower** range 34
+> > - **Attack** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 3.5s
+> >     - **Projectile** pierce 18 · check Collision Interval 0.0833
+> >       - **Damage** damage 50
+> >       - **Lifetime** use Round Time yes · lasts 50s
+> >         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >       - **ClearHitBloons** every 0.001
+> >       - **Splits into** fraction 1
+> >         - **Projectile (Explosion)** pierce 60
+> >           - **Damage** damage 1000
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon** layers ∞ · lasts 6.05s
+> >             - **Damage over time** damage 2500 · can't damage Purple · every 2 · is Fire Based yes
+> >           - **Bonus damage (Fortified)** +250 damage vs Fortified
+> >           - **DamageModifierForBloonType** bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 500 · include Children yes
+> >       - **DamageModifierForBloonType** bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 30 · include Children yes
+> >       - **Bonus damage (Fortified)** +15 damage vs Fortified
+> >         - **Projectile (Explosion)** pierce 60
+> >           - **Damage** damage 1000
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon** layers ∞ · lasts 6.05s
+> >             - **Damage over time** damage 2500 · can't damage Purple · every 2 · is Fire Based yes
+> >           - **Bonus damage (Fortified)** +250 damage vs Fortified
+> >           - **DamageModifierForBloonType** bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 500 · include Children yes
+> >       - **FadeProjectile** start Fading At 48
+> >       - **ArriveAtTarget** time To Take 0.9
+> >       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >       - **On pierce used up** pierce Interval 1 · count ∞
+> >         - **Projectile (SmallExplosion)** pierce 30
+> >           - **Damage** damage 20
+> >           - **Lifetime** lasts 0.1s
+> >           - **DamageModifierForBloonType** bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 15 · include Children yes
+> >           - **Bonus damage (Fortified)** +5 damage vs Fortified
+> >   - **TargetTrack** max Offset 3
+
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 2**
+
+> [!info]- 1 · Faster Production · $600
+> *Rapidly increases production rate.*
+> E $510 · H $650 · I $720 · XP 180 · total $1,600
+>
+> **Changes**
+> - cooldown -20% (1.75→1.4s)
+>
+> > [!abstract]- Full stats 0-1-0
+> > - **Tower** range 34
+> > - **Attack** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 1.4s
+> >     - **Projectile** pierce 5 · check Collision Interval 0.0833
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Lifetime** use Round Time yes · lasts 50s
+> >         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >       - **ClearHitBloons** every 0.001
+> >       - **FadeProjectile** start Fading At 48
+> >       - **ArriveAtTarget** time To Take 0.9
+> >       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >   - **TargetTrack** max Offset 3
+
+> [!info]- 2 · Even Faster Production · $800
+> *Increases production rate even more.*
+> E $680 · H $865 · I $960 · XP 650 · total $2,400
+>
+> **Changes**
+> - cooldown -25% (1.4→1.05s)
+>
+> > [!abstract]- Full stats 0-2-0
+> > - **Tower** range 34
+> > - **Attack** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 1.05s
+> >     - **Projectile** pierce 5 · check Collision Interval 0.0833
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Lifetime** use Round Time yes · lasts 50s
+> >         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >       - **ClearHitBloons** every 0.001
+> >       - **FadeProjectile** start Fading At 48
+> >       - **ArriveAtTarget** time To Take 0.9
+> >       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >   - **TargetTrack** max Offset 3
+
+> [!info]- 3 · MOAB SHREDR · $2,500
+> *Super-Hard-Rending-Engine-Driven-Razors shred MOAB-Class Bloons.*
+> E $2,125 · H $2,700 · I $3,000 · XP 2,500 · total $4,900
+>
+> **Changes**
+> - new Bonus damage (Moabs): +7 damage vs Moabs
+>
+> > [!abstract]- Full stats 0-3-0
+> > - **Tower** range 34
+> > - **Attack** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 1.05s
+> >     - **Projectile** pierce 5 · check Collision Interval 0.0833
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Lifetime** use Round Time yes · lasts 50s
+> >         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >       - **ClearHitBloons** every 0.001
+> >       - **Bonus damage (Moabs)** +7 damage vs Moabs
+> >       - **FadeProjectile** start Fading At 48
+> >       - **ArriveAtTarget** time To Take 0.9
+> >       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >   - **TargetTrack** max Offset 3
+
+> [!info]- 4 · Spike Storm · $7,000
+> *Spike Storm ability: Shoots out a thick layer of spikes over the entire track.*
+> E $5,950 · H $7,560 · I $8,400 · XP 11,000 · total $11,900
+>
+> **Changes**
+> - new Ability (Spike Storm): cooldown 50s
+> - new Activates attack: end On Round End yes · lasts 2s
+> - new Attack (SpikeStorm_SpikeStorm): camo ✓ · range 2000 · attack Through Walls yes
+> - new Weapon: fire Between Rounds yes · cooldown 0.04s
+> - new Projectile: pierce 5
+> - new Damage: damage 1 · can't damage Lead, Frozen
+> - new AgeRandom: rounds 1 · use Round Time yes · lasts -1s · min Lifespan 9 · max Lifespan 11
+> - new EndOfRoundClearBypass: game Modes Apopalypse · game Modes List Apopalypse
+> - new ClearHitBloons: every 0.001
+> - new Bonus damage (Moabs): +7 damage vs Moabs
+> - new FadeProjectile: start Fading At 68
+> - new WeaponRateMin: min 0.04
+> - new TargetTrack: max Offset 3
+> - new Attack (SpikeStorm (1)_SpikeStorm): camo ✓ · range 2000 · attack Through Walls yes
+> - new Attack (SpikeStorm (2)_SpikeStorm): camo ✓ · range 2000 · attack Through Walls yes
+> - new Attack (SpikeStorm (3)_SpikeStorm): camo ✓ · range 2000 · attack Through Walls yes
+>
+> > [!abstract]- Full stats 0-4-0
+> > - **Tower** range 34
+> > - **Attack** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 1.05s
+> >     - **Projectile** pierce 5 · check Collision Interval 0.0833
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Lifetime** use Round Time yes · lasts 50s
+> >         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >       - **ClearHitBloons** every 0.001
+> >       - **Bonus damage (Moabs)** +7 damage vs Moabs
+> >       - **FadeProjectile** start Fading At 48
+> >       - **ArriveAtTarget** time To Take 0.9
+> >       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >   - **TargetTrack** max Offset 3
+> > - **Ability (Spike Storm)** cooldown 50s
+> >   - **Activates attack** end On Round End yes · lasts 2s
+> >     - **Attack (SpikeStorm_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
+> >       - **Weapon** fire Between Rounds yes · cooldown 0.04s
+> >         - **Projectile** pierce 5
+> >           - **Damage** damage 1 · can't damage Lead, Frozen
+> >           - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 9 · max Lifespan 11
+> >             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >           - **ClearHitBloons** every 0.001
+> >           - **Bonus damage (Moabs)** +7 damage vs Moabs
+> >           - **FadeProjectile** start Fading At 68
+> >           - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >         - **WeaponRateMin** min 0.04
+> >       - **TargetTrack** max Offset 3
+> >     - **Attack (SpikeStorm (1)_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
+> >       - **Weapon** fire Between Rounds yes · cooldown 0.04s
+> >         - **Projectile** pierce 5
+> >           - **Damage** damage 1 · can't damage Lead, Frozen
+> >           - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 9 · max Lifespan 11
+> >             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >           - **ClearHitBloons** every 0.001
+> >           - **Bonus damage (Moabs)** +7 damage vs Moabs
+> >           - **FadeProjectile** start Fading At 68
+> >           - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >         - **WeaponRateMin** min 0.04
+> >       - **TargetTrack** max Offset 3
+> >     - **Attack (SpikeStorm (2)_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
+> >       - **Weapon** fire Between Rounds yes · cooldown 0.04s
+> >         - **Projectile** pierce 5
+> >           - **Damage** damage 1 · can't damage Lead, Frozen
+> >           - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 9 · max Lifespan 11
+> >             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >           - **ClearHitBloons** every 0.001
+> >           - **Bonus damage (Moabs)** +7 damage vs Moabs
+> >           - **FadeProjectile** start Fading At 68
+> >           - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >         - **WeaponRateMin** min 0.04
+> >       - **TargetTrack** max Offset 3
+> >     - **Attack (SpikeStorm (3)_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
+> >       - **Weapon** fire Between Rounds yes · cooldown 0.04s
+> >         - **Projectile** pierce 5
+> >           - **Damage** damage 1 · can't damage Lead, Frozen
+> >           - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 9 · max Lifespan 11
+> >             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >           - **ClearHitBloons** every 0.001
+> >           - **Bonus damage (Moabs)** +7 damage vs Moabs
+> >           - **FadeProjectile** start Fading At 68
+> >           - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >         - **WeaponRateMin** min 0.04
+> >       - **TargetTrack** max Offset 3
+
+> [!info]- 5 · Carpet of Spikes · $41,000
+> *Regularly sets a carpet of spikes over the whole track.*
+> E $34,850 · H $44,280 · I $49,200 · XP 35,000 · total $52,900
+>
+> **Changes**
+> - range +16 (34→50)
+> - new ActivateAbilityAfterInterval: every 15
+> - new Ability (Spike Storm): cooldown 50s
+> - new Activates attack: end On Round End yes · lasts 2s
+> - new Attack (SpikeStorm_SpikeStorm): camo ✓ · range 2000 · attack Through Walls yes
+> - new Weapon: fire Between Rounds yes · cooldown 0.04s
+> - new Projectile: pierce 10
+> - new Damage: damage 3 · can't damage Lead, Frozen
+> - new ClearHitBloons: every 0.001
+> - new Bonus damage (Moabs): +7 damage vs Moabs
+> - new AgeRandom: rounds 1 · use Round Time yes · lasts -1s · min Lifespan 18 · max Lifespan 22
+> - new EndOfRoundClearBypass: game Modes Apopalypse · game Modes List Apopalypse
+> - new FadeProjectile: start Fading At 68
+> - new WeaponRateMin: min 0.04
+> - new TargetTrack: max Offset 3
+> - new Attack (SpikeStorm (1)_SpikeStorm): camo ✓ · range 2000 · attack Through Walls yes
+> - new Attack (SpikeStorm (2)_SpikeStorm): camo ✓ · range 2000 · attack Through Walls yes
+> - new Attack (SpikeStorm (3)_SpikeStorm): camo ✓ · range 2000 · attack Through Walls yes
+> - cooldown -50% (1.05→0.525s)
+> - pierce +5 (5→10)
+> - damage +2 (1→3)
+> - AgeRandom: min Lifespan +9 (9→18)
+> - AgeRandom: max Lifespan +11 (11→22)
+>
+> > [!abstract]- Full stats 0-5-0
+> > - **Tower** range 50
+> > - **ActivateAbilityAfterInterval** every 15
+> >   - **Ability (Spike Storm)** cooldown 50s
+> >     - **Activates attack** end On Round End yes · lasts 2s
+> >       - **Attack (SpikeStorm_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
+> >         - **Weapon** fire Between Rounds yes · cooldown 0.04s
+> >           - **Projectile** pierce 10
+> >             - **Damage** damage 3 · can't damage Lead, Frozen
+> >             - **ClearHitBloons** every 0.001
+> >             - **Bonus damage (Moabs)** +7 damage vs Moabs
+> >             - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 18 · max Lifespan 22
+> >               - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >             - **FadeProjectile** start Fading At 68
+> >             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >           - **WeaponRateMin** min 0.04
+> >         - **TargetTrack** max Offset 3
+> >       - **Attack (SpikeStorm (1)_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
+> >         - **Weapon** fire Between Rounds yes · cooldown 0.04s
+> >           - **Projectile** pierce 10
+> >             - **Damage** damage 3 · can't damage Lead, Frozen
+> >             - **ClearHitBloons** every 0.001
+> >             - **Bonus damage (Moabs)** +7 damage vs Moabs
+> >             - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 18 · max Lifespan 22
+> >               - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >             - **FadeProjectile** start Fading At 68
+> >             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >           - **WeaponRateMin** min 0.04
+> >         - **TargetTrack** max Offset 3
+> >       - **Attack (SpikeStorm (2)_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
+> >         - **Weapon** fire Between Rounds yes · cooldown 0.04s
+> >           - **Projectile** pierce 10
+> >             - **Damage** damage 3 · can't damage Lead, Frozen
+> >             - **ClearHitBloons** every 0.001
+> >             - **Bonus damage (Moabs)** +7 damage vs Moabs
+> >             - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 18 · max Lifespan 22
+> >               - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >             - **FadeProjectile** start Fading At 68
+> >             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >           - **WeaponRateMin** min 0.04
+> >         - **TargetTrack** max Offset 3
+> >       - **Attack (SpikeStorm (3)_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
+> >         - **Weapon** fire Between Rounds yes · cooldown 0.04s
+> >           - **Projectile** pierce 10
+> >             - **Damage** damage 3 · can't damage Lead, Frozen
+> >             - **ClearHitBloons** every 0.001
+> >             - **Bonus damage (Moabs)** +7 damage vs Moabs
+> >             - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 18 · max Lifespan 22
+> >               - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >             - **FadeProjectile** start Fading At 68
+> >             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >           - **WeaponRateMin** min 0.04
+> >         - **TargetTrack** max Offset 3
+> > - **Attack** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 0.525s
+> >     - **Projectile** pierce 10 · check Collision Interval 0.0833
+> >       - **Damage** damage 3 · can't damage Lead, Frozen
+> >       - **Lifetime** use Round Time yes · lasts 50s
+> >         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >       - **ClearHitBloons** every 0.001
+> >       - **Bonus damage (Moabs)** +7 damage vs Moabs
+> >       - **FadeProjectile** start Fading At 48
+> >       - **ArriveAtTarget** time To Take 0.9
+> >       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >   - **TargetTrack** max Offset 3
+> > - **Ability (Spike Storm)** cooldown 50s
+> >   - **Activates attack** end On Round End yes · lasts 2s
+> >     - **Attack (SpikeStorm_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
+> >       - **Weapon** fire Between Rounds yes · cooldown 0.04s
+> >         - **Projectile** pierce 10
+> >           - **Damage** damage 3 · can't damage Lead, Frozen
+> >           - **ClearHitBloons** every 0.001
+> >           - **Bonus damage (Moabs)** +7 damage vs Moabs
+> >           - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 18 · max Lifespan 22
+> >             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >           - **FadeProjectile** start Fading At 68
+> >           - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >         - **WeaponRateMin** min 0.04
+> >       - **TargetTrack** max Offset 3
+> >     - **Attack (SpikeStorm (1)_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
+> >       - **Weapon** fire Between Rounds yes · cooldown 0.04s
+> >         - **Projectile** pierce 10
+> >           - **Damage** damage 3 · can't damage Lead, Frozen
+> >           - **ClearHitBloons** every 0.001
+> >           - **Bonus damage (Moabs)** +7 damage vs Moabs
+> >           - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 18 · max Lifespan 22
+> >             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >           - **FadeProjectile** start Fading At 68
+> >           - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >         - **WeaponRateMin** min 0.04
+> >       - **TargetTrack** max Offset 3
+> >     - **Attack (SpikeStorm (2)_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
+> >       - **Weapon** fire Between Rounds yes · cooldown 0.04s
+> >         - **Projectile** pierce 10
+> >           - **Damage** damage 3 · can't damage Lead, Frozen
+> >           - **ClearHitBloons** every 0.001
+> >           - **Bonus damage (Moabs)** +7 damage vs Moabs
+> >           - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 18 · max Lifespan 22
+> >             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >           - **FadeProjectile** start Fading At 68
+> >           - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >         - **WeaponRateMin** min 0.04
+> >       - **TargetTrack** max Offset 3
+> >     - **Attack (SpikeStorm (3)_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
+> >       - **Weapon** fire Between Rounds yes · cooldown 0.04s
+> >         - **Projectile** pierce 10
+> >           - **Damage** damage 3 · can't damage Lead, Frozen
+> >           - **ClearHitBloons** every 0.001
+> >           - **Bonus damage (Moabs)** +7 damage vs Moabs
+> >           - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 18 · max Lifespan 22
+> >             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >           - **FadeProjectile** start Fading At 68
+> >           - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >         - **WeaponRateMin** min 0.04
+> >       - **TargetTrack** max Offset 3
+
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 3**
+
+> [!info]- 1 · Long Reach · $150
+> *Increases range for spike pile drops, plus piles last longer.*
+> E $130 · H $160 · I $180 · XP 120 · total $1,150
+>
+> **Changes**
+> - range +8 (34→42)
+> - Lifetime: lifespan +50 (50→100)
+> - FadeProjectile: start Fading At +50 (48→98)
+>
+> > [!abstract]- Full stats 0-0-1
+> > - **Tower** range 42
+> > - **Attack** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 1.75s
+> >     - **Projectile** pierce 5 · check Collision Interval 0.0833
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Lifetime** use Round Time yes · lasts 100s
+> >         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >       - **ClearHitBloons** every 0.001
+> >       - **FadeProjectile** start Fading At 98
+> >       - **ArriveAtTarget** time To Take 0.9
+> >       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >   - **TargetTrack** max Offset 3
+
+> [!info]- 2 · Directed Spikes · $400
+> E $340 · H $430 · I $480 · XP 550 · total $1,550
+>
+> **Changes**
+> - new StartOfRoundRateBuff: modifier 0.25 · duration 3
+> - new CloseTargetTrack: max Offset 3
+> - new SmartTargetTrack: max Offset 3
+> - new AutoTargetTrack: max Offset 3
+>
+> > [!abstract]- Full stats 0-0-2
+> > - **Tower** range 42
+> > - **StartOfRoundRateBuff** modifier 0.25 · duration 3
+> > - **Attack** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 1.75s
+> >     - **Projectile** pierce 5 · check Collision Interval 0.0833
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Lifetime** use Round Time yes · lasts 100s
+> >         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >       - **ClearHitBloons** every 0.001
+> >       - **FadeProjectile** start Fading At 98
+> >       - **ArriveAtTarget** time To Take 0.9
+> >       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >   - **TargetTrack** max Offset 3
+> >   - **CloseTargetTrack** max Offset 3
+> >   - **SmartTargetTrack** max Offset 3
+> >   - **AutoTargetTrack** max Offset 3
+
+> [!info]- 3 · Long Life Spikes · $1,300
+> *Spikes last much longer and can carry over one round.*
+> E $1,105 · H $1,405 · I $1,560 · XP 2,100 · total $2,850
+>
+> **Changes**
+> - Lifetime: rounds 1
+> - Lifetime: lifespan +40 (100→140)
+> - FadeProjectile: start Fading At +40 (98→138)
+>
+> > [!abstract]- Full stats 0-0-3
+> > - **Tower** range 42
+> > - **StartOfRoundRateBuff** modifier 0.25 · duration 3
+> > - **Attack** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 1.75s
+> >     - **Projectile** pierce 5 · check Collision Interval 0.0833
+> >       - **Damage** damage 1 · can't damage Lead, Frozen
+> >       - **Lifetime** rounds 1 · use Round Time yes · lasts 140s
+> >         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >       - **ClearHitBloons** every 0.001
+> >       - **FadeProjectile** start Fading At 138
+> >       - **ArriveAtTarget** time To Take 0.9
+> >       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >   - **TargetTrack** max Offset 3
+> >   - **CloseTargetTrack** max Offset 3
+> >   - **SmartTargetTrack** max Offset 3
+> >   - **AutoTargetTrack** max Offset 3
+
+> [!info]- 4 · Deadly Spikes · $3,600
+> *Extra deadly spikes can pop through 3 layers per spike and last another round.*
+> E $3,060 · H $3,890 · I $4,320 · XP 9,000 · total $6,450
+>
+> **Changes**
+> - damage +2 (1→3)
+> - Lifetime: rounds +1 (1→2)
+>
+> > [!abstract]- Full stats 0-0-4
+> > - **Tower** range 42
+> > - **StartOfRoundRateBuff** modifier 0.25 · duration 3
+> > - **Attack** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 1.75s
+> >     - **Projectile** pierce 5 · check Collision Interval 0.0833
+> >       - **Damage** damage 3 · can't damage Lead, Frozen
+> >       - **Lifetime** rounds 2 · use Round Time yes · lasts 140s
+> >         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >       - **ClearHitBloons** every 0.001
+> >       - **FadeProjectile** start Fading At 138
+> >       - **ArriveAtTarget** time To Take 0.9
+> >       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >   - **TargetTrack** max Offset 3
+> >   - **CloseTargetTrack** max Offset 3
+> >   - **SmartTargetTrack** max Offset 3
+> >   - **AutoTargetTrack** max Offset 3
+
+> [!info]- 5 · Perma-Spike · $30,000
+> *High damage spikes become almost permanent.*
+> E $25,500 · H $32,400 · I $36,000 · XP 29,500 · total $36,450
+>
+> **Changes**
+> - StartOfRoundRateBuff: duration +7 (3→10)
+> - cooldown +246% (1.75→6.062s)
+> - pierce +45 (5→50)
+> - damage +7 (3→10)
+> - Lifetime: rounds +1 (2→3)
+> - Lifetime: lifespan +160 (140→300)
+> - FadeProjectile: start Fading At +210 (138→348)
+>
+> > [!abstract]- Full stats 0-0-5
+> > - **Tower** range 42
+> > - **StartOfRoundRateBuff** modifier 0.25 · duration 10
+> > - **Attack** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 6.062s
+> >     - **Projectile** pierce 50 · check Collision Interval 0.0833
+> >       - **Damage** damage 10 · can't damage Lead, Frozen
+> >       - **Lifetime** rounds 3 · use Round Time yes · lasts 300s
+> >         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >       - **ClearHitBloons** every 0.001
+> >       - **FadeProjectile** start Fading At 348
+> >       - **ArriveAtTarget** time To Take 0.9
+> >       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
+> >   - **TargetTrack** max Offset 3
+> >   - **CloseTargetTrack** max Offset 3
+> >   - **SmartTargetTrack** max Offset 3
+> >   - **AutoTargetTrack** max Offset 3
+
 %% col-end %%
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · White Hot Spikes**
-**$600** · E $510 · H $650 · I $720
-Total $2,400 · XP to unlock 600
-*Cuts through Lead Bloons and Frozen Bloons.*
-%% col-break:68 %%
-**Changes** (200)
-- **Attack › Weapon › Projectile › Damage**: ~~can't damage Lead, Frozen~~
-%% col-end %%
+## Crosspaths
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · Spiked Balls**
-**$2,300** · E $1,955 · H $2,485 · I $2,760
-Total $4,700 · XP to unlock 2,400
-*Produces spiked balls that do extra damage to Ceramic and Fortified Bloons.*
-%% col-break:68 %%
-**Changes** (300)
-- **Attack › Weapon › Projectile**: pierce 10 → pierce 11
-- **Attack › Weapon › Projectile › Damage**: damage 1 → damage 2
-- new **Attack › Weapon › Projectile › DamageModifierForBloonType**: bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 3 · include Children yes
-- new **Attack › Weapon › Projectile › Bonus damage (Fortified)**: +1 damage vs Fortified
+What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
 
-> [!abstract]- Full stats at 300
-> - **Tower** range 34
-> - **Attack** camo ✗ · attack Through Walls yes
->   - **Weapon** cooldown 1.75s
->     - **Projectile** pierce 11 · check Collision Interval 0.0833
->       - **Damage** damage 2
->       - **Lifetime** use Round Time yes · lasts 50s
->         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->       - **ClearHitBloons** every 0.001
->       - **DamageModifierForBloonType** bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 3 · include Children yes
->       - **Bonus damage (Fortified)** +1 damage vs Fortified
->       - **FadeProjectile** start Fading At 48
->       - **ArriveAtTarget** time To Take 0.9
->       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->   - **TargetTrack** max Offset 3
-%% col-end %%
+### Path 1 · Bigger Stacks → White Hot Spikes → Spiked Balls → Spiked Mines → Super Mines
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · Spiked Mines**
-**$9,500** · E $8,075 · H $10,260 · I $11,400
-Total $14,200 · XP to unlock 15,000
-*Spiked mines explode violently when they lose all their spikes.*
-%% col-break:68 %%
-**Changes** (400)
-- **Attack › Weapon › Projectile**: pierce 11 → pierce 18
-- new **Attack › Weapon › Projectile › Splits into**: fraction 1
-- new **Attack › Weapon › Projectile › Splits into › Projectile (Explosion)**: pierce 30
-- new **Attack › Weapon › Projectile › Splits into › Projectile (Explosion) › Damage**: damage 10 · can't damage Black
-- new **Attack › Weapon › Projectile › Splits into › Projectile (Explosion) › Lifetime**: lasts 0.1s
-- new **Attack › Weapon › Projectile › Splits into › Projectile (Explosion) › Applies to bloon**: layers ∞ · lasts 6.05s
-- new **Attack › Weapon › Projectile › Splits into › Projectile (Explosion) › Applies to bloon › Damage over time**: damage 10 · can't damage Purple · every 2 · is Fire Based yes
-- new **Attack › Weapon › Projectile › Splits into › Projectile (Explosion) › DamageModifierForBloonType**: bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 2 · include Children yes
-- new **Attack › Weapon › Projectile › Splits into › Projectile (Explosion) › Bonus damage (Fortified)**: +3 damage vs Fortified
-- **Attack › Weapon › Projectile › DamageModifierForBloonType**: damage Additive 3 → damage Additive 6
-- **Attack › Weapon › Projectile › Bonus damage (Fortified)**: +1 damage vs Fortified → +3 damage vs Fortified
-- new **Attack › Weapon › Projectile › On expire › Projectile (Explosion)**: pierce 30
-- new **Attack › Weapon › Projectile › On expire › Projectile (Explosion) › Damage**: damage 10 · can't damage Black
-- new **Attack › Weapon › Projectile › On expire › Projectile (Explosion) › Lifetime**: lasts 0.1s
-- new **Attack › Weapon › Projectile › On expire › Projectile (Explosion) › Applies to bloon**: layers ∞ · lasts 6.05s
-- new **Attack › Weapon › Projectile › On expire › Projectile (Explosion) › Applies to bloon › Damage over time**: damage 10 · can't damage Purple · every 2 · is Fire Based yes
-- new **Attack › Weapon › Projectile › On expire › Projectile (Explosion) › DamageModifierForBloonType**: bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 2 · include Children yes
-- new **Attack › Weapon › Projectile › On expire › Projectile (Explosion) › Bonus damage (Fortified)**: +3 damage vs Fortified
+| Tier | + Faster Production (x-1-0) | + Even Faster Production (x-2-0) | + Long Reach (x-0-1) | + Directed Spikes (x-0-2) |
+|---|---|---|---|---|
+| **1** Bigger Stacks | cooldown -20% (1.75→1.4s) | cooldown -40% (1.75→1.05s) | range +8 (34→42)<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98) | range +8 (34→42)<br>new StartOfRoundRateBuff: modifier 0.25 · duration 3<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98)<br>new CloseTargetTrack: max Offset 3<br>*… +2 more, see below* |
+| **2** White Hot Spikes | cooldown -20% (1.75→1.4s) | cooldown -40% (1.75→1.05s) | range +8 (34→42)<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98) | range +8 (34→42)<br>new StartOfRoundRateBuff: modifier 0.25 · duration 3<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98)<br>new CloseTargetTrack: max Offset 3<br>*… +2 more, see below* |
+| **3** Spiked Balls | cooldown -20% (1.75→1.4s) | cooldown -40% (1.75→1.05s) | range +8 (34→42)<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98) | range +8 (34→42)<br>new StartOfRoundRateBuff: modifier 0.25 · duration 3<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98)<br>new CloseTargetTrack: max Offset 3<br>*… +2 more, see below* |
+| **4** Spiked Mines | cooldown -20% (1.75→1.4s) | cooldown -40% (1.75→1.05s) | range +8 (34→42)<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98) | range +8 (34→42)<br>new StartOfRoundRateBuff: modifier 0.25 · duration 3<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98)<br>new CloseTargetTrack: max Offset 3<br>*… +2 more, see below* |
+| **5** Super Mines | cooldown -20% (3.5→2.8s) | cooldown -40% (3.5→2.1s) | range +8 (34→42)<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98) | range +8 (34→42)<br>new StartOfRoundRateBuff: modifier 0.25 · duration 3<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98)<br>new CloseTargetTrack: max Offset 3<br>*… +2 more, see below* |
 
-> [!abstract]- Full stats at 400
-> - **Tower** range 34
-> - **Attack** camo ✗ · attack Through Walls yes
->   - **Weapon** cooldown 1.75s
->     - **Projectile** pierce 18 · check Collision Interval 0.0833
->       - **Damage** damage 2
->       - **Lifetime** use Round Time yes · lasts 50s
->         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->       - **ClearHitBloons** every 0.001
->       - **Splits into** fraction 1
->         - **Projectile (Explosion)** pierce 30
->           - **Damage** damage 10 · can't damage Black
->           - **Lifetime** lasts 0.1s
->           - **Applies to bloon** layers ∞ · lasts 6.05s
->             - **Damage over time** damage 10 · can't damage Purple · every 2 · is Fire Based yes
->           - **DamageModifierForBloonType** bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 2 · include Children yes
->           - **Bonus damage (Fortified)** +3 damage vs Fortified
->       - **DamageModifierForBloonType** bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 6 · include Children yes
->       - **Bonus damage (Fortified)** +3 damage vs Fortified
->         - **Projectile (Explosion)** pierce 30
->           - **Damage** damage 10 · can't damage Black
->           - **Lifetime** lasts 0.1s
->           - **Applies to bloon** layers ∞ · lasts 6.05s
->             - **Damage over time** damage 10 · can't damage Purple · every 2 · is Fire Based yes
->           - **DamageModifierForBloonType** bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 2 · include Children yes
->           - **Bonus damage (Fortified)** +3 damage vs Fortified
->       - **FadeProjectile** start Fading At 48
->       - **ArriveAtTarget** time To Take 0.9
->       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->   - **TargetTrack** max Offset 3
-%% col-end %%
+> [!abstract]- All changes of the long crosspaths · path 1
+> **1-0-2** vs 1-0-0
+> - range +8 (34→42)
+> - new StartOfRoundRateBuff: modifier 0.25 · duration 3
+> - Lifetime: lifespan +50 (50→100)
+> - FadeProjectile: start Fading At +50 (48→98)
+> - new CloseTargetTrack: max Offset 3
+> - new SmartTargetTrack: max Offset 3
+> - new AutoTargetTrack: max Offset 3
+>
+> **2-0-2** vs 2-0-0
+> - range +8 (34→42)
+> - new StartOfRoundRateBuff: modifier 0.25 · duration 3
+> - Lifetime: lifespan +50 (50→100)
+> - FadeProjectile: start Fading At +50 (48→98)
+> - new CloseTargetTrack: max Offset 3
+> - new SmartTargetTrack: max Offset 3
+> - new AutoTargetTrack: max Offset 3
+>
+> **3-0-2** vs 3-0-0
+> - range +8 (34→42)
+> - new StartOfRoundRateBuff: modifier 0.25 · duration 3
+> - Lifetime: lifespan +50 (50→100)
+> - FadeProjectile: start Fading At +50 (48→98)
+> - new CloseTargetTrack: max Offset 3
+> - new SmartTargetTrack: max Offset 3
+> - new AutoTargetTrack: max Offset 3
+>
+> **4-0-2** vs 4-0-0
+> - range +8 (34→42)
+> - new StartOfRoundRateBuff: modifier 0.25 · duration 3
+> - Lifetime: lifespan +50 (50→100)
+> - FadeProjectile: start Fading At +50 (48→98)
+> - new CloseTargetTrack: max Offset 3
+> - new SmartTargetTrack: max Offset 3
+> - new AutoTargetTrack: max Offset 3
+>
+> **5-0-2** vs 5-0-0
+> - range +8 (34→42)
+> - new StartOfRoundRateBuff: modifier 0.25 · duration 3
+> - Lifetime: lifespan +50 (50→100)
+> - FadeProjectile: start Fading At +50 (48→98)
+> - new CloseTargetTrack: max Offset 3
+> - new SmartTargetTrack: max Offset 3
+> - new AutoTargetTrack: max Offset 3
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · Super Mines**
-**$125,000** · E $106,250 · H $135,000 · I $150,000
-Total $139,200 · XP to unlock 32,500
-*Creates gigantic exploding spiked mines that can wipe out almost anything.*
-%% col-break:68 %%
-**Changes** (500)
-- **Attack › Weapon**: cooldown 1.75s → cooldown 3.5s
-- **Attack › Weapon › Projectile › Damage**: damage 2 → damage 50
-- **Attack › Weapon › Projectile › Splits into › Projectile (Explosion)**: pierce 30 → pierce 60
-- **Attack › Weapon › Projectile › Splits into › Projectile (Explosion) › Damage**: damage 10 → damage 1000 · ~~can't damage Black~~
-- **Attack › Weapon › Projectile › Splits into › Projectile (Explosion) › Applies to bloon › Damage over time**: damage 10 → damage 2500
-- **Attack › Weapon › Projectile › Splits into › Projectile (Explosion) › Bonus damage (Fortified)**: +3 damage vs Fortified → +250 damage vs Fortified
-- **Attack › Weapon › Projectile › Splits into › Projectile (Explosion) › DamageModifierForBloonType**: damage Additive 2 → damage Additive 500
-- **Attack › Weapon › Projectile › DamageModifierForBloonType**: damage Additive 6 → damage Additive 30
-- **Attack › Weapon › Projectile › Bonus damage (Fortified)**: +3 damage vs Fortified → +15 damage vs Fortified
-- **Attack › Weapon › Projectile › On expire › Projectile (Explosion)**: pierce 30 → pierce 60
-- **Attack › Weapon › Projectile › On expire › Projectile (Explosion) › Damage**: damage 10 → damage 1000 · ~~can't damage Black~~
-- **Attack › Weapon › Projectile › On expire › Projectile (Explosion) › Applies to bloon › Damage over time**: damage 10 → damage 2500
-- **Attack › Weapon › Projectile › On expire › Projectile (Explosion) › Bonus damage (Fortified)**: +3 damage vs Fortified → +250 damage vs Fortified
-- **Attack › Weapon › Projectile › On expire › Projectile (Explosion) › DamageModifierForBloonType**: damage Additive 2 → damage Additive 500
-- new **Attack › Weapon › Projectile › On pierce used up**: pierce Interval 1 · count ∞
-- new **Attack › Weapon › Projectile › On pierce used up › Projectile (SmallExplosion)**: pierce 30
-- new **Attack › Weapon › Projectile › On pierce used up › Projectile (SmallExplosion) › Damage**: damage 20
-- new **Attack › Weapon › Projectile › On pierce used up › Projectile (SmallExplosion) › Lifetime**: lasts 0.1s
-- new **Attack › Weapon › Projectile › On pierce used up › Projectile (SmallExplosion) › DamageModifierForBloonType**: bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 15 · include Children yes
-- new **Attack › Weapon › Projectile › On pierce used up › Projectile (SmallExplosion) › Bonus damage (Fortified)**: +5 damage vs Fortified
+### Path 2 · Faster Production → Even Faster Production → MOAB SHREDR → Spike Storm → Carpet of Spikes
 
-> [!abstract]- Full stats at 500
-> - **Tower** range 34
-> - **Attack** camo ✗ · attack Through Walls yes
->   - **Weapon** cooldown 3.5s
->     - **Projectile** pierce 18 · check Collision Interval 0.0833
->       - **Damage** damage 50
->       - **Lifetime** use Round Time yes · lasts 50s
->         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->       - **ClearHitBloons** every 0.001
->       - **Splits into** fraction 1
->         - **Projectile (Explosion)** pierce 60
->           - **Damage** damage 1000
->           - **Lifetime** lasts 0.1s
->           - **Applies to bloon** layers ∞ · lasts 6.05s
->             - **Damage over time** damage 2500 · can't damage Purple · every 2 · is Fire Based yes
->           - **Bonus damage (Fortified)** +250 damage vs Fortified
->           - **DamageModifierForBloonType** bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 500 · include Children yes
->       - **DamageModifierForBloonType** bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 30 · include Children yes
->       - **Bonus damage (Fortified)** +15 damage vs Fortified
->         - **Projectile (Explosion)** pierce 60
->           - **Damage** damage 1000
->           - **Lifetime** lasts 0.1s
->           - **Applies to bloon** layers ∞ · lasts 6.05s
->             - **Damage over time** damage 2500 · can't damage Purple · every 2 · is Fire Based yes
->           - **Bonus damage (Fortified)** +250 damage vs Fortified
->           - **DamageModifierForBloonType** bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 500 · include Children yes
->       - **FadeProjectile** start Fading At 48
->       - **ArriveAtTarget** time To Take 0.9
->       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->       - **On pierce used up** pierce Interval 1 · count ∞
->         - **Projectile (SmallExplosion)** pierce 30
->           - **Damage** damage 20
->           - **Lifetime** lasts 0.1s
->           - **DamageModifierForBloonType** bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 15 · include Children yes
->           - **Bonus damage (Fortified)** +5 damage vs Fortified
->   - **TargetTrack** max Offset 3
-%% col-end %%
+| Tier | + Bigger Stacks (1-x-0) | + White Hot Spikes (2-x-0) | + Long Reach (0-x-1) | + Directed Spikes (0-x-2) |
+|---|---|---|---|---|
+| **1** Faster Production | pierce +5 (5→10) | pierce +5 (5→10)<br>~~can't damage Lead, Frozen~~ | range +8 (34→42)<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98) | range +8 (34→42)<br>new StartOfRoundRateBuff: modifier 0.25 · duration 3<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98)<br>new CloseTargetTrack: max Offset 3<br>*… +2 more, see below* |
+| **2** Even Faster Production | pierce +5 (5→10) | pierce +5 (5→10)<br>~~can't damage Lead, Frozen~~ | range +8 (34→42)<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98) | range +8 (34→42)<br>new StartOfRoundRateBuff: modifier 0.25 · duration 3<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98)<br>new CloseTargetTrack: max Offset 3<br>*… +2 more, see below* |
+| **3** MOAB SHREDR | pierce +5 (5→10) | pierce +5 (5→10)<br>~~can't damage Lead, Frozen~~ | range +8 (34→42)<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98) | range +8 (34→42)<br>new StartOfRoundRateBuff: modifier 0.25 · duration 3<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98)<br>new CloseTargetTrack: max Offset 3<br>*… +2 more, see below* |
+| **4** Spike Storm | pierce +5 (5→10) | pierce +5 (5→10)<br>~~can't damage Lead, Frozen~~ | range +8 (34→42)<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98)<br>AgeRandom: min Lifespan +9 (9→18)<br>AgeRandom: max Lifespan +11 (11→22) | range +8 (34→42)<br>new StartOfRoundRateBuff: modifier 0.25 · duration 3<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98)<br>new CloseTargetTrack: max Offset 3<br>*… +5 more, see below* |
+| **5** Carpet of Spikes | pierce +5 (10→15) | pierce +5 (10→15)<br>~~can't damage Lead, Frozen~~ | range +8 (50→58)<br>AgeRandom: min Lifespan +18 (18→36)<br>AgeRandom: max Lifespan +22 (22→44)<br>Lifetime: lifespan +50 (50→100)<br>FadeProjectile: start Fading At +50 (48→98) | range +8 (50→58)<br>AgeRandom: min Lifespan +18 (18→36)<br>AgeRandom: max Lifespan +22 (22→44)<br>TargetTrack: only Target Paths With Bloons yes<br>new StartOfRoundRateBuff: modifier 0.25 · duration 3<br>*… +5 more, see below* |
 
-## Path 2
+> [!abstract]- All changes of the long crosspaths · path 2
+> **0-1-2** vs 0-1-0
+> - range +8 (34→42)
+> - new StartOfRoundRateBuff: modifier 0.25 · duration 3
+> - Lifetime: lifespan +50 (50→100)
+> - FadeProjectile: start Fading At +50 (48→98)
+> - new CloseTargetTrack: max Offset 3
+> - new SmartTargetTrack: max Offset 3
+> - new AutoTargetTrack: max Offset 3
+>
+> **0-2-2** vs 0-2-0
+> - range +8 (34→42)
+> - new StartOfRoundRateBuff: modifier 0.25 · duration 3
+> - Lifetime: lifespan +50 (50→100)
+> - FadeProjectile: start Fading At +50 (48→98)
+> - new CloseTargetTrack: max Offset 3
+> - new SmartTargetTrack: max Offset 3
+> - new AutoTargetTrack: max Offset 3
+>
+> **0-3-2** vs 0-3-0
+> - range +8 (34→42)
+> - new StartOfRoundRateBuff: modifier 0.25 · duration 3
+> - Lifetime: lifespan +50 (50→100)
+> - FadeProjectile: start Fading At +50 (48→98)
+> - new CloseTargetTrack: max Offset 3
+> - new SmartTargetTrack: max Offset 3
+> - new AutoTargetTrack: max Offset 3
+>
+> **0-4-2** vs 0-4-0
+> - range +8 (34→42)
+> - new StartOfRoundRateBuff: modifier 0.25 · duration 3
+> - Lifetime: lifespan +50 (50→100)
+> - FadeProjectile: start Fading At +50 (48→98)
+> - new CloseTargetTrack: max Offset 3
+> - new SmartTargetTrack: max Offset 3
+> - new AutoTargetTrack: max Offset 3
+> - AgeRandom: min Lifespan +9 (9→18)
+> - AgeRandom: max Lifespan +11 (11→22)
+> - TargetTrack: only Target Paths With Bloons yes
+>
+> **0-5-2** vs 0-5-0
+> - range +8 (50→58)
+> - AgeRandom: min Lifespan +18 (18→36)
+> - AgeRandom: max Lifespan +22 (22→44)
+> - TargetTrack: only Target Paths With Bloons yes
+> - new StartOfRoundRateBuff: modifier 0.25 · duration 3
+> - Lifetime: lifespan +50 (50→100)
+> - FadeProjectile: start Fading At +50 (48→98)
+> - new CloseTargetTrack: max Offset 3
+> - new SmartTargetTrack: max Offset 3
+> - new AutoTargetTrack: max Offset 3
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Faster Production**
-**$600** · E $510 · H $650 · I $720
-Total $1,600 · XP to unlock 180
-*Rapidly increases production rate.*
-%% col-break:68 %%
-**Changes** (010)
-- **Attack › Weapon**: cooldown 1.75s → cooldown 1.4s
-%% col-end %%
+### Path 3 · Long Reach → Directed Spikes → Long Life Spikes → Deadly Spikes → Perma-Spike
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · Even Faster Production**
-**$800** · E $680 · H $865 · I $960
-Total $2,400 · XP to unlock 650
-*Increases production rate even more.*
-%% col-break:68 %%
-**Changes** (020)
-- **Attack › Weapon**: cooldown 1.4s → cooldown 1.05s
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · MOAB SHREDR**
-**$2,500** · E $2,125 · H $2,700 · I $3,000
-Total $4,900 · XP to unlock 2,500
-*Super-Hard-Rending-Engine-Driven-Razors shred MOAB-Class Bloons.*
-%% col-break:68 %%
-**Changes** (030)
-- new **Attack › Weapon › Projectile › Bonus damage (Moabs)**: +7 damage vs Moabs
-
-> [!abstract]- Full stats at 030
-> - **Tower** range 34
-> - **Attack** camo ✗ · attack Through Walls yes
->   - **Weapon** cooldown 1.05s
->     - **Projectile** pierce 5 · check Collision Interval 0.0833
->       - **Damage** damage 1 · can't damage Lead, Frozen
->       - **Lifetime** use Round Time yes · lasts 50s
->         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->       - **ClearHitBloons** every 0.001
->       - **Bonus damage (Moabs)** +7 damage vs Moabs
->       - **FadeProjectile** start Fading At 48
->       - **ArriveAtTarget** time To Take 0.9
->       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->   - **TargetTrack** max Offset 3
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · Spike Storm**
-**$7,000** · E $5,950 · H $7,560 · I $8,400
-Total $11,900 · XP to unlock 11,000
-*Spike Storm ability: Shoots out a thick layer of spikes over the entire track.*
-%% col-break:68 %%
-**Changes** (040)
-- new **Ability (Spike Storm)**: cooldown 50s
-- new **Ability (Spike Storm) › Activates attack**: end On Round End yes · lasts 2s
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm)**: camo ✓ · range 2000 · attack Through Walls yes
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › Weapon**: fire Between Rounds yes · cooldown 0.04s
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › Weapon › Projectile**: pierce 5
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › Weapon › Projectile › Damage**: damage 1 · can't damage Lead, Frozen
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › Weapon › Projectile › AgeRandom**: rounds 1 · use Round Time yes · lasts -1s · min Lifespan 9 · max Lifespan 11
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › Weapon › Projectile › AgeRandom › EndOfRoundClearBypass**: game Modes Apopalypse · game Modes List Apopalypse
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › Weapon › Projectile › ClearHitBloons**: every 0.001
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › Weapon › Projectile › Bonus damage (Moabs)**: +7 damage vs Moabs
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › Weapon › Projectile › FadeProjectile**: start Fading At 68
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › Weapon › Projectile › EndOfRoundClearBypass**: game Modes Apopalypse · game Modes List Apopalypse
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › Weapon › WeaponRateMin**: min 0.04
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › TargetTrack**: max Offset 3
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm)**: camo ✓ · range 2000 · attack Through Walls yes
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › Weapon**: fire Between Rounds yes · cooldown 0.04s
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › Weapon › Projectile**: pierce 5
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › Weapon › Projectile › Damage**: damage 1 · can't damage Lead, Frozen
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › Weapon › Projectile › AgeRandom**: rounds 1 · use Round Time yes · lasts -1s · min Lifespan 9 · max Lifespan 11
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › Weapon › Projectile › AgeRandom › EndOfRoundClearBypass**: game Modes Apopalypse · game Modes List Apopalypse
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › Weapon › Projectile › ClearHitBloons**: every 0.001
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › Weapon › Projectile › Bonus damage (Moabs)**: +7 damage vs Moabs
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › Weapon › Projectile › FadeProjectile**: start Fading At 68
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › Weapon › Projectile › EndOfRoundClearBypass**: game Modes Apopalypse · game Modes List Apopalypse
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › Weapon › WeaponRateMin**: min 0.04
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › TargetTrack**: max Offset 3
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm)**: camo ✓ · range 2000 · attack Through Walls yes
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › Weapon**: fire Between Rounds yes · cooldown 0.04s
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › Weapon › Projectile**: pierce 5
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › Weapon › Projectile › Damage**: damage 1 · can't damage Lead, Frozen
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › Weapon › Projectile › AgeRandom**: rounds 1 · use Round Time yes · lasts -1s · min Lifespan 9 · max Lifespan 11
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › Weapon › Projectile › AgeRandom › EndOfRoundClearBypass**: game Modes Apopalypse · game Modes List Apopalypse
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › Weapon › Projectile › ClearHitBloons**: every 0.001
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › Weapon › Projectile › Bonus damage (Moabs)**: +7 damage vs Moabs
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › Weapon › Projectile › FadeProjectile**: start Fading At 68
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › Weapon › Projectile › EndOfRoundClearBypass**: game Modes Apopalypse · game Modes List Apopalypse
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › Weapon › WeaponRateMin**: min 0.04
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › TargetTrack**: max Offset 3
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm)**: camo ✓ · range 2000 · attack Through Walls yes
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › Weapon**: fire Between Rounds yes · cooldown 0.04s
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › Weapon › Projectile**: pierce 5
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › Weapon › Projectile › Damage**: damage 1 · can't damage Lead, Frozen
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › Weapon › Projectile › AgeRandom**: rounds 1 · use Round Time yes · lasts -1s · min Lifespan 9 · max Lifespan 11
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › Weapon › Projectile › AgeRandom › EndOfRoundClearBypass**: game Modes Apopalypse · game Modes List Apopalypse
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › Weapon › Projectile › ClearHitBloons**: every 0.001
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › Weapon › Projectile › Bonus damage (Moabs)**: +7 damage vs Moabs
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › Weapon › Projectile › FadeProjectile**: start Fading At 68
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › Weapon › Projectile › EndOfRoundClearBypass**: game Modes Apopalypse · game Modes List Apopalypse
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › Weapon › WeaponRateMin**: min 0.04
-- new **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › TargetTrack**: max Offset 3
-
-> [!abstract]- Full stats at 040
-> - **Tower** range 34
-> - **Attack** camo ✗ · attack Through Walls yes
->   - **Weapon** cooldown 1.05s
->     - **Projectile** pierce 5 · check Collision Interval 0.0833
->       - **Damage** damage 1 · can't damage Lead, Frozen
->       - **Lifetime** use Round Time yes · lasts 50s
->         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->       - **ClearHitBloons** every 0.001
->       - **Bonus damage (Moabs)** +7 damage vs Moabs
->       - **FadeProjectile** start Fading At 48
->       - **ArriveAtTarget** time To Take 0.9
->       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->   - **TargetTrack** max Offset 3
-> - **Ability (Spike Storm)** cooldown 50s
->   - **Activates attack** end On Round End yes · lasts 2s
->     - **Attack (SpikeStorm_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
->       - **Weapon** fire Between Rounds yes · cooldown 0.04s
->         - **Projectile** pierce 5
->           - **Damage** damage 1 · can't damage Lead, Frozen
->           - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 9 · max Lifespan 11
->             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->           - **ClearHitBloons** every 0.001
->           - **Bonus damage (Moabs)** +7 damage vs Moabs
->           - **FadeProjectile** start Fading At 68
->           - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->         - **WeaponRateMin** min 0.04
->       - **TargetTrack** max Offset 3
->     - **Attack (SpikeStorm (1)_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
->       - **Weapon** fire Between Rounds yes · cooldown 0.04s
->         - **Projectile** pierce 5
->           - **Damage** damage 1 · can't damage Lead, Frozen
->           - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 9 · max Lifespan 11
->             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->           - **ClearHitBloons** every 0.001
->           - **Bonus damage (Moabs)** +7 damage vs Moabs
->           - **FadeProjectile** start Fading At 68
->           - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->         - **WeaponRateMin** min 0.04
->       - **TargetTrack** max Offset 3
->     - **Attack (SpikeStorm (2)_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
->       - **Weapon** fire Between Rounds yes · cooldown 0.04s
->         - **Projectile** pierce 5
->           - **Damage** damage 1 · can't damage Lead, Frozen
->           - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 9 · max Lifespan 11
->             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->           - **ClearHitBloons** every 0.001
->           - **Bonus damage (Moabs)** +7 damage vs Moabs
->           - **FadeProjectile** start Fading At 68
->           - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->         - **WeaponRateMin** min 0.04
->       - **TargetTrack** max Offset 3
->     - **Attack (SpikeStorm (3)_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
->       - **Weapon** fire Between Rounds yes · cooldown 0.04s
->         - **Projectile** pierce 5
->           - **Damage** damage 1 · can't damage Lead, Frozen
->           - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 9 · max Lifespan 11
->             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->           - **ClearHitBloons** every 0.001
->           - **Bonus damage (Moabs)** +7 damage vs Moabs
->           - **FadeProjectile** start Fading At 68
->           - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->         - **WeaponRateMin** min 0.04
->       - **TargetTrack** max Offset 3
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · Carpet of Spikes**
-**$41,000** · E $34,850 · H $44,280 · I $49,200
-Total $52,900 · XP to unlock 35,000
-*Regularly sets a carpet of spikes over the whole track.*
-%% col-break:68 %%
-**Changes** (050)
-- **Tower**: range 34 → range 50
-- new **ActivateAbilityAfterInterval**: every 15
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm)**: cooldown 50s
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack**: end On Round End yes · lasts 2s
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm)**: camo ✓ · range 2000 · attack Through Walls yes
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › Weapon**: fire Between Rounds yes · cooldown 0.04s
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › Weapon › Projectile**: pierce 10
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › Weapon › Projectile › Damage**: damage 3 · can't damage Lead, Frozen
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › Weapon › Projectile › ClearHitBloons**: every 0.001
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › Weapon › Projectile › Bonus damage (Moabs)**: +7 damage vs Moabs
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › Weapon › Projectile › AgeRandom**: rounds 1 · use Round Time yes · lasts -1s · min Lifespan 18 · max Lifespan 22
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › Weapon › Projectile › AgeRandom › EndOfRoundClearBypass**: game Modes Apopalypse · game Modes List Apopalypse
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › Weapon › Projectile › FadeProjectile**: start Fading At 68
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › Weapon › Projectile › EndOfRoundClearBypass**: game Modes Apopalypse · game Modes List Apopalypse
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › Weapon › WeaponRateMin**: min 0.04
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › TargetTrack**: max Offset 3
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm)**: camo ✓ · range 2000 · attack Through Walls yes
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › Weapon**: fire Between Rounds yes · cooldown 0.04s
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › Weapon › Projectile**: pierce 10
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › Weapon › Projectile › Damage**: damage 3 · can't damage Lead, Frozen
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › Weapon › Projectile › ClearHitBloons**: every 0.001
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › Weapon › Projectile › Bonus damage (Moabs)**: +7 damage vs Moabs
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › Weapon › Projectile › AgeRandom**: rounds 1 · use Round Time yes · lasts -1s · min Lifespan 18 · max Lifespan 22
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › Weapon › Projectile › AgeRandom › EndOfRoundClearBypass**: game Modes Apopalypse · game Modes List Apopalypse
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › Weapon › Projectile › FadeProjectile**: start Fading At 68
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › Weapon › Projectile › EndOfRoundClearBypass**: game Modes Apopalypse · game Modes List Apopalypse
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › Weapon › WeaponRateMin**: min 0.04
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › TargetTrack**: max Offset 3
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm)**: camo ✓ · range 2000 · attack Through Walls yes
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › Weapon**: fire Between Rounds yes · cooldown 0.04s
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › Weapon › Projectile**: pierce 10
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › Weapon › Projectile › Damage**: damage 3 · can't damage Lead, Frozen
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › Weapon › Projectile › ClearHitBloons**: every 0.001
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › Weapon › Projectile › Bonus damage (Moabs)**: +7 damage vs Moabs
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › Weapon › Projectile › AgeRandom**: rounds 1 · use Round Time yes · lasts -1s · min Lifespan 18 · max Lifespan 22
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › Weapon › Projectile › AgeRandom › EndOfRoundClearBypass**: game Modes Apopalypse · game Modes List Apopalypse
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › Weapon › Projectile › FadeProjectile**: start Fading At 68
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › Weapon › Projectile › EndOfRoundClearBypass**: game Modes Apopalypse · game Modes List Apopalypse
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › Weapon › WeaponRateMin**: min 0.04
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › TargetTrack**: max Offset 3
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm)**: camo ✓ · range 2000 · attack Through Walls yes
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › Weapon**: fire Between Rounds yes · cooldown 0.04s
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › Weapon › Projectile**: pierce 10
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › Weapon › Projectile › Damage**: damage 3 · can't damage Lead, Frozen
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › Weapon › Projectile › ClearHitBloons**: every 0.001
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › Weapon › Projectile › Bonus damage (Moabs)**: +7 damage vs Moabs
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › Weapon › Projectile › AgeRandom**: rounds 1 · use Round Time yes · lasts -1s · min Lifespan 18 · max Lifespan 22
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › Weapon › Projectile › AgeRandom › EndOfRoundClearBypass**: game Modes Apopalypse · game Modes List Apopalypse
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › Weapon › Projectile › FadeProjectile**: start Fading At 68
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › Weapon › Projectile › EndOfRoundClearBypass**: game Modes Apopalypse · game Modes List Apopalypse
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › Weapon › WeaponRateMin**: min 0.04
-- new **ActivateAbilityAfterInterval › Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › TargetTrack**: max Offset 3
-- **Attack › Weapon**: cooldown 1.05s → cooldown 0.525s
-- **Attack › Weapon › Projectile**: pierce 5 → pierce 10
-- **Attack › Weapon › Projectile › Damage**: damage 1 → damage 3
-- **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › Weapon › Projectile**: pierce 5 → pierce 10
-- **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › Weapon › Projectile › Damage**: damage 1 → damage 3
-- **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm_SpikeStorm) › Weapon › Projectile › AgeRandom**: min Lifespan 9 → min Lifespan 18 · max Lifespan 11 → max Lifespan 22
-- **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › Weapon › Projectile**: pierce 5 → pierce 10
-- **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › Weapon › Projectile › Damage**: damage 1 → damage 3
-- **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (1)_SpikeStorm) › Weapon › Projectile › AgeRandom**: min Lifespan 9 → min Lifespan 18 · max Lifespan 11 → max Lifespan 22
-- **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › Weapon › Projectile**: pierce 5 → pierce 10
-- **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › Weapon › Projectile › Damage**: damage 1 → damage 3
-- **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (2)_SpikeStorm) › Weapon › Projectile › AgeRandom**: min Lifespan 9 → min Lifespan 18 · max Lifespan 11 → max Lifespan 22
-- **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › Weapon › Projectile**: pierce 5 → pierce 10
-- **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › Weapon › Projectile › Damage**: damage 1 → damage 3
-- **Ability (Spike Storm) › Activates attack › Attack (SpikeStorm (3)_SpikeStorm) › Weapon › Projectile › AgeRandom**: min Lifespan 9 → min Lifespan 18 · max Lifespan 11 → max Lifespan 22
-
-> [!abstract]- Full stats at 050
-> - **Tower** range 50
-> - **ActivateAbilityAfterInterval** every 15
->   - **Ability (Spike Storm)** cooldown 50s
->     - **Activates attack** end On Round End yes · lasts 2s
->       - **Attack (SpikeStorm_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
->         - **Weapon** fire Between Rounds yes · cooldown 0.04s
->           - **Projectile** pierce 10
->             - **Damage** damage 3 · can't damage Lead, Frozen
->             - **ClearHitBloons** every 0.001
->             - **Bonus damage (Moabs)** +7 damage vs Moabs
->             - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 18 · max Lifespan 22
->               - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->             - **FadeProjectile** start Fading At 68
->             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->           - **WeaponRateMin** min 0.04
->         - **TargetTrack** max Offset 3
->       - **Attack (SpikeStorm (1)_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
->         - **Weapon** fire Between Rounds yes · cooldown 0.04s
->           - **Projectile** pierce 10
->             - **Damage** damage 3 · can't damage Lead, Frozen
->             - **ClearHitBloons** every 0.001
->             - **Bonus damage (Moabs)** +7 damage vs Moabs
->             - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 18 · max Lifespan 22
->               - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->             - **FadeProjectile** start Fading At 68
->             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->           - **WeaponRateMin** min 0.04
->         - **TargetTrack** max Offset 3
->       - **Attack (SpikeStorm (2)_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
->         - **Weapon** fire Between Rounds yes · cooldown 0.04s
->           - **Projectile** pierce 10
->             - **Damage** damage 3 · can't damage Lead, Frozen
->             - **ClearHitBloons** every 0.001
->             - **Bonus damage (Moabs)** +7 damage vs Moabs
->             - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 18 · max Lifespan 22
->               - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->             - **FadeProjectile** start Fading At 68
->             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->           - **WeaponRateMin** min 0.04
->         - **TargetTrack** max Offset 3
->       - **Attack (SpikeStorm (3)_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
->         - **Weapon** fire Between Rounds yes · cooldown 0.04s
->           - **Projectile** pierce 10
->             - **Damage** damage 3 · can't damage Lead, Frozen
->             - **ClearHitBloons** every 0.001
->             - **Bonus damage (Moabs)** +7 damage vs Moabs
->             - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 18 · max Lifespan 22
->               - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->             - **FadeProjectile** start Fading At 68
->             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->           - **WeaponRateMin** min 0.04
->         - **TargetTrack** max Offset 3
-> - **Attack** camo ✗ · attack Through Walls yes
->   - **Weapon** cooldown 0.525s
->     - **Projectile** pierce 10 · check Collision Interval 0.0833
->       - **Damage** damage 3 · can't damage Lead, Frozen
->       - **Lifetime** use Round Time yes · lasts 50s
->         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->       - **ClearHitBloons** every 0.001
->       - **Bonus damage (Moabs)** +7 damage vs Moabs
->       - **FadeProjectile** start Fading At 48
->       - **ArriveAtTarget** time To Take 0.9
->       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->   - **TargetTrack** max Offset 3
-> - **Ability (Spike Storm)** cooldown 50s
->   - **Activates attack** end On Round End yes · lasts 2s
->     - **Attack (SpikeStorm_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
->       - **Weapon** fire Between Rounds yes · cooldown 0.04s
->         - **Projectile** pierce 10
->           - **Damage** damage 3 · can't damage Lead, Frozen
->           - **ClearHitBloons** every 0.001
->           - **Bonus damage (Moabs)** +7 damage vs Moabs
->           - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 18 · max Lifespan 22
->             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->           - **FadeProjectile** start Fading At 68
->           - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->         - **WeaponRateMin** min 0.04
->       - **TargetTrack** max Offset 3
->     - **Attack (SpikeStorm (1)_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
->       - **Weapon** fire Between Rounds yes · cooldown 0.04s
->         - **Projectile** pierce 10
->           - **Damage** damage 3 · can't damage Lead, Frozen
->           - **ClearHitBloons** every 0.001
->           - **Bonus damage (Moabs)** +7 damage vs Moabs
->           - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 18 · max Lifespan 22
->             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->           - **FadeProjectile** start Fading At 68
->           - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->         - **WeaponRateMin** min 0.04
->       - **TargetTrack** max Offset 3
->     - **Attack (SpikeStorm (2)_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
->       - **Weapon** fire Between Rounds yes · cooldown 0.04s
->         - **Projectile** pierce 10
->           - **Damage** damage 3 · can't damage Lead, Frozen
->           - **ClearHitBloons** every 0.001
->           - **Bonus damage (Moabs)** +7 damage vs Moabs
->           - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 18 · max Lifespan 22
->             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->           - **FadeProjectile** start Fading At 68
->           - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->         - **WeaponRateMin** min 0.04
->       - **TargetTrack** max Offset 3
->     - **Attack (SpikeStorm (3)_SpikeStorm)** camo ✓ · range 2000 · attack Through Walls yes
->       - **Weapon** fire Between Rounds yes · cooldown 0.04s
->         - **Projectile** pierce 10
->           - **Damage** damage 3 · can't damage Lead, Frozen
->           - **ClearHitBloons** every 0.001
->           - **Bonus damage (Moabs)** +7 damage vs Moabs
->           - **AgeRandom** rounds 1 · use Round Time yes · lasts -1s · min Lifespan 18 · max Lifespan 22
->             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->           - **FadeProjectile** start Fading At 68
->           - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->         - **WeaponRateMin** min 0.04
->       - **TargetTrack** max Offset 3
-%% col-end %%
-
-## Path 3
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Long Reach**
-**$150** · E $130 · H $160 · I $180
-Total $1,150 · XP to unlock 120
-*Increases range for spike pile drops, plus piles last longer.*
-%% col-break:68 %%
-**Changes** (001)
-- **Tower**: range 34 → range 42
-- **Attack › Weapon › Projectile › Lifetime**: lasts 50s → lasts 100s
-- **Attack › Weapon › Projectile › FadeProjectile**: start Fading At 48 → start Fading At 98
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · Directed Spikes**
-**$400** · E $340 · H $430 · I $480
-Total $1,550 · XP to unlock 550
-%% col-break:68 %%
-**Changes** (002)
-- new **StartOfRoundRateBuff**: modifier 0.25 · duration 3
-- new **Attack › CloseTargetTrack**: max Offset 3
-- new **Attack › SmartTargetTrack**: max Offset 3
-- new **Attack › AutoTargetTrack**: max Offset 3
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · Long Life Spikes**
-**$1,300** · E $1,105 · H $1,405 · I $1,560
-Total $2,850 · XP to unlock 2,100
-*Spikes last much longer and can carry over one round.*
-%% col-break:68 %%
-**Changes** (003)
-- **Attack › Weapon › Projectile › Lifetime**: rounds 1 · lasts 100s → lasts 140s
-- **Attack › Weapon › Projectile › FadeProjectile**: start Fading At 98 → start Fading At 138
-
-> [!abstract]- Full stats at 003
-> - **Tower** range 42
-> - **StartOfRoundRateBuff** modifier 0.25 · duration 3
-> - **Attack** camo ✗ · attack Through Walls yes
->   - **Weapon** cooldown 1.75s
->     - **Projectile** pierce 5 · check Collision Interval 0.0833
->       - **Damage** damage 1 · can't damage Lead, Frozen
->       - **Lifetime** rounds 1 · use Round Time yes · lasts 140s
->         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->       - **ClearHitBloons** every 0.001
->       - **FadeProjectile** start Fading At 138
->       - **ArriveAtTarget** time To Take 0.9
->       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->   - **TargetTrack** max Offset 3
->   - **CloseTargetTrack** max Offset 3
->   - **SmartTargetTrack** max Offset 3
->   - **AutoTargetTrack** max Offset 3
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · Deadly Spikes**
-**$3,600** · E $3,060 · H $3,890 · I $4,320
-Total $6,450 · XP to unlock 9,000
-*Extra deadly spikes can pop through 3 layers per spike and last another round.*
-%% col-break:68 %%
-**Changes** (004)
-- **Attack › Weapon › Projectile › Damage**: damage 1 → damage 3
-- **Attack › Weapon › Projectile › Lifetime**: rounds 1 → rounds 2
-
-> [!abstract]- Full stats at 004
-> - **Tower** range 42
-> - **StartOfRoundRateBuff** modifier 0.25 · duration 3
-> - **Attack** camo ✗ · attack Through Walls yes
->   - **Weapon** cooldown 1.75s
->     - **Projectile** pierce 5 · check Collision Interval 0.0833
->       - **Damage** damage 3 · can't damage Lead, Frozen
->       - **Lifetime** rounds 2 · use Round Time yes · lasts 140s
->         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->       - **ClearHitBloons** every 0.001
->       - **FadeProjectile** start Fading At 138
->       - **ArriveAtTarget** time To Take 0.9
->       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->   - **TargetTrack** max Offset 3
->   - **CloseTargetTrack** max Offset 3
->   - **SmartTargetTrack** max Offset 3
->   - **AutoTargetTrack** max Offset 3
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · Perma-Spike**
-**$30,000** · E $25,500 · H $32,400 · I $36,000
-Total $36,450 · XP to unlock 29,500
-*High damage spikes become almost permanent.*
-%% col-break:68 %%
-**Changes** (005)
-- **StartOfRoundRateBuff**: duration 3 → duration 10
-- **Attack › Weapon**: cooldown 1.75s → cooldown 6.062s
-- **Attack › Weapon › Projectile**: pierce 5 → pierce 50
-- **Attack › Weapon › Projectile › Damage**: damage 3 → damage 10
-- **Attack › Weapon › Projectile › Lifetime**: rounds 2 → rounds 3 · lasts 140s → lasts 300s
-- **Attack › Weapon › Projectile › FadeProjectile**: start Fading At 138 → start Fading At 348
-
-> [!abstract]- Full stats at 005
-> - **Tower** range 42
-> - **StartOfRoundRateBuff** modifier 0.25 · duration 10
-> - **Attack** camo ✗ · attack Through Walls yes
->   - **Weapon** cooldown 6.062s
->     - **Projectile** pierce 50 · check Collision Interval 0.0833
->       - **Damage** damage 10 · can't damage Lead, Frozen
->       - **Lifetime** rounds 3 · use Round Time yes · lasts 300s
->         - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->       - **ClearHitBloons** every 0.001
->       - **FadeProjectile** start Fading At 348
->       - **ArriveAtTarget** time To Take 0.9
->       - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
->   - **TargetTrack** max Offset 3
->   - **CloseTargetTrack** max Offset 3
->   - **SmartTargetTrack** max Offset 3
->   - **AutoTargetTrack** max Offset 3
-%% col-end %%
+| Tier | + Bigger Stacks (1-0-x) | + White Hot Spikes (2-0-x) | + Faster Production (0-1-x) | + Even Faster Production (0-2-x) |
+|---|---|---|---|---|
+| **1** Long Reach | pierce +5 (5→10) | pierce +5 (5→10)<br>~~can't damage Lead, Frozen~~ | cooldown -20% (1.75→1.4s) | cooldown -40% (1.75→1.05s) |
+| **2** Directed Spikes | pierce +5 (5→10) | pierce +5 (5→10)<br>~~can't damage Lead, Frozen~~ | cooldown -20% (1.75→1.4s) | cooldown -40% (1.75→1.05s) |
+| **3** Long Life Spikes | pierce +5 (5→10) | pierce +5 (5→10)<br>~~can't damage Lead, Frozen~~ | cooldown -20% (1.75→1.4s) | cooldown -40% (1.75→1.05s) |
+| **4** Deadly Spikes | pierce +5 (5→10) | pierce +5 (5→10)<br>~~can't damage Lead, Frozen~~ | cooldown -20% (1.75→1.4s) | cooldown -40% (1.75→1.05s) |
+| **5** Perma-Spike | pierce +35 (50→85) | pierce +35 (50→85)<br>~~can't damage Lead, Frozen~~ | cooldown -20% (6.062→4.85s) | cooldown -40% (6.062→3.638s) |
 
 ## Paragon
 

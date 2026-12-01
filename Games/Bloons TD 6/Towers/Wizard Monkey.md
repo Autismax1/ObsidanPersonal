@@ -43,522 +43,1049 @@ paragon: "Magus Perfectus"
 > **Cost** **$250** · E $215 · H $270 · I $300 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 40 · **Damage** 1 · **Pierce** 3 · **Cooldown** 1.1s · **Camo** ✗ · **Can't damage** Lead, Purple ([[Damage and Immunities|types]])
 
-%% col-start %%
-%% col-break:50,b:blue-soft,sb:1,bc:blue %%
-**Base stats** (0-0-0)
-- **Tower** range 40
-- **Attack** camo ✗
-  - **Weapon** cooldown 1.1s
-    - **Projectile (BaseProjectile)** pierce 3
-      - **Damage** damage 1 · can't damage Lead, Purple
-      - **Travel** speed 200 · lasts 0.4s
-%% col-break:50,b:green-soft,sb:1,bc:green %%
-**Upgrades** (Medium price, cumulative incl. tower)
-- **Path 1** Guided Magic $175 → Arcane Blast $450 → Arcane Mastery $1,450 → Arcane Spike $10,000 → Archmage $32,000
-  total for 500: $44,325
-- **Path 2** Fireball $300 → Wall of Fire $800 → Dragon's Breath $3,300 → Summon Phoenix $6,000 → Wizard Lord Phoenix $50,000
-  total for 050: $60,650
-- **Path 3** Intense Magic $300 → Monkey Sense $300 → Shimmer $1,500 → Necromancer: Unpopped Army $2,800 → Prince of Darkness $26,500
-  total for 005: $31,650
-- **Paragon** [[#Paragon|Magus Perfectus]] $800,000
-%% col-end %%
+## Stats by tier
 
-Stats below are each tier on its own path (crosspaths change them further; the game shows those). Values: range in game units, cooldown in seconds between attacks, speed in units/s. Read [[Reading Stat Blocks]] for the terms.
+Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
 
-## Path 1
+| Tier | Upgrade | Cost | Total | Damage | Pierce | Cooldown (s) | Range | Camo | Can't damage |
+|---|---|---|---|---|---|---|---|---|---|
+| 0-0-0 | base | $250 | $250 | 1 | 3 | 1.1 | 40 | ✗ | Lead, Purple |
+| **1-0-0** | Guided Magic | $175 | $425 | 1 | 3 | 1.1 | 40 | ✗ | Lead, Purple |
+| **2-0-0** | Arcane Blast | $450 | $875 | 2 | 3 | 1.1 | 40 | ✗ | Lead, Purple |
+| **3-0-0** | Arcane Mastery | $1,450 | $2,325 | 3 | 7 | 0.55 | 60 | ✗ | Lead, Purple |
+| **4-0-0** | Arcane Spike | $10,000 | $12,325 | 6 | 7 | 0.275 | 60 | ✗ | Purple |
+| **5-0-0** | Archmage | $32,000 | $44,325 | 8 | 11 | 0.1375 | 60 | ✗ | Purple |
+| **0-1-0** | Fireball | $300 | $550 | 1 | 3 | 1.1 | 40 | ✗ | Lead, Purple |
+| **0-2-0** | Wall of Fire | $800 | $1,350 | 1 | 3 | 1.1 | 40 | ✗ | Lead, Purple |
+| **0-3-0** | Dragon's Breath | $3,300 | $4,650 | 1 | 3 | 1.1 | 40 | ✗ | Lead, Purple |
+| **0-4-0** | Summon Phoenix | $6,000 | $10,650 | 1 | 3 | 1.1 | 40 | ✗ | Lead, Purple |
+| **0-5-0** | Wizard Lord Phoenix | $50,000 | $60,650 | 1 | 3 | 1.1 | 40 | ✗ | Lead, Purple |
+| **0-0-1** | Intense Magic | $300 | $550 | 1 | 8 | 1.1 | 40 | ✗ | Lead, Purple |
+| **0-0-2** | Monkey Sense | $300 | $850 | 1 | 8 | 1.1 | 50 | ✓ | Lead, Purple |
+| **0-0-3** | Shimmer | $1,500 | $2,350 | 1 | 8 | 1.1 | 60 | ✓ | Lead, Purple |
+| **0-0-4** | Necromancer: Unpopped Army | $2,800 | $5,150 | 1 | 8 | 1.1 | 60 | ✓ | Lead, Purple |
+| **0-0-5** | Prince of Darkness | $26,500 | $31,650 | 1 | 8 | 0.275 | 80 | ✓ | Lead, Purple |
+| Paragon | Magus Perfectus | $800,000 |  | 150 | 50 | 0.275 | 80 | ✓ | — |
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Guided Magic**
-**$175** · E $150 · H $190 · I $210
-Total $425 · XP to unlock 110
-*Magic shots last longer and seek out the Bloons, even behind cover.*
-%% col-break:68 %%
-**Changes** (100)
-- **Attack**: attack Through Walls yes
-- **Attack › Weapon › Projectile (BaseProjectile) › Travel**: lasts 0.4s → lasts 0.8s
-- new **Attack › Weapon › Projectile (BaseProjectile) › Seeking**: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
-%% col-end %%
+## Upgrades
 
 %% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · Arcane Blast**
-**$450** · E $385 · H $485 · I $540
-Total $875 · XP to unlock 600
-*Bigger, more powerful magic blasts pop through 2 layers of Bloon.*
-%% col-break:68 %%
-**Changes** (200)
-- **Attack › Weapon › Projectile (BaseProjectile) › Damage**: damage 1 → damage 2
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 1**
+
+> [!info]- 1 · Guided Magic · $175
+> *Magic shots last longer and seek out the Bloons, even behind cover.*
+> E $150 · H $190 · I $210 · XP 110 · total $425
+>
+> **Changes**
+> - attack Through Walls yes
+> - lifespan +0.4 (0.4→0.8)
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+>
+> > [!abstract]- Full stats 1-0-0
+> > - **Tower** range 40
+> > - **Attack** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 1.1s
+> >     - **Projectile (BaseProjectile)** pierce 3
+> >       - **Damage** damage 1 · can't damage Lead, Purple
+> >       - **Travel** speed 200 · lasts 0.8s
+> >       - **Seeking** distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+
+> [!info]- 2 · Arcane Blast · $450
+> *Bigger, more powerful magic blasts pop through 2 layers of Bloon.*
+> E $385 · H $485 · I $540 · XP 600 · total $875
+>
+> **Changes**
+> - damage +1 (1→2)
+>
+> > [!abstract]- Full stats 2-0-0
+> > - **Tower** range 40
+> > - **Attack** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 1.1s
+> >     - **Projectile (BaseProjectile)** pierce 3
+> >       - **Damage** damage 2 · can't damage Lead, Purple
+> >       - **Travel** speed 200 · lasts 0.8s
+> >       - **Seeking** distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+
+> [!info]- 3 · Arcane Mastery · $1,450
+> *Faster attacks with increased range, damage, and popping power.*
+> E $1,235 · H $1,565 · I $1,740 · XP 2,300 · total $2,325
+>
+> **Changes**
+> - range +20 (40→60)
+> - cooldown -50% (1.1→0.55s)
+> - Projectile (BaseProjectile): pierce +4 (3→7)
+> - damage +1 (2→3)
+> - lifespan +0.6 (0.8→1.4)
+>
+> > [!abstract]- Full stats 3-0-0
+> > - **Tower** range 60
+> > - **Attack** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 0.55s
+> >     - **Projectile (BaseProjectile)** pierce 7
+> >       - **Damage** damage 3 · can't damage Lead, Purple
+> >       - **Travel** speed 200 · lasts 1.4s
+> >       - **Seeking** distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+
+> [!info]- 4 · Arcane Spike · $10,000
+> *Faster firing magic does huge damage to most Bloon types, especially to MOABs.*
+> E $8,500 · H $10,800 · I $12,000 · XP 11,000 · total $12,325
+>
+> **Changes**
+> - cooldown -50% (0.55→0.275s)
+> - damage +3 (3→6)
+> - can't damage Purple
+> - new Bonus damage (Moabs): +10 damage vs Moabs
+>
+> > [!abstract]- Full stats 4-0-0
+> > - **Tower** range 60
+> > - **Attack** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 0.275s
+> >     - **Projectile (BaseProjectile)** pierce 7
+> >       - **Damage** damage 6 · can't damage Purple
+> >       - **Travel** speed 200 · lasts 1.4s
+> >       - **Seeking** distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> >       - **Bonus damage (Moabs)** +10 damage vs Moabs
+
+> [!info]- 5 · Archmage · $32,000
+> *A true master of magical wizardry. Attacks faster and does more damage to MOAB-class Bloons.*
+> E $27,200 · H $34,560 · I $38,400 · XP 35,000 · total $44,325
+>
+> **Changes**
+> - cooldown -50% (0.275→0.1375s)
+> - Projectile (BaseProjectile): pierce +4 (7→11)
+> - damage +2 (6→8)
+> - Bonus damage (Moabs): +19 damage vs Moabs (was +10)
+> - new Attack (Attack Shimmer): camo ✓ · attack Through Walls yes
+> - new Weapon: cooldown 1s
+> - new Projectile: pierce 500
+> - new RemoveBloonModifiers: cleanse Camo yes
+> - new Lifetime: lasts 0.05s
+> - new Attack (Attack Dragon's Breath): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 0.0675s
+> - new Projectile (DBProjectile): pierce 3
+> - new Damage: damage 2 · can't damage Purple
+> - new Travel: speed 125 · lasts 1.4s
+> - new Applies to bloon: layers ∞ · lasts 3.1s · cascade Mutators yes · apply Only If Damaged yes
+> - new Damage over time: damage 1 · can't damage Purple · every 1.5 · is Fire Based yes
+> - new Bonus damage (Moabs): +8 damage vs Moabs
+>
+> > [!abstract]- Full stats 5-0-0
+> > - **Tower** range 60
+> > - **Attack** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 0.1375s
+> >     - **Projectile (BaseProjectile)** pierce 11
+> >       - **Damage** damage 8 · can't damage Purple
+> >       - **Travel** speed 200 · lasts 1.4s
+> >       - **Seeking** distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> >       - **Bonus damage (Moabs)** +19 damage vs Moabs
+> > - **Attack (Attack Shimmer)** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 1s
+> >     - **Projectile** pierce 500
+> >       - **RemoveBloonModifiers** cleanse Camo yes
+> >       - **Lifetime** lasts 0.05s
+> > - **Attack (Attack Dragon's Breath)** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 0.0675s
+> >     - **Projectile (DBProjectile)** pierce 3
+> >       - **Damage** damage 2 · can't damage Purple
+> >       - **Travel** speed 125 · lasts 1.4s
+> >       - **Applies to bloon** layers ∞ · lasts 3.1s · cascade Mutators yes · apply Only If Damaged yes
+> >         - **Damage over time** damage 1 · can't damage Purple · every 1.5 · is Fire Based yes
+> >       - **Bonus damage (Moabs)** +8 damage vs Moabs
+
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 2**
+
+> [!info]- 1 · Fireball · $300
+> *Every few seconds casts an explosive fireball spell.*
+> E $255 · H $325 · I $360 · XP 130 · total $550
+>
+> **Changes**
+> - new Attack (Attack Fireball): camo ✗
+> - new Weapon: cooldown 2.2s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 200 · lasts 0.4s
+> - new Projectile (Explosion): pierce 15
+> - new Damage: damage 1 · can't damage Black
+> - new Lifetime: lasts 0.1s
+>
+> > [!abstract]- Full stats 0-1-0
+> > - **Tower** range 40
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 1.1s
+> >     - **Projectile (BaseProjectile)** pierce 3
+> >       - **Damage** damage 1 · can't damage Lead, Purple
+> >       - **Travel** speed 200 · lasts 0.4s
+> > - **Attack (Attack Fireball)** camo ✗
+> >   - **Weapon** cooldown 2.2s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Travel** speed 200 · lasts 0.4s
+> >         - **Projectile (Explosion)** pierce 15
+> >           - **Damage** damage 1 · can't damage Black
+> >           - **Lifetime** lasts 0.1s
+
+> [!info]- 2 · Wall of Fire · $800
+> *Creates a super hot wall of fire across the track to roast the Bloons as they pass.*
+> E $680 · H $865 · I $960 · XP 700 · total $1,350
+>
+> **Changes**
+> - new Attack (Attack Wall of Fire): camo ✗
+> - new Weapon: cooldown 6.5s · start In Cooldown yes · custom Start Cooldown 0.5
+> - new Projectile: pierce 10
+> - new Lifetime: lasts 4.5s
+> - new Damage: damage 1 · can't damage Purple
+> - new RefreshPierce: every 0.15
+> - new ClearHitBloons: every 0.15
+> - new TargetTrackOrDefault: use Tower Range yes · force Target Track yes · use Closest Track yes · max Track Offset 4
+>
+> > [!abstract]- Full stats 0-2-0
+> > - **Tower** range 40
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 1.1s
+> >     - **Projectile (BaseProjectile)** pierce 3
+> >       - **Damage** damage 1 · can't damage Lead, Purple
+> >       - **Travel** speed 200 · lasts 0.4s
+> > - **Attack (Attack Fireball)** camo ✗
+> >   - **Weapon** cooldown 2.2s
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Travel** speed 200 · lasts 0.4s
+> >         - **Projectile (Explosion)** pierce 15
+> >           - **Damage** damage 1 · can't damage Black
+> >           - **Lifetime** lasts 0.1s
+> > - **Attack (Attack Wall of Fire)** camo ✗
+> >   - **Weapon** cooldown 6.5s · start In Cooldown yes · custom Start Cooldown 0.5
+> >     - **Projectile** pierce 10
+> >       - **Lifetime** lasts 4.5s
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **RefreshPierce** every 0.15
+> >       - **ClearHitBloons** every 0.15
+> >   - **TargetTrackOrDefault** use Tower Range yes · force Target Track yes · use Closest Track yes · max Track Offset 4
+
+> [!info]- 3 · Dragon's Breath · $3,300
+> *Spews endless flames at nearby Bloons and enhances Fireball and Wall of Fire.*
+> E $2,805 · H $3,565 · I $3,960 · XP 2,600 · total $4,650
+>
+> **Changes**
+> - new Emission: spread 60° · count 3
+> - damage +2 (1→3)
+> - cooldown -31% (6.5→4.5s)
+> - pierce +10 (10→20)
+> - RefreshPierce: interval -33% (0.15→0.1s)
+> - ClearHitBloons: interval -33% (0.15→0.1s)
+> - new Attack (Attack Dragon's Breath): camo ✗
+> - new Weapon: cooldown 0.135s
+> - new Projectile (DBProjectile): pierce 3
+> - new Damage: damage 2 · can't damage Purple
+> - new Travel: speed 125 · lasts 0.4s
+> - new Applies to bloon: layers ∞ · lasts 3.1s · cascade Mutators yes · apply Only If Damaged yes
+> - new Damage over time: damage 1 · can't damage Purple · every 1.5 · is Fire Based yes
+>
+> > [!abstract]- Full stats 0-3-0
+> > - **Tower** range 40
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 1.1s
+> >     - **Projectile (BaseProjectile)** pierce 3
+> >       - **Damage** damage 1 · can't damage Lead, Purple
+> >       - **Travel** speed 200 · lasts 0.4s
+> > - **Attack (Attack Fireball)** camo ✗
+> >   - **Weapon** cooldown 2.2s
+> >     - **Emission** spread 60° · count 3
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Travel** speed 200 · lasts 0.4s
+> >         - **Projectile (Explosion)** pierce 15
+> >           - **Damage** damage 3 · can't damage Black
+> >           - **Lifetime** lasts 0.1s
+> > - **Attack (Attack Wall of Fire)** camo ✗
+> >   - **Weapon** cooldown 4.5s · start In Cooldown yes · custom Start Cooldown 0.5
+> >     - **Projectile** pierce 20
+> >       - **Lifetime** lasts 4.5s
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **RefreshPierce** every 0.1
+> >       - **ClearHitBloons** every 0.1
+> >   - **TargetTrackOrDefault** use Tower Range yes · force Target Track yes · use Closest Track yes · max Track Offset 4
+> > - **Attack (Attack Dragon's Breath)** camo ✗
+> >   - **Weapon** cooldown 0.135s
+> >     - **Projectile (DBProjectile)** pierce 3
+> >       - **Damage** damage 2 · can't damage Purple
+> >       - **Travel** speed 125 · lasts 0.4s
+> >       - **Applies to bloon** layers ∞ · lasts 3.1s · cascade Mutators yes · apply Only If Damaged yes
+> >         - **Damage over time** damage 1 · can't damage Purple · every 1.5 · is Fire Based yes
+
+> [!info]- 4 · Summon Phoenix · $6,000
+> *Summon Phoenix ability: Powerful phoenix wreaks Bloon havoc for 20 seconds.*
+> E $5,100 · H $6,480 · I $7,200 · XP 13,000 · total $10,650
+>
+> **Changes**
+> - new Emission: spread 10° · count 2
+> - Damage over time: damage +1 (1→2)
+> - new Ability (Summon Pheonix): cooldown 45s
+> - new AbilityCreateTower: is Air Based Tower yes · track Circle Position yes
+> - new Tower (Phoenix): tower Phoenix
+>
+> > [!abstract]- Full stats 0-4-0
+> > - **Tower** range 40
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 1.1s
+> >     - **Projectile (BaseProjectile)** pierce 3
+> >       - **Damage** damage 1 · can't damage Lead, Purple
+> >       - **Travel** speed 200 · lasts 0.4s
+> > - **Attack (Attack Fireball)** camo ✗
+> >   - **Weapon** cooldown 2.2s
+> >     - **Emission** spread 60° · count 3
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Travel** speed 200 · lasts 0.4s
+> >         - **Projectile (Explosion)** pierce 15
+> >           - **Damage** damage 3 · can't damage Black
+> >           - **Lifetime** lasts 0.1s
+> > - **Attack (Attack Wall of Fire)** camo ✗
+> >   - **Weapon** cooldown 4.5s · start In Cooldown yes · custom Start Cooldown 0.5
+> >     - **Projectile** pierce 20
+> >       - **Lifetime** lasts 4.5s
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **RefreshPierce** every 0.1
+> >       - **ClearHitBloons** every 0.1
+> >   - **TargetTrackOrDefault** use Tower Range yes · force Target Track yes · use Closest Track yes · max Track Offset 4
+> > - **Attack (Attack Dragon's Breath)** camo ✗
+> >   - **Weapon** cooldown 0.135s
+> >     - **Emission** spread 10° · count 2
+> >     - **Projectile (DBProjectile)** pierce 3
+> >       - **Damage** damage 2 · can't damage Purple
+> >       - **Travel** speed 125 · lasts 0.4s
+> >       - **Applies to bloon** layers ∞ · lasts 3.1s · cascade Mutators yes · apply Only If Damaged yes
+> >         - **Damage over time** damage 2 · can't damage Purple · every 1.5 · is Fire Based yes
+> > - **Ability (Summon Pheonix)** cooldown 45s
+> >   - **AbilityCreateTower** is Air Based Tower yes · track Circle Position yes
+> >     - **Tower (Phoenix)** tower Phoenix
+
+> [!info]- 5 · Wizard Lord Phoenix · $50,000
+> *Wizard Lord becomes a master of the flame, turning into a super powerful Lava Phoenix for a short time.*
+> E $42,500 · H $54,000 · I $60,000 · XP 35,000 · total $60,650
+>
+> **Changes**
+> - damage +6 (3→9)
+> - damage +4 (1→5)
+> - Emission: spread +5 (10→15)
+> - Emission: count +1 (2→3)
+> - Projectile (DBProjectile): pierce +12 (3→15)
+> - Applies to bloon: lifespan +12 (3.1→15.1)
+> - Damage over time: damage +28 (2→30)
+> - new TowerCreateTower: is Air Based Tower yes
+> - new Tower (PermaPhoenix): tower PermaPhoenix
+> - new Ability (Summon Lord Phoenix): cooldown 45s
+> - new AbilityCreateTower: is Air Based Tower yes · track Circle Position yes
+> - new Tower (LordPhoenix): tower LordPhoenix
+> - new MutateRemoveAllAttacksOnAbilityActivate: lasts 20s
+> - loses Ability (Summon Pheonix)
+> - loses AbilityCreateTower
+> - loses Tower (Phoenix)
+>
+> > [!abstract]- Full stats 0-5-0
+> > - **Tower** range 40
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 1.1s
+> >     - **Projectile (BaseProjectile)** pierce 3
+> >       - **Damage** damage 1 · can't damage Lead, Purple
+> >       - **Travel** speed 200 · lasts 0.4s
+> > - **Attack (Attack Fireball)** camo ✗
+> >   - **Weapon** cooldown 2.2s
+> >     - **Emission** spread 60° · count 3
+> >     - **Projectile** max pierce 1 · pierce 1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Travel** speed 200 · lasts 0.4s
+> >         - **Projectile (Explosion)** pierce 15
+> >           - **Damage** damage 9 · can't damage Black
+> >           - **Lifetime** lasts 0.1s
+> > - **Attack (Attack Wall of Fire)** camo ✗
+> >   - **Weapon** cooldown 4.5s · start In Cooldown yes · custom Start Cooldown 0.5
+> >     - **Projectile** pierce 20
+> >       - **Lifetime** lasts 4.5s
+> >       - **Damage** damage 5 · can't damage Purple
+> >       - **RefreshPierce** every 0.1
+> >       - **ClearHitBloons** every 0.1
+> >   - **TargetTrackOrDefault** use Tower Range yes · force Target Track yes · use Closest Track yes · max Track Offset 4
+> > - **Attack (Attack Dragon's Breath)** camo ✗
+> >   - **Weapon** cooldown 0.135s
+> >     - **Emission** spread 15° · count 3
+> >     - **Projectile (DBProjectile)** pierce 15
+> >       - **Damage** damage 2 · can't damage Purple
+> >       - **Travel** speed 125 · lasts 0.4s
+> >       - **Applies to bloon** layers ∞ · lasts 15.1s · cascade Mutators yes · apply Only If Damaged yes
+> >         - **Damage over time** damage 30 · can't damage Purple · every 1.5 · is Fire Based yes
+> > - **TowerCreateTower** is Air Based Tower yes
+> >   - **Tower (PermaPhoenix)** tower PermaPhoenix
+> > - **Ability (Summon Lord Phoenix)** cooldown 45s
+> >   - **AbilityCreateTower** is Air Based Tower yes · track Circle Position yes
+> >     - **Tower (LordPhoenix)** tower LordPhoenix
+> >   - **MutateRemoveAllAttacksOnAbilityActivate** lasts 20s
+
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+**Path 3**
+
+> [!info]- 1 · Intense Magic · $300
+> *More powerful magic shots move faster and can pop more Bloons.*
+> E $255 · H $325 · I $360 · XP 140 · total $550
+>
+> **Changes**
+> - Projectile (BaseProjectile): pierce +5 (3→8)
+> - speed +200 (200→400)
+>
+> > [!abstract]- Full stats 0-0-1
+> > - **Tower** range 40
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 1.1s
+> >     - **Projectile (BaseProjectile)** pierce 8
+> >       - **Damage** damage 1 · can't damage Lead, Purple
+> >       - **Travel** speed 400 · lasts 0.4s
+
+> [!info]- 2 · Monkey Sense · $300
+> *Increases range slightly and allows the Wizard to hit Camo Bloons.*
+> E $255 · H $325 · I $360 · XP 500 · total $850
+>
+> **Changes**
+> - range +10 (40→50)
+> - new OverrideCamoDetection: detect Camo yes
+> - camo ✓
+>
+> > [!abstract]- Full stats 0-0-2
+> > - **Tower** range 50
+> > - **OverrideCamoDetection** detect Camo yes
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 1.1s
+> >     - **Projectile (BaseProjectile)** pierce 8
+> >       - **Damage** damage 1 · can't damage Lead, Purple
+> >       - **Travel** speed 400 · lasts 0.4s
+
+> [!info]- 3 · Shimmer · $1,500
+> *Gains a dark magic attack that periodically reveals location of all nearby Camo Bloons permanently.*
+> E $1,275 · H $1,620 · I $1,800 · XP 2,200 · total $2,350
+>
+> **Changes**
+> - range +10 (50→60)
+> - new Attack (Attack Shimmer): camo ✓
+> - new Weapon: cooldown 2s
+> - new Projectile: pierce 500
+> - new RemoveBloonModifiers: cleanse Camo yes
+> - new Lifetime: lasts 0.05s
+>
+> > [!abstract]- Full stats 0-0-3
+> > - **Tower** range 60
+> > - **OverrideCamoDetection** detect Camo yes
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 1.1s
+> >     - **Projectile (BaseProjectile)** pierce 8
+> >       - **Damage** damage 1 · can't damage Lead, Purple
+> >       - **Travel** speed 400 · lasts 0.4s
+> > - **Attack (Attack Shimmer)** camo ✓
+> >   - **Weapon** cooldown 2s
+> >     - **Projectile** pierce 500
+> >       - **RemoveBloonModifiers** cleanse Camo yes
+> >       - **Lifetime** lasts 0.05s
+
+> [!info]- 4 · Necromancer: Unpopped Army · $2,800
+> *Reanimate recently popped enemies as servants that can destroy Bloons of any type.*
+> E $2,380 · H $3,025 · I $3,360 · XP 10,000 · total $5,150
+>
+> **Changes**
+> - new Attack (Attack Shimmer): camo ✓ · range 60
+> - new Weapon: cooldown 2s
+> - new Projectile: pierce 500
+> - new RemoveBloonModifiers: cleanse Camo yes
+> - new Lifetime: lasts 0.05s
+> - new Attack (Attack Necromancer): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 1.5s
+> - new NecromancerEmission: min Bloons Spawned Per Wave 1 · max Bloons Spawned Per Wave 5 · max Rbe Spawned Per Second 50 · max Path Random Range 50 · max Pierce Per Bloon 10 · max Path Offset 5 · max Rbe Stored 500 · rate Stack Max 5 · rate Rbe Per Stack 100 · damage Stack Max 10 · damage Rbe Per Stack 200 · rounds Before Decay 2
+> - new Projectile: pierce 1
+> - new Damage: damage 2
+> - new TravelAlongPath: reverse yes · disable Rotate With Path Direction yes · speed 25 · lasts 7s
+>
+> > [!abstract]- Full stats 0-0-4
+> > - **Tower** range 60
+> >   - **Attack (Attack Shimmer)** camo ✓ · range 60
+> >     - **Weapon** cooldown 2s
+> >       - **Projectile** pierce 500
+> >         - **RemoveBloonModifiers** cleanse Camo yes
+> >         - **Lifetime** lasts 0.05s
+> > - **OverrideCamoDetection** detect Camo yes
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 1.1s
+> >     - **Projectile (BaseProjectile)** pierce 8
+> >       - **Damage** damage 1 · can't damage Lead, Purple
+> >       - **Travel** speed 400 · lasts 0.4s
+> > - **Attack (Attack Shimmer)** camo ✓
+> >   - **Weapon** cooldown 2s
+> >     - **Projectile** pierce 500
+> >       - **RemoveBloonModifiers** cleanse Camo yes
+> >       - **Lifetime** lasts 0.05s
+> > - **Attack (Attack Necromancer)** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 1.5s
+> >     - **NecromancerEmission** min Bloons Spawned Per Wave 1 · max Bloons Spawned Per Wave 5 · max Rbe Spawned Per Second 50 · max Path Random Range 50 · max Pierce Per Bloon 10 · max Path Offset 5 · max Rbe Stored 500 · rate Stack Max 5 · rate Rbe Per Stack 100 · damage Stack Max 10 · damage Rbe Per Stack 200 · rounds Before Decay 2
+> >     - **Projectile** pierce 1
+> >       - **Damage** damage 2
+> >       - **TravelAlongPath** reverse yes · disable Rotate With Path Direction yes · speed 25 · lasts 7s
+
+> [!info]- 5 · Prince of Darkness · $26,500
+> *Reanimate even more powerful Bloon servants to obliterate the enemy and enhances all other Necromancers.*
+> E $22,525 · H $28,620 · I $31,800 · XP 30,000 · total $31,650
+>
+> **Changes**
+> - range +20 (60→80)
+> - Attack (Attack Shimmer): range +20 (60→80)
+> - cooldown -50% (2→1s)
+> - new PrinceOfDarknessZombieBuff: damage Increase 3 · distance Multiplier 1.5
+> - cooldown -75% (1.1→0.275s)
+> - NecromancerEmission: max Rbe Spawned Per Second +150 (50→200)
+> - NecromancerEmission: max Rbe Stored +2500 (500→3000)
+> - NecromancerEmission: damage Rbe Per Stack +100 (200→300)
+> - NecromancerEmission: rounds Before Decay +1 (2→3)
+> - new Weapon (Weapon Ghost Moab ): cooldown 3s
+> - new PrinceOfDarknessEmission: max Path Random Range 50 · min Pierce Per Bloon 40 · max Path Offset 7
+> - new Projectile (ProjectileBfb): pierce 50
+> - new Damage: damage 100
+> - new TravelAlongPath: reverse yes · speed 15 · lasts 10s
+> - new Projectile (ProjectileMoab): pierce 20
+> - new Damage: damage 40
+> - new TravelAlongPath: reverse yes · speed 15 · lasts 15s
+> - new NecroEmissionFilter: is Price Of Dakrness Emission yes
+>
+> > [!abstract]- Full stats 0-0-5
+> > - **Tower** range 80
+> >   - **Attack (Attack Shimmer)** camo ✓ · range 80
+> >     - **Weapon** cooldown 1s
+> >       - **Projectile** pierce 500
+> >         - **RemoveBloonModifiers** cleanse Camo yes
+> >         - **Lifetime** lasts 0.05s
+> > - **PrinceOfDarknessZombieBuff** damage Increase 3 · distance Multiplier 1.5
+> > - **OverrideCamoDetection** detect Camo yes
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.275s
+> >     - **Projectile (BaseProjectile)** pierce 8
+> >       - **Damage** damage 1 · can't damage Lead, Purple
+> >       - **Travel** speed 400 · lasts 0.4s
+> > - **Attack (Attack Shimmer)** camo ✓
+> >   - **Weapon** cooldown 1s
+> >     - **Projectile** pierce 500
+> >       - **RemoveBloonModifiers** cleanse Camo yes
+> >       - **Lifetime** lasts 0.05s
+> > - **Attack (Attack Necromancer)** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 1.5s
+> >     - **NecromancerEmission** min Bloons Spawned Per Wave 1 · max Bloons Spawned Per Wave 5 · max Rbe Spawned Per Second 200 · max Path Random Range 50 · max Pierce Per Bloon 10 · max Path Offset 5 · max Rbe Stored 3000 · rate Stack Max 5 · rate Rbe Per Stack 100 · damage Stack Max 10 · damage Rbe Per Stack 300 · rounds Before Decay 3
+> >     - **Projectile** pierce 1
+> >       - **Damage** damage 2
+> >       - **TravelAlongPath** reverse yes · disable Rotate With Path Direction yes · speed 25 · lasts 7s
+> >   - **Weapon (Weapon Ghost Moab )** cooldown 3s
+> >     - **PrinceOfDarknessEmission** max Path Random Range 50 · min Pierce Per Bloon 40 · max Path Offset 7
+> >       - **Projectile (ProjectileBfb)** pierce 50
+> >         - **Damage** damage 100
+> >         - **TravelAlongPath** reverse yes · speed 15 · lasts 10s
+> >     - **Projectile (ProjectileMoab)** pierce 20
+> >       - **Damage** damage 40
+> >       - **TravelAlongPath** reverse yes · speed 15 · lasts 15s
+> >     - **NecroEmissionFilter** is Price Of Dakrness Emission yes
+
 %% col-end %%
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · Arcane Mastery**
-**$1,450** · E $1,235 · H $1,565 · I $1,740
-Total $2,325 · XP to unlock 2,300
-*Faster attacks with increased range, damage, and popping power.*
-%% col-break:68 %%
-**Changes** (300)
-- **Tower**: range 40 → range 60
-- **Attack › Weapon**: cooldown 1.1s → cooldown 0.55s
-- **Attack › Weapon › Projectile (BaseProjectile)**: pierce 3 → pierce 7
-- **Attack › Weapon › Projectile (BaseProjectile) › Damage**: damage 2 → damage 3
-- **Attack › Weapon › Projectile (BaseProjectile) › Travel**: lasts 0.8s → lasts 1.4s
+## Crosspaths
 
-> [!abstract]- Full stats at 300
-> - **Tower** range 60
-> - **Attack** camo ✗ · attack Through Walls yes
->   - **Weapon** cooldown 0.55s
->     - **Projectile (BaseProjectile)** pierce 7
->       - **Damage** damage 3 · can't damage Lead, Purple
->       - **Travel** speed 200 · lasts 1.4s
->       - **Seeking** distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
-%% col-end %%
+What a crosspath adds compared with the same tier without it. The x-2 column includes x-1 (e.g. 5-2-0 vs 5-0-0). Only tiers 1–2 of a second path can be added to tier 3+.
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · Arcane Spike**
-**$10,000** · E $8,500 · H $10,800 · I $12,000
-Total $12,325 · XP to unlock 11,000
-*Faster firing magic does huge damage to most Bloon types, especially to MOABs.*
-%% col-break:68 %%
-**Changes** (400)
-- **Attack › Weapon**: cooldown 0.55s → cooldown 0.275s
-- **Attack › Weapon › Projectile (BaseProjectile) › Damage**: damage 3 → damage 6 · can't damage Lead, Purple → can't damage Purple
-- new **Attack › Weapon › Projectile (BaseProjectile) › Bonus damage (Moabs)**: +10 damage vs Moabs
+### Path 1 · Guided Magic → Arcane Blast → Arcane Mastery → Arcane Spike → Archmage
 
-> [!abstract]- Full stats at 400
-> - **Tower** range 60
-> - **Attack** camo ✗ · attack Through Walls yes
->   - **Weapon** cooldown 0.275s
->     - **Projectile (BaseProjectile)** pierce 7
->       - **Damage** damage 6 · can't damage Purple
->       - **Travel** speed 200 · lasts 1.4s
->       - **Seeking** distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
->       - **Bonus damage (Moabs)** +10 damage vs Moabs
-%% col-end %%
+| Tier | + Fireball (x-1-0) | + Wall of Fire (x-2-0) | + Intense Magic (x-0-1) | + Monkey Sense (x-0-2) |
+|---|---|---|---|---|
+| **1** Guided Magic | new Attack (Attack Fireball): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 200 · lasts 0.8s<br>*… +3 more, see below* | new Attack (Attack Fireball): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 200 · lasts 0.8s<br>*… +10 more, see below* | Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400) | range +10 (40→50)<br>camo ✓<br>Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400) |
+| **2** Arcane Blast | new Attack (Attack Fireball): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 200 · lasts 0.8s<br>*… +3 more, see below* | new Attack (Attack Fireball): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 200 · lasts 0.8s<br>*… +10 more, see below* | Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400) | range +10 (40→50)<br>camo ✓<br>Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400) |
+| **3** Arcane Mastery | new Attack (Attack Fireball): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 200 · lasts 1.4s<br>*… +3 more, see below* | new Attack (Attack Fireball): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 200 · lasts 1.4s<br>*… +10 more, see below* | Projectile (BaseProjectile): pierce +5 (7→12)<br>speed +200 (200→400) | range +10 (60→70)<br>camo ✓<br>Projectile (BaseProjectile): pierce +5 (7→12)<br>speed +200 (200→400) |
+| **4** Arcane Spike | new Attack (Attack Fireball): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 200 · lasts 1.4s<br>*… +4 more, see below* | new Attack (Attack Fireball): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 200 · lasts 1.4s<br>*… +12 more, see below* | Projectile (BaseProjectile): pierce +5 (7→12)<br>speed +200 (200→400) | range +10 (60→70)<br>camo ✓<br>Projectile (BaseProjectile): pierce +5 (7→12)<br>speed +200 (200→400) |
+| **5** Archmage | new Attack (Attack Fireball): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 1.1s<br>new Emission: spread 60° · count 3<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>*… +5 more, see below* | new Attack (Attack Fireball): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 1.1s<br>new Emission: spread 60° · count 3<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>*… +13 more, see below* | Projectile (BaseProjectile): pierce +5 (11→16)<br>speed +200 (200→400)<br>Projectile (DBProjectile): pierce +2 (3→5)<br>speed +125 (125→250) | range +10 (60→70)<br>camo ✓<br>Projectile (BaseProjectile): pierce +5 (11→16)<br>speed +200 (200→400)<br>Attack (Attack Dragon's Breath): camo ✓<br>*… +2 more, see below* |
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · Archmage**
-**$32,000** · E $27,200 · H $34,560 · I $38,400
-Total $44,325 · XP to unlock 35,000
-*A true master of magical wizardry. Attacks faster and does more damage to MOAB-class Bloons.*
-%% col-break:68 %%
-**Changes** (500)
-- **Attack › Weapon**: cooldown 0.275s → cooldown 0.1375s
-- **Attack › Weapon › Projectile (BaseProjectile)**: pierce 7 → pierce 11
-- **Attack › Weapon › Projectile (BaseProjectile) › Damage**: damage 6 → damage 8
-- **Attack › Weapon › Projectile (BaseProjectile) › Bonus damage (Moabs)**: +10 damage vs Moabs → +19 damage vs Moabs
-- new **Attack (Attack Shimmer)**: camo ✓ · attack Through Walls yes
-- new **Attack (Attack Shimmer) › Weapon**: cooldown 1s
-- new **Attack (Attack Shimmer) › Weapon › Projectile**: pierce 500
-- new **Attack (Attack Shimmer) › Weapon › Projectile › RemoveBloonModifiers**: cleanse Camo yes
-- new **Attack (Attack Shimmer) › Weapon › Projectile › Lifetime**: lasts 0.05s
-- new **Attack (Attack Dragon's Breath)**: camo ✗ · attack Through Walls yes
-- new **Attack (Attack Dragon's Breath) › Weapon**: cooldown 0.0675s
-- new **Attack (Attack Dragon's Breath) › Weapon › Projectile (DBProjectile)**: pierce 3
-- new **Attack (Attack Dragon's Breath) › Weapon › Projectile (DBProjectile) › Damage**: damage 2 · can't damage Purple
-- new **Attack (Attack Dragon's Breath) › Weapon › Projectile (DBProjectile) › Travel**: speed 125 · lasts 1.4s
-- new **Attack (Attack Dragon's Breath) › Weapon › Projectile (DBProjectile) › Applies to bloon**: layers ∞ · lasts 3.1s · cascade Mutators yes · apply Only If Damaged yes
-- new **Attack (Attack Dragon's Breath) › Weapon › Projectile (DBProjectile) › Applies to bloon › Damage over time**: damage 1 · can't damage Purple · every 1.5 · is Fire Based yes
-- new **Attack (Attack Dragon's Breath) › Weapon › Projectile (DBProjectile) › Bonus damage (Moabs)**: +8 damage vs Moabs
+> [!abstract]- All changes of the long crosspaths · path 1
+> **1-1-0** vs 1-0-0
+> - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 2.2s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 200 · lasts 0.8s
+> - new Projectile (Explosion): pierce 15
+> - new Damage: damage 1 · can't damage Black
+> - new Lifetime: lasts 0.1s
+>
+> **1-2-0** vs 1-0-0
+> - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 2.2s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 200 · lasts 0.8s
+> - new Projectile (Explosion): pierce 15
+> - new Damage: damage 1 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - new Attack (Attack Wall of Fire): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 6.5s · start In Cooldown yes · custom Start Cooldown 0.5
+> - new Projectile: pierce 10
+> - new Lifetime: lasts 6.5s
+> - new RefreshPierce: every 0.15
+> - new ClearHitBloons: every 0.15
+> - new TargetTrackOrDefault: use Tower Range yes · use Closest Track yes · max Track Offset 4
+>
+> **2-1-0** vs 2-0-0
+> - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 2.2s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 200 · lasts 0.8s
+> - new Projectile (Explosion): pierce 15
+> - new Damage: damage 2 · can't damage Black
+> - new Lifetime: lasts 0.1s
+>
+> **2-2-0** vs 2-0-0
+> - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 2.2s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 200 · lasts 0.8s
+> - new Projectile (Explosion): pierce 15
+> - new Damage: damage 2 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - new Attack (Attack Wall of Fire): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 6.5s · start In Cooldown yes · custom Start Cooldown 0.5
+> - new Projectile: pierce 10
+> - new Lifetime: lasts 6.5s
+> - new RefreshPierce: every 0.15
+> - new ClearHitBloons: every 0.15
+> - new TargetTrackOrDefault: use Tower Range yes · use Closest Track yes · max Track Offset 4
+>
+> **3-1-0** vs 3-0-0
+> - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 2.2s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 200 · lasts 1.4s
+> - new Projectile (Explosion): pierce 19
+> - new Damage: damage 2 · can't damage Black
+> - new Lifetime: lasts 0.1s
+>
+> **3-2-0** vs 3-0-0
+> - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 2.2s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 200 · lasts 1.4s
+> - new Projectile (Explosion): pierce 19
+> - new Damage: damage 2 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - new Attack (Attack Wall of Fire): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 6.5s · start In Cooldown yes · custom Start Cooldown 0.5
+> - new Projectile: pierce 10
+> - new Lifetime: lasts 6.5s
+> - new RefreshPierce: every 0.15
+> - new ClearHitBloons: every 0.15
+> - new TargetTrackOrDefault: use Tower Range yes · use Closest Track yes · max Track Offset 4
+>
+> **4-1-0** vs 4-0-0
+> - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 2.2s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 200 · lasts 1.4s
+> - new Projectile (Explosion): pierce 19
+> - new Damage: damage 2 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - new Bonus damage (Moabs): +6 damage vs Moabs
+>
+> **4-2-0** vs 4-0-0
+> - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 2.2s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 200 · lasts 1.4s
+> - new Projectile (Explosion): pierce 19
+> - new Damage: damage 2 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - new Bonus damage (Moabs): +6 damage vs Moabs
+> - new Attack (Attack Wall of Fire): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 6.5s · start In Cooldown yes · custom Start Cooldown 0.5
+> - new Projectile: pierce 10
+> - new Lifetime: lasts 6.5s
+> - new RefreshPierce: every 0.15
+> - new ClearHitBloons: every 0.15
+> - new Bonus damage (Moabs): +2 damage vs Moabs
+> - new TargetTrackOrDefault: use Tower Range yes · use Closest Track yes · max Track Offset 4
+>
+> **5-1-0** vs 5-0-0
+> - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 1.1s
+> - new Emission: spread 60° · count 3
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 200 · lasts 1.4s
+> - new Projectile (Explosion): pierce 23
+> - new Damage: damage 9 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - new Bonus damage (Moabs): +24 damage vs Moabs
+>
+> **5-2-0** vs 5-0-0
+> - new Attack (Attack Fireball): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 1.1s
+> - new Emission: spread 60° · count 3
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 200 · lasts 1.4s
+> - new Projectile (Explosion): pierce 23
+> - new Damage: damage 9 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - new Bonus damage (Moabs): +24 damage vs Moabs
+> - new Attack (Attack Wall of Fire): camo ✗ · attack Through Walls yes
+> - new Weapon: cooldown 3.25s · start In Cooldown yes · custom Start Cooldown 0.5
+> - new Projectile: pierce 10
+> - new Lifetime: lasts 6.5s
+> - new RefreshPierce: every 0.15
+> - new ClearHitBloons: every 0.15
+> - new Bonus damage (Moabs): +6 damage vs Moabs
+> - new TargetTrackOrDefault: use Tower Range yes · use Closest Track yes · max Track Offset 4
+>
+> **5-0-2** vs 5-0-0
+> - range +10 (60→70)
+> - camo ✓
+> - Projectile (BaseProjectile): pierce +5 (11→16)
+> - speed +200 (200→400)
+> - Attack (Attack Dragon's Breath): camo ✓
+> - Projectile (DBProjectile): pierce +2 (3→5)
+> - speed +125 (125→250)
 
-> [!abstract]- Full stats at 500
-> - **Tower** range 60
-> - **Attack** camo ✗ · attack Through Walls yes
->   - **Weapon** cooldown 0.1375s
->     - **Projectile (BaseProjectile)** pierce 11
->       - **Damage** damage 8 · can't damage Purple
->       - **Travel** speed 200 · lasts 1.4s
->       - **Seeking** distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
->       - **Bonus damage (Moabs)** +19 damage vs Moabs
-> - **Attack (Attack Shimmer)** camo ✓ · attack Through Walls yes
->   - **Weapon** cooldown 1s
->     - **Projectile** pierce 500
->       - **RemoveBloonModifiers** cleanse Camo yes
->       - **Lifetime** lasts 0.05s
-> - **Attack (Attack Dragon's Breath)** camo ✗ · attack Through Walls yes
->   - **Weapon** cooldown 0.0675s
->     - **Projectile (DBProjectile)** pierce 3
->       - **Damage** damage 2 · can't damage Purple
->       - **Travel** speed 125 · lasts 1.4s
->       - **Applies to bloon** layers ∞ · lasts 3.1s · cascade Mutators yes · apply Only If Damaged yes
->         - **Damage over time** damage 1 · can't damage Purple · every 1.5 · is Fire Based yes
->       - **Bonus damage (Moabs)** +8 damage vs Moabs
-%% col-end %%
+### Path 2 · Fireball → Wall of Fire → Dragon's Breath → Summon Phoenix → Wizard Lord Phoenix
 
-## Path 2
+| Tier | + Guided Magic (1-x-0) | + Arcane Blast (2-x-0) | + Intense Magic (0-x-1) | + Monkey Sense (0-x-2) |
+|---|---|---|---|---|
+| **1** Fireball | attack Through Walls yes<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Fireball): attack Through Walls yes | attack Through Walls yes<br>damage +1 (1→2)<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Fireball): attack Through Walls yes | Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400)<br>Projectile (Explosion): pierce +5 (15→20) | range +10 (40→50)<br>camo ✓<br>Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400)<br>Attack (Attack Fireball): camo ✓<br>Projectile (Explosion): pierce +5 (15→20) |
+| **2** Wall of Fire | attack Through Walls yes<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Fireball): attack Through Walls yes<br>Attack (Attack Wall of Fire): attack Through Walls yes<br>*… +2 more, see below* | attack Through Walls yes<br>damage +1 (1→2)<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Fireball): attack Through Walls yes<br>*… +3 more, see below* | Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400)<br>Projectile (Explosion): pierce +5 (15→20)<br>pierce +5 (10→15) | range +10 (40→50)<br>camo ✓<br>Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400)<br>Attack (Attack Fireball): camo ✓<br>*… +3 more, see below* |
+| **3** Dragon's Breath | attack Through Walls yes<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Fireball): attack Through Walls yes<br>Attack (Attack Wall of Fire): attack Through Walls yes<br>*… +3 more, see below* | attack Through Walls yes<br>damage +1 (1→2)<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Fireball): attack Through Walls yes<br>*… +5 more, see below* | Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400)<br>Projectile (Explosion): pierce +5 (15→20)<br>pierce +5 (20→25)<br>Projectile (DBProjectile): pierce +2 (3→5)<br>speed +125 (125→250) | range +10 (40→50)<br>camo ✓<br>Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400)<br>Attack (Attack Fireball): camo ✓<br>*… +6 more, see below* |
+| **4** Summon Phoenix | attack Through Walls yes<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Fireball): attack Through Walls yes<br>Attack (Attack Wall of Fire): attack Through Walls yes<br>*… +3 more, see below* | attack Through Walls yes<br>damage +1 (1→2)<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Fireball): attack Through Walls yes<br>*… +5 more, see below* | Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400)<br>Projectile (Explosion): pierce +5 (15→20)<br>pierce +5 (20→25)<br>Projectile (DBProjectile): pierce +2 (3→5)<br>speed +125 (125→250) | range +10 (40→50)<br>new OverrideCamoDetection: detect Camo yes<br>camo ✓<br>Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400)<br>*… +7 more, see below* |
+| **5** Wizard Lord Phoenix | attack Through Walls yes<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Fireball): attack Through Walls yes<br>Attack (Attack Wall of Fire): attack Through Walls yes<br>*… +3 more, see below* | attack Through Walls yes<br>damage +1 (1→2)<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Fireball): attack Through Walls yes<br>*… +5 more, see below* | Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400)<br>Projectile (Explosion): pierce +5 (15→20)<br>pierce +5 (20→25)<br>Projectile (DBProjectile): pierce +2 (15→17)<br>speed +125 (125→250) | range +10 (40→50)<br>new OverrideCamoDetection: detect Camo yes<br>camo ✓<br>Projectile (BaseProjectile): pierce +5 (3→8)<br>speed +200 (200→400)<br>*… +7 more, see below* |
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Fireball**
-**$300** · E $255 · H $325 · I $360
-Total $550 · XP to unlock 130
-*Every few seconds casts an explosive fireball spell.*
-%% col-break:68 %%
-**Changes** (010)
-- new **Attack (Attack Fireball)**: camo ✗
-- new **Attack (Attack Fireball) › Weapon**: cooldown 2.2s
-- new **Attack (Attack Fireball) › Weapon › Projectile**: max pierce 1 · pierce 1
-- new **Attack (Attack Fireball) › Weapon › Projectile › Damage**: damage 1 · can't damage Purple
-- new **Attack (Attack Fireball) › Weapon › Projectile › Travel**: speed 200 · lasts 0.4s
-- new **Attack (Attack Fireball) › Weapon › Projectile › On hit › Projectile (Explosion)**: pierce 15
-- new **Attack (Attack Fireball) › Weapon › Projectile › On hit › Projectile (Explosion) › Damage**: damage 1 · can't damage Black
-- new **Attack (Attack Fireball) › Weapon › Projectile › On hit › Projectile (Explosion) › Lifetime**: lasts 0.1s
-%% col-end %%
+> [!abstract]- All changes of the long crosspaths · path 2
+> **1-2-0** vs 0-2-0
+> - attack Through Walls yes
+> - lifespan +0.4 (0.4→0.8)
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> - Attack (Attack Fireball): attack Through Walls yes
+> - Attack (Attack Wall of Fire): attack Through Walls yes
+> - Lifetime: lifespan +2 (4.5→6.5)
+> - ~~force Target Track yes~~
+>
+> **2-2-0** vs 0-2-0
+> - attack Through Walls yes
+> - damage +1 (1→2)
+> - lifespan +0.4 (0.4→0.8)
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> - Attack (Attack Fireball): attack Through Walls yes
+> - Attack (Attack Wall of Fire): attack Through Walls yes
+> - Lifetime: lifespan +2 (4.5→6.5)
+> - ~~force Target Track yes~~
+>
+> **0-2-2** vs 0-2-0
+> - range +10 (40→50)
+> - camo ✓
+> - Projectile (BaseProjectile): pierce +5 (3→8)
+> - speed +200 (200→400)
+> - Attack (Attack Fireball): camo ✓
+> - Projectile (Explosion): pierce +5 (15→20)
+> - Attack (Attack Wall of Fire): camo ✓
+> - pierce +5 (10→15)
+>
+> **1-3-0** vs 0-3-0
+> - attack Through Walls yes
+> - lifespan +0.4 (0.4→0.8)
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> - Attack (Attack Fireball): attack Through Walls yes
+> - Attack (Attack Wall of Fire): attack Through Walls yes
+> - Lifetime: lifespan +2 (4.5→6.5)
+> - ~~force Target Track yes~~
+> - Attack (Attack Dragon's Breath): attack Through Walls yes
+>
+> **2-3-0** vs 0-3-0
+> - attack Through Walls yes
+> - damage +1 (1→2)
+> - lifespan +0.4 (0.4→0.8)
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> - Attack (Attack Fireball): attack Through Walls yes
+> - damage +1 (3→4)
+> - Attack (Attack Wall of Fire): attack Through Walls yes
+> - Lifetime: lifespan +2 (4.5→6.5)
+> - ~~force Target Track yes~~
+> - Attack (Attack Dragon's Breath): attack Through Walls yes
+>
+> **0-3-2** vs 0-3-0
+> - range +10 (40→50)
+> - camo ✓
+> - Projectile (BaseProjectile): pierce +5 (3→8)
+> - speed +200 (200→400)
+> - Attack (Attack Fireball): camo ✓
+> - Projectile (Explosion): pierce +5 (15→20)
+> - Attack (Attack Wall of Fire): camo ✓
+> - pierce +5 (20→25)
+> - Attack (Attack Dragon's Breath): camo ✓
+> - Projectile (DBProjectile): pierce +2 (3→5)
+> - speed +125 (125→250)
+>
+> **1-4-0** vs 0-4-0
+> - attack Through Walls yes
+> - lifespan +0.4 (0.4→0.8)
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> - Attack (Attack Fireball): attack Through Walls yes
+> - Attack (Attack Wall of Fire): attack Through Walls yes
+> - Lifetime: lifespan +2 (4.5→6.5)
+> - ~~force Target Track yes~~
+> - Attack (Attack Dragon's Breath): attack Through Walls yes
+>
+> **2-4-0** vs 0-4-0
+> - attack Through Walls yes
+> - damage +1 (1→2)
+> - lifespan +0.4 (0.4→0.8)
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> - Attack (Attack Fireball): attack Through Walls yes
+> - damage +1 (3→4)
+> - Attack (Attack Wall of Fire): attack Through Walls yes
+> - Lifetime: lifespan +2 (4.5→6.5)
+> - ~~force Target Track yes~~
+> - Attack (Attack Dragon's Breath): attack Through Walls yes
+>
+> **0-4-2** vs 0-4-0
+> - range +10 (40→50)
+> - new OverrideCamoDetection: detect Camo yes
+> - camo ✓
+> - Projectile (BaseProjectile): pierce +5 (3→8)
+> - speed +200 (200→400)
+> - Attack (Attack Fireball): camo ✓
+> - Projectile (Explosion): pierce +5 (15→20)
+> - Attack (Attack Wall of Fire): camo ✓
+> - pierce +5 (20→25)
+> - Attack (Attack Dragon's Breath): camo ✓
+> - Projectile (DBProjectile): pierce +2 (3→5)
+> - speed +125 (125→250)
+>
+> **1-5-0** vs 0-5-0
+> - attack Through Walls yes
+> - lifespan +0.4 (0.4→0.8)
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> - Attack (Attack Fireball): attack Through Walls yes
+> - Attack (Attack Wall of Fire): attack Through Walls yes
+> - Lifetime: lifespan +2 (4.5→6.5)
+> - ~~force Target Track yes~~
+> - Attack (Attack Dragon's Breath): attack Through Walls yes
+>
+> **2-5-0** vs 0-5-0
+> - attack Through Walls yes
+> - damage +1 (1→2)
+> - lifespan +0.4 (0.4→0.8)
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> - Attack (Attack Fireball): attack Through Walls yes
+> - damage +1 (9→10)
+> - Attack (Attack Wall of Fire): attack Through Walls yes
+> - Lifetime: lifespan +2 (4.5→6.5)
+> - ~~force Target Track yes~~
+> - Attack (Attack Dragon's Breath): attack Through Walls yes
+>
+> **0-5-2** vs 0-5-0
+> - range +10 (40→50)
+> - new OverrideCamoDetection: detect Camo yes
+> - camo ✓
+> - Projectile (BaseProjectile): pierce +5 (3→8)
+> - speed +200 (200→400)
+> - Attack (Attack Fireball): camo ✓
+> - Projectile (Explosion): pierce +5 (15→20)
+> - Attack (Attack Wall of Fire): camo ✓
+> - pierce +5 (20→25)
+> - Attack (Attack Dragon's Breath): camo ✓
+> - Projectile (DBProjectile): pierce +2 (15→17)
+> - speed +125 (125→250)
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · Wall of Fire**
-**$800** · E $680 · H $865 · I $960
-Total $1,350 · XP to unlock 700
-*Creates a super hot wall of fire across the track to roast the Bloons as they pass.*
-%% col-break:68 %%
-**Changes** (020)
-- new **Attack (Attack Wall of Fire)**: camo ✗
-- new **Attack (Attack Wall of Fire) › Weapon**: cooldown 6.5s · start In Cooldown yes · custom Start Cooldown 0.5
-- new **Attack (Attack Wall of Fire) › Weapon › Projectile**: pierce 10
-- new **Attack (Attack Wall of Fire) › Weapon › Projectile › Lifetime**: lasts 4.5s
-- new **Attack (Attack Wall of Fire) › Weapon › Projectile › Damage**: damage 1 · can't damage Purple
-- new **Attack (Attack Wall of Fire) › Weapon › Projectile › RefreshPierce**: every 0.15
-- new **Attack (Attack Wall of Fire) › Weapon › Projectile › ClearHitBloons**: every 0.15
-- new **Attack (Attack Wall of Fire) › TargetTrackOrDefault**: use Tower Range yes · force Target Track yes · use Closest Track yes · max Track Offset 4
-%% col-end %%
+### Path 3 · Intense Magic → Monkey Sense → Shimmer → Necromancer: Unpopped Army → Prince of Darkness
 
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · Dragon's Breath**
-**$3,300** · E $2,805 · H $3,565 · I $3,960
-Total $4,650 · XP to unlock 2,600
-*Spews endless flames at nearby Bloons and enhances Fireball and Wall of Fire.*
-%% col-break:68 %%
-**Changes** (030)
-- new **Attack (Attack Fireball) › Weapon › Emission**: spread 60° · count 3
-- **Attack (Attack Fireball) › Weapon › Projectile › On hit › Projectile (Explosion) › Damage**: damage 1 → damage 3
-- **Attack (Attack Wall of Fire) › Weapon**: cooldown 6.5s → cooldown 4.5s
-- **Attack (Attack Wall of Fire) › Weapon › Projectile**: pierce 10 → pierce 20
-- **Attack (Attack Wall of Fire) › Weapon › Projectile › RefreshPierce**: every 0.15 → every 0.1
-- **Attack (Attack Wall of Fire) › Weapon › Projectile › ClearHitBloons**: every 0.15 → every 0.1
-- new **Attack (Attack Dragon's Breath)**: camo ✗
-- new **Attack (Attack Dragon's Breath) › Weapon**: cooldown 0.135s
-- new **Attack (Attack Dragon's Breath) › Weapon › Projectile (DBProjectile)**: pierce 3
-- new **Attack (Attack Dragon's Breath) › Weapon › Projectile (DBProjectile) › Damage**: damage 2 · can't damage Purple
-- new **Attack (Attack Dragon's Breath) › Weapon › Projectile (DBProjectile) › Travel**: speed 125 · lasts 0.4s
-- new **Attack (Attack Dragon's Breath) › Weapon › Projectile (DBProjectile) › Applies to bloon**: layers ∞ · lasts 3.1s · cascade Mutators yes · apply Only If Damaged yes
-- new **Attack (Attack Dragon's Breath) › Weapon › Projectile (DBProjectile) › Applies to bloon › Damage over time**: damage 1 · can't damage Purple · every 1.5 · is Fire Based yes
+| Tier | + Guided Magic (1-0-x) | + Arcane Blast (2-0-x) | + Fireball (0-1-x) | + Wall of Fire (0-2-x) |
+|---|---|---|---|---|
+| **1** Intense Magic | attack Through Walls yes<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360 | attack Through Walls yes<br>damage +1 (1→2)<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360 | new Attack (Attack Fireball): camo ✗<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 400 · lasts 0.4s<br>*… +3 more, see below* | new Attack (Attack Fireball): camo ✗<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 400 · lasts 0.4s<br>*… +10 more, see below* |
+| **2** Monkey Sense | attack Through Walls yes<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>loses OverrideCamoDetection | attack Through Walls yes<br>damage +1 (1→2)<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>loses OverrideCamoDetection | new Attack (Attack Fireball): camo ✓<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 400 · lasts 0.4s<br>*… +4 more, see below* | new Attack (Attack Fireball): camo ✓<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 400 · lasts 0.4s<br>*… +11 more, see below* |
+| **3** Shimmer | attack Through Walls yes<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Shimmer): attack Through Walls yes<br>loses OverrideCamoDetection | attack Through Walls yes<br>damage +1 (1→2)<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>Attack (Attack Shimmer): attack Through Walls yes<br>loses OverrideCamoDetection | new Attack (Attack Fireball): camo ✓<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 400 · lasts 0.4s<br>*… +4 more, see below* | new Attack (Attack Fireball): camo ✓<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 400 · lasts 0.4s<br>*… +11 more, see below* |
+| **4** Necromancer: Unpopped Army | Attack (Attack Shimmer): attack Through Walls yes<br>attack Through Walls yes<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>TravelAlongPath: lifespan +3 (7→10)<br>loses OverrideCamoDetection | Attack (Attack Shimmer): attack Through Walls yes<br>attack Through Walls yes<br>damage +1 (1→2)<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>*… +2 more, see below* | new Attack (Attack Fireball): camo ✓<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 400 · lasts 0.4s<br>*… +4 more, see below* | new Attack (Attack Fireball): camo ✓<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 400 · lasts 0.4s<br>*… +11 more, see below* |
+| **5** Prince of Darkness | Attack (Attack Shimmer): attack Through Walls yes<br>attack Through Walls yes<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>TravelAlongPath: lifespan +3 (7→10)<br>*… +3 more, see below* | Attack (Attack Shimmer): attack Through Walls yes<br>attack Through Walls yes<br>damage +1 (1→2)<br>lifespan +0.4 (0.4→0.8)<br>new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360<br>*… +4 more, see below* | new Attack (Attack Fireball): camo ✓<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 400 · lasts 0.4s<br>*… +4 more, see below* | new Attack (Attack Fireball): camo ✓<br>new Weapon: cooldown 2.2s<br>new Projectile: max pierce 1 · pierce 1<br>new Damage: damage 1 · can't damage Purple<br>new Travel: speed 400 · lasts 0.4s<br>*… +11 more, see below* |
 
-> [!abstract]- Full stats at 030
-> - **Tower** range 40
-> - **Attack** camo ✗
->   - **Weapon** cooldown 1.1s
->     - **Projectile (BaseProjectile)** pierce 3
->       - **Damage** damage 1 · can't damage Lead, Purple
->       - **Travel** speed 200 · lasts 0.4s
-> - **Attack (Attack Fireball)** camo ✗
->   - **Weapon** cooldown 2.2s
->     - **Emission** spread 60° · count 3
->     - **Projectile** max pierce 1 · pierce 1
->       - **Damage** damage 1 · can't damage Purple
->       - **Travel** speed 200 · lasts 0.4s
->         - **Projectile (Explosion)** pierce 15
->           - **Damage** damage 3 · can't damage Black
->           - **Lifetime** lasts 0.1s
-> - **Attack (Attack Wall of Fire)** camo ✗
->   - **Weapon** cooldown 4.5s · start In Cooldown yes · custom Start Cooldown 0.5
->     - **Projectile** pierce 20
->       - **Lifetime** lasts 4.5s
->       - **Damage** damage 1 · can't damage Purple
->       - **RefreshPierce** every 0.1
->       - **ClearHitBloons** every 0.1
->   - **TargetTrackOrDefault** use Tower Range yes · force Target Track yes · use Closest Track yes · max Track Offset 4
-> - **Attack (Attack Dragon's Breath)** camo ✗
->   - **Weapon** cooldown 0.135s
->     - **Projectile (DBProjectile)** pierce 3
->       - **Damage** damage 2 · can't damage Purple
->       - **Travel** speed 125 · lasts 0.4s
->       - **Applies to bloon** layers ∞ · lasts 3.1s · cascade Mutators yes · apply Only If Damaged yes
->         - **Damage over time** damage 1 · can't damage Purple · every 1.5 · is Fire Based yes
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · Summon Phoenix**
-**$6,000** · E $5,100 · H $6,480 · I $7,200
-Total $10,650 · XP to unlock 13,000
-*Summon Phoenix ability: Powerful phoenix wreaks Bloon havoc for 20 seconds.*
-%% col-break:68 %%
-**Changes** (040)
-- new **Attack (Attack Dragon's Breath) › Weapon › Emission**: spread 10° · count 2
-- **Attack (Attack Dragon's Breath) › Weapon › Projectile (DBProjectile) › Applies to bloon › Damage over time**: damage 1 → damage 2
-- new **Ability (Summon Pheonix)**: cooldown 45s
-- new **Ability (Summon Pheonix) › AbilityCreateTower**: is Air Based Tower yes · track Circle Position yes
-- new **Ability (Summon Pheonix) › AbilityCreateTower › Tower (Phoenix)**: tower Phoenix
-
-> [!abstract]- Full stats at 040
-> - **Tower** range 40
-> - **Attack** camo ✗
->   - **Weapon** cooldown 1.1s
->     - **Projectile (BaseProjectile)** pierce 3
->       - **Damage** damage 1 · can't damage Lead, Purple
->       - **Travel** speed 200 · lasts 0.4s
-> - **Attack (Attack Fireball)** camo ✗
->   - **Weapon** cooldown 2.2s
->     - **Emission** spread 60° · count 3
->     - **Projectile** max pierce 1 · pierce 1
->       - **Damage** damage 1 · can't damage Purple
->       - **Travel** speed 200 · lasts 0.4s
->         - **Projectile (Explosion)** pierce 15
->           - **Damage** damage 3 · can't damage Black
->           - **Lifetime** lasts 0.1s
-> - **Attack (Attack Wall of Fire)** camo ✗
->   - **Weapon** cooldown 4.5s · start In Cooldown yes · custom Start Cooldown 0.5
->     - **Projectile** pierce 20
->       - **Lifetime** lasts 4.5s
->       - **Damage** damage 1 · can't damage Purple
->       - **RefreshPierce** every 0.1
->       - **ClearHitBloons** every 0.1
->   - **TargetTrackOrDefault** use Tower Range yes · force Target Track yes · use Closest Track yes · max Track Offset 4
-> - **Attack (Attack Dragon's Breath)** camo ✗
->   - **Weapon** cooldown 0.135s
->     - **Emission** spread 10° · count 2
->     - **Projectile (DBProjectile)** pierce 3
->       - **Damage** damage 2 · can't damage Purple
->       - **Travel** speed 125 · lasts 0.4s
->       - **Applies to bloon** layers ∞ · lasts 3.1s · cascade Mutators yes · apply Only If Damaged yes
->         - **Damage over time** damage 2 · can't damage Purple · every 1.5 · is Fire Based yes
-> - **Ability (Summon Pheonix)** cooldown 45s
->   - **AbilityCreateTower** is Air Based Tower yes · track Circle Position yes
->     - **Tower (Phoenix)** tower Phoenix
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · Wizard Lord Phoenix**
-**$50,000** · E $42,500 · H $54,000 · I $60,000
-Total $60,650 · XP to unlock 35,000
-*Wizard Lord becomes a master of the flame, turning into a super powerful Lava Phoenix for a short time.*
-%% col-break:68 %%
-**Changes** (050)
-- **Attack (Attack Fireball) › Weapon › Projectile › On hit › Projectile (Explosion) › Damage**: damage 3 → damage 9
-- **Attack (Attack Wall of Fire) › Weapon › Projectile › Damage**: damage 1 → damage 5
-- **Attack (Attack Dragon's Breath) › Weapon › Emission**: spread 10° → spread 15° · count 2 → count 3
-- **Attack (Attack Dragon's Breath) › Weapon › Projectile (DBProjectile)**: pierce 3 → pierce 15
-- **Attack (Attack Dragon's Breath) › Weapon › Projectile (DBProjectile) › Applies to bloon**: lasts 3.1s → lasts 15.1s
-- **Attack (Attack Dragon's Breath) › Weapon › Projectile (DBProjectile) › Applies to bloon › Damage over time**: damage 2 → damage 30
-- new **TowerCreateTower**: is Air Based Tower yes
-- new **TowerCreateTower › Tower (PermaPhoenix)**: tower PermaPhoenix
-- new **Ability (Summon Lord Phoenix)**: cooldown 45s
-- new **Ability (Summon Lord Phoenix) › AbilityCreateTower**: is Air Based Tower yes · track Circle Position yes
-- new **Ability (Summon Lord Phoenix) › AbilityCreateTower › Tower (LordPhoenix)**: tower LordPhoenix
-- new **Ability (Summon Lord Phoenix) › MutateRemoveAllAttacksOnAbilityActivate**: lasts 20s
-- removed **Ability (Summon Pheonix)**
-- removed **Ability (Summon Pheonix) › AbilityCreateTower**
-- removed **Ability (Summon Pheonix) › AbilityCreateTower › Tower (Phoenix)**
-
-> [!abstract]- Full stats at 050
-> - **Tower** range 40
-> - **Attack** camo ✗
->   - **Weapon** cooldown 1.1s
->     - **Projectile (BaseProjectile)** pierce 3
->       - **Damage** damage 1 · can't damage Lead, Purple
->       - **Travel** speed 200 · lasts 0.4s
-> - **Attack (Attack Fireball)** camo ✗
->   - **Weapon** cooldown 2.2s
->     - **Emission** spread 60° · count 3
->     - **Projectile** max pierce 1 · pierce 1
->       - **Damage** damage 1 · can't damage Purple
->       - **Travel** speed 200 · lasts 0.4s
->         - **Projectile (Explosion)** pierce 15
->           - **Damage** damage 9 · can't damage Black
->           - **Lifetime** lasts 0.1s
-> - **Attack (Attack Wall of Fire)** camo ✗
->   - **Weapon** cooldown 4.5s · start In Cooldown yes · custom Start Cooldown 0.5
->     - **Projectile** pierce 20
->       - **Lifetime** lasts 4.5s
->       - **Damage** damage 5 · can't damage Purple
->       - **RefreshPierce** every 0.1
->       - **ClearHitBloons** every 0.1
->   - **TargetTrackOrDefault** use Tower Range yes · force Target Track yes · use Closest Track yes · max Track Offset 4
-> - **Attack (Attack Dragon's Breath)** camo ✗
->   - **Weapon** cooldown 0.135s
->     - **Emission** spread 15° · count 3
->     - **Projectile (DBProjectile)** pierce 15
->       - **Damage** damage 2 · can't damage Purple
->       - **Travel** speed 125 · lasts 0.4s
->       - **Applies to bloon** layers ∞ · lasts 15.1s · cascade Mutators yes · apply Only If Damaged yes
->         - **Damage over time** damage 30 · can't damage Purple · every 1.5 · is Fire Based yes
-> - **TowerCreateTower** is Air Based Tower yes
->   - **Tower (PermaPhoenix)** tower PermaPhoenix
-> - **Ability (Summon Lord Phoenix)** cooldown 45s
->   - **AbilityCreateTower** is Air Based Tower yes · track Circle Position yes
->     - **Tower (LordPhoenix)** tower LordPhoenix
->   - **MutateRemoveAllAttacksOnAbilityActivate** lasts 20s
-%% col-end %%
-
-## Path 3
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 1 · Intense Magic**
-**$300** · E $255 · H $325 · I $360
-Total $550 · XP to unlock 140
-*More powerful magic shots move faster and can pop more Bloons.*
-%% col-break:68 %%
-**Changes** (001)
-- **Attack › Weapon › Projectile (BaseProjectile)**: pierce 3 → pierce 8
-- **Attack › Weapon › Projectile (BaseProjectile) › Travel**: speed 200 → speed 400
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 2 · Monkey Sense**
-**$300** · E $255 · H $325 · I $360
-Total $850 · XP to unlock 500
-*Increases range slightly and allows the Wizard to hit Camo Bloons.*
-%% col-break:68 %%
-**Changes** (002)
-- **Tower**: range 40 → range 50
-- new **OverrideCamoDetection**: detect Camo yes
-- **Attack**: camo ✗ → camo ✓
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 3 · Shimmer**
-**$1,500** · E $1,275 · H $1,620 · I $1,800
-Total $2,350 · XP to unlock 2,200
-*Gains a dark magic attack that periodically reveals location of all nearby Camo Bloons permanently.*
-%% col-break:68 %%
-**Changes** (003)
-- **Tower**: range 50 → range 60
-- new **Attack (Attack Shimmer)**: camo ✓
-- new **Attack (Attack Shimmer) › Weapon**: cooldown 2s
-- new **Attack (Attack Shimmer) › Weapon › Projectile**: pierce 500
-- new **Attack (Attack Shimmer) › Weapon › Projectile › RemoveBloonModifiers**: cleanse Camo yes
-- new **Attack (Attack Shimmer) › Weapon › Projectile › Lifetime**: lasts 0.05s
-
-> [!abstract]- Full stats at 003
-> - **Tower** range 60
-> - **OverrideCamoDetection** detect Camo yes
-> - **Attack** camo ✓
->   - **Weapon** cooldown 1.1s
->     - **Projectile (BaseProjectile)** pierce 8
->       - **Damage** damage 1 · can't damage Lead, Purple
->       - **Travel** speed 400 · lasts 0.4s
-> - **Attack (Attack Shimmer)** camo ✓
->   - **Weapon** cooldown 2s
->     - **Projectile** pierce 500
->       - **RemoveBloonModifiers** cleanse Camo yes
->       - **Lifetime** lasts 0.05s
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 4 · Necromancer: Unpopped Army**
-**$2,800** · E $2,380 · H $3,025 · I $3,360
-Total $5,150 · XP to unlock 10,000
-*Reanimate recently popped enemies as servants that can destroy Bloons of any type.*
-%% col-break:68 %%
-**Changes** (004)
-- new **NecromancerZone › Attack (Attack Shimmer)**: camo ✓ · range 60
-- new **NecromancerZone › Attack (Attack Shimmer) › Weapon**: cooldown 2s
-- new **NecromancerZone › Attack (Attack Shimmer) › Weapon › Projectile**: pierce 500
-- new **NecromancerZone › Attack (Attack Shimmer) › Weapon › Projectile › RemoveBloonModifiers**: cleanse Camo yes
-- new **NecromancerZone › Attack (Attack Shimmer) › Weapon › Projectile › Lifetime**: lasts 0.05s
-- new **Attack (Attack Necromancer)**: camo ✗ · attack Through Walls yes
-- new **Attack (Attack Necromancer) › Weapon**: cooldown 1.5s
-- new **Attack (Attack Necromancer) › Weapon › NecromancerEmission**: min Bloons Spawned Per Wave 1 · max Bloons Spawned Per Wave 5 · max Rbe Spawned Per Second 50 · max Path Random Range 50 · max Pierce Per Bloon 10 · max Path Offset 5 · max Rbe Stored 500 · rate Stack Max 5 · rate Rbe Per Stack 100 · damage Stack Max 10 · damage Rbe Per Stack 200 · rounds Before Decay 2
-- new **Attack (Attack Necromancer) › Weapon › Projectile**: pierce 1
-- new **Attack (Attack Necromancer) › Weapon › Projectile › Damage**: damage 2
-- new **Attack (Attack Necromancer) › Weapon › Projectile › TravelAlongPath**: reverse yes · disable Rotate With Path Direction yes · speed 25 · lasts 7s
-
-> [!abstract]- Full stats at 004
-> - **Tower** range 60
->   - **Attack (Attack Shimmer)** camo ✓ · range 60
->     - **Weapon** cooldown 2s
->       - **Projectile** pierce 500
->         - **RemoveBloonModifiers** cleanse Camo yes
->         - **Lifetime** lasts 0.05s
-> - **OverrideCamoDetection** detect Camo yes
-> - **Attack** camo ✓
->   - **Weapon** cooldown 1.1s
->     - **Projectile (BaseProjectile)** pierce 8
->       - **Damage** damage 1 · can't damage Lead, Purple
->       - **Travel** speed 400 · lasts 0.4s
-> - **Attack (Attack Shimmer)** camo ✓
->   - **Weapon** cooldown 2s
->     - **Projectile** pierce 500
->       - **RemoveBloonModifiers** cleanse Camo yes
->       - **Lifetime** lasts 0.05s
-> - **Attack (Attack Necromancer)** camo ✗ · attack Through Walls yes
->   - **Weapon** cooldown 1.5s
->     - **NecromancerEmission** min Bloons Spawned Per Wave 1 · max Bloons Spawned Per Wave 5 · max Rbe Spawned Per Second 50 · max Path Random Range 50 · max Pierce Per Bloon 10 · max Path Offset 5 · max Rbe Stored 500 · rate Stack Max 5 · rate Rbe Per Stack 100 · damage Stack Max 10 · damage Rbe Per Stack 200 · rounds Before Decay 2
->     - **Projectile** pierce 1
->       - **Damage** damage 2
->       - **TravelAlongPath** reverse yes · disable Rotate With Path Direction yes · speed 25 · lasts 7s
-%% col-end %%
-
-%% col-start %%
-%% col-break:32,b:blue-soft,sb:1,bc:blue %%
-**Tier 5 · Prince of Darkness**
-**$26,500** · E $22,525 · H $28,620 · I $31,800
-Total $31,650 · XP to unlock 30,000
-*Reanimate even more powerful Bloon servants to obliterate the enemy and enhances all other Necromancers.*
-%% col-break:68 %%
-**Changes** (005)
-- **Tower**: range 60 → range 80
-- **NecromancerZone › Attack (Attack Shimmer)**: range 60 → range 80
-- **NecromancerZone › Attack (Attack Shimmer) › Weapon**: cooldown 2s → cooldown 1s
-- new **PrinceOfDarknessZombieBuff**: damage Increase 3 · distance Multiplier 1.5
-- **Attack › Weapon**: cooldown 1.1s → cooldown 0.275s
-- **Attack (Attack Shimmer) › Weapon**: cooldown 2s → cooldown 1s
-- **Attack (Attack Necromancer) › Weapon › NecromancerEmission**: max Rbe Spawned Per Second 50 → max Rbe Spawned Per Second 200 · max Rbe Stored 500 → max Rbe Stored 3000 · damage Rbe Per Stack 200 → damage Rbe Per Stack 300 · rounds Before Decay 2 → rounds Before Decay 3
-- new **Attack (Attack Necromancer) › Weapon (Weapon Ghost Moab )**: cooldown 3s
-- new **Attack (Attack Necromancer) › Weapon (Weapon Ghost Moab ) › PrinceOfDarknessEmission**: max Path Random Range 50 · min Pierce Per Bloon 40 · max Path Offset 7
-- new **Attack (Attack Necromancer) › Weapon (Weapon Ghost Moab ) › PrinceOfDarknessEmission › Projectile (ProjectileBfb)**: pierce 50
-- new **Attack (Attack Necromancer) › Weapon (Weapon Ghost Moab ) › PrinceOfDarknessEmission › Projectile (ProjectileBfb) › Damage**: damage 100
-- new **Attack (Attack Necromancer) › Weapon (Weapon Ghost Moab ) › PrinceOfDarknessEmission › Projectile (ProjectileBfb) › TravelAlongPath**: reverse yes · speed 15 · lasts 10s
-- new **Attack (Attack Necromancer) › Weapon (Weapon Ghost Moab ) › Projectile (ProjectileMoab)**: pierce 20
-- new **Attack (Attack Necromancer) › Weapon (Weapon Ghost Moab ) › Projectile (ProjectileMoab) › Damage**: damage 40
-- new **Attack (Attack Necromancer) › Weapon (Weapon Ghost Moab ) › Projectile (ProjectileMoab) › TravelAlongPath**: reverse yes · speed 15 · lasts 15s
-- new **Attack (Attack Necromancer) › Weapon (Weapon Ghost Moab ) › NecroEmissionFilter**: is Price Of Dakrness Emission yes
-
-> [!abstract]- Full stats at 005
-> - **Tower** range 80
->   - **Attack (Attack Shimmer)** camo ✓ · range 80
->     - **Weapon** cooldown 1s
->       - **Projectile** pierce 500
->         - **RemoveBloonModifiers** cleanse Camo yes
->         - **Lifetime** lasts 0.05s
-> - **PrinceOfDarknessZombieBuff** damage Increase 3 · distance Multiplier 1.5
-> - **OverrideCamoDetection** detect Camo yes
-> - **Attack** camo ✓
->   - **Weapon** cooldown 0.275s
->     - **Projectile (BaseProjectile)** pierce 8
->       - **Damage** damage 1 · can't damage Lead, Purple
->       - **Travel** speed 400 · lasts 0.4s
-> - **Attack (Attack Shimmer)** camo ✓
->   - **Weapon** cooldown 1s
->     - **Projectile** pierce 500
->       - **RemoveBloonModifiers** cleanse Camo yes
->       - **Lifetime** lasts 0.05s
-> - **Attack (Attack Necromancer)** camo ✗ · attack Through Walls yes
->   - **Weapon** cooldown 1.5s
->     - **NecromancerEmission** min Bloons Spawned Per Wave 1 · max Bloons Spawned Per Wave 5 · max Rbe Spawned Per Second 200 · max Path Random Range 50 · max Pierce Per Bloon 10 · max Path Offset 5 · max Rbe Stored 3000 · rate Stack Max 5 · rate Rbe Per Stack 100 · damage Stack Max 10 · damage Rbe Per Stack 300 · rounds Before Decay 3
->     - **Projectile** pierce 1
->       - **Damage** damage 2
->       - **TravelAlongPath** reverse yes · disable Rotate With Path Direction yes · speed 25 · lasts 7s
->   - **Weapon (Weapon Ghost Moab )** cooldown 3s
->     - **PrinceOfDarknessEmission** max Path Random Range 50 · min Pierce Per Bloon 40 · max Path Offset 7
->       - **Projectile (ProjectileBfb)** pierce 50
->         - **Damage** damage 100
->         - **TravelAlongPath** reverse yes · speed 15 · lasts 10s
->     - **Projectile (ProjectileMoab)** pierce 20
->       - **Damage** damage 40
->       - **TravelAlongPath** reverse yes · speed 15 · lasts 15s
->     - **NecroEmissionFilter** is Price Of Dakrness Emission yes
-%% col-end %%
+> [!abstract]- All changes of the long crosspaths · path 3
+> **0-1-1** vs 0-0-1
+> - new Attack (Attack Fireball): camo ✗
+> - new Weapon: cooldown 2.2s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 400 · lasts 0.4s
+> - new Projectile (Explosion): pierce 20
+> - new Damage: damage 1 · can't damage Black
+> - new Lifetime: lasts 0.1s
+>
+> **0-2-1** vs 0-0-1
+> - new Attack (Attack Fireball): camo ✗
+> - new Weapon: cooldown 2.2s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 400 · lasts 0.4s
+> - new Projectile (Explosion): pierce 20
+> - new Damage: damage 1 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - new Attack (Attack Wall of Fire): camo ✗
+> - new Weapon: cooldown 6.5s · start In Cooldown yes · custom Start Cooldown 0.5
+> - new Projectile: pierce 15
+> - new Lifetime: lasts 4.5s
+> - new RefreshPierce: every 0.15
+> - new ClearHitBloons: every 0.15
+> - new TargetTrackOrDefault: use Tower Range yes · force Target Track yes · use Closest Track yes · max Track Offset 4
+>
+> **0-1-2** vs 0-0-2
+> - new Attack (Attack Fireball): camo ✓
+> - new Weapon: cooldown 2.2s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 400 · lasts 0.4s
+> - new Projectile (Explosion): pierce 20
+> - new Damage: damage 1 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - loses OverrideCamoDetection
+>
+> **0-2-2** vs 0-0-2
+> - new Attack (Attack Fireball): camo ✓
+> - new Weapon: cooldown 2.2s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 400 · lasts 0.4s
+> - new Projectile (Explosion): pierce 20
+> - new Damage: damage 1 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - new Attack (Attack Wall of Fire): camo ✓
+> - new Weapon: cooldown 6.5s · start In Cooldown yes · custom Start Cooldown 0.5
+> - new Projectile: pierce 15
+> - new Lifetime: lasts 4.5s
+> - new RefreshPierce: every 0.15
+> - new ClearHitBloons: every 0.15
+> - new TargetTrackOrDefault: use Tower Range yes · force Target Track yes · use Closest Track yes · max Track Offset 4
+> - loses OverrideCamoDetection
+>
+> **0-1-3** vs 0-0-3
+> - new Attack (Attack Fireball): camo ✓
+> - new Weapon: cooldown 2.2s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 400 · lasts 0.4s
+> - new Projectile (Explosion): pierce 20
+> - new Damage: damage 1 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - loses OverrideCamoDetection
+>
+> **0-2-3** vs 0-0-3
+> - new Attack (Attack Fireball): camo ✓
+> - new Weapon: cooldown 2.2s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 400 · lasts 0.4s
+> - new Projectile (Explosion): pierce 20
+> - new Damage: damage 1 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - new Attack (Attack Wall of Fire): camo ✓
+> - new Weapon: cooldown 6.5s · start In Cooldown yes · custom Start Cooldown 0.5
+> - new Projectile: pierce 15
+> - new Lifetime: lasts 4.5s
+> - new RefreshPierce: every 0.15
+> - new ClearHitBloons: every 0.15
+> - new TargetTrackOrDefault: use Tower Range yes · force Target Track yes · use Closest Track yes · max Track Offset 4
+> - loses OverrideCamoDetection
+>
+> **2-0-4** vs 0-0-4
+> - Attack (Attack Shimmer): attack Through Walls yes
+> - attack Through Walls yes
+> - damage +1 (1→2)
+> - lifespan +0.4 (0.4→0.8)
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> - TravelAlongPath: lifespan +3 (7→10)
+> - loses OverrideCamoDetection
+>
+> **0-1-4** vs 0-0-4
+> - new Attack (Attack Fireball): camo ✓
+> - new Weapon: cooldown 2.2s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 400 · lasts 0.4s
+> - new Projectile (Explosion): pierce 20
+> - new Damage: damage 1 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - loses OverrideCamoDetection
+>
+> **0-2-4** vs 0-0-4
+> - new Attack (Attack Fireball): camo ✓
+> - new Weapon: cooldown 2.2s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 400 · lasts 0.4s
+> - new Projectile (Explosion): pierce 20
+> - new Damage: damage 1 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - new Attack (Attack Wall of Fire): camo ✓
+> - new Weapon: cooldown 6.5s · start In Cooldown yes · custom Start Cooldown 0.5
+> - new Projectile: pierce 15
+> - new Lifetime: lasts 4.5s
+> - new RefreshPierce: every 0.15
+> - new ClearHitBloons: every 0.15
+> - new TargetTrackOrDefault: use Tower Range yes · force Target Track yes · use Closest Track yes · max Track Offset 4
+> - loses OverrideCamoDetection
+>
+> **1-0-5** vs 0-0-5
+> - Attack (Attack Shimmer): attack Through Walls yes
+> - attack Through Walls yes
+> - lifespan +0.4 (0.4→0.8)
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> - TravelAlongPath: lifespan +3 (7→10)
+> - TravelAlongPath: lifespan +5 (10→15)
+> - TravelAlongPath: lifespan +5 (15→20)
+> - loses OverrideCamoDetection
+>
+> **2-0-5** vs 0-0-5
+> - Attack (Attack Shimmer): attack Through Walls yes
+> - attack Through Walls yes
+> - damage +1 (1→2)
+> - lifespan +0.4 (0.4→0.8)
+> - new Seeking: distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
+> - TravelAlongPath: lifespan +3 (7→10)
+> - TravelAlongPath: lifespan +5 (10→15)
+> - TravelAlongPath: lifespan +5 (15→20)
+> - loses OverrideCamoDetection
+>
+> **0-1-5** vs 0-0-5
+> - new Attack (Attack Fireball): camo ✓
+> - new Weapon: cooldown 2.2s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 400 · lasts 0.4s
+> - new Projectile (Explosion): pierce 20
+> - new Damage: damage 1 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - loses OverrideCamoDetection
+>
+> **0-2-5** vs 0-0-5
+> - new Attack (Attack Fireball): camo ✓
+> - new Weapon: cooldown 2.2s
+> - new Projectile: max pierce 1 · pierce 1
+> - new Damage: damage 1 · can't damage Purple
+> - new Travel: speed 400 · lasts 0.4s
+> - new Projectile (Explosion): pierce 20
+> - new Damage: damage 1 · can't damage Black
+> - new Lifetime: lasts 0.1s
+> - new Attack (Attack Wall of Fire): camo ✓
+> - new Weapon: cooldown 6.5s · start In Cooldown yes · custom Start Cooldown 0.5
+> - new Projectile: pierce 15
+> - new Lifetime: lasts 4.5s
+> - new RefreshPierce: every 0.15
+> - new ClearHitBloons: every 0.15
+> - new TargetTrackOrDefault: use Tower Range yes · force Target Track yes · use Closest Track yes · max Track Offset 4
+> - loses OverrideCamoDetection
 
 ## Paragon
 
