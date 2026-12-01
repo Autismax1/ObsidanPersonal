@@ -23,6 +23,18 @@ role: "Code Monkey"
 ![[BTD6 Benjamin.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | From level | Help from others |
+|---|---|---|---|
+| **Lead** | ✗ | never | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✗ | never | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✗ | never | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✗ | never | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | never | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
 ## Stats by level
 
 Main attack only; open a level card below for everything. XP is the total from level 1, before Monkey Knowledge. Terms: [[Reading Stat Blocks]].
@@ -76,6 +88,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Attack (SharedAttack)** camo ✗
 
 > [!info]- Level 3 · 960 XP
+> ![[BTD6 Benjamin L3.png|100]]
 > *Biohack: 4 closest Monkeys pop an extra layer per attack for 6 seconds. Affected Monkeys can't attack for 2 seconds after effect ends.*
 > XP for this level 690 · total 960
 >
@@ -147,6 +160,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **LifeRegen** regen Amount 5 · lasts 1.25s
 
 > [!info]- Level 7 · 17,940 XP
+> ![[BTD6 Benjamin L7.png|100]]
 > *Bloon Trojan - Every few seconds sends a Trojan software virus to random Bloon. Affected Bloon spawns no children when destroyed and produces 1 extra cash for every layer.*
 > XP for this level 7,770 · total 17,940
 >
@@ -338,6 +352,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **LifeRegen** regen Amount 5 · lasts 1.25s
 
 > [!info]- Level 10 · 64,920 XP
+> ![[BTD6 Benjamin L10.png|100]]
 > *Syphon Funding: Downgrades most newly spawned Bloons by 1 rank. Cash per pop from affected Bloons is double. Lasts 10 seconds.*
 > XP for this level 20,430 · total 64,920
 >
@@ -917,6 +932,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Syphon** multiplier 2 · charges ∞ · lasts -1s · ignore Tags Bad, Golden
 
 > [!info]- Level 20 · 320,340 XP
+> ![[BTD6 Benjamin L20.png|100]]
 > *Syphon Funding lasts 20 seconds and cash per pop is triple normal for affected Bloons.*
 > XP for this level 25,920 · total 320,340
 >

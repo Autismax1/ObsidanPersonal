@@ -28,7 +28,11 @@ def sources(fl):
     out = []
     for p, f in fl.items():
         dmg = f.get('damage')
-        if not dmg or dmg <= 0:
+        # crit multipliers etc. carry no type of their own. 0-damage models (stuns, freezes, filters) pop nothing,
+        # except on a projectile whose PsiEffect destroys the bloon: there the model sets what it can hit.
+        if dmg is None or dmg < 0 or 'immuneBloonProperties' not in f:
+            continue
+        if dmg == 0 and not any(q.startswith(p.rsplit(' › ', 1)[0] + ' › PsiEffect') for q in fl):
             continue
         owner = max((a for a in attacks if p.startswith(a + ' ›') or p == a), key=len, default=None)
         out.append((f.get('immuneBloonProperties', 0) & ALL_BITS, attacks.get(owner, False)))
@@ -55,19 +59,35 @@ def flag_names(bits):
     return [p for p, b in BIT.items() if bits & b]
 
 
-def effect_of(t, v):
+def filter_text(v, res, name):
+    """Which towers a support effect is limited to, from its tower filters."""
+    bits = []
+    for f in res(v.get('filters')) or []:
+        f = res(f)
+        if not isinstance(f, dict):
+            continue
+        if f.get('$type') == 'FilterTowerByPlaceableAreaModel':
+            bits.append('water-only towers (Subs, Buccaneers)' if f.get('exclusive') else 'towers on water')
+        elif f.get('$type') == 'FilterInBaseTowerIdModel':
+            bits.append(', '.join(name(x) for x in res(f.get('baseIds')) or []))
+    return f' (only {" / ".join(bits)})' if bits else ''
+
+
+def effect_of(t, v, res=lambda x: x, name=str):
     """(properties helped, text) for a model that helps others pop, else None."""
+    only = filter_text(v, res, name)
+
     def secs(x):
         return f' for {x:g}s' if x else ''
     if t == 'DamageTypeSupportModel':
-        return list(BIT), 'towers in its range can pop every bloon type'
+        return list(BIT), 'towers in its range can pop every bloon type' + only
     if t == 'VisibilitySupportModel':
-        return ['Camo'], 'towers in its range see camo'
+        return ['Camo'], 'towers in its range see camo' + only
     if t == 'ActivateVisibilitySupportZoneModel':
-        return ['Camo'], f'ability: towers see camo{secs(v.get("lifespan"))}'
+        return ['Camo'], f'ability: towers see camo{secs(v.get("lifespan"))}' + only
     if t == 'ActivateTowerDamageSupportZoneModel' and v.get('replaceImmuneBloonProperties'):
         props = [p for p in BIT if not (v.get('immuneBloonProperties', 0) & BIT[p])]
-        return props, f'ability: towers pop every bloon type{secs(v.get("lifespan"))}'
+        return props, f'ability: towers pop every bloon type{secs(v.get("lifespan"))}' + only
     if t == 'IgnoreDmgImmunityModel':
         props = flag_names(v.get('removeBloonProperties', 0))
         ch = v.get('chance', 1)
@@ -92,8 +112,11 @@ SKIP_OWNERS = re.compile(r'Pro$|Totem$|^Portable')  # powers, not towers
 class Helpers:
     """Find every help effect on shop towers (all upgrade states) and hero levels."""
 
-    def __init__(self, flat, towers):
-        self.flat, self.towers = flat, towers
+    def __init__(self, flat, towers, name=str):
+        self.flat, self.towers, self.name = flat, towers, name
+
+    def res(self, x):
+        return self.flat[x['$ref']] if isinstance(x, dict) and '$ref' in x else x
 
     def _walk(self, v, out, depth=0, seen=()):
         flat = self.flat
@@ -109,7 +132,7 @@ class Helpers:
         if not isinstance(v, dict):
             return
         t = v.get('$type', '')
-        e = effect_of(t, v)
+        e = effect_of(t, v, self.res, self.name)
         if e and e[0]:
             out.add((tuple(e[0]), e[1]))
         for x in v.values():

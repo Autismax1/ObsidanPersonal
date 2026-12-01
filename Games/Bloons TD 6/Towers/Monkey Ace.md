@@ -48,6 +48,18 @@ paragon: "Goliath Doomship"
 ![[BTD6 Monkey Ace.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | Own upgrades | Help from others |
+|---|---|---|---|
+| **Lead** | ✗ | 0-1-0 Exploding Pineapple · 3-0-0 Fighter Plane · 0-0-4 Spectre | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | 0-1-0 Exploding Pineapple | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
 ## Stats by tier
 
 Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
@@ -79,6 +91,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 1**
 
 > [!info]- 1 · Rapid Fire · $450
+> ![[BTD6 Monkey Ace 1-0-0.png|100]]
 > *Shoots faster than normal.*
 > E $385 · H $485 · I $540 · XP 160 · total $1,250
 >
@@ -99,6 +112,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **PathMovement** speed 60 · rotation 360 · bank Rotation 70 · bank Rotation Mul 0.45 · catch Up Speed 1.2 · take Off Time 1 · take Off Exponent 2.5 · take Off Anim Time 1.75 · take Off Scale 0.7 · take Off Scale Exponent 2.5 · take Off Pitch 45 · take Off Pitch Exponent 1
 
 > [!info]- 2 · Lots More Darts · $550
+> ![[BTD6 Monkey Ace 2-0-0.png|100]]
 > *Shoots 12 darts at a time.*
 > E $470 · H $595 · I $660 · XP 750 · total $1,800
 >
@@ -119,6 +133,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **PathMovement** speed 60 · rotation 360 · bank Rotation 70 · bank Rotation Mul 0.45 · catch Up Speed 1.2 · take Off Time 1 · take Off Exponent 2.5 · take Off Anim Time 1.75 · take Off Scale 0.7 · take Off Scale Exponent 2.5 · take Off Pitch 45 · take Off Pitch Exponent 1
 
 > [!info]- 3 · Fighter Plane · $1,000
+> ![[BTD6 Monkey Ace 3-0-0.png|100]]
 > *Flies fast and launches anti-MOAB missiles.*
 > E $850 · H $1,080 · I $1,200 · XP 2,700 · total $2,800
 >
@@ -183,6 +198,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **PathMovement** speed 75 · rotation 360 · bank Rotation 70 · bank Rotation Mul 0.45 · catch Up Speed 1.2 · take Off Time 1 · take Off Exponent 2.5 · take Off Anim Time 1.75 · take Off Scale 0.7 · take Off Scale Exponent 2.5 · take Off Pitch 45 · take Off Pitch Exponent 1
 
 > [!info]- 4 · Operation: Dart Storm · $3,300
+> ![[BTD6 Monkey Ace 4-0-0.png|100]]
 > *Shoots 16 darts per volley, and twice as fast.*
 > E $2,805 · H $3,565 · I $3,960 · XP 8,000 · total $6,100
 >
@@ -222,6 +238,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **PathMovement** speed 75 · rotation 360 · bank Rotation 50 · bank Rotation Mul 0.45 · catch Up Speed 1.2 · take Off Time 1 · take Off Exponent 2.5 · take Off Anim Time 1.75 · take Off Scale 0.7 · take Off Scale Exponent 2.5 · take Off Pitch 45 · take Off Pitch Exponent 1
 
 > [!info]- 5 · Sky Shredder · $42,500
+> ![[BTD6 Monkey Ace 5-0-0.png|100]]
 > *The Bloons will wish they had never come.*
 > E $36,125 · H $45,900 · I $51,000 · XP 35,000 · total $48,600
 >
@@ -230,12 +247,11 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - Emission: count +16 (16→32)
 > - Projectile (MainProjectile): pierce +3 (5→8)
 > - damage +2 (1→3)
-> - ~~can't damage Lead, Frozen~~
+> - now pops all types
 > - speed +240 (120→360)
 > - new Bonus damage (Ceramic): +2 damage vs Ceramic
 > - Projectile (Explosion): pierce +1 (4→5)
 > - damage +126 (24→150)
-> - ~~can't damage Black~~
 >
 > > [!abstract]- Full stats 5-0-0
 > > - **Tower** range 22
@@ -243,7 +259,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Weapon** cooldown 0.315s
 > >     - **Emission** spread 360° · count 32
 > >     - **Projectile (MainProjectile)** pierce 8
-> >       - **Damage** damage 3
+> >       - **Damage** damage 3 · pops all types
 > >       - **Travel** speed 360 · lasts 1.4s
 > >       - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >   - **CirclePattern** display Count 30
@@ -261,7 +277,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **Projectile (Explosion)** pierce 5
 > >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >           - **Lifetime** lasts 0.05s
-> >           - **Damage** damage 150
+> >           - **Damage** damage 150 · pops all types
 > >             - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >           - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >     - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
@@ -271,6 +287,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 2**
 
 > [!info]- 1 · Exploding Pineapple · $200
+> ![[BTD6 Monkey Ace 0-1-0.png|100]]
 > *Drops pineapples to the ground that explode violently after a few seconds. Ace's explosive attacks are improved.*
 > E $170 · H $215 · I $240 · XP 120 · total $1,000
 >
@@ -326,6 +343,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **PathMovement** speed 60 · rotation 360 · bank Rotation 70 · bank Rotation Mul 0.45 · catch Up Speed 1.2 · take Off Time 1 · take Off Exponent 2.5 · take Off Anim Time 1.75 · take Off Scale 0.7 · take Off Scale Exponent 2.5 · take Off Pitch 45 · take Off Pitch Exponent 1
 
 > [!info]- 2 · Spy Plane · $350
+> ![[BTD6 Monkey Ace 0-2-0.png|100]]
 > *Allows Monkey Ace to hit Camo Bloons and do more damage to them.*
 > E $300 · H $380 · I $420 · XP 600 · total $1,350
 >
@@ -358,6 +376,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **PathMovement** speed 60 · rotation 360 · bank Rotation 70 · bank Rotation Mul 0.45 · catch Up Speed 1.2 · take Off Time 1 · take Off Exponent 2.5 · take Off Anim Time 1.75 · take Off Scale 0.7 · take Off Scale Exponent 2.5 · take Off Pitch 45 · take Off Pitch Exponent 1
 
 > [!info]- 3 · Bomber Ace · $900
+> ![[BTD6 Monkey Ace 0-3-0.png|100]]
 > *Drops a line of bombs when crossing the Bloon track.*
 > E $765 · H $970 · I $1,080 · XP 2,500 · total $2,250
 >
@@ -396,6 +415,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **PathMovement** speed 60 · rotation 360 · bank Rotation 70 · bank Rotation Mul 0.45 · catch Up Speed 1.2 · take Off Time 1 · take Off Exponent 2.5 · take Off Anim Time 1.75 · take Off Scale 0.7 · take Off Scale Exponent 2.5 · take Off Pitch 45 · take Off Pitch Exponent 1
 
 > [!info]- 4 · Ground Zero · $16,000
+> ![[BTD6 Monkey Ace 0-4-0.png|100]]
 > *Bomb damage increased significantly. Ground Zero Ability: Drops a huge bomb that destroys most things on screen.*
 > E $13,600 · H $17,280 · I $19,200 · XP 15,000 · total $18,250
 >
@@ -410,7 +430,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Projectile: max pierce 1 · pierce 1
 > - new Lifetime: rounds ∞ · lasts 0.7s
 > - new Projectile (Explosion): pierce 2000
-> - new Damage: damage 700 · override Distribute Blocker yes
+> - new Damage: damage 700 · override Distribute Blocker yes · pops all types
 > - new Lifetime: lasts 0.05s
 > - new Bonus damage (Camo): +700 damage vs Camo
 >
@@ -444,11 +464,12 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **Projectile** max pierce 1 · pierce 1
 > >           - **Lifetime** rounds ∞ · lasts 0.7s
 > >             - **Projectile (Explosion)** pierce 2000
-> >               - **Damage** damage 700 · override Distribute Blocker yes
+> >               - **Damage** damage 700 · override Distribute Blocker yes · pops all types
 > >               - **Lifetime** lasts 0.05s
 > >               - **Bonus damage (Camo)** +700 damage vs Camo
 
 > [!info]- 5 · Tsar Bomba · $26,000
+> ![[BTD6 Monkey Ace 0-5-0.png|100]]
 > *A very, very large bomb. Someone put a stop to this craziness!*
 > E $22,100 · H $28,080 · I $31,200 · XP 30,000 · total $44,250
 >
@@ -462,7 +483,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Projectile: max pierce 1 · pierce 1
 > - new Lifetime: rounds ∞ · lasts 0.7s
 > - new Projectile (Explosion): pierce 5000
-> - new Damage: damage 3000 · override Distribute Blocker yes
+> - new Damage: damage 3000 · override Distribute Blocker yes · pops all types
 > - new Lifetime: lasts 0.05s
 > - new Slow: layers ∞ · lasts 8s
 > - new Bonus damage (Camo): +3000 damage vs Camo
@@ -506,7 +527,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **Projectile** max pierce 1 · pierce 1
 > >           - **Lifetime** rounds ∞ · lasts 0.7s
 > >             - **Projectile (Explosion)** pierce 5000
-> >               - **Damage** damage 3000 · override Distribute Blocker yes
+> >               - **Damage** damage 3000 · override Distribute Blocker yes · pops all types
 > >               - **Lifetime** lasts 0.05s
 > >               - **Slow** layers ∞ · lasts 8s
 > >               - **Bonus damage (Camo)** +3000 damage vs Camo
@@ -515,6 +536,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 3**
 
 > [!info]- 1 · Sharper Darts · $500
+> ![[BTD6 Monkey Ace 0-0-1.png|100]]
 > *Darts can pop 8 Bloons each.*
 > E $425 · H $540 · I $600 · XP 160 · total $1,300
 >
@@ -535,6 +557,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **PathMovement** speed 60 · rotation 360 · bank Rotation 70 · bank Rotation Mul 0.45 · catch Up Speed 1.2 · take Off Time 1 · take Off Exponent 2.5 · take Off Anim Time 1.75 · take Off Scale 0.7 · take Off Scale Exponent 2.5 · take Off Pitch 45 · take Off Pitch Exponent 1
 
 > [!info]- 2 · Centered Path · $550
+> ![[BTD6 Monkey Ace 0-0-2.png|100]]
 > *New central flight path for maximum map coverage.*
 > E $470 · H $595 · I $660 · XP 600 · total $1,850
 >
@@ -556,6 +579,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **PathMovement** speed 60 · rotation 360 · bank Rotation 70 · bank Rotation Mul 0.45 · catch Up Speed 1.2 · take Off Time 1 · take Off Exponent 2.5 · take Off Anim Time 1.75 · take Off Scale 0.7 · take Off Scale Exponent 2.5 · take Off Pitch 45 · take Off Pitch Exponent 1
 
 > [!info]- 3 · Neva-Miss Targeting · $2,550
+> ![[BTD6 Monkey Ace 0-0-3.png|100]]
 > *Darts automatically seek out and pop Bloons by themselves.*
 > E $2,170 · H $2,755 · I $3,060 · XP 3,000 · total $4,400
 >
@@ -580,6 +604,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **PathMovement** speed 60 · rotation 360 · bank Rotation 70 · bank Rotation Mul 0.45 · catch Up Speed 1.2 · take Off Time 1 · take Off Exponent 2.5 · take Off Anim Time 1.75 · take Off Scale 0.7 · take Off Scale Exponent 2.5 · take Off Pitch 45 · take Off Pitch Exponent 1
 
 > [!info]- 4 · Spectre · $23,400
+> ![[BTD6 Monkey Ace 0-0-4.png|100]]
 > *Rapidly fires darts and bombs, dominating most Bloon types easily.*
 > E $19,890 · H $25,270 · I $28,080 · XP 19,000 · total $27,800
 >
@@ -652,20 +677,20 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **PathMovement** speed 60 · rotation 360 · bank Rotation 50 · bank Rotation Mul 0.45 · catch Up Speed 1.2 · take Off Time 1 · take Off Exponent 2.5 · take Off Anim Time 1.75 · take Off Scale 0.7 · take Off Scale Exponent 2.5 · take Off Pitch 45 · take Off Pitch Exponent 1
 
 > [!info]- 5 · Flying Fortress · $90,000
+> ![[BTD6 Monkey Ace 0-0-5.png|100]]
 > *This is a BIG plane.*
 > E $76,500 · H $97,200 · I $108,000 · XP 45,000 · total $117,800
 >
 > **Changes**
 > - cooldown -33% (0.06→0.04s)
-> - ~~can't damage Lead, Frozen~~
+> - now pops all types
 > - new Bonus damage (Moabs): +14 damage vs Moabs
 > - Projectile (BombExplosion): pierce +10 (20→30)
 > - damage +2 (3→5)
-> - ~~can't damage Black~~
 > - new AttackAirUnit (SpectreAttackCenter): camo ✗ · range 600 · attack Through Walls yes
 > - new Weapon: cooldown 0.04s
 > - new Projectile (SpectreDartProjectile): pierce 4
-> - new Damage: damage 6
+> - new Damage: damage 6 · pops all types
 > - new Travel: speed 400 · lasts 1.5s
 > - new Seeking: distance ∞ · max Seek Angle 30 · turn Rate ∞
 > - new AlternateProjectile: every 2
@@ -673,7 +698,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Travel: speed 300 · lasts 2s
 > - new Projectile (BombExplosion): pierce 30
 > - new Lifetime: lasts 0.05s
-> - new Damage: damage 5
+> - new Damage: damage 5 · pops all types
 > - new Bonus damage (Ceramic): +4 damage vs Ceramic
 > - new Seeking: distance ∞ · max Seek Angle 45 · ignore Seek Angle yes · turn Rate 45
 > - new AttackAirUnit (SpectreAttackRear): camo ✗ · range 600 · attack Through Walls yes
@@ -685,7 +710,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **AttackAirUnit (SpectreAttack)** camo ✗ · range 600 · attack Through Walls yes
 > >   - **Weapon** cooldown 0.04s
 > >     - **Projectile (SpectreDartProjectile)** pierce 4
-> >       - **Damage** damage 6
+> >       - **Damage** damage 6 · pops all types
 > >       - **Travel** speed 400 · lasts 1.125s
 > >       - **Seeking** distance ∞ · max Seek Angle 30 · turn Rate ∞
 > >       - **Bonus damage (Moabs)** +14 damage vs Moabs
@@ -694,13 +719,13 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **Travel** speed 300 · lasts 2s
 > >           - **Projectile (BombExplosion)** pierce 30
 > >             - **Lifetime** lasts 0.05s
-> >             - **Damage** damage 5
+> >             - **Damage** damage 5 · pops all types
 > >             - **Bonus damage (Ceramic)** +4 damage vs Ceramic
 > >         - **Seeking** distance ∞ · max Seek Angle 45 · ignore Seek Angle yes · turn Rate 45
 > > - **AttackAirUnit (SpectreAttackCenter)** camo ✗ · range 600 · attack Through Walls yes
 > >   - **Weapon** cooldown 0.04s
 > >     - **Projectile (SpectreDartProjectile)** pierce 4
-> >       - **Damage** damage 6
+> >       - **Damage** damage 6 · pops all types
 > >       - **Travel** speed 400 · lasts 1.5s
 > >       - **Seeking** distance ∞ · max Seek Angle 30 · turn Rate ∞
 > >       - **Bonus damage (Moabs)** +14 damage vs Moabs
@@ -709,13 +734,13 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **Travel** speed 300 · lasts 2s
 > >           - **Projectile (BombExplosion)** pierce 30
 > >             - **Lifetime** lasts 0.05s
-> >             - **Damage** damage 5
+> >             - **Damage** damage 5 · pops all types
 > >             - **Bonus damage (Ceramic)** +4 damage vs Ceramic
 > >         - **Seeking** distance ∞ · max Seek Angle 45 · ignore Seek Angle yes · turn Rate 45
 > > - **AttackAirUnit (SpectreAttackRear)** camo ✗ · range 600 · attack Through Walls yes
 > >   - **Weapon** cooldown 0.04s
 > >     - **Projectile (SpectreDartProjectile)** pierce 4
-> >       - **Damage** damage 6
+> >       - **Damage** damage 6 · pops all types
 > >       - **Travel** speed 400 · lasts 1.5s
 > >       - **Seeking** distance ∞ · max Seek Angle 30 · turn Rate ∞
 > >       - **Bonus damage (Moabs)** +14 damage vs Moabs
@@ -724,14 +749,14 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **Travel** speed 300 · lasts 2s
 > >           - **Projectile (BombExplosion)** pierce 30
 > >             - **Lifetime** lasts 0.05s
-> >             - **Damage** damage 5
+> >             - **Damage** damage 5 · pops all types
 > >             - **Bonus damage (Ceramic)** +4 damage vs Ceramic
 > >         - **Seeking** distance ∞ · max Seek Angle 45 · ignore Seek Angle yes · turn Rate 45
 > > - **AttackAirUnit (Attack)** camo ✗ · attack Through Walls yes
 > >   - **Weapon** cooldown 1.68s
 > >     - **Emission** spread 360° · count 8
 > >     - **Projectile (MainProjectile)** pierce 8
-> >       - **Damage** damage 6
+> >       - **Damage** damage 6 · pops all types
 > >       - **Travel** speed 180 · lasts 5s
 > >       - **AdoraTrackTarget** rotation 9 · minimum Speed 20 · maximum Speed 350 · acceleration 50 · accelerate In Angle 1 · start Decelerating If Angle Greater Than 30 · lasts 1s
 > >   - **CirclePattern** display Count 30
@@ -1243,13 +1268,13 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >   - **Weapon** cooldown 0.66s
 >     - **Emission** spread 360° · count 12
 >     - **Projectile (MainProjectile)** pierce 35
->       - **Damage** damage 200
+>       - **Damage** damage 200 · pops all types
 >       - **Travel** speed 150 · lasts 3s
 >       - **Bonus damage (Boss)** +200 damage vs Boss
 >       - **Splits into** fraction 1
 >         - **Projectile** pierce 1 · check Collision Interval -1
 >           - **Lifetime** lasts 0.05s
->           - **Damage** damage 300
+>           - **Damage** damage 300 · pops all types
 >           - **Bonus damage (Boss)** +300 damage vs Boss
 >   - **CirclePattern** display Count 30
 >   - **FigureEightPattern (FigureEight)** display Count 30 · use Tower Position yes
@@ -1259,13 +1284,13 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >   - **Weapon** cooldown 0.66s
 >     - **Emission** spread 360° · offset 22.5 · count 8
 >     - **Projectile (MainProjectile)** max pierce 1 · pierce 1
->       - **Damage** damage 200
+>       - **Damage** damage 200 · pops all types
 >       - **Travel** speed 150 · lasts 3s
 >       - **Bonus damage (Boss)** +200 damage vs Boss
 >       - **Splits into** fraction 1
 >         - **Projectile** pierce 35 · check Collision Interval -1
 >           - **Lifetime** lasts 3.5s
->           - **Damage** damage 300
+>           - **Damage** damage 300 · pops all types
 >           - **Bonus damage (Boss)** +300 damage vs Boss
 >       - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 360 · ignore Seek Angle yes · turn Rate 160
 >     - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
@@ -1273,7 +1298,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >   - **Weapon** cooldown 0.11s
 >     - **ParallelEmission** spread Length 3 · count 2 · offset Start -1.5
 >     - **Projectile (RedTippedDart)** pierce 50
->       - **Damage** damage 150
+>       - **Damage** damage 150 · pops all types
 >       - **Travel** speed 350 · lasts 1.286s
 >       - **Bonus damage (Boss)** +150 damage vs Boss
 >       - **Seeking** distance ∞ · max Seek Angle 45 · ignore Seek Angle yes · turn Rate 90
@@ -1284,7 +1309,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >       - **Lifetime** lasts 1.5s
 >       - **Splits into** fraction 0.5
 >         - **Projectile (ProjectileDamage)** pierce 150
->           - **Damage** damage 30,000 · override Distribute Blocker yes
+>           - **Damage** damage 30,000 · override Distribute Blocker yes · pops all types
 >           - **Lifetime** lasts 0.05s
 >           - **Slow** layers ∞ · lasts 8s
 >   - **PathMovement** speed 40 · rotation 360 · bank Rotation 50 · bank Rotation Mul 0.45 · catch Up Speed 1.2 · take Off Time 1 · take Off Exponent 2.5 · take Off Anim Time 1.75 · take Off Scale 0.7 · take Off Scale Exponent 2.5 · take Off Pitch 45 · take Off Pitch Exponent 1

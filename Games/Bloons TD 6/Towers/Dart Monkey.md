@@ -48,6 +48,18 @@ paragon: "Apex Plasma Master"
 ![[BTD6 Dart Monkey.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | Own upgrades | Help from others |
+|---|---|---|---|
+| **Lead** | ✗ | 4-0-0 Juggernaut · 0-0-5 Crossbow Master | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | 0-0-2 Enhanced Eyesight | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
 ## Stats by tier
 
 Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
@@ -79,6 +91,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 1**
 
 > [!info]- 1 · Sharp Shots · $140
+> ![[BTD6 Dart Monkey 1-0-0.png|100]]
 > *Can pop 1 extra Bloon per shot.*
 > E $120 · H $150 · I $165 · XP 0 · total $340
 >
@@ -94,6 +107,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 300 · lasts 0.25s
 
 > [!info]- 2 · Razor Sharp Shots · $200
+> ![[BTD6 Dart Monkey 2-0-0.png|100]]
 > *Can pop 2 more Bloons per shot.*
 > E $170 · H $215 · I $240 · XP 100 · total $540
 >
@@ -109,6 +123,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 300 · lasts 0.25s
 
 > [!info]- 3 · Spike-o-pult · $320
+> ![[BTD6 Dart Monkey 3-0-0.png|100]]
 > *Converts the Dart Monkey into a slower attacking Spike-o-pult that hurls large spiked balls. Each ball can pop lots of Bloons and rebounds off obstacles.*
 > E $275 · H $345 · I $385 · XP 2,100 · total $860
 >
@@ -130,13 +145,14 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 150 · lasts 1s
 
 > [!info]- 4 · Juggernaut · $1,800
+> ![[BTD6 Dart Monkey 4-0-0.png|100]]
 > *Hurls a giant spiked ball that pops Lead and excels at crushing Ceramic and Fortified Bloons.*
 > E $1,530 · H $1,945 · I $2,160 · XP 7,500 · total $2,660
 >
 > **Changes**
 > - cooldown -13% (1.15→1s)
 > - pierce +42 (18→60)
-> - ~~can't damage Lead~~
+> - now pops all types
 > - speed +150 (150→300)
 > - new Bonus damage (Ceramic): +3 damage vs Ceramic
 > - new Knockback: lasts 0.15s
@@ -147,13 +163,14 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **Attack** camo ✗
 > >   - **Weapon** cooldown 1s
 > >     - **Projectile** pierce 60
-> >       - **Damage** damage 2
+> >       - **Damage** damage 2 · pops all types
 > >       - **Travel** speed 300 · lasts 1s
 > >       - **Bonus damage (Ceramic)** +3 damage vs Ceramic
 > >       - **Knockback** lasts 0.15s
 > >       - **Bonus damage (Fortified)** +2 damage vs Fortified
 
 > [!info]- 5 · Ultra-Juggernaut · $15,000
+> ![[BTD6 Dart Monkey 5-0-0.png|100]]
 > *Gigantic spiked ball splits twice into 6 Juggernaut balls for even more destructive power against Ceramic, Fortified and Lead Bloons.*
 > E $12,750 · H $16,200 · I $18,000 · XP 22,000 · total $17,660
 >
@@ -162,7 +179,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - damage +3 (2→5)
 > - new Splits into (halfArc): fraction 0.5
 > - new Projectile (JuggernautProjectile): pierce 50
-> - new Damage: damage 2
+> - new Damage: damage 2 · pops all types
 > - new Travel: speed 150 · lasts 1s
 > - new Bonus damage (Ceramic): +3 damage vs Ceramic
 > - new Bonus damage (Fortified): +2 damage vs Fortified
@@ -178,18 +195,18 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **Attack** camo ✗
 > >   - **Weapon** cooldown 1s
 > >     - **Projectile** pierce 210
-> >       - **Damage** damage 5
+> >       - **Damage** damage 5 · pops all types
 > >       - **Travel** speed 300 · lasts 1s
 > >       - **Splits into (halfArc)** fraction 0.5
 > >         - **Projectile (JuggernautProjectile)** pierce 50
-> >           - **Damage** damage 2
+> >           - **Damage** damage 2 · pops all types
 > >           - **Travel** speed 150 · lasts 1s
 > >           - **Bonus damage (Ceramic)** +3 damage vs Ceramic
 > >           - **Bonus damage (Fortified)** +2 damage vs Fortified
 > >         - **Emission** spread 360° · offset 30 · count 6
 > >       - **Splits into** fraction 1
 > >         - **Projectile (JuggernautProjectile)** pierce 50
-> >           - **Damage** damage 2
+> >           - **Damage** damage 2 · pops all types
 > >           - **Travel** speed 150 · lasts 1s
 > >           - **Bonus damage (Ceramic)** +3 damage vs Ceramic
 > >           - **Bonus damage (Fortified)** +2 damage vs Fortified
@@ -203,6 +220,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 2**
 
 > [!info]- 1 · Quick Shots · $100
+> ![[BTD6 Dart Monkey 0-1-0.png|100]]
 > *Shoots 15% faster.*
 > E $85 · H $110 · I $120 · XP 0 · total $300
 >
@@ -218,6 +236,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 300 · lasts 0.25s
 
 > [!info]- 2 · Very Quick Shots · $190
+> ![[BTD6 Dart Monkey 0-2-0.png|100]]
 > *Shoots 33% faster!*
 > E $160 · H $205 · I $225 · XP 100 · total $490
 >
@@ -233,6 +252,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 300 · lasts 0.25s
 
 > [!info]- 3 · Triple Shot · $450
+> ![[BTD6 Dart Monkey 0-3-0.png|100]]
 > *Throws 3 darts at a time instead of 1.*
 > E $385 · H $485 · I $540 · XP 2,000 · total $940
 >
@@ -250,13 +270,14 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 300 · lasts 0.25s
 
 > [!info]- 4 · Super Monkey Fan Club · $7,200
+> ![[BTD6 Dart Monkey 0-4-0.png|100]]
 > *Super Monkey Fan Club Ability: Converts up to 10 nearby Dart Monkeys including itself into Super Monkeys for 15 seconds. Regular attack speed also increased.*
 > E $6,120 · H $7,775 · I $8,640 · XP 9,500 · total $8,140
 >
 > **Changes**
 > - cooldown -50% (0.4774→0.2387s)
 > - new Ability (Super Monkey Fan Club): cooldown 50s
-> - new MonkeyFanClub: lasts 15s · max Tier 2 · tower Count 10 · range 40 · reload Modifier 0.0632 · projectile Radius 2 · ignore With Mutators morph_mutator · ignore With Mutators List morph_mutator
+> - new MonkeyFanClub: lasts 15s · max Tier 2 · tower Count 10 · range 40 · reload Modifier 0.0632 · pops all types · projectile Radius 2 · ignore With Mutators morph_mutator · ignore With Mutators List morph_mutator
 >
 > > [!abstract]- Full stats 0-4-0
 > > - **Tower** range 32
@@ -267,9 +288,10 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Damage** damage 1 · can't damage Lead, Frozen
 > >       - **Travel** speed 300 · lasts 0.25s
 > > - **Ability (Super Monkey Fan Club)** cooldown 50s
-> >   - **MonkeyFanClub** lasts 15s · max Tier 2 · tower Count 10 · range 40 · reload Modifier 0.0632 · projectile Radius 2 · ignore With Mutators morph_mutator · ignore With Mutators List morph_mutator
+> >   - **MonkeyFanClub** lasts 15s · max Tier 2 · tower Count 10 · range 40 · reload Modifier 0.0632 · pops all types · projectile Radius 2 · ignore With Mutators morph_mutator · ignore With Mutators List morph_mutator
 
 > [!info]- 5 · Plasma Monkey Fan Club · $45,000
+> ![[BTD6 Dart Monkey 0-5-0.png|100]]
 > *Elite membership of this club grants the Dart Monkeys even more power!*
 > E $38,250 · H $48,600 · I $54,000 · XP 30,000 · total $53,140
 >
@@ -294,6 +316,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 3**
 
 > [!info]- 1 · Long Range Darts · $90
+> ![[BTD6 Dart Monkey 0-0-1.png|100]]
 > *Makes the Dart Monkey shoot further than normal.*
 > E $75 · H $95 · I $105 · XP 0 · total $290
 >
@@ -310,6 +333,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 300 · lasts 0.3375s
 
 > [!info]- 2 · Enhanced Eyesight · $200
+> ![[BTD6 Dart Monkey 0-0-2.png|100]]
 > *Shoots even further and can detect Camo Bloons.*
 > E $170 · H $215 · I $240 · XP 100 · total $490
 >
@@ -328,6 +352,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 350 · lasts 0.3616s
 
 > [!info]- 3 · Crossbow · $575
+> ![[BTD6 Dart Monkey 0-0-3.png|100]]
 > *Uses a long range Crossbow that can pop 3 layers of Bloon for every hit.*
 > E $490 · H $620 · I $690 · XP 1,900 · total $1,065
 >
@@ -347,6 +372,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 400 · lasts 0.3164s
 
 > [!info]- 4 · Sharp Shooter · $2,050
+> ![[BTD6 Dart Monkey 0-0-4.png|100]]
 > *Sharp Shooter attacks faster and does powerful Crit shots every few shots that do a lot more damage.*
 > E $1,745 · H $2,215 · I $2,460 · XP 12,000 · total $3,115
 >
@@ -367,6 +393,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **CritMultiplier** damage 60 · lower 10 · upper 10
 
 > [!info]- 5 · Crossbow Master · $21,500
+> ![[BTD6 Dart Monkey 0-0-5.png|100]]
 > *Crossbow Master shoots really fast and devastates most Bloon types with ease.*
 > E $18,275 · H $23,220 · I $25,800 · XP 35,000 · total $24,615
 >
@@ -375,7 +402,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new ParallelEmission: spread Length 3 · count 2 · offset Start -1.5
 > - pierce +3 (5→8)
 > - damage +2 (6→8)
-> - ~~can't damage Lead, Frozen~~
+> - now pops all types
 > - CritMultiplier: damage +20 (60→80)
 > - CritMultiplier: lower −5 (10→5)
 > - CritMultiplier: upper −5 (10→5)
@@ -386,7 +413,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Weapon** cooldown 0.475s
 > >     - **ParallelEmission** spread Length 3 · count 2 · offset Start -1.5
 > >     - **Projectile** pierce 8
-> >       - **Damage** damage 8
+> >       - **Damage** damage 8 · pops all types
 > >       - **Travel** speed 600 · lasts 0.2109s
 > >     - **CritMultiplier** damage 80 · lower 5 · upper 5
 
@@ -439,18 +466,18 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >   - **Weapon** cooldown 0.5s
 >     - **ParallelEmission** spread Length 16 · count 3 · offset Start -16
 >     - **Projectile** pierce 210
->       - **Damage** damage 25
+>       - **Damage** damage 25 · pops all types
 >       - **Travel** speed 450 · lasts 1s
 >       - **Splits into (halfArc)** fraction 0.5
 >         - **Projectile (JuggernautProjectile)** pierce 200
->           - **Damage** damage 25
+>           - **Damage** damage 25 · pops all types
 >           - **Travel** speed 450 · lasts 1s
 >           - **Bonus damage (Ceramic)** +90 damage vs Ceramic
 >           - **Bonus damage (Boss)** +60 damage vs Boss
 >         - **Emission** spread 360° · offset 30 · count 6
 >       - **Splits into** fraction 1
 >         - **Projectile (JuggernautProjectile)** pierce 200
->           - **Damage** damage 25
+>           - **Damage** damage 25 · pops all types
 >           - **Travel** speed 450 · lasts 1s
 >           - **Bonus damage (Ceramic)** +90 damage vs Ceramic
 >           - **Bonus damage (Boss)** +60 damage vs Boss

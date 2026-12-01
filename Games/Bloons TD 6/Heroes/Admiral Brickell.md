@@ -26,6 +26,24 @@ role: "Naval Commander"
 ![[BTD6 Admiral Brickell.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | From level | Help from others |
+|---|---|---|---|
+| **Lead** | ✓ | — | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | level 7 | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
+**Helps other towers**
+- Lead, Black, White, Purple: ability: towers pop every bloon type for 8s (only water-only towers (Subs, Buccaneers)) (level 5)
+- Camo: ability: towers see camo for 8s (only towers on water) (level 8 (stronger at level 14))
+- Lead, Black, White, Purple: ability: towers pop every bloon type for 8s (only towers on water) (level 8 (stronger at level 14))
+- Camo: removes camo from bloons it hits (permanently) (level 15)
+
 ## Stats by level
 
 Main attack only; open a level card below for everything. XP is the total from level 1, before Monkey Knowledge. Terms: [[Reading Stat Blocks]].
@@ -81,7 +99,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
 > >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
 > >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
-> >               - **Damage** damage 1
+> >               - **Damage** damage 1 · pops all types
 > >               - **Splits into** fraction 1
 > >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
 > >                   - **Damage** damage 1 · can't damage Black
@@ -122,7 +140,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
 > >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
 > >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
-> >               - **Damage** damage 1
+> >               - **Damage** damage 1 · pops all types
 > >               - **Splits into** fraction 1
 > >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
 > >                   - **Damage** damage 1 · can't damage Black
@@ -136,6 +154,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **RandomPosition** min Distance 7 · max Distance 50 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type water · ideal Distance Within Track 39
 
 > [!info]- Level 3 · 913 XP
+> ![[BTD6 Admiral Brickell L3.png|100]]
 > *Naval Tactics: greatly increases attack speed of Brickell and nearby Monkey Subs and Monkey Buccaneers for a short time.*
 > XP for this level 656 · total 913
 >
@@ -164,7 +183,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
 > >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
 > >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
-> >               - **Damage** damage 1
+> >               - **Damage** damage 1 · pops all types
 > >               - **Splits into** fraction 1
 > >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
 > >                   - **Damage** damage 1 · can't damage Black
@@ -207,7 +226,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
 > >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
 > >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
-> >               - **Damage** damage 1
+> >               - **Damage** damage 1 · pops all types
 > >               - **Splits into** fraction 1
 > >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
 > >                   - **Damage** damage 1 · can't damage Black
@@ -231,7 +250,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > **Changes**
 > - new ActivatePierceSupportZone: pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
 > - new FilterTowerByPlaceableArea: exclusive yes
-> - new ActivateTowerDamageSupportZone: max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · replace Immune Bloon Properties yes · use Tower Range yes
+> - new ActivateTowerDamageSupportZone: max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · pops all types · replace Immune Bloon Properties yes · use Tower Range yes
 >
 > > [!abstract]- Full stats level 5
 > > - **Tower** range 50
@@ -253,7 +272,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
 > >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
 > >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
-> >               - **Damage** damage 1
+> >               - **Damage** damage 1 · pops all types
 > >               - **Splits into** fraction 1
 > >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
 > >                   - **Damage** damage 1 · can't damage Black
@@ -271,7 +290,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **FilterTowerByPlaceableArea** exclusive yes
 > >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
 > >     - **FilterTowerByPlaceableArea** exclusive yes
-> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · pops all types · replace Immune Bloon Properties yes · use Tower Range yes
 > >     - **FilterTowerByPlaceableArea** exclusive yes
 
 > [!info]- Level 6 · 9,663 XP
@@ -302,7 +321,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
 > >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
 > >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
-> >               - **Damage** damage 2
+> >               - **Damage** damage 2 · pops all types
 > >               - **Splits into** fraction 1
 > >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
 > >                   - **Damage** damage 2 · can't damage Black
@@ -320,10 +339,11 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **FilterTowerByPlaceableArea** exclusive yes
 > >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
 > >     - **FilterTowerByPlaceableArea** exclusive yes
-> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · pops all types · replace Immune Bloon Properties yes · use Tower Range yes
 > >     - **FilterTowerByPlaceableArea** exclusive yes
 
 > [!info]- Level 7 · 17,045 XP
+> ![[BTD6 Admiral Brickell L7.png|100]]
 > *Blast Chain: Sea mines fire off quicker for a short time. Brickell gains increased attack range and Camo Bloon detection.*
 > XP for this level 7,382 · total 17,045
 >
@@ -354,7 +374,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
 > >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
 > >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
-> >               - **Damage** damage 2
+> >               - **Damage** damage 2 · pops all types
 > >               - **Splits into** fraction 1
 > >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
 > >                   - **Damage** damage 2 · can't damage Black
@@ -372,7 +392,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **FilterTowerByPlaceableArea** exclusive yes
 > >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
 > >     - **FilterTowerByPlaceableArea** exclusive yes
-> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · pops all types · replace Immune Bloon Properties yes · use Tower Range yes
 > >     - **FilterTowerByPlaceableArea** exclusive yes
 > > - **Ability (Blast Chain Ability)** cooldown 45s
 > >   - **BrickellFreezeMinesAbilityBuff** multiplier 0.2 · projectile Speed Multiplier 2 · lasts 15s
@@ -406,7 +426,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
 > >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
 > >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
-> >               - **Damage** damage 2
+> >               - **Damage** damage 2 · pops all types
 > >               - **Splits into** fraction 1
 > >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
 > >                   - **Damage** damage 2 · can't damage Black
@@ -421,7 +441,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Naval Tactics)** cooldown 50s
 > >   - **ActivateRateSupportZone** rate Modifier 0.66 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
 > >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
-> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · pops all types · replace Immune Bloon Properties yes · use Tower Range yes
 > >   - **ActivateVisibilitySupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
 > > - **Pierce buff** pierce 1
 > > - **Ability (Blast Chain Ability)** cooldown 45s
@@ -454,7 +474,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
 > >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
 > >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
-> >               - **Damage** damage 7
+> >               - **Damage** damage 7 · pops all types
 > >               - **Splits into** fraction 1
 > >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
 > >                   - **Damage** damage 7 · can't damage Black
@@ -469,13 +489,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Naval Tactics)** cooldown 50s
 > >   - **ActivateRateSupportZone** rate Modifier 0.66 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
 > >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
-> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · pops all types · replace Immune Bloon Properties yes · use Tower Range yes
 > >   - **ActivateVisibilitySupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
 > > - **Pierce buff** pierce 1
 > > - **Ability (Blast Chain Ability)** cooldown 45s
 > >   - **BrickellFreezeMinesAbilityBuff** multiplier 0.2 · projectile Speed Multiplier 2 · lasts 15s
 
 > [!info]- Level 10 · 61,677 XP
+> ![[BTD6 Admiral Brickell L10.png|100]]
 > *Mega Mine: deploys to any water area a devastating Mine that triggers on MOABs and stuns nearby Bloons. Mega Mines last 3 rounds.*
 > XP for this level 19,409 · total 61,677
 >
@@ -489,7 +510,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > - new Projectile (MegaMineSeeking): max pierce 1 · pierce 1
 > - new Splits into: fraction 1
 > - new Projectile (MegaMineExplosion): pierce 100
-> - new Damage: damage 4000
+> - new Damage: damage 4000 · pops all types
 > - new Lifetime: rounds 1 · lasts 0.1s
 > - new Slow: layers ∞ · lasts 5s
 > - new CollideExtraPierceReduction: bloon Tag Moabs · extra Amount 1
@@ -517,7 +538,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
 > >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
 > >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
-> >               - **Damage** damage 7
+> >               - **Damage** damage 7 · pops all types
 > >               - **Splits into** fraction 1
 > >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
 > >                   - **Damage** damage 7 · can't damage Black
@@ -532,7 +553,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Naval Tactics)** cooldown 50s
 > >   - **ActivateRateSupportZone** rate Modifier 0.66 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
 > >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
-> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · pops all types · replace Immune Bloon Properties yes · use Tower Range yes
 > >   - **ActivateVisibilitySupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
 > > - **Ability (Mega Mine)** cooldown 60s
 > >   - **PlaceProjectileAt** placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
@@ -544,7 +565,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **Projectile (MegaMineSeeking)** max pierce 1 · pierce 1
 > >           - **Splits into** fraction 1
 > >             - **Projectile (MegaMineExplosion)** pierce 100
-> >               - **Damage** damage 4000
+> >               - **Damage** damage 4000 · pops all types
 > >               - **Lifetime** rounds 1 · lasts 0.1s
 > >               - **Slow** layers ∞ · lasts 5s
 > >               - **CollideExtraPierceReduction** bloon Tag Moabs · extra Amount 1
@@ -584,7 +605,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
 > >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
 > >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
-> >               - **Damage** damage 7
+> >               - **Damage** damage 7 · pops all types
 > >               - **Splits into** fraction 1
 > >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
 > >                   - **Damage** damage 7 · can't damage Black
@@ -599,7 +620,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Naval Tactics)** cooldown 50s
 > >   - **ActivateRateSupportZone** rate Modifier 0.66 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
 > >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
-> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · pops all types · replace Immune Bloon Properties yes · use Tower Range yes
 > >   - **ActivateVisibilitySupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
 > > - **Ability (Mega Mine)** cooldown 60s
 > >   - **PlaceProjectileAt** placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
@@ -611,7 +632,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **Projectile (MegaMineSeeking)** max pierce 1 · pierce 1
 > >           - **Splits into** fraction 1
 > >             - **Projectile (MegaMineExplosion)** pierce 100
-> >               - **Damage** damage 4000
+> >               - **Damage** damage 4000 · pops all types
 > >               - **Lifetime** rounds 1 · lasts 0.1s
 > >               - **Slow** layers ∞ · lasts 5s
 > >               - **CollideExtraPierceReduction** bloon Tag Moabs · extra Amount 1
@@ -651,7 +672,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
 > >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
 > >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
-> >               - **Damage** damage 12
+> >               - **Damage** damage 12 · pops all types
 > >               - **Splits into** fraction 1
 > >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
 > >                   - **Damage** damage 12 · can't damage Black
@@ -666,7 +687,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Naval Tactics)** cooldown 50s
 > >   - **ActivateRateSupportZone** rate Modifier 0.66 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
 > >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
-> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · pops all types · replace Immune Bloon Properties yes · use Tower Range yes
 > >   - **ActivateVisibilitySupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
 > > - **Ability (Mega Mine)** cooldown 60s
 > >   - **PlaceProjectileAt** placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
@@ -678,7 +699,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **Projectile (MegaMineSeeking)** max pierce 1 · pierce 1
 > >           - **Splits into** fraction 1
 > >             - **Projectile (MegaMineExplosion)** pierce 100
-> >               - **Damage** damage 4000
+> >               - **Damage** damage 4000 · pops all types
 > >               - **Lifetime** rounds 1 · lasts 0.1s
 > >               - **Slow** layers ∞ · lasts 5s
 > >               - **CollideExtraPierceReduction** bloon Tag Moabs · extra Amount 1
@@ -716,7 +737,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
 > >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
 > >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
-> >               - **Damage** damage 12
+> >               - **Damage** damage 12 · pops all types
 > >               - **Splits into** fraction 1
 > >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
 > >                   - **Damage** damage 12 · can't damage Black
@@ -731,7 +752,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Naval Tactics)** cooldown 50s
 > >   - **ActivateRateSupportZone** rate Modifier 0.66 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
 > >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
-> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · pops all types · replace Immune Bloon Properties yes · use Tower Range yes
 > >   - **ActivateVisibilitySupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
 > > - **Ability (Mega Mine)** cooldown 50s
 > >   - **PlaceProjectileAt** placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
@@ -743,7 +764,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **Projectile (MegaMineSeeking)** max pierce 1 · pierce 1
 > >           - **Splits into** fraction 1
 > >             - **Projectile (MegaMineExplosion)** pierce 100
-> >               - **Damage** damage 4000
+> >               - **Damage** damage 4000 · pops all types
 > >               - **Lifetime** rounds 1 · lasts 0.1s
 > >               - **Slow** layers ∞ · lasts 5s
 > >               - **CollideExtraPierceReduction** bloon Tag Moabs · extra Amount 1
@@ -785,7 +806,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
 > >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
 > >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
-> >               - **Damage** damage 12
+> >               - **Damage** damage 12 · pops all types
 > >               - **Splits into** fraction 1
 > >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
 > >                   - **Damage** damage 12 · can't damage Black
@@ -800,7 +821,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Naval Tactics)** cooldown 50s
 > >   - **ActivateRateSupportZone** rate Modifier 0.66 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
 > >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
-> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · pops all types · replace Immune Bloon Properties yes · use Tower Range yes
 > >   - **ActivateVisibilitySupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
 > > - **Ability (Mega Mine)** cooldown 50s
 > >   - **PlaceProjectileAt** placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
@@ -812,7 +833,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **Projectile (MegaMineSeeking)** max pierce 1 · pierce 1
 > >           - **Splits into** fraction 1
 > >             - **Projectile (MegaMineExplosion)** pierce 100
-> >               - **Damage** damage 4000
+> >               - **Damage** damage 4000 · pops all types
 > >               - **Lifetime** rounds 1 · lasts 0.1s
 > >               - **Slow** layers ∞ · lasts 5s
 > >               - **CollideExtraPierceReduction** bloon Tag Moabs · extra Amount 1
@@ -830,7 +851,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 >
 > **Changes**
 > - damage +6 (12→18)
-> - ~~can't damage Black~~
+> - now pops all types
 > - new RemoveBloonModifiers: cleanse Camo yes · bloon Tag Exclude List false
 >
 > > [!abstract]- Full stats level 15
@@ -853,10 +874,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
 > >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
 > >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
-> >               - **Damage** damage 12
+> >               - **Damage** damage 12 · pops all types
 > >               - **Splits into** fraction 1
 > >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
-> >                   - **Damage** damage 12
+> >                   - **Damage** damage 12 · pops all types
 > >                   - **Lifetime** rounds 1 · lasts 0.1s
 > >                   - **RemoveBloonModifiers** cleanse Camo yes · bloon Tag Exclude List false
 > >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
@@ -870,7 +891,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Naval Tactics)** cooldown 50s
 > >   - **ActivateRateSupportZone** rate Modifier 0.66 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
 > >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
-> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · pops all types · replace Immune Bloon Properties yes · use Tower Range yes
 > >   - **ActivateVisibilitySupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
 > > - **Ability (Mega Mine)** cooldown 50s
 > >   - **PlaceProjectileAt** placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
@@ -882,7 +903,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **Projectile (MegaMineSeeking)** max pierce 1 · pierce 1
 > >           - **Splits into** fraction 1
 > >             - **Projectile (MegaMineExplosion)** pierce 100
-> >               - **Damage** damage 4000
+> >               - **Damage** damage 4000 · pops all types
 > >               - **Lifetime** rounds 1 · lasts 0.1s
 > >               - **Slow** layers ∞ · lasts 5s
 > >               - **CollideExtraPierceReduction** bloon Tag Moabs · extra Amount 1
@@ -920,10 +941,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
 > >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
 > >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
-> >               - **Damage** damage 12
+> >               - **Damage** damage 12 · pops all types
 > >               - **Splits into** fraction 1
 > >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
-> >                   - **Damage** damage 12
+> >                   - **Damage** damage 12 · pops all types
 > >                   - **Lifetime** rounds 1 · lasts 0.1s
 > >                   - **RemoveBloonModifiers** cleanse Camo yes · bloon Tag Exclude List false
 > >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
@@ -937,7 +958,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Naval Tactics)** cooldown 50s
 > >   - **ActivateRateSupportZone** rate Modifier 0.5 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
 > >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
-> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · pops all types · replace Immune Bloon Properties yes · use Tower Range yes
 > >   - **ActivateVisibilitySupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
 > > - **Ability (Mega Mine)** cooldown 50s
 > >   - **PlaceProjectileAt** placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
@@ -949,7 +970,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **Projectile (MegaMineSeeking)** max pierce 1 · pierce 1
 > >           - **Splits into** fraction 1
 > >             - **Projectile (MegaMineExplosion)** pierce 100
-> >               - **Damage** damage 4000
+> >               - **Damage** damage 4000 · pops all types
 > >               - **Lifetime** rounds 1 · lasts 0.1s
 > >               - **Slow** layers ∞ · lasts 5s
 > >               - **CollideExtraPierceReduction** bloon Tag Moabs · extra Amount 1
@@ -988,10 +1009,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
 > >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
 > >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
-> >               - **Damage** damage 22
+> >               - **Damage** damage 22 · pops all types
 > >               - **Splits into** fraction 1
 > >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
-> >                   - **Damage** damage 22
+> >                   - **Damage** damage 22 · pops all types
 > >                   - **Lifetime** rounds 1 · lasts 0.1s
 > >                   - **RemoveBloonModifiers** cleanse Camo yes · bloon Tag Exclude List false
 > >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
@@ -1005,7 +1026,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Naval Tactics)** cooldown 50s
 > >   - **ActivateRateSupportZone** rate Modifier 0.5 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
 > >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
-> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · pops all types · replace Immune Bloon Properties yes · use Tower Range yes
 > >   - **ActivateVisibilitySupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
 > > - **Ability (Mega Mine)** cooldown 50s
 > >   - **PlaceProjectileAt** placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
@@ -1017,7 +1038,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **Projectile (MegaMineSeeking)** max pierce 1 · pierce 1
 > >           - **Splits into** fraction 1
 > >             - **Projectile (MegaMineExplosion)** pierce 100
-> >               - **Damage** damage 4000
+> >               - **Damage** damage 4000 · pops all types
 > >               - **Lifetime** rounds 1 · lasts 0.1s
 > >               - **Slow** layers ∞ · lasts 5s
 > >               - **CollideExtraPierceReduction** bloon Tag Moabs · extra Amount 1
@@ -1056,10 +1077,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
 > >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
 > >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
-> >               - **Damage** damage 22
+> >               - **Damage** damage 22 · pops all types
 > >               - **Splits into** fraction 1
 > >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
-> >                   - **Damage** damage 22
+> >                   - **Damage** damage 22 · pops all types
 > >                   - **Lifetime** rounds 1 · lasts 0.1s
 > >                   - **RemoveBloonModifiers** cleanse Camo yes · bloon Tag Exclude List false
 > >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
@@ -1073,7 +1094,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Naval Tactics)** cooldown 50s
 > >   - **ActivateRateSupportZone** rate Modifier 0.5 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
 > >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
-> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · pops all types · replace Immune Bloon Properties yes · use Tower Range yes
 > >   - **ActivateVisibilitySupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
 > > - **Ability (Mega Mine)** cooldown 40s
 > >   - **PlaceProjectileAt** placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
@@ -1085,7 +1106,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **Projectile (MegaMineSeeking)** max pierce 1 · pierce 1
 > >           - **Splits into** fraction 1
 > >             - **Projectile (MegaMineExplosion)** pierce 100
-> >               - **Damage** damage 4000
+> >               - **Damage** damage 4000 · pops all types
 > >               - **Lifetime** rounds 1 · lasts 0.1s
 > >               - **Slow** layers ∞ · lasts 5s
 > >               - **CollideExtraPierceReduction** bloon Tag Moabs · extra Amount 1
@@ -1127,10 +1148,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
 > >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
 > >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
-> >               - **Damage** damage 22
+> >               - **Damage** damage 22 · pops all types
 > >               - **Splits into** fraction 1
 > >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
-> >                   - **Damage** damage 22
+> >                   - **Damage** damage 22 · pops all types
 > >                   - **Lifetime** rounds 1 · lasts 0.1s
 > >                   - **RemoveBloonModifiers** cleanse Camo yes · bloon Tag Exclude List false
 > >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
@@ -1144,7 +1165,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Naval Tactics)** cooldown 50s
 > >   - **ActivateRateSupportZone** range 2000 · rate Modifier 0.5 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s
 > >   - **ActivatePierceSupportZone** range 2000 · pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s
-> >   - **ActivateTowerDamageSupportZone** range 2000 · damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · replace Immune Bloon Properties yes
+> >   - **ActivateTowerDamageSupportZone** range 2000 · damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · pops all types · replace Immune Bloon Properties yes
 > >   - **ActivateVisibilitySupportZone** range 2000 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s
 > > - **Ability (Mega Mine)** cooldown 40s
 > >   - **PlaceProjectileAt** placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
@@ -1156,7 +1177,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **Projectile (MegaMineSeeking)** max pierce 1 · pierce 1
 > >           - **Splits into** fraction 1
 > >             - **Projectile (MegaMineExplosion)** pierce 100
-> >               - **Damage** damage 4000
+> >               - **Damage** damage 4000 · pops all types
 > >               - **Lifetime** rounds 1 · lasts 0.1s
 > >               - **Slow** layers ∞ · lasts 5s
 > >               - **CollideExtraPierceReduction** bloon Tag Moabs · extra Amount 1
@@ -1168,6 +1189,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **BrickellFreezeMinesAbilityBuff** multiplier 0.2 · projectile Speed Multiplier 2 · lasts 15s
 
 > [!info]- Level 20 · 304,329 XP
+> ![[BTD6 Admiral Brickell L20.png|100]]
 > *Mega Mine does massively increased damage and longer stun.*
 > XP for this level 24,624 · total 304,329
 >
@@ -1196,10 +1218,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
 > >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
 > >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
-> >               - **Damage** damage 22
+> >               - **Damage** damage 22 · pops all types
 > >               - **Splits into** fraction 1
 > >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
-> >                   - **Damage** damage 22
+> >                   - **Damage** damage 22 · pops all types
 > >                   - **Lifetime** rounds 1 · lasts 0.1s
 > >                   - **RemoveBloonModifiers** cleanse Camo yes · bloon Tag Exclude List false
 > >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
@@ -1213,7 +1235,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Naval Tactics)** cooldown 50s
 > >   - **ActivateRateSupportZone** range 2000 · rate Modifier 0.5 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s
 > >   - **ActivatePierceSupportZone** range 2000 · pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s
-> >   - **ActivateTowerDamageSupportZone** range 2000 · damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · replace Immune Bloon Properties yes
+> >   - **ActivateTowerDamageSupportZone** range 2000 · damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · pops all types · replace Immune Bloon Properties yes
 > >   - **ActivateVisibilitySupportZone** range 2000 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s
 > > - **Ability (Mega Mine)** cooldown 40s
 > >   - **PlaceProjectileAt** placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
@@ -1225,7 +1247,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **Projectile (MegaMineSeeking)** max pierce 1 · pierce 1
 > >           - **Splits into** fraction 1
 > >             - **Projectile (MegaMineExplosion)** pierce 150
-> >               - **Damage** damage 11,000
+> >               - **Damage** damage 11,000 · pops all types
 > >               - **Lifetime** rounds 1 · lasts 0.1s
 > >               - **Slow** layers ∞ · lasts 10s
 > >               - **CollideExtraPierceReduction** bloon Tag Moabs · extra Amount 1

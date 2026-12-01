@@ -26,6 +26,18 @@ role: "Swordmaster"
 ![[BTD6 Sauda.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | From level | Help from others |
+|---|---|---|---|
+| **Lead** | ✗ | level 3 | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✓ | — | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
 ## Stats by level
 
 Main attack only; open a level card below for everything. XP is the total from level 1, before Monkey Knowledge. Terms: [[Reading Stat Blocks]].
@@ -97,6 +109,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Bonus damage (Ceramic, Fortified, Moabs)** +1 damage vs Ceramic, Fortified, Moabs
 
 > [!info]- Level 3 · 913 XP
+> ![[BTD6 Sauda L3.png|100]]
 > *Leaping Sword Attack: Sauda's dramatic Lead popping leap attack slams down on her targeted Bloons.*
 > XP for this level 656 · total 913
 >
@@ -104,12 +117,12 @@ Main attack only; open a level card below for everything. XP is the total from l
 > - new Ability (Leaping Sword Attack): cooldown 30s
 > - new LeapingSword: time Until Finish 1.5 · land Delay 0.5 · finishing Effect Delay 0.5
 > - new Projectile (Impact): pierce 30
-> - new Damage: damage 20
+> - new Damage: damage 20 · pops all types
 > - new Lifetime: lasts 0.1s
 > - new Bonus damage (Moabs): +60 damage vs Moabs
 > - new Projectile (DoT): pierce 5
 > - new Lifetime: rounds ∞ · use Round Time yes · lasts 6.5s
-> - new Damage: damage 2
+> - new Damage: damage 2 · pops all types
 > - new RefreshPierce: every 0.1
 > - new ClearHitBloons: every 0.2
 >
@@ -129,12 +142,12 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Leaping Sword Attack)** cooldown 30s
 > >   - **LeapingSword** time Until Finish 1.5 · land Delay 0.5 · finishing Effect Delay 0.5
 > >     - **Projectile (Impact)** pierce 30
-> >       - **Damage** damage 20
+> >       - **Damage** damage 20 · pops all types
 > >       - **Lifetime** lasts 0.1s
 > >       - **Bonus damage (Moabs)** +60 damage vs Moabs
 > >     - **Projectile (DoT)** pierce 5
 > >       - **Lifetime** rounds ∞ · use Round Time yes · lasts 6.5s
-> >       - **Damage** damage 2
+> >       - **Damage** damage 2 · pops all types
 > >       - **RefreshPierce** every 0.1
 > >       - **ClearHitBloons** every 0.2
 
@@ -163,12 +176,12 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Leaping Sword Attack)** cooldown 30s
 > >   - **LeapingSword** time Until Finish 1.5 · land Delay 0.5 · finishing Effect Delay 0.5
 > >     - **Projectile (Impact)** pierce 30
-> >       - **Damage** damage 20
+> >       - **Damage** damage 20 · pops all types
 > >       - **Lifetime** lasts 0.1s
 > >       - **Bonus damage (Moabs)** +60 damage vs Moabs
 > >     - **Projectile (DoT)** pierce 5
 > >       - **Lifetime** rounds ∞ · use Round Time yes · lasts 7s
-> >       - **Damage** damage 2
+> >       - **Damage** damage 2 · pops all types
 > >       - **RefreshPierce** every 0.1
 > >       - **ClearHitBloons** every 0.2
 
@@ -196,12 +209,12 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Leaping Sword Attack)** cooldown 30s
 > >   - **LeapingSword** time Until Finish 1.5 · land Delay 0.5 · finishing Effect Delay 0.5
 > >     - **Projectile (Impact)** pierce 30
-> >       - **Damage** damage 20
+> >       - **Damage** damage 20 · pops all types
 > >       - **Lifetime** lasts 0.1s
 > >       - **Bonus damage (Moabs)** +60 damage vs Moabs
 > >     - **Projectile (DoT)** pierce 5
 > >       - **Lifetime** rounds ∞ · use Round Time yes · lasts 7.5s
-> >       - **Damage** damage 2
+> >       - **Damage** damage 2 · pops all types
 > >       - **RefreshPierce** every 0.1
 > >       - **ClearHitBloons** every 0.2
 
@@ -231,12 +244,12 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Leaping Sword Attack)** cooldown 30s
 > >   - **LeapingSword** time Until Finish 1.5 · land Delay 0.5 · finishing Effect Delay 0.5
 > >     - **Projectile (Impact)** pierce 30
-> >       - **Damage** damage 20
+> >       - **Damage** damage 20 · pops all types
 > >       - **Lifetime** lasts 0.1s
 > >       - **Bonus damage (Moabs)** +60 damage vs Moabs
 > >     - **Projectile (DoT)** pierce 5
 > >       - **Lifetime** rounds ∞ · use Round Time yes · lasts 8s
-> >       - **Damage** damage 2
+> >       - **Damage** damage 2 · pops all types
 > >       - **RefreshPierce** every 0.1
 > >       - **ClearHitBloons** every 0.2
 
@@ -268,13 +281,13 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Leaping Sword Attack)** cooldown 30s
 > >   - **LeapingSword** time Until Finish 1.5 · land Delay 0.5 · finishing Effect Delay 0.5
 > >     - **Projectile (Impact)** pierce 30
-> >       - **Damage** damage 20
+> >       - **Damage** damage 20 · pops all types
 > >       - **Lifetime** lasts 0.1s
 > >       - **Bonus damage (Moabs)** +60 damage vs Moabs
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 10 · lv7 Moab Bonus 20
 > >     - **Projectile (DoT)** pierce 5
 > >       - **Lifetime** rounds ∞ · use Round Time yes · lasts 8.5s
-> >       - **Damage** damage 2
+> >       - **Damage** damage 2 · pops all types
 > >       - **RefreshPierce** every 0.1
 > >       - **ClearHitBloons** every 0.2
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 2 · lv7 Moab Bonus 20
@@ -306,13 +319,13 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Leaping Sword Attack)** cooldown 30s
 > >   - **LeapingSword** time Until Finish 1.5 · land Delay 0.5 · finishing Effect Delay 0.5
 > >     - **Projectile (Impact)** pierce 30
-> >       - **Damage** damage 20
+> >       - **Damage** damage 20 · pops all types
 > >       - **Lifetime** lasts 0.1s
 > >       - **Bonus damage (Moabs)** +60 damage vs Moabs
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 10 · lv7 Moab Bonus 20
 > >     - **Projectile (DoT)** pierce 5
 > >       - **Lifetime** rounds ∞ · use Round Time yes · lasts 9s
-> >       - **Damage** damage 2
+> >       - **Damage** damage 2 · pops all types
 > >       - **RefreshPierce** every 0.1
 > >       - **ClearHitBloons** every 0.2
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 2 · lv7 Moab Bonus 20
@@ -325,9 +338,9 @@ Main attack only; open a level card below for everything. XP is the total from l
 > - damage +1 (2→3)
 > - Bonus damage (Ceramic, Fortified, Moabs): +3 damage vs Ceramic, Fortified, Moabs (was +2)
 > - new Applies to bloon (BleedNonMoab): layers ∞ · lasts 4.05s
-> - new Damage over time: damage 1 · every 2
+> - new Damage over time: damage 1 · pops all types · every 2
 > - new Applies to bloon (BleedMoab): layers ∞ · lasts 4.05s
-> - new Damage over time: damage 19 · every 2
+> - new Damage over time: damage 19 · pops all types · every 2
 > - Lifetime: lifespan +0.5 (9→9.5)
 >
 > > [!abstract]- Full stats level 9
@@ -339,9 +352,9 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 2 · lv7 Moab Bonus 20
 > >     - **Bonus damage (Ceramic, Fortified, Moabs)** +3 damage vs Ceramic, Fortified, Moabs
 > >     - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 4.05s
-> >       - **Damage over time** damage 1 · every 2
+> >       - **Damage over time** damage 1 · pops all types · every 2
 > >     - **Applies to bloon (BleedMoab)** layers ∞ · lasts 4.05s
-> >       - **Damage over time** damage 19 · every 2
+> >       - **Damage over time** damage 19 · pops all types · every 2
 > > - **Attack** camo ✓
 > >   - **Weapon** cooldown 0.27s
 > >     - **Projectile (BaseProjectile)** pierce 6
@@ -350,24 +363,25 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 2 · lv7 Moab Bonus 20
 > >       - **Bonus damage (Ceramic, Fortified, Moabs)** +3 damage vs Ceramic, Fortified, Moabs
 > >       - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 4.05s
-> >         - **Damage over time** damage 1 · every 2
+> >         - **Damage over time** damage 1 · pops all types · every 2
 > >       - **Applies to bloon (BleedMoab)** layers ∞ · lasts 4.05s
-> >         - **Damage over time** damage 19 · every 2
+> >         - **Damage over time** damage 19 · pops all types · every 2
 > > - **Ability (Leaping Sword Attack)** cooldown 30s
 > >   - **LeapingSword** time Until Finish 1.5 · land Delay 0.5 · finishing Effect Delay 0.5
 > >     - **Projectile (Impact)** pierce 30
-> >       - **Damage** damage 20
+> >       - **Damage** damage 20 · pops all types
 > >       - **Lifetime** lasts 0.1s
 > >       - **Bonus damage (Moabs)** +60 damage vs Moabs
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 10 · lv7 Moab Bonus 20
 > >     - **Projectile (DoT)** pierce 5
 > >       - **Lifetime** rounds ∞ · use Round Time yes · lasts 9.5s
-> >       - **Damage** damage 2
+> >       - **Damage** damage 2 · pops all types
 > >       - **RefreshPierce** every 0.1
 > >       - **ClearHitBloons** every 0.2
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 2 · lv7 Moab Bonus 20
 
 > [!info]- Level 10 · 61,677 XP
+> ![[BTD6 Sauda L10.png|100]]
 > *Sword Charge: Sauda slides along the whole track, devastating Bloons as she goes.*
 > XP for this level 19,409 · total 61,677
 >
@@ -376,7 +390,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > - new Ability (Sword Charge): cooldown 45s
 > - new SwordCharge: initial Delay 0.5 · end Delay 0.5 · iterations 1 · charge Effect Destroy Delay 0.5
 > - new Projectile (SwordChargeProjectile): pierce 400
-> - new Damage: damage 30
+> - new Damage: damage 30 · pops all types
 > - new Lifetime: rounds ∞ · lasts ∞s
 > - new TravelAlongPath: reverse yes · speed 500 · lasts 2e+04s · rotation Lerp 0.15
 > - new SaudaAfflictionDamageModifier: lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 15 · lv7 Moab Bonus 30
@@ -390,9 +404,9 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 2 · lv7 Moab Bonus 20
 > >     - **Bonus damage (Ceramic, Fortified, Moabs)** +3 damage vs Ceramic, Fortified, Moabs
 > >     - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 4.05s
-> >       - **Damage over time** damage 1 · every 2
+> >       - **Damage over time** damage 1 · pops all types · every 2
 > >     - **Applies to bloon (BleedMoab)** layers ∞ · lasts 4.05s
-> >       - **Damage over time** damage 19 · every 2
+> >       - **Damage over time** damage 19 · pops all types · every 2
 > > - **Attack** camo ✓
 > >   - **Weapon** cooldown 0.27s
 > >     - **Projectile (BaseProjectile)** pierce 6
@@ -401,26 +415,26 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 2 · lv7 Moab Bonus 20
 > >       - **Bonus damage (Ceramic, Fortified, Moabs)** +3 damage vs Ceramic, Fortified, Moabs
 > >       - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 4.05s
-> >         - **Damage over time** damage 1 · every 2
+> >         - **Damage over time** damage 1 · pops all types · every 2
 > >       - **Applies to bloon (BleedMoab)** layers ∞ · lasts 4.05s
-> >         - **Damage over time** damage 19 · every 2
+> >         - **Damage over time** damage 19 · pops all types · every 2
 > > - **Ability (Leaping Sword Attack)** cooldown 30s
 > >   - **LeapingSword** time Until Finish 1.5 · land Delay 0.5 · finishing Effect Delay 0.5
 > >     - **Projectile (Impact)** pierce 30
-> >       - **Damage** damage 20
+> >       - **Damage** damage 20 · pops all types
 > >       - **Lifetime** lasts 0.1s
 > >       - **Bonus damage (Moabs)** +60 damage vs Moabs
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 10 · lv7 Moab Bonus 20
 > >     - **Projectile (DoT)** pierce 5
 > >       - **Lifetime** rounds ∞ · use Round Time yes · lasts 10s
-> >       - **Damage** damage 2
+> >       - **Damage** damage 2 · pops all types
 > >       - **RefreshPierce** every 0.1
 > >       - **ClearHitBloons** every 0.2
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 2 · lv7 Moab Bonus 20
 > > - **Ability (Sword Charge)** cooldown 45s
 > >   - **SwordCharge** initial Delay 0.5 · end Delay 0.5 · iterations 1 · charge Effect Destroy Delay 0.5
 > >     - **Projectile (SwordChargeProjectile)** pierce 400
-> >       - **Damage** damage 30
+> >       - **Damage** damage 30 · pops all types
 > >       - **Lifetime** rounds ∞ · lasts ∞s
 > >       - **TravelAlongPath** reverse yes · speed 500 · lasts 2e+04s · rotation Lerp 0.15
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 15 · lv7 Moab Bonus 30
@@ -449,9 +463,9 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 2 · lv7 Moab Bonus 20 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 2 · lv11 Moab Bonus 10
 > >     - **Bonus damage (Ceramic, Fortified, Moabs)** +3 damage vs Ceramic, Fortified, Moabs
 > >     - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 4.05s
-> >       - **Damage over time** damage 1 · every 2
+> >       - **Damage over time** damage 1 · pops all types · every 2
 > >     - **Applies to bloon (BleedMoab)** layers ∞ · lasts 4.05s
-> >       - **Damage over time** damage 19 · every 2
+> >       - **Damage over time** damage 19 · pops all types · every 2
 > > - **Attack** camo ✓
 > >   - **Weapon** cooldown 0.27s
 > >     - **Projectile (BaseProjectile)** pierce 6
@@ -460,26 +474,26 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 2 · lv7 Moab Bonus 20 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 2 · lv11 Moab Bonus 10
 > >       - **Bonus damage (Ceramic, Fortified, Moabs)** +3 damage vs Ceramic, Fortified, Moabs
 > >       - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 4.05s
-> >         - **Damage over time** damage 1 · every 2
+> >         - **Damage over time** damage 1 · pops all types · every 2
 > >       - **Applies to bloon (BleedMoab)** layers ∞ · lasts 4.05s
-> >         - **Damage over time** damage 19 · every 2
+> >         - **Damage over time** damage 19 · pops all types · every 2
 > > - **Ability (Leaping Sword Attack)** cooldown 30s
 > >   - **LeapingSword** time Until Finish 1.5 · land Delay 0.5 · finishing Effect Delay 0.5
 > >     - **Projectile (Impact)** pierce 30
-> >       - **Damage** damage 20
+> >       - **Damage** damage 20 · pops all types
 > >       - **Lifetime** lasts 0.1s
 > >       - **Bonus damage (Moabs)** +60 damage vs Moabs
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 10 · lv7 Moab Bonus 20 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 10 · lv11 Moab Bonus 20
 > >     - **Projectile (DoT)** pierce 5
 > >       - **Lifetime** rounds ∞ · use Round Time yes · lasts 10.5s
-> >       - **Damage** damage 2
+> >       - **Damage** damage 2 · pops all types
 > >       - **RefreshPierce** every 0.1
 > >       - **ClearHitBloons** every 0.2
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 2 · lv7 Moab Bonus 20 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 2 · lv11 Moab Bonus 20
 > > - **Ability (Sword Charge)** cooldown 45s
 > >   - **SwordCharge** initial Delay 0.5 · end Delay 0.5 · iterations 1 · charge Effect Destroy Delay 0.5
 > >     - **Projectile (SwordChargeProjectile)** pierce 400
-> >       - **Damage** damage 30
+> >       - **Damage** damage 30 · pops all types
 > >       - **Lifetime** rounds ∞ · lasts ∞s
 > >       - **TravelAlongPath** reverse yes · speed 500 · lasts 2e+04s · rotation Lerp 0.15
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 15 · lv7 Moab Bonus 30 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 15 · lv11 Moab Bonus 30
@@ -512,9 +526,9 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 2 · lv7 Moab Bonus 20 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 2 · lv11 Moab Bonus 10
 > >     - **Bonus damage (Ceramic, Fortified, Moabs)** +3 damage vs Ceramic, Fortified, Moabs
 > >     - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 4.05s
-> >       - **Damage over time** damage 1 · every 2
+> >       - **Damage over time** damage 1 · pops all types · every 2
 > >     - **Applies to bloon (BleedMoab)** layers ∞ · lasts 4.05s
-> >       - **Damage over time** damage 19 · every 2
+> >       - **Damage over time** damage 19 · pops all types · every 2
 > > - **Attack** camo ✓
 > >   - **Weapon** cooldown 0.27s
 > >     - **Projectile (BaseProjectile)** pierce 6
@@ -523,26 +537,26 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 2 · lv7 Moab Bonus 20 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 2 · lv11 Moab Bonus 10
 > >       - **Bonus damage (Ceramic, Fortified, Moabs)** +3 damage vs Ceramic, Fortified, Moabs
 > >       - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 4.05s
-> >         - **Damage over time** damage 1 · every 2
+> >         - **Damage over time** damage 1 · pops all types · every 2
 > >       - **Applies to bloon (BleedMoab)** layers ∞ · lasts 4.05s
-> >         - **Damage over time** damage 19 · every 2
+> >         - **Damage over time** damage 19 · pops all types · every 2
 > > - **Ability (Leaping Sword Attack)** cooldown 30s
 > >   - **LeapingSword** time Until Finish 1.5 · land Delay 0.5 · finishing Effect Delay 0.5
 > >     - **Projectile (Impact)** pierce 50
-> >       - **Damage** damage 40
+> >       - **Damage** damage 40 · pops all types
 > >       - **Lifetime** lasts 0.1s
 > >       - **Bonus damage (Moabs)** +140 damage vs Moabs
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 20 · lv7 Moab Bonus 40 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 20 · lv11 Moab Bonus 40
 > >     - **Projectile (DoT)** pierce 5
 > >       - **Lifetime** rounds ∞ · use Round Time yes · lasts 11s
-> >       - **Damage** damage 3
+> >       - **Damage** damage 3 · pops all types
 > >       - **RefreshPierce** every 0.1
 > >       - **ClearHitBloons** every 0.2
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 3 · lv7 Moab Bonus 25 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 3 · lv11 Moab Bonus 25
 > > - **Ability (Sword Charge)** cooldown 45s
 > >   - **SwordCharge** initial Delay 0.5 · end Delay 0.5 · iterations 1 · charge Effect Destroy Delay 0.5
 > >     - **Projectile (SwordChargeProjectile)** pierce 400
-> >       - **Damage** damage 30
+> >       - **Damage** damage 30 · pops all types
 > >       - **Lifetime** rounds ∞ · lasts ∞s
 > >       - **TravelAlongPath** reverse yes · speed 500 · lasts 2e+04s · rotation Lerp 0.15
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 15 · lv7 Moab Bonus 30 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 15 · lv11 Moab Bonus 30
@@ -552,7 +566,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > XP for this level 23,726 · total 129,265
 >
 > **Changes**
-> - ~~can't damage Lead~~
+> - now pops all types
 > - SaudaAfflictionDamageModifier: lv7 Non Moab Bonus +1 (2→3)
 > - SaudaAfflictionDamageModifier: lv7 Moab Bonus +1 (20→21)
 > - Lifetime: lifespan +0.5 (11→11.5)
@@ -561,42 +575,42 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Tower** range 26
 > > - **LinkProjectileRadiusToTowerRange** base Tower Range 26 · projectile Radius Offset -6.5 · display Radius 25
 > >   - **Projectile (BaseProjectile)** pierce 6
-> >     - **Damage** damage 3
+> >     - **Damage** damage 3 · pops all types
 > >     - **Lifetime** lasts 0.05s
 > >     - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 3 · lv7 Moab Bonus 21 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 2 · lv11 Moab Bonus 10
 > >     - **Bonus damage (Ceramic, Fortified, Moabs)** +3 damage vs Ceramic, Fortified, Moabs
 > >     - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 4.05s
-> >       - **Damage over time** damage 1 · every 2
+> >       - **Damage over time** damage 1 · pops all types · every 2
 > >     - **Applies to bloon (BleedMoab)** layers ∞ · lasts 4.05s
-> >       - **Damage over time** damage 19 · every 2
+> >       - **Damage over time** damage 19 · pops all types · every 2
 > > - **Attack** camo ✓
 > >   - **Weapon** cooldown 0.27s
 > >     - **Projectile (BaseProjectile)** pierce 6
-> >       - **Damage** damage 3
+> >       - **Damage** damage 3 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 3 · lv7 Moab Bonus 21 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 2 · lv11 Moab Bonus 10
 > >       - **Bonus damage (Ceramic, Fortified, Moabs)** +3 damage vs Ceramic, Fortified, Moabs
 > >       - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 4.05s
-> >         - **Damage over time** damage 1 · every 2
+> >         - **Damage over time** damage 1 · pops all types · every 2
 > >       - **Applies to bloon (BleedMoab)** layers ∞ · lasts 4.05s
-> >         - **Damage over time** damage 19 · every 2
+> >         - **Damage over time** damage 19 · pops all types · every 2
 > > - **Ability (Leaping Sword Attack)** cooldown 30s
 > >   - **LeapingSword** time Until Finish 1.5 · land Delay 0.5 · finishing Effect Delay 0.5
 > >     - **Projectile (Impact)** pierce 50
-> >       - **Damage** damage 40
+> >       - **Damage** damage 40 · pops all types
 > >       - **Lifetime** lasts 0.1s
 > >       - **Bonus damage (Moabs)** +140 damage vs Moabs
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 20 · lv7 Moab Bonus 40 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 20 · lv11 Moab Bonus 40
 > >     - **Projectile (DoT)** pierce 5
 > >       - **Lifetime** rounds ∞ · use Round Time yes · lasts 11.5s
-> >       - **Damage** damage 3
+> >       - **Damage** damage 3 · pops all types
 > >       - **RefreshPierce** every 0.1
 > >       - **ClearHitBloons** every 0.2
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 3 · lv7 Moab Bonus 25 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 3 · lv11 Moab Bonus 25
 > > - **Ability (Sword Charge)** cooldown 45s
 > >   - **SwordCharge** initial Delay 0.5 · end Delay 0.5 · iterations 1 · charge Effect Destroy Delay 0.5
 > >     - **Projectile (SwordChargeProjectile)** pierce 400
-> >       - **Damage** damage 30
+> >       - **Damage** damage 30 · pops all types
 > >       - **Lifetime** rounds ∞ · lasts ∞s
 > >       - **TravelAlongPath** reverse yes · speed 500 · lasts 2e+04s · rotation Lerp 0.15
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 15 · lv7 Moab Bonus 30 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 15 · lv11 Moab Bonus 30
@@ -614,42 +628,42 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Tower** range 26
 > > - **LinkProjectileRadiusToTowerRange** base Tower Range 26 · projectile Radius Offset -6.5 · display Radius 25
 > >   - **Projectile (BaseProjectile)** pierce 6
-> >     - **Damage** damage 3
+> >     - **Damage** damage 3 · pops all types
 > >     - **Lifetime** lasts 0.05s
 > >     - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 3 · lv7 Moab Bonus 21 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 2 · lv11 Moab Bonus 10
 > >     - **Bonus damage (Ceramic, Fortified, Moabs)** +3 damage vs Ceramic, Fortified, Moabs
 > >     - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 4.05s
-> >       - **Damage over time** damage 1 · every 2
+> >       - **Damage over time** damage 1 · pops all types · every 2
 > >     - **Applies to bloon (BleedMoab)** layers ∞ · lasts 4.05s
-> >       - **Damage over time** damage 19 · every 2
+> >       - **Damage over time** damage 19 · pops all types · every 2
 > > - **Attack** camo ✓
 > >   - **Weapon** cooldown 0.18s
 > >     - **Projectile (BaseProjectile)** pierce 6
-> >       - **Damage** damage 3
+> >       - **Damage** damage 3 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 3 · lv7 Moab Bonus 21 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 2 · lv11 Moab Bonus 10
 > >       - **Bonus damage (Ceramic, Fortified, Moabs)** +3 damage vs Ceramic, Fortified, Moabs
 > >       - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 4.05s
-> >         - **Damage over time** damage 1 · every 2
+> >         - **Damage over time** damage 1 · pops all types · every 2
 > >       - **Applies to bloon (BleedMoab)** layers ∞ · lasts 4.05s
-> >         - **Damage over time** damage 19 · every 2
+> >         - **Damage over time** damage 19 · pops all types · every 2
 > > - **Ability (Leaping Sword Attack)** cooldown 30s
 > >   - **LeapingSword** time Until Finish 1.5 · land Delay 0.5 · finishing Effect Delay 0.5
 > >     - **Projectile (Impact)** pierce 50
-> >       - **Damage** damage 40
+> >       - **Damage** damage 40 · pops all types
 > >       - **Lifetime** lasts 0.1s
 > >       - **Bonus damage (Moabs)** +140 damage vs Moabs
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 20 · lv7 Moab Bonus 40 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 20 · lv11 Moab Bonus 40
 > >     - **Projectile (DoT)** pierce 5
 > >       - **Lifetime** rounds ∞ · use Round Time yes · lasts 12s
-> >       - **Damage** damage 3
+> >       - **Damage** damage 3 · pops all types
 > >       - **RefreshPierce** every 0.1
 > >       - **ClearHitBloons** every 0.2
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 3 · lv7 Moab Bonus 25 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 3 · lv11 Moab Bonus 25
 > > - **Ability (Sword Charge)** cooldown 45s
 > >   - **SwordCharge** initial Delay 0.5 · end Delay 0.5 · iterations 2 · charge Effect Destroy Delay 0.5
 > >     - **Projectile (SwordChargeProjectile)** pierce 400
-> >       - **Damage** damage 30
+> >       - **Damage** damage 30 · pops all types
 > >       - **Lifetime** rounds ∞ · lasts ∞s
 > >       - **TravelAlongPath** reverse yes · speed 500 · lasts 2e+04s · rotation Lerp 0.15
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 15 · lv7 Moab Bonus 30 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 15 · lv11 Moab Bonus 30
@@ -679,42 +693,42 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Tower** range 29
 > > - **LinkProjectileRadiusToTowerRange** base Tower Range 29 · projectile Radius Offset -6.5 · display Radius 25
 > >   - **Projectile (BaseProjectile)** pierce 8
-> >     - **Damage** damage 3
+> >     - **Damage** damage 3 · pops all types
 > >     - **Lifetime** lasts 0.05s
 > >     - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 3 · lv7 Moab Bonus 21 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 2 · lv11 Moab Bonus 10
 > >     - **Bonus damage (Ceramic, Fortified, Moabs)** +3 damage vs Ceramic, Fortified, Moabs
 > >     - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 4.05s
-> >       - **Damage over time** damage 1 · every 2
+> >       - **Damage over time** damage 1 · pops all types · every 2
 > >     - **Applies to bloon (BleedMoab)** layers ∞ · lasts 4.05s
-> >       - **Damage over time** damage 19 · every 2
+> >       - **Damage over time** damage 19 · pops all types · every 2
 > > - **Attack** camo ✓
 > >   - **Weapon** cooldown 0.18s
 > >     - **Projectile (BaseProjectile)** pierce 8
-> >       - **Damage** damage 3
+> >       - **Damage** damage 3 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 3 · lv7 Moab Bonus 21 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 2 · lv11 Moab Bonus 10
 > >       - **Bonus damage (Ceramic, Fortified, Moabs)** +3 damage vs Ceramic, Fortified, Moabs
 > >       - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 4.05s
-> >         - **Damage over time** damage 1 · every 2
+> >         - **Damage over time** damage 1 · pops all types · every 2
 > >       - **Applies to bloon (BleedMoab)** layers ∞ · lasts 4.05s
-> >         - **Damage over time** damage 19 · every 2
+> >         - **Damage over time** damage 19 · pops all types · every 2
 > > - **Ability (Leaping Sword Attack)** cooldown 30s
 > >   - **LeapingSword** time Until Finish 1.5 · land Delay 0.5 · finishing Effect Delay 0.5
 > >     - **Projectile (Impact)** pierce 50
-> >       - **Damage** damage 80
+> >       - **Damage** damage 80 · pops all types
 > >       - **Lifetime** lasts 0.1s
 > >       - **Bonus damage (Moabs)** +140 damage vs Moabs
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 40 · lv7 Moab Bonus 80 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 40 · lv11 Moab Bonus 80
 > >     - **Projectile (DoT)** pierce 5
 > >       - **Lifetime** rounds ∞ · use Round Time yes · lasts 12.5s
-> >       - **Damage** damage 4
+> >       - **Damage** damage 4 · pops all types
 > >       - **RefreshPierce** every 0.1
 > >       - **ClearHitBloons** every 0.2
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 4 · lv7 Moab Bonus 30 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 4 · lv11 Moab Bonus 30
 > > - **Ability (Sword Charge)** cooldown 45s
 > >   - **SwordCharge** initial Delay 0.5 · end Delay 0.5 · iterations 2 · charge Effect Destroy Delay 0.5
 > >     - **Projectile (SwordChargeProjectile)** pierce 400
-> >       - **Damage** damage 30
+> >       - **Damage** damage 30 · pops all types
 > >       - **Lifetime** rounds ∞ · lasts ∞s
 > >       - **TravelAlongPath** reverse yes · speed 500 · lasts 2e+04s · rotation Lerp 0.15
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 15 · lv7 Moab Bonus 30 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 15 · lv11 Moab Bonus 30
@@ -735,42 +749,42 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Tower** range 29
 > > - **LinkProjectileRadiusToTowerRange** base Tower Range 29 · projectile Radius Offset -6.5 · display Radius 25
 > >   - **Projectile (BaseProjectile)** pierce 8
-> >     - **Damage** damage 3
+> >     - **Damage** damage 3 · pops all types
 > >     - **Lifetime** lasts 0.05s
 > >     - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 3 · lv7 Moab Bonus 21 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 2 · lv11 Moab Bonus 10
 > >     - **Bonus damage (Ceramic, Fortified, Moabs)** +3 damage vs Ceramic, Fortified, Moabs
 > >     - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 4.05s
-> >       - **Damage over time** damage 1 · every 2
+> >       - **Damage over time** damage 1 · pops all types · every 2
 > >     - **Applies to bloon (BleedMoab)** layers ∞ · lasts 4.05s
-> >       - **Damage over time** damage 19 · every 2
+> >       - **Damage over time** damage 19 · pops all types · every 2
 > > - **Attack** camo ✓
 > >   - **Weapon** cooldown 0.18s
 > >     - **Projectile (BaseProjectile)** pierce 8
-> >       - **Damage** damage 3
+> >       - **Damage** damage 3 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 3 · lv7 Moab Bonus 21 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 2 · lv11 Moab Bonus 10
 > >       - **Bonus damage (Ceramic, Fortified, Moabs)** +3 damage vs Ceramic, Fortified, Moabs
 > >       - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 4.05s
-> >         - **Damage over time** damage 1 · every 2
+> >         - **Damage over time** damage 1 · pops all types · every 2
 > >       - **Applies to bloon (BleedMoab)** layers ∞ · lasts 4.05s
-> >         - **Damage over time** damage 19 · every 2
+> >         - **Damage over time** damage 19 · pops all types · every 2
 > > - **Ability (Leaping Sword Attack)** cooldown 30s
 > >   - **LeapingSword** time Until Finish 1.5 · land Delay 0.5 · finishing Effect Delay 0.5
 > >     - **Projectile (Impact)** pierce 50
-> >       - **Damage** damage 80
+> >       - **Damage** damage 80 · pops all types
 > >       - **Lifetime** lasts 0.1s
 > >       - **Bonus damage (Moabs)** +140 damage vs Moabs
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 40 · lv7 Moab Bonus 80 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 40 · lv11 Moab Bonus 80
 > >     - **Projectile (DoT)** pierce 5
 > >       - **Lifetime** rounds ∞ · use Round Time yes · lasts 13s
-> >       - **Damage** damage 4
+> >       - **Damage** damage 4 · pops all types
 > >       - **RefreshPierce** every 0.1
 > >       - **ClearHitBloons** every 0.2
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 4 · lv7 Moab Bonus 30 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 4 · lv11 Moab Bonus 30
 > > - **Ability (Sword Charge)** cooldown 45s
 > >   - **SwordCharge** initial Delay 0.5 · end Delay 0.5 · iterations 2 · charge Effect Destroy Delay 0.5
 > >     - **Projectile (SwordChargeProjectile)** pierce 400
-> >       - **Damage** damage 60
+> >       - **Damage** damage 60 · pops all types
 > >       - **Lifetime** rounds ∞ · lasts ∞s
 > >       - **TravelAlongPath** reverse yes · speed 500 · lasts 2e+04s · rotation Lerp 0.15
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 30 · lv7 Moab Bonus 60 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 30 · lv11 Moab Bonus 60
@@ -796,42 +810,42 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Tower** range 29
 > > - **LinkProjectileRadiusToTowerRange** base Tower Range 29 · projectile Radius Offset -6.5 · display Radius 25
 > >   - **Projectile (BaseProjectile)** pierce 8
-> >     - **Damage** damage 4
+> >     - **Damage** damage 4 · pops all types
 > >     - **Lifetime** lasts 0.05s
 > >     - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 4 · lv7 Moab Bonus 22 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 3 · lv11 Moab Bonus 11
 > >     - **Bonus damage (Ceramic, Fortified, Moabs)** +4 damage vs Ceramic, Fortified, Moabs
 > >     - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 6s
-> >       - **Damage over time** damage 10 · every 2
+> >       - **Damage over time** damage 10 · pops all types · every 2
 > >     - **Applies to bloon (BleedMoab)** layers ∞ · lasts 6s
-> >       - **Damage over time** damage 40 · every 2
+> >       - **Damage over time** damage 40 · pops all types · every 2
 > > - **Attack** camo ✓
 > >   - **Weapon** cooldown 0.18s
 > >     - **Projectile (BaseProjectile)** pierce 8
-> >       - **Damage** damage 4
+> >       - **Damage** damage 4 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 4 · lv7 Moab Bonus 22 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 3 · lv11 Moab Bonus 11
 > >       - **Bonus damage (Ceramic, Fortified, Moabs)** +4 damage vs Ceramic, Fortified, Moabs
 > >       - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 6s
-> >         - **Damage over time** damage 10 · every 2
+> >         - **Damage over time** damage 10 · pops all types · every 2
 > >       - **Applies to bloon (BleedMoab)** layers ∞ · lasts 6s
-> >         - **Damage over time** damage 40 · every 2
+> >         - **Damage over time** damage 40 · pops all types · every 2
 > > - **Ability (Leaping Sword Attack)** cooldown 30s
 > >   - **LeapingSword** time Until Finish 1.5 · land Delay 0.5 · finishing Effect Delay 0.5
 > >     - **Projectile (Impact)** pierce 50
-> >       - **Damage** damage 80
+> >       - **Damage** damage 80 · pops all types
 > >       - **Lifetime** lasts 0.1s
 > >       - **Bonus damage (Moabs)** +140 damage vs Moabs
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 40 · lv7 Moab Bonus 80 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 40 · lv11 Moab Bonus 80
 > >     - **Projectile (DoT)** pierce 5
 > >       - **Lifetime** rounds ∞ · use Round Time yes · lasts 13.5s
-> >       - **Damage** damage 4
+> >       - **Damage** damage 4 · pops all types
 > >       - **RefreshPierce** every 0.1
 > >       - **ClearHitBloons** every 0.2
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 4 · lv7 Moab Bonus 30 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 4 · lv11 Moab Bonus 30
 > > - **Ability (Sword Charge)** cooldown 45s
 > >   - **SwordCharge** initial Delay 0.5 · end Delay 0.5 · iterations 2 · charge Effect Destroy Delay 0.5
 > >     - **Projectile (SwordChargeProjectile)** pierce 400
-> >       - **Damage** damage 60
+> >       - **Damage** damage 60 · pops all types
 > >       - **Lifetime** rounds ∞ · lasts ∞s
 > >       - **TravelAlongPath** reverse yes · speed 500 · lasts 2e+04s · rotation Lerp 0.15
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 30 · lv7 Moab Bonus 60 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 30 · lv11 Moab Bonus 60
@@ -848,42 +862,42 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Tower** range 29
 > > - **LinkProjectileRadiusToTowerRange** base Tower Range 29 · projectile Radius Offset -6.5 · display Radius 25
 > >   - **Projectile (BaseProjectile)** pierce 8
-> >     - **Damage** damage 4
+> >     - **Damage** damage 4 · pops all types
 > >     - **Lifetime** lasts 0.05s
 > >     - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 4 · lv7 Moab Bonus 22 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 3 · lv11 Moab Bonus 11
 > >     - **Bonus damage (Ceramic, Fortified, Moabs)** +4 damage vs Ceramic, Fortified, Moabs
 > >     - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 6s
-> >       - **Damage over time** damage 10 · every 2
+> >       - **Damage over time** damage 10 · pops all types · every 2
 > >     - **Applies to bloon (BleedMoab)** layers ∞ · lasts 6s
-> >       - **Damage over time** damage 40 · every 2
+> >       - **Damage over time** damage 40 · pops all types · every 2
 > > - **Attack** camo ✓
 > >   - **Weapon** cooldown 0.1s
 > >     - **Projectile (BaseProjectile)** pierce 8
-> >       - **Damage** damage 4
+> >       - **Damage** damage 4 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 4 · lv7 Moab Bonus 22 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 3 · lv11 Moab Bonus 11
 > >       - **Bonus damage (Ceramic, Fortified, Moabs)** +4 damage vs Ceramic, Fortified, Moabs
 > >       - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 6s
-> >         - **Damage over time** damage 10 · every 2
+> >         - **Damage over time** damage 10 · pops all types · every 2
 > >       - **Applies to bloon (BleedMoab)** layers ∞ · lasts 6s
-> >         - **Damage over time** damage 40 · every 2
+> >         - **Damage over time** damage 40 · pops all types · every 2
 > > - **Ability (Leaping Sword Attack)** cooldown 30s
 > >   - **LeapingSword** time Until Finish 1.5 · land Delay 0.5 · finishing Effect Delay 0.5
 > >     - **Projectile (Impact)** pierce 50
-> >       - **Damage** damage 80
+> >       - **Damage** damage 80 · pops all types
 > >       - **Lifetime** lasts 0.1s
 > >       - **Bonus damage (Moabs)** +140 damage vs Moabs
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 40 · lv7 Moab Bonus 80 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 40 · lv11 Moab Bonus 80
 > >     - **Projectile (DoT)** pierce 5
 > >       - **Lifetime** rounds ∞ · use Round Time yes · lasts 14s
-> >       - **Damage** damage 4
+> >       - **Damage** damage 4 · pops all types
 > >       - **RefreshPierce** every 0.1
 > >       - **ClearHitBloons** every 0.2
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 4 · lv7 Moab Bonus 30 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 4 · lv11 Moab Bonus 30
 > > - **Ability (Sword Charge)** cooldown 45s
 > >   - **SwordCharge** initial Delay 0.5 · end Delay 0.5 · iterations 2 · charge Effect Destroy Delay 0.5
 > >     - **Projectile (SwordChargeProjectile)** pierce 400
-> >       - **Damage** damage 60
+> >       - **Damage** damage 60 · pops all types
 > >       - **Lifetime** rounds ∞ · lasts ∞s
 > >       - **TravelAlongPath** reverse yes · speed 500 · lasts 2e+04s · rotation Lerp 0.15
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 30 · lv7 Moab Bonus 60 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 30 · lv11 Moab Bonus 60
@@ -903,47 +917,48 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Tower** range 29
 > > - **LinkProjectileRadiusToTowerRange** base Tower Range 29 · projectile Radius Offset -6.5 · display Radius 25
 > >   - **Projectile (BaseProjectile)** pierce 8
-> >     - **Damage** damage 4
+> >     - **Damage** damage 4 · pops all types
 > >     - **Lifetime** lasts 0.05s
 > >     - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 4 · lv7 Moab Bonus 22 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 3 · lv11 Moab Bonus 11 · lv19 Bloon Tags Grow, Fortified, Camo · lv19 Bloon Tags List Grow, Fortified, Camo · lv19 Non Moab Bonus 2 · lv19 Moab Bonus 10
 > >     - **Bonus damage (Ceramic, Fortified, Moabs)** +4 damage vs Ceramic, Fortified, Moabs
 > >     - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 6s
-> >       - **Damage over time** damage 10 · every 2
+> >       - **Damage over time** damage 10 · pops all types · every 2
 > >     - **Applies to bloon (BleedMoab)** layers ∞ · lasts 6s
-> >       - **Damage over time** damage 40 · every 2
+> >       - **Damage over time** damage 40 · pops all types · every 2
 > > - **Attack** camo ✓
 > >   - **Weapon** cooldown 0.1s
 > >     - **Projectile (BaseProjectile)** pierce 8
-> >       - **Damage** damage 4
+> >       - **Damage** damage 4 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 4 · lv7 Moab Bonus 22 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 3 · lv11 Moab Bonus 11 · lv19 Bloon Tags Grow, Fortified, Camo · lv19 Bloon Tags List Grow, Fortified, Camo · lv19 Non Moab Bonus 2 · lv19 Moab Bonus 10
 > >       - **Bonus damage (Ceramic, Fortified, Moabs)** +4 damage vs Ceramic, Fortified, Moabs
 > >       - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 6s
-> >         - **Damage over time** damage 10 · every 2
+> >         - **Damage over time** damage 10 · pops all types · every 2
 > >       - **Applies to bloon (BleedMoab)** layers ∞ · lasts 6s
-> >         - **Damage over time** damage 40 · every 2
+> >         - **Damage over time** damage 40 · pops all types · every 2
 > > - **Ability (Leaping Sword Attack)** cooldown 30s
 > >   - **LeapingSword** time Until Finish 1.5 · land Delay 0.5 · finishing Effect Delay 0.5
 > >     - **Projectile (Impact)** pierce 50
-> >       - **Damage** damage 80
+> >       - **Damage** damage 80 · pops all types
 > >       - **Lifetime** lasts 0.1s
 > >       - **Bonus damage (Moabs)** +140 damage vs Moabs
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 40 · lv7 Moab Bonus 80 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 40 · lv11 Moab Bonus 80 · lv19 Bloon Tags Grow, Fortified, Camo · lv19 Bloon Tags List Grow, Fortified, Camo · lv19 Non Moab Bonus 2 · lv19 Moab Bonus 10
 > >     - **Projectile (DoT)** pierce 5
 > >       - **Lifetime** rounds ∞ · use Round Time yes · lasts 14.5s
-> >       - **Damage** damage 4
+> >       - **Damage** damage 4 · pops all types
 > >       - **RefreshPierce** every 0.1
 > >       - **ClearHitBloons** every 0.2
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 4 · lv7 Moab Bonus 30 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 4 · lv11 Moab Bonus 30 · lv19 Bloon Tags Grow, Fortified, Camo · lv19 Bloon Tags List Grow, Fortified, Camo · lv19 Non Moab Bonus 2 · lv19 Moab Bonus 10
 > > - **Ability (Sword Charge)** cooldown 45s
 > >   - **SwordCharge** initial Delay 0.5 · end Delay 0.5 · iterations 2 · charge Effect Destroy Delay 0.5
 > >     - **Projectile (SwordChargeProjectile)** pierce 400
-> >       - **Damage** damage 60
+> >       - **Damage** damage 60 · pops all types
 > >       - **Lifetime** rounds ∞ · lasts ∞s
 > >       - **TravelAlongPath** reverse yes · speed 500 · lasts 2e+04s · rotation Lerp 0.15
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 30 · lv7 Moab Bonus 60 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 30 · lv11 Moab Bonus 60 · lv19 Bloon Tags Grow, Fortified, Camo · lv19 Bloon Tags List Grow, Fortified, Camo · lv19 Non Moab Bonus 2 · lv19 Moab Bonus 10
 
 > [!info]- Level 20 · 304,329 XP
+> ![[BTD6 Sauda L20.png|100]]
 > *More powerful Sword Charge sweeps all track paths three times! Leaping Sword power greatly increased.*
 > XP for this level 24,624 · total 304,329
 >
@@ -972,42 +987,42 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Tower** range 29
 > > - **LinkProjectileRadiusToTowerRange** base Tower Range 29 · projectile Radius Offset -6.5 · display Radius 25
 > >   - **Projectile (BaseProjectile)** pierce 8
-> >     - **Damage** damage 4
+> >     - **Damage** damage 4 · pops all types
 > >     - **Lifetime** lasts 0.05s
 > >     - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 4 · lv7 Moab Bonus 22 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 3 · lv11 Moab Bonus 11 · lv19 Bloon Tags Grow, Fortified, Camo · lv19 Bloon Tags List Grow, Fortified, Camo · lv19 Non Moab Bonus 2 · lv19 Moab Bonus 10
 > >     - **Bonus damage (Ceramic, Fortified, Moabs)** +4 damage vs Ceramic, Fortified, Moabs
 > >     - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 6s
-> >       - **Damage over time** damage 10 · every 2
+> >       - **Damage over time** damage 10 · pops all types · every 2
 > >     - **Applies to bloon (BleedMoab)** layers ∞ · lasts 6s
-> >       - **Damage over time** damage 40 · every 2
+> >       - **Damage over time** damage 40 · pops all types · every 2
 > > - **Attack** camo ✓
 > >   - **Weapon** cooldown 0.1s
 > >     - **Projectile (BaseProjectile)** pierce 8
-> >       - **Damage** damage 4
+> >       - **Damage** damage 4 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 4 · lv7 Moab Bonus 22 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 3 · lv11 Moab Bonus 11 · lv19 Bloon Tags Grow, Fortified, Camo · lv19 Bloon Tags List Grow, Fortified, Camo · lv19 Non Moab Bonus 2 · lv19 Moab Bonus 10
 > >       - **Bonus damage (Ceramic, Fortified, Moabs)** +4 damage vs Ceramic, Fortified, Moabs
 > >       - **Applies to bloon (BleedNonMoab)** layers ∞ · lasts 6s
-> >         - **Damage over time** damage 10 · every 2
+> >         - **Damage over time** damage 10 · pops all types · every 2
 > >       - **Applies to bloon (BleedMoab)** layers ∞ · lasts 6s
-> >         - **Damage over time** damage 40 · every 2
+> >         - **Damage over time** damage 40 · pops all types · every 2
 > > - **Ability (Leaping Sword Attack)** cooldown 30s
 > >   - **LeapingSword** time Until Finish 1.5 · land Delay 0.5 · finishing Effect Delay 0.5
 > >     - **Projectile (Impact)** pierce 70
-> >       - **Damage** damage 350
+> >       - **Damage** damage 350 · pops all types
 > >       - **Lifetime** lasts 0.1s
 > >       - **Bonus damage (Moabs)** +140 damage vs Moabs
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 175 · lv7 Moab Bonus 350 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 175 · lv11 Moab Bonus 350 · lv19 Bloon Tags Grow, Fortified, Camo · lv19 Bloon Tags List Grow, Fortified, Camo · lv19 Non Moab Bonus 2 · lv19 Moab Bonus 10
 > >     - **Projectile (DoT)** pierce 5
 > >       - **Lifetime** rounds ∞ · use Round Time yes · lasts 15s
-> >       - **Damage** damage 6
+> >       - **Damage** damage 6 · pops all types
 > >       - **RefreshPierce** every 0.1
 > >       - **ClearHitBloons** every 0.2
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 6 · lv7 Moab Bonus 40 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 6 · lv11 Moab Bonus 40 · lv19 Bloon Tags Grow, Fortified, Camo · lv19 Bloon Tags List Grow, Fortified, Camo · lv19 Non Moab Bonus 2 · lv19 Moab Bonus 10
 > > - **Ability (Sword Charge)** cooldown 45s
 > >   - **SwordCharge** initial Delay 0.5 · end Delay 0.5 · iterations 3 · charge Effect Destroy Delay 0.5
 > >     - **Projectile (SwordChargeProjectile)** pierce 1400
-> >       - **Damage** damage 200
+> >       - **Damage** damage 200 · pops all types
 > >       - **Lifetime** rounds ∞ · lasts ∞s
 > >       - **TravelAlongPath** reverse yes · speed 500 · lasts 2e+04s · rotation Lerp 0.15
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 100 · lv7 Moab Bonus 200 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 100 · lv11 Moab Bonus 200 · lv19 Bloon Tags Grow, Fortified, Camo · lv19 Bloon Tags List Grow, Fortified, Camo · lv19 Non Moab Bonus 2 · lv19 Moab Bonus 10

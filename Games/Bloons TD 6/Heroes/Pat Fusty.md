@@ -26,6 +26,18 @@ role: "Giant Monkey"
 ![[BTD6 Pat Fusty.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | From level | Help from others |
+|---|---|---|---|
+| **Lead** | ✓ | — | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | never | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
 ## Stats by level
 
 Main attack only; open a level card below for everything. XP is the total from level 1, before Monkey Knowledge. Terms: [[Reading Stat Blocks]].
@@ -67,10 +79,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Attack** camo ✗ · attack Through Walls yes · fixed Range yes
 > >   - **Weapon** cooldown 1.1s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 3
+> >       - **Damage** damage 3 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >         - **Projectile (AOE)** pierce 10
-> >           - **Damage** damage 2
+> >           - **Damage** damage 2 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >       - **Bonus damage (Ceramic)** +2 damage vs Ceramic
@@ -87,22 +99,23 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Attack** camo ✗ · attack Through Walls yes · fixed Range yes
 > >   - **Weapon** cooldown 1.1s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 3
+> >       - **Damage** damage 3 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >         - **Projectile (AOE)** pierce 10
-> >           - **Damage** damage 2
+> >           - **Damage** damage 2 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >       - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 
 > [!info]- Level 3 · 913 XP
+> ![[BTD6 Pat Fusty L3.png|100]]
 > *Rallying Roar: All nearby Monkeys can pop +1 layer for a short time.*
 > XP for this level 656 · total 913
 >
 > **Changes**
 > - new PlacementAreaTypeHeightSetting: water Height -5
 > - new Ability (Rallying Roar): cooldown 45s
-> - new ActivateTowerDamageSupportZone: damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> - new ActivateTowerDamageSupportZone: damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · pops all types · use Tower Range yes
 >
 > > [!abstract]- Full stats level 3
 > > - **Tower** range 27
@@ -110,15 +123,15 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Attack** camo ✗ · attack Through Walls yes · fixed Range yes
 > >   - **Weapon** cooldown 1.1s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 3
+> >       - **Damage** damage 3 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >         - **Projectile (AOE)** pierce 10
-> >           - **Damage** damage 2
+> >           - **Damage** damage 2 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >       - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > > - **Ability (Rallying Roar)** cooldown 45s
-> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · pops all types · use Tower Range yes
 
 > [!info]- Level 4 · 2,338 XP
 > *Increased attack speed.*
@@ -133,17 +146,18 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Attack** camo ✗ · attack Through Walls yes · fixed Range yes
 > >   - **Weapon** cooldown 0.9s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 3
+> >       - **Damage** damage 3 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >         - **Projectile (AOE)** pierce 10
-> >           - **Damage** damage 2
+> >           - **Damage** damage 2 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >       - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > > - **Ability (Rallying Roar)** cooldown 45s
-> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · pops all types · use Tower Range yes
 
 > [!info]- Level 5 · 4,989 XP
+> ![[BTD6 Pat Fusty L5.png|100]]
 > *Sometimes does a powerful slap that pushes Bloons away from the exit.*
 > XP for this level 2,651 · total 4,989
 >
@@ -157,7 +171,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > - new BloonSlap: value For Normal Bloons 1 · value For Ceramic Bloons 4 · lasts 1s
 > - new Lifetime: lasts 0.05s
 > - new Projectile (AOE): pierce 10
-> - new Damage: damage 2
+> - new Damage: damage 2 · pops all types
 > - new Bonus damage (Ceramic): +2 damage vs Ceramic
 >
 > > [!abstract]- Full stats level 5
@@ -165,10 +179,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Attack** camo ✗ · attack Through Walls yes · fixed Range yes
 > >   - **Weapon** cooldown 0.9s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 3
+> >       - **Damage** damage 3 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >         - **Projectile (AOE)** pierce 10
-> >           - **Damage** damage 2
+> >           - **Damage** damage 2 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >       - **Bonus damage (Ceramic)** +2 damage vs Ceramic
@@ -185,11 +199,11 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **BloonSlap** value For Normal Bloons 1 · value For Ceramic Bloons 4 · lasts 1s
 > >         - **Lifetime** lasts 0.05s
 > >           - **Projectile (AOE)** pierce 10
-> >             - **Damage** damage 2
+> >             - **Damage** damage 2 · pops all types
 > >             - **Lifetime** lasts 0.05s
 > >             - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > > - **Ability (Rallying Roar)** cooldown 45s
-> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · pops all types · use Tower Range yes
 
 > [!info]- Level 6 · 9,663 XP
 > *Bloons struck by Pat are stunned for a short time.*
@@ -204,10 +218,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Attack** camo ✗ · attack Through Walls yes · fixed Range yes
 > >   - **Weapon** cooldown 0.9s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 3
+> >       - **Damage** damage 3 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >         - **Projectile (AOE)** pierce 10
-> >           - **Damage** damage 2
+> >           - **Damage** damage 2 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >           - **Slow** layers ∞ · lasts 0.3s
@@ -226,13 +240,13 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **BloonSlap** value For Normal Bloons 1 · value For Ceramic Bloons 4 · lasts 1s
 > >         - **Lifetime** lasts 0.05s
 > >           - **Projectile (AOE)** pierce 10
-> >             - **Damage** damage 2
+> >             - **Damage** damage 2 · pops all types
 > >             - **Lifetime** lasts 0.05s
 > >             - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >             - **Slow** layers ∞ · lasts 0.3s
 > >             - **SlowModifierForTag** tag Moabs · slow Id Stun:Normal · slow Multiplier 1 · reset To Unmodified yes · prevent Mutation yes · lifespan Override -1
 > > - **Ability (Rallying Roar)** cooldown 45s
-> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · pops all types · use Tower Range yes
 
 > [!info]- Level 7 · 17,045 XP
 > *Pat has increased pierce and deals more damage.*
@@ -248,10 +262,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Attack** camo ✗ · attack Through Walls yes · fixed Range yes
 > >   - **Weapon** cooldown 0.9s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 4
+> >       - **Damage** damage 4 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >         - **Projectile (AOE)** pierce 20
-> >           - **Damage** damage 3
+> >           - **Damage** damage 3 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >           - **Slow** layers ∞ · lasts 0.3s
@@ -270,13 +284,13 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **BloonSlap** value For Normal Bloons 1 · value For Ceramic Bloons 4 · lasts 1s
 > >         - **Lifetime** lasts 0.05s
 > >           - **Projectile (AOE)** pierce 20
-> >             - **Damage** damage 3
+> >             - **Damage** damage 3 · pops all types
 > >             - **Lifetime** lasts 0.05s
 > >             - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >             - **Slow** layers ∞ · lasts 0.3s
 > >             - **SlowModifierForTag** tag Moabs · slow Id Stun:Normal · slow Multiplier 1 · reset To Unmodified yes · prevent Mutation yes · lifespan Override -1
 > > - **Ability (Rallying Roar)** cooldown 45s
-> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · pops all types · use Tower Range yes
 
 %% col-break:33,b:blue-soft,sb:1,bc:blue %%
 > [!info]- Level 8 · 28,901 XP
@@ -291,10 +305,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Attack** camo ✗ · attack Through Walls yes · fixed Range yes
 > >   - **Weapon** cooldown 0.75s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 4
+> >       - **Damage** damage 4 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >         - **Projectile (AOE)** pierce 20
-> >           - **Damage** damage 3
+> >           - **Damage** damage 3 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >           - **Slow** layers ∞ · lasts 0.3s
@@ -313,13 +327,13 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **BloonSlap** value For Normal Bloons 1 · value For Ceramic Bloons 4 · lasts 1s
 > >         - **Lifetime** lasts 0.05s
 > >           - **Projectile (AOE)** pierce 20
-> >             - **Damage** damage 3
+> >             - **Damage** damage 3 · pops all types
 > >             - **Lifetime** lasts 0.05s
 > >             - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >             - **Slow** layers ∞ · lasts 0.3s
 > >             - **SlowModifierForTag** tag Moabs · slow Id Stun:Normal · slow Multiplier 1 · reset To Unmodified yes · prevent Mutation yes · lifespan Override -1
 > > - **Ability (Rallying Roar)** cooldown 45s
-> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · pops all types · use Tower Range yes
 
 > [!info]- Level 9 · 42,268 XP
 > *Increased attack range, and Rallying Roar further increases damage of rallied Monkeys.*
@@ -334,10 +348,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Attack** camo ✗ · attack Through Walls yes · fixed Range yes
 > >   - **Weapon** cooldown 0.75s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 4
+> >       - **Damage** damage 4 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >         - **Projectile (AOE)** pierce 20
-> >           - **Damage** damage 3
+> >           - **Damage** damage 3 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >           - **Slow** layers ∞ · lasts 0.3s
@@ -356,15 +370,16 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **BloonSlap** value For Normal Bloons 1 · value For Ceramic Bloons 4 · lasts 1s
 > >         - **Lifetime** lasts 0.05s
 > >           - **Projectile (AOE)** pierce 20
-> >             - **Damage** damage 3
+> >             - **Damage** damage 3 · pops all types
 > >             - **Lifetime** lasts 0.05s
 > >             - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >             - **Slow** layers ∞ · lasts 0.3s
 > >             - **SlowModifierForTag** tag Moabs · slow Id Stun:Normal · slow Multiplier 1 · reset To Unmodified yes · prevent Mutation yes · lifespan Override -1
 > > - **Ability (Rallying Roar)** cooldown 45s
-> >   - **ActivateTowerDamageSupportZone** damage Increase 2 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** damage Increase 2 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · pops all types · use Tower Range yes
 
 > [!info]- Level 10 · 61,677 XP
+> ![[BTD6 Pat Fusty L10.png|100]]
 > *Big Squeeze: Grabs a MOAB, BFB, DDT (if visible), or ZOMG and crushes it to bits over 5 seconds.*
 > XP for this level 19,409 · total 61,677
 >
@@ -375,7 +390,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > - new Weapon: cooldown 99,999s
 > - new Projectile (ProjectileSqueeze): max pierce 1 · pierce 1
 > - new FilterWithTag: moab Tag yes · tag Moabs · has Moab Tag yes
-> - new Damage: damage ∞
+> - new Damage: damage ∞ · pops all types
 > - new Slow: layers ∞ · cascade Mutators yes · lasts 6s
 > - new Lifetime: lasts 0.05s
 > - new SwitchAnimStateForBloonType: non Moabs Anim Id -1 · moab Anim Id 5 · bfb Anim Id 7 · zomg Anim Id 9 · ddt Anim Id 8 · bad Anim Id -1
@@ -389,10 +404,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Attack** camo ✗ · attack Through Walls yes · fixed Range yes
 > >   - **Weapon** cooldown 0.75s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 4
+> >       - **Damage** damage 4 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >         - **Projectile (AOE)** pierce 20
-> >           - **Damage** damage 3
+> >           - **Damage** damage 3 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >           - **Slow** layers ∞ · lasts 0.3s
@@ -411,20 +426,20 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **BloonSlap** value For Normal Bloons 1 · value For Ceramic Bloons 4 · lasts 1s
 > >         - **Lifetime** lasts 0.05s
 > >           - **Projectile (AOE)** pierce 20
-> >             - **Damage** damage 3
+> >             - **Damage** damage 3 · pops all types
 > >             - **Lifetime** lasts 0.05s
 > >             - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >             - **Slow** layers ∞ · lasts 0.3s
 > >             - **SlowModifierForTag** tag Moabs · slow Id Stun:Normal · slow Multiplier 1 · reset To Unmodified yes · prevent Mutation yes · lifespan Override -1
 > > - **Ability (Rallying Roar)** cooldown 45s
-> >   - **ActivateTowerDamageSupportZone** damage Increase 2 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** damage Increase 2 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · pops all types · use Tower Range yes
 > > - **Ability (Big Squeeze)** cooldown 20s
 > >   - **Activates attack** lasts 0.05s
 > >     - **Attack** camo ✗ · range 35
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (ProjectileSqueeze)** max pierce 1 · pierce 1
 > >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
-> >           - **Damage** damage ∞
+> >           - **Damage** damage ∞ · pops all types
 > >             - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >           - **Slow** layers ∞ · cascade Mutators yes · lasts 6s
 > >           - **Lifetime** lasts 0.05s
@@ -448,10 +463,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Attack** camo ✗ · attack Through Walls yes · fixed Range yes
 > >   - **Weapon** cooldown 0.75s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 5
+> >       - **Damage** damage 5 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >         - **Projectile (AOE)** pierce 20
-> >           - **Damage** damage 4
+> >           - **Damage** damage 4 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >           - **Slow** layers ∞ · lasts 0.3s
@@ -470,20 +485,20 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **BloonSlap** value For Normal Bloons 1 · value For Ceramic Bloons 4 · lasts 1s
 > >         - **Lifetime** lasts 0.05s
 > >           - **Projectile (AOE)** pierce 20
-> >             - **Damage** damage 4
+> >             - **Damage** damage 4 · pops all types
 > >             - **Lifetime** lasts 0.05s
 > >             - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >             - **Slow** layers ∞ · lasts 0.3s
 > >             - **SlowModifierForTag** tag Moabs · slow Id Stun:Normal · slow Multiplier 1 · reset To Unmodified yes · prevent Mutation yes · lifespan Override -1
 > > - **Ability (Rallying Roar)** cooldown 45s
-> >   - **ActivateTowerDamageSupportZone** damage Increase 2 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** damage Increase 2 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · pops all types · use Tower Range yes
 > > - **Ability (Big Squeeze)** cooldown 20s
 > >   - **Activates attack** lasts 0.05s
 > >     - **Attack** camo ✗ · range 35
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (ProjectileSqueeze)** max pierce 1 · pierce 1
 > >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
-> >           - **Damage** damage ∞
+> >           - **Damage** damage ∞ · pops all types
 > >             - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >           - **Slow** layers ∞ · cascade Mutators yes · lasts 6s
 > >           - **Lifetime** lasts 0.05s
@@ -506,10 +521,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Attack** camo ✗ · attack Through Walls yes · fixed Range yes
 > >   - **Weapon** cooldown 0.65s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 5
+> >       - **Damage** damage 5 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >         - **Projectile (AOE)** pierce 20
-> >           - **Damage** damage 4
+> >           - **Damage** damage 4 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >           - **Slow** layers ∞ · lasts 0.3s
@@ -528,20 +543,20 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **BloonSlap** value For Normal Bloons 1 · value For Ceramic Bloons 4 · lasts 1s
 > >         - **Lifetime** lasts 0.05s
 > >           - **Projectile (AOE)** pierce 20
-> >             - **Damage** damage 4
+> >             - **Damage** damage 4 · pops all types
 > >             - **Lifetime** lasts 0.05s
 > >             - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >             - **Slow** layers ∞ · lasts 0.3s
 > >             - **SlowModifierForTag** tag Moabs · slow Id Stun:Normal · slow Multiplier 1 · reset To Unmodified yes · prevent Mutation yes · lifespan Override -1
 > > - **Ability (Rallying Roar)** cooldown 45s
-> >   - **ActivateTowerDamageSupportZone** damage Increase 2 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** damage Increase 2 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · pops all types · use Tower Range yes
 > > - **Ability (Big Squeeze)** cooldown 20s
 > >   - **Activates attack** lasts 0.05s
 > >     - **Attack** camo ✗ · range 35
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (ProjectileSqueeze)** max pierce 1 · pierce 1
 > >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
-> >           - **Damage** damage ∞
+> >           - **Damage** damage ∞ · pops all types
 > >             - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >           - **Slow** layers ∞ · cascade Mutators yes · lasts 6s
 > >           - **Lifetime** lasts 0.05s
@@ -568,10 +583,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Attack** camo ✗ · attack Through Walls yes · fixed Range yes
 > >   - **Weapon** cooldown 0.65s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 5
+> >       - **Damage** damage 5 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >         - **Projectile (AOE)** pierce 20
-> >           - **Damage** damage 4
+> >           - **Damage** damage 4 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >           - **Slow** layers ∞ · lasts 0.5s
@@ -590,20 +605,20 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **BloonSlap** value For Normal Bloons 1 · value For Ceramic Bloons 4 · lasts 1s
 > >         - **Lifetime** lasts 0.05s
 > >           - **Projectile (AOE)** pierce 20
-> >             - **Damage** damage 4
+> >             - **Damage** damage 4 · pops all types
 > >             - **Lifetime** lasts 0.05s
 > >             - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >             - **Slow** layers ∞ · lasts 0.5s
 > >             - **SlowModifierForTag** tag Moabs · slow Id Stun:Normal · lifespan Override 0.2
 > > - **Ability (Rallying Roar)** cooldown 45s
-> >   - **ActivateTowerDamageSupportZone** damage Increase 2 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** damage Increase 2 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · pops all types · use Tower Range yes
 > > - **Ability (Big Squeeze)** cooldown 20s
 > >   - **Activates attack** lasts 0.05s
 > >     - **Attack** camo ✗ · range 35
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (ProjectileSqueeze)** max pierce 1 · pierce 1
 > >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
-> >           - **Damage** damage ∞
+> >           - **Damage** damage ∞ · pops all types
 > >             - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >           - **Slow** layers ∞ · cascade Mutators yes · lasts 6s
 > >           - **Lifetime** lasts 0.05s
@@ -628,10 +643,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Attack** camo ✗ · attack Through Walls yes · fixed Range yes
 > >   - **Weapon** cooldown 0.65s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 5
+> >       - **Damage** damage 5 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >         - **Projectile (AOE)** pierce 20
-> >           - **Damage** damage 4
+> >           - **Damage** damage 4 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >           - **Slow** layers ∞ · lasts 0.5s
@@ -650,20 +665,20 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **BloonSlap** value For Normal Bloons 1 · value For Ceramic Bloons 4 · lasts 1s
 > >         - **Lifetime** lasts 0.05s
 > >           - **Projectile (AOE)** pierce 20
-> >             - **Damage** damage 4
+> >             - **Damage** damage 4 · pops all types
 > >             - **Lifetime** lasts 0.05s
 > >             - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >             - **Slow** layers ∞ · lasts 0.5s
 > >             - **SlowModifierForTag** tag Moabs · slow Id Stun:Normal · lifespan Override 0.2
 > > - **Ability (Rallying Roar)** cooldown 45s
-> >   - **ActivateTowerDamageSupportZone** range 40 · damage Increase 3 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** range 40 · damage Increase 3 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · pops all types · use Tower Range yes
 > > - **Ability (Big Squeeze)** cooldown 20s
 > >   - **Activates attack** lasts 0.05s
 > >     - **Attack** camo ✗ · range 35
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (ProjectileSqueeze)** max pierce 1 · pierce 1
 > >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
-> >           - **Damage** damage ∞
+> >           - **Damage** damage ∞ · pops all types
 > >             - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >           - **Slow** layers ∞ · cascade Mutators yes · lasts 6s
 > >           - **Lifetime** lasts 0.05s
@@ -688,10 +703,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Attack** camo ✗ · attack Through Walls yes · fixed Range yes
 > >   - **Weapon** cooldown 0.65s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 5
+> >       - **Damage** damage 5 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >         - **Projectile (AOE)** pierce 30
-> >           - **Damage** damage 4
+> >           - **Damage** damage 4 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >           - **Slow** layers ∞ · lasts 0.5s
@@ -710,20 +725,20 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **BloonSlap** value For Normal Bloons 1 · value For Ceramic Bloons 4 · lasts 1s
 > >         - **Lifetime** lasts 0.05s
 > >           - **Projectile (AOE)** pierce 30
-> >             - **Damage** damage 4
+> >             - **Damage** damage 4 · pops all types
 > >             - **Lifetime** lasts 0.05s
 > >             - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 > >             - **Slow** layers ∞ · lasts 0.5s
 > >             - **SlowModifierForTag** tag Moabs · slow Id Stun:Normal · lifespan Override 0.2
 > > - **Ability (Rallying Roar)** cooldown 45s
-> >   - **ActivateTowerDamageSupportZone** range 40 · damage Increase 3 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** range 40 · damage Increase 3 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · pops all types · use Tower Range yes
 > > - **Ability (Big Squeeze)** cooldown 20s
 > >   - **Activates attack** lasts 0.05s
 > >     - **Attack** camo ✗ · range 35
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (ProjectileSqueeze)** max pierce 1 · pierce 1
 > >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
-> >           - **Damage** damage ∞
+> >           - **Damage** damage ∞ · pops all types
 > >             - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >           - **Slow** layers ∞ · cascade Mutators yes · lasts 6s
 > >           - **Lifetime** lasts 0.05s
@@ -747,10 +762,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Attack** camo ✗ · attack Through Walls yes · fixed Range yes
 > >   - **Weapon** cooldown 0.65s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 5
+> >       - **Damage** damage 5 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >         - **Projectile (AOE)** pierce 30
-> >           - **Damage** damage 4
+> >           - **Damage** damage 4 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **Bonus damage (Ceramic)** +8 damage vs Ceramic
 > >           - **Slow** layers ∞ · lasts 0.5s
@@ -769,20 +784,20 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **BloonSlap** value For Normal Bloons 1 · value For Ceramic Bloons 4 · lasts 1s
 > >         - **Lifetime** lasts 0.05s
 > >           - **Projectile (AOE)** pierce 30
-> >             - **Damage** damage 4
+> >             - **Damage** damage 4 · pops all types
 > >             - **Lifetime** lasts 0.05s
 > >             - **Bonus damage (Ceramic)** +8 damage vs Ceramic
 > >             - **Slow** layers ∞ · lasts 0.5s
 > >             - **SlowModifierForTag** tag Moabs · slow Id Stun:Normal · lifespan Override 0.2
 > > - **Ability (Rallying Roar)** cooldown 45s
-> >   - **ActivateTowerDamageSupportZone** range 40 · damage Increase 3 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** range 40 · damage Increase 3 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · pops all types · use Tower Range yes
 > > - **Ability (Big Squeeze)** cooldown 20s
 > >   - **Activates attack** lasts 0.05s
 > >     - **Attack** camo ✗ · range 35
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (ProjectileSqueeze)** max pierce 1 · pierce 1
 > >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
-> >           - **Damage** damage ∞
+> >           - **Damage** damage ∞ · pops all types
 > >             - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >           - **Slow** layers ∞ · cascade Mutators yes · lasts 6s
 > >           - **Lifetime** lasts 0.05s
@@ -805,10 +820,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Attack** camo ✗ · attack Through Walls yes · fixed Range yes
 > >   - **Weapon** cooldown 0.55s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 5
+> >       - **Damage** damage 5 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >         - **Projectile (AOE)** pierce 30
-> >           - **Damage** damage 4
+> >           - **Damage** damage 4 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **Bonus damage (Ceramic)** +8 damage vs Ceramic
 > >           - **Slow** layers ∞ · lasts 0.5s
@@ -827,20 +842,20 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **BloonSlap** value For Normal Bloons 1 · value For Ceramic Bloons 4 · lasts 1s
 > >         - **Lifetime** lasts 0.05s
 > >           - **Projectile (AOE)** pierce 30
-> >             - **Damage** damage 4
+> >             - **Damage** damage 4 · pops all types
 > >             - **Lifetime** lasts 0.05s
 > >             - **Bonus damage (Ceramic)** +8 damage vs Ceramic
 > >             - **Slow** layers ∞ · lasts 0.5s
 > >             - **SlowModifierForTag** tag Moabs · slow Id Stun:Normal · lifespan Override 0.2
 > > - **Ability (Rallying Roar)** cooldown 45s
-> >   - **ActivateTowerDamageSupportZone** range 40 · damage Increase 3 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** range 40 · damage Increase 3 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · pops all types · use Tower Range yes
 > > - **Ability (Big Squeeze)** cooldown 20s
 > >   - **Activates attack** lasts 0.05s
 > >     - **Attack** camo ✗ · range 35
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (ProjectileSqueeze)** max pierce 1 · pierce 1
 > >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
-> >           - **Damage** damage ∞
+> >           - **Damage** damage ∞ · pops all types
 > >             - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >           - **Slow** layers ∞ · cascade Mutators yes · lasts 6s
 > >           - **Lifetime** lasts 0.05s
@@ -863,10 +878,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Attack** camo ✗ · attack Through Walls yes · fixed Range yes
 > >   - **Weapon** cooldown 0.55s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 5
+> >       - **Damage** damage 5 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >         - **Projectile (AOE)** pierce 40
-> >           - **Damage** damage 4
+> >           - **Damage** damage 4 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **Bonus damage (Ceramic)** +8 damage vs Ceramic
 > >           - **Slow** layers ∞ · lasts 0.5s
@@ -885,20 +900,20 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **BloonSlap** value For Normal Bloons 1 · value For Ceramic Bloons 4 · lasts 1s
 > >         - **Lifetime** lasts 0.05s
 > >           - **Projectile (AOE)** pierce 40
-> >             - **Damage** damage 4
+> >             - **Damage** damage 4 · pops all types
 > >             - **Lifetime** lasts 0.05s
 > >             - **Bonus damage (Ceramic)** +8 damage vs Ceramic
 > >             - **Slow** layers ∞ · lasts 0.5s
 > >             - **SlowModifierForTag** tag Moabs · slow Id Stun:Normal · lifespan Override 0.2
 > > - **Ability (Rallying Roar)** cooldown 45s
-> >   - **ActivateTowerDamageSupportZone** range 40 · damage Increase 3 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** range 40 · damage Increase 3 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · pops all types · use Tower Range yes
 > > - **Ability (Big Squeeze)** cooldown 20s
 > >   - **Activates attack** lasts 0.05s
 > >     - **Attack** camo ✗ · range 35
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (ProjectileSqueeze)** max pierce 1 · pierce 1
 > >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
-> >           - **Damage** damage ∞
+> >           - **Damage** damage ∞ · pops all types
 > >             - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >           - **Slow** layers ∞ · cascade Mutators yes · lasts 6s
 > >           - **Lifetime** lasts 0.05s
@@ -922,10 +937,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Attack** camo ✗ · attack Through Walls yes · fixed Range yes
 > >   - **Weapon** cooldown 0.55s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 10
+> >       - **Damage** damage 10 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >         - **Projectile (AOE)** pierce 40
-> >           - **Damage** damage 9
+> >           - **Damage** damage 9 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **Bonus damage (Ceramic)** +8 damage vs Ceramic
 > >           - **Slow** layers ∞ · lasts 0.5s
@@ -944,20 +959,20 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **BloonSlap** value For Normal Bloons 1 · value For Ceramic Bloons 4 · lasts 1s
 > >         - **Lifetime** lasts 0.05s
 > >           - **Projectile (AOE)** pierce 40
-> >             - **Damage** damage 9
+> >             - **Damage** damage 9 · pops all types
 > >             - **Lifetime** lasts 0.05s
 > >             - **Bonus damage (Ceramic)** +8 damage vs Ceramic
 > >             - **Slow** layers ∞ · lasts 0.5s
 > >             - **SlowModifierForTag** tag Moabs · slow Id Stun:Normal · lifespan Override 0.2
 > > - **Ability (Rallying Roar)** cooldown 45s
-> >   - **ActivateTowerDamageSupportZone** range 40 · damage Increase 3 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** range 40 · damage Increase 3 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · pops all types · use Tower Range yes
 > > - **Ability (Big Squeeze)** cooldown 20s
 > >   - **Activates attack** lasts 0.05s
 > >     - **Attack** camo ✗ · range 35
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (ProjectileSqueeze)** max pierce 1 · pierce 1
 > >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
-> >           - **Damage** damage ∞
+> >           - **Damage** damage ∞ · pops all types
 > >             - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >           - **Slow** layers ∞ · cascade Mutators yes · lasts 6s
 > >           - **Lifetime** lasts 0.05s
@@ -969,6 +984,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **PauseAllOtherAttacks** lasts 5.05s
 
 > [!info]- Level 20 · 304,329 XP
+> ![[BTD6 Pat Fusty L20.png|100]]
 > *Big Squeeze can hug several big Bloons at once, with such intensity nearby Bloons are left stunned!*
 > XP for this level 24,624 · total 304,329
 >
@@ -977,7 +993,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > - Projectile (ProjectileSqueeze): pierce +3 (1→4)
 > - new FilterOutTag: tag Bad
 > - new Projectile (SqueezeStun): pierce 40 · cant Create Sub Projectiles yes
-> - new Damage: damage 1
+> - new Damage: damage 1 · pops all types
 > - new Lifetime: lasts 0.05s
 > - new Slow: layers ∞ · lasts 6s · dont Remove On Bloon Degrade yes
 >
@@ -986,10 +1002,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Attack** camo ✗ · attack Through Walls yes · fixed Range yes
 > >   - **Weapon** cooldown 0.55s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 10
+> >       - **Damage** damage 10 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >         - **Projectile (AOE)** pierce 40
-> >           - **Damage** damage 9
+> >           - **Damage** damage 9 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **Bonus damage (Ceramic)** +8 damage vs Ceramic
 > >           - **Slow** layers ∞ · lasts 0.5s
@@ -1008,13 +1024,13 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **BloonSlap** value For Normal Bloons 1 · value For Ceramic Bloons 4 · lasts 1s
 > >         - **Lifetime** lasts 0.05s
 > >           - **Projectile (AOE)** pierce 40
-> >             - **Damage** damage 9
+> >             - **Damage** damage 9 · pops all types
 > >             - **Lifetime** lasts 0.05s
 > >             - **Bonus damage (Ceramic)** +8 damage vs Ceramic
 > >             - **Slow** layers ∞ · lasts 0.5s
 > >             - **SlowModifierForTag** tag Moabs · slow Id Stun:Normal · lifespan Override 0.2
 > > - **Ability (Rallying Roar)** cooldown 45s
-> >   - **ActivateTowerDamageSupportZone** range 40 · damage Increase 3 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** range 40 · damage Increase 3 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · pops all types · use Tower Range yes
 > > - **Ability (Big Squeeze)** cooldown 20s
 > >   - **Activates attack** lasts 0.05s
 > >     - **Attack** camo ✗ · range 35
@@ -1023,12 +1039,12 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >           - **FilterOutTag** tag Bad
 > >           - **Slow** layers ∞ · cascade Mutators yes · lasts 6s
-> >           - **Damage** damage ∞
+> >           - **Damage** damage ∞ · pops all types
 > >             - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >             - **FilterOutTag** tag Bad
 > >           - **Lifetime** lasts 0.05s
 > >             - **Projectile (SqueezeStun)** pierce 40 · cant Create Sub Projectiles yes
-> >               - **Damage** damage 1
+> >               - **Damage** damage 1 · pops all types
 > >               - **Lifetime** lasts 0.05s
 > >               - **Slow** layers ∞ · lasts 6s · dont Remove On Bloon Degrade yes
 > >         - **SwitchAnimStateForBloonType** non Moabs Anim Id -1 · moab Anim Id 5 · bfb Anim Id 7 · zomg Anim Id 9 · ddt Anim Id 8 · bad Anim Id -1

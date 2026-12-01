@@ -26,6 +26,18 @@ role: "Pyromaniac"
 ![[BTD6 Gwendolin.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | From level | Help from others |
+|---|---|---|---|
+| **Lead** | ✓ | — | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✗ | level 16 | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | level 3 | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
 ## Stats by level
 
 Main attack only; open a level card below for everything. XP is the total from level 1, before Monkey Knowledge. Terms: [[Reading Stat Blocks]].
@@ -85,6 +97,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Travel** speed 200 · lasts 1s
 
 > [!info]- Level 3 · 640 XP
+> ![[BTD6 Gwendolin L3.png|100]]
 > *Cocktail of Fire: Hurls a flask of flammable liquid, burning Bloons that pass through the fire.*
 > XP for this level 460 · total 640
 >
@@ -361,6 +374,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **PyrotechnicsSupport** is Global yes · percent Increase 0.1
 
 > [!info]- Level 10 · 43,280 XP
+> ![[BTD6 Gwendolin L10.png|100]]
 > *Firestorm: Sets the whole screen alight, burning all Bloons and granting the Heat It Up buff to all Monkeys.*
 > XP for this level 13,620 · total 43,280
 >
@@ -790,9 +804,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > XP for this level 17,820 · total 139,850
 >
 > **Changes**
-> - ~~can't damage Purple~~
+> - now pops all types
 > - Applies to bloon: lifespan +1 (10.05→11.05)
 > - Damage over time: damage +1 (8→9)
+> - DamageOverTimeForTag: now pops all types
 > - ~~is Fire Based yes~~
 > - Applies to bloon: lifespan +2 (8.05→10.05)
 > - Damage over time: damage +3 (2→5)
@@ -804,14 +819,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **Weapon** cooldown 0.3s
 > >     - **ParallelEmission** spread Length 6 · count 2 · offset Start -3
 > >     - **Projectile (BaseProjectile)** pierce 8
-> >       - **Damage** damage 2
+> >       - **Damage** damage 2 · pops all types
 > >       - **Travel** speed 250 · lasts 1.25s
 > >       - **Applies to bloon** layers ∞ · lasts 11.05s · apply Only If Damaged yes · stack Count 1
 > >         - **Damage over time** damage 9 · can't damage Purple · every 1.5 · is Fire Based yes
 > >     - **BonusProjectileAfterInterval** every 40 · use Tower Position yes · cooldown 1.5s
 > >       - **Projectile (Heat It Up)** pierce 100
 > >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
-> >         - **Damage** damage 20
+> >         - **Damage** damage 20 · pops all types
 > >           - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
 > >         - **Lifetime** lasts 0.05s
 > >         - **PierceUpTowers** increase 1 · lasts 8s · use Tower Position yes
@@ -826,9 +841,9 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >               - **Lifetime** rounds ∞ · use Round Time yes · lasts 12s
 > >               - **RefreshPierce** every 0.1
 > >               - **ClearHitBloons** every 0.1
-> >               - **Damage** damage 2
+> >               - **Damage** damage 2 · pops all types
 > >               - **Applies to bloon** layers 1 · lasts 10.05s
-> >                 - **DamageOverTimeForTag** damage 5 · every 1 · tag Moabs
+> >                 - **DamageOverTimeForTag** damage 5 · pops all types · every 1 · tag Moabs
 > >       - **TargetTrackOrDefault** use Tower Range yes
 > > - **Ability (Firestorm)** cooldown 60s
 > >     - **Attack** camo ✓ · range ∞ · attack Through Walls yes
@@ -836,7 +851,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **Projectile** pierce ∞
 > >           - **FilterOutTag** tag Moabs
 > >           - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
-> >           - **Damage** damage 5
+> >           - **Damage** damage 5 · pops all types
 > >             - **FilterOutTag** tag Moabs
 > >             - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
 > >           - **Lifetime** lasts 0.05s
@@ -849,7 +864,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **Projectile** pierce ∞
 > >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >           - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
-> >           - **Damage** damage 20
+> >           - **Damage** damage 20 · pops all types
 > >             - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >             - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
 > >           - **Lifetime** lasts 0.05s
@@ -874,14 +889,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **Weapon** cooldown 0.3s
 > >     - **ParallelEmission** spread Length 6 · count 2 · offset Start -3
 > >     - **Projectile (BaseProjectile)** pierce 8
-> >       - **Damage** damage 2
+> >       - **Damage** damage 2 · pops all types
 > >       - **Travel** speed 250 · lasts 1.25s
 > >       - **Applies to bloon** layers ∞ · lasts 12.05s · apply Only If Damaged yes · stack Count 1
 > >         - **Damage over time** damage 10 · can't damage Purple · every 1.5 · is Fire Based yes
 > >     - **BonusProjectileAfterInterval** every 40 · use Tower Position yes · cooldown 1.5s
 > >       - **Projectile (Heat It Up)** pierce 100
 > >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
-> >         - **Damage** damage 20
+> >         - **Damage** damage 20 · pops all types
 > >           - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
 > >         - **Lifetime** lasts 0.05s
 > >         - **PierceUpTowers** increase 1 · lasts 8s · use Tower Position yes
@@ -899,9 +914,9 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >               - **Lifetime** rounds ∞ · use Round Time yes · lasts 12s
 > >               - **RefreshPierce** every 0.1
 > >               - **ClearHitBloons** every 0.1
-> >               - **Damage** damage 2
+> >               - **Damage** damage 2 · pops all types
 > >               - **Applies to bloon** layers 1 · lasts 10.05s
-> >                 - **DamageOverTimeForTag** damage 5 · every 1 · tag Moabs
+> >                 - **DamageOverTimeForTag** damage 5 · pops all types · every 1 · tag Moabs
 > >       - **TargetTrackOrDefault** use Tower Range yes
 > > - **Ability (Firestorm)** cooldown 60s
 > >     - **Attack** camo ✓ · range ∞ · attack Through Walls yes
@@ -909,7 +924,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **Projectile** pierce ∞
 > >           - **FilterOutTag** tag Moabs
 > >           - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
-> >           - **Damage** damage 5
+> >           - **Damage** damage 5 · pops all types
 > >             - **FilterOutTag** tag Moabs
 > >             - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
 > >           - **Lifetime** lasts 0.05s
@@ -925,7 +940,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **Projectile** pierce ∞
 > >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >           - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
-> >           - **Damage** damage 20
+> >           - **Damage** damage 20 · pops all types
 > >             - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >             - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
 > >           - **Lifetime** lasts 0.05s
@@ -950,14 +965,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **Weapon** cooldown 0.15s
 > >     - **ParallelEmission** spread Length 6 · count 2 · offset Start -3
 > >     - **Projectile (BaseProjectile)** pierce 8
-> >       - **Damage** damage 2
+> >       - **Damage** damage 2 · pops all types
 > >       - **Travel** speed 250 · lasts 1.25s
 > >       - **Applies to bloon** layers ∞ · lasts 13.05s · apply Only If Damaged yes · stack Count 1
 > >         - **Damage over time** damage 11 · can't damage Purple · every 1.5 · is Fire Based yes
 > >     - **BonusProjectileAfterInterval** every 40 · use Tower Position yes · cooldown 1.5s
 > >       - **Projectile (Heat It Up)** pierce 100
 > >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
-> >         - **Damage** damage 30
+> >         - **Damage** damage 30 · pops all types
 > >           - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
 > >         - **Lifetime** lasts 0.05s
 > >         - **PierceUpTowers** increase 1 · lasts 8s · use Tower Position yes
@@ -975,9 +990,9 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >               - **Lifetime** rounds ∞ · use Round Time yes · lasts 12s
 > >               - **RefreshPierce** every 0.1
 > >               - **ClearHitBloons** every 0.1
-> >               - **Damage** damage 2
+> >               - **Damage** damage 2 · pops all types
 > >               - **Applies to bloon** layers 1 · lasts 10.05s
-> >                 - **DamageOverTimeForTag** damage 5 · every 1 · tag Moabs
+> >                 - **DamageOverTimeForTag** damage 5 · pops all types · every 1 · tag Moabs
 > >       - **TargetTrackOrDefault** use Tower Range yes
 > > - **Ability (Firestorm)** cooldown 60s
 > >     - **Attack** camo ✓ · range ∞ · attack Through Walls yes
@@ -985,7 +1000,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **Projectile** pierce ∞
 > >           - **FilterOutTag** tag Moabs
 > >           - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
-> >           - **Damage** damage 5
+> >           - **Damage** damage 5 · pops all types
 > >             - **FilterOutTag** tag Moabs
 > >             - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
 > >           - **Lifetime** lasts 0.05s
@@ -1001,7 +1016,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **Projectile** pierce ∞
 > >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >           - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
-> >           - **Damage** damage 20
+> >           - **Damage** damage 20 · pops all types
 > >             - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >             - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
 > >           - **Lifetime** lasts 0.05s
@@ -1025,14 +1040,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **Weapon** cooldown 0.15s
 > >     - **ParallelEmission** spread Length 6 · count 3 · offset Start -6
 > >     - **Projectile (BaseProjectile)** pierce 8
-> >       - **Damage** damage 2
+> >       - **Damage** damage 2 · pops all types
 > >       - **Travel** speed 250 · lasts 1.25s
 > >       - **Applies to bloon** layers ∞ · lasts 14.05s · apply Only If Damaged yes · stack Count 1
 > >         - **Damage over time** damage 12 · can't damage Purple · every 1.5 · is Fire Based yes
 > >     - **BonusProjectileAfterInterval** every 40 · use Tower Position yes · cooldown 1.5s
 > >       - **Projectile (Heat It Up)** pierce 100
 > >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
-> >         - **Damage** damage 30
+> >         - **Damage** damage 30 · pops all types
 > >           - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
 > >         - **Lifetime** lasts 0.05s
 > >         - **PierceUpTowers** increase 1 · lasts 8s · use Tower Position yes
@@ -1050,9 +1065,9 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >               - **Lifetime** rounds ∞ · use Round Time yes · lasts 12s
 > >               - **RefreshPierce** every 0.1
 > >               - **ClearHitBloons** every 0.1
-> >               - **Damage** damage 2
+> >               - **Damage** damage 2 · pops all types
 > >               - **Applies to bloon** layers 1 · lasts 10.05s
-> >                 - **DamageOverTimeForTag** damage 5 · every 1 · tag Moabs
+> >                 - **DamageOverTimeForTag** damage 5 · pops all types · every 1 · tag Moabs
 > >       - **TargetTrackOrDefault** use Tower Range yes
 > > - **Ability (Firestorm)** cooldown 60s
 > >     - **Attack** camo ✓ · range ∞ · attack Through Walls yes
@@ -1060,7 +1075,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **Projectile** pierce ∞
 > >           - **FilterOutTag** tag Moabs
 > >           - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
-> >           - **Damage** damage 5
+> >           - **Damage** damage 5 · pops all types
 > >             - **FilterOutTag** tag Moabs
 > >             - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
 > >           - **Lifetime** lasts 0.05s
@@ -1076,7 +1091,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **Projectile** pierce ∞
 > >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >           - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
-> >           - **Damage** damage 20
+> >           - **Damage** damage 20 · pops all types
 > >             - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >             - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
 > >           - **Lifetime** lasts 0.05s
@@ -1085,6 +1100,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **PyrotechnicsSupport** is Global yes · percent Increase 0.2
 
 > [!info]- Level 20 · 213,560 XP
+> ![[BTD6 Gwendolin L20.png|100]]
 > *Firestorm does hugely increased damage.*
 > XP for this level 17,280 · total 213,560
 >
@@ -1104,14 +1120,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **Weapon** cooldown 0.15s
 > >     - **ParallelEmission** spread Length 6 · count 3 · offset Start -6
 > >     - **Projectile (BaseProjectile)** pierce 8
-> >       - **Damage** damage 2
+> >       - **Damage** damage 2 · pops all types
 > >       - **Travel** speed 250 · lasts 1.25s
 > >       - **Applies to bloon** layers ∞ · lasts 15.05s · apply Only If Damaged yes · stack Count 1
 > >         - **Damage over time** damage 13 · can't damage Purple · every 1.5 · is Fire Based yes
 > >     - **BonusProjectileAfterInterval** every 40 · use Tower Position yes · cooldown 1.5s
 > >       - **Projectile (Heat It Up)** pierce 100
 > >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
-> >         - **Damage** damage 30
+> >         - **Damage** damage 30 · pops all types
 > >           - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
 > >         - **Lifetime** lasts 0.05s
 > >         - **PierceUpTowers** increase 1 · lasts 8s · use Tower Position yes
@@ -1129,9 +1145,9 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >               - **Lifetime** rounds ∞ · use Round Time yes · lasts 12s
 > >               - **RefreshPierce** every 0.1
 > >               - **ClearHitBloons** every 0.1
-> >               - **Damage** damage 5
+> >               - **Damage** damage 5 · pops all types
 > >               - **Applies to bloon** layers 1 · lasts 10.05s
-> >                 - **DamageOverTimeForTag** damage 8 · every 1 · tag Moabs
+> >                 - **DamageOverTimeForTag** damage 8 · pops all types · every 1 · tag Moabs
 > >       - **TargetTrackOrDefault** use Tower Range yes
 > > - **Ability (Firestorm)** cooldown 60s
 > >     - **Attack** camo ✓ · range ∞ · attack Through Walls yes
@@ -1139,7 +1155,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **Projectile** pierce ∞
 > >           - **FilterOutTag** tag Moabs
 > >           - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
-> >           - **Damage** damage 10
+> >           - **Damage** damage 10 · pops all types
 > >             - **FilterOutTag** tag Moabs
 > >             - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
 > >           - **Lifetime** lasts 0.05s
@@ -1155,7 +1171,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **Projectile** pierce ∞
 > >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >           - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
-> >           - **Damage** damage 50
+> >           - **Damage** damage 50 · pops all types
 > >             - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >             - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
 > >           - **Lifetime** lasts 0.05s

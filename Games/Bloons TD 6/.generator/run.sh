@@ -13,3 +13,4 @@ $PY -I "$G/decode.py"
 $PY -I "$G/tojson.py"
 $PY -I "$G/generate.py" out/flat.json out/english.txt "$3" "$4"
 $PY -I "$G/images.py" "$1" "$3"
+$PY -I "$G/generate.py" out/flat.json out/english.txt "$3" "$4"  # again, so cards embed the exported portraits

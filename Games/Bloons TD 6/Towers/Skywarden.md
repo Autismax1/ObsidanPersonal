@@ -48,6 +48,18 @@ paragon: ""
 ![[BTD6 Skywarden.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | Own upgrades | Help from others |
+|---|---|---|---|
+| **Lead** | ✗ | 0-2-0 Thundering Arc · 0-0-3 Coldchain | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | 2-0-0 Zephyr Sense | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
 ## Stats by tier
 
 Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
@@ -78,6 +90,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 1**
 
 > [!info]- 1 · Aerial Attunement · $140
+> ![[BTD6 Skywarden 1-0-0.png|100]]
 > *Greatly increases own range, and the range for nearby Monkeys up to 1 tier higher, stacking up to 3 times.*
 > E $120 · H $150 · I $165 · XP 150 · total $345
 >
@@ -115,6 +128,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **FilterHighestTowerTier** max Tier 2
 
 > [!info]- 2 · Zephyr Sense · $175
+> ![[BTD6 Skywarden 2-0-0.png|100]]
 > *Can detect Camo Bloons, and can toggle long-range stance to attack slower with pinpoint accuracy over great distance.*
 > E $150 · H $190 · I $210 · XP 550 · total $520
 >
@@ -148,6 +162,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **FilterHighestTowerTier** max Tier 3
 
 > [!info]- 3 · Wind Weaver · $1,200
+> ![[BTD6 Skywarden 3-0-0.png|100]]
 > *Wind Combo attack first causes Bloons to periodically be blown back, then produces extra arrows from the target, then pulls other Bloons backwards to the target.*
 > E $1,020 · H $1,295 · I $1,440 · XP 2,750 · total $1,720
 >
@@ -162,6 +177,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 1 · apply Over Max Damage yes
 > - new Emission: spread 45° · count 2
 > - new Projectile (WindVacuum): pierce 4
+> - new Damage: damage 0 · pops all types
 > - new Wind: distance Min 20 · distance Max 40 · chance 100 · speed Multiplier 2
 > - new TravelAlongPath: disable Rotate With Path Direction yes · speed 300 · lasts 0.8333s
 > - new EmissionAtClosestPathSegment: count 1
@@ -190,6 +206,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **Emission** spread 45° · count 2
 > >           - **EmissionRotationOffProjectileDirection** starting Offset -45 · angle In Between 45 · always Centre yes
 > >         - **Projectile (WindVacuum)** pierce 4
+> >           - **Damage** damage 0 · pops all types
 > >           - **DamageImmunityBypass** properties None
 > >           - **Wind** distance Min 20 · distance Max 40 · chance 100 · speed Multiplier 2
 > >           - **TravelAlongPath** disable Rotate With Path Direction yes · speed 300 · lasts 0.8333s
@@ -215,6 +232,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **Emission** spread 45° · count 2
 > >           - **EmissionRotationOffProjectileDirection** starting Offset -45 · angle In Between 45 · always Centre yes
 > >         - **Projectile (WindVacuum)** pierce 4
+> >           - **Damage** damage 0 · pops all types
 > >           - **DamageImmunityBypass** properties None
 > >           - **Wind** distance Min 20 · distance Max 40 · chance 100 · speed Multiplier 2
 > >           - **TravelAlongPath** disable Rotate With Path Direction yes · speed 300 · lasts 0.8333s
@@ -225,6 +243,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **FilterHighestTowerTier** max Tier 4
 
 > [!info]- 4 · Galesage · $3,000
+> ![[BTD6 Skywarden 4-0-0.png|100]]
 > *Attacks in quick volleys and disables Camo from Bloons within radius.*
 > E $2,550 · H $3,240 · I $3,600 · XP 16,000 · total $4,720
 >
@@ -257,6 +276,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **Emission** spread 45° · count 2
 > >           - **EmissionRotationOffProjectileDirection** starting Offset -45 · angle In Between 45 · always Centre yes
 > >         - **Projectile (WindVacuum)** pierce 4
+> >           - **Damage** damage 0 · pops all types
 > >           - **DamageImmunityBypass** properties None
 > >           - **Wind** distance Min 20 · distance Max 40 · chance 100 · speed Multiplier 2
 > >           - **TravelAlongPath** disable Rotate With Path Direction yes · speed 300 · lasts 0.8333s
@@ -283,6 +303,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **Emission** spread 45° · count 2
 > >           - **EmissionRotationOffProjectileDirection** starting Offset -45 · angle In Between 45 · always Centre yes
 > >         - **Projectile (WindVacuum)** pierce 4
+> >           - **Damage** damage 0 · pops all types
 > >           - **DamageImmunityBypass** properties None
 > >           - **Wind** distance Min 20 · distance Max 40 · chance 100 · speed Multiplier 2
 > >           - **TravelAlongPath** disable Rotate With Path Direction yes · speed 300 · lasts 0.8333s
@@ -294,6 +315,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **FilterHighestTowerTier** max Tier 5
 
 > [!info]- 5 · Farwind Seer · $19,000
+> ![[BTD6 Skywarden 5-0-0.png|100]]
 > *True mastery of the wind knows no bounds. The arrow's sting grows deadlier the further the air currents reach.*
 > E $16,150 · H $20,520 · I $22,800 · XP 30,000 · total $23,720
 >
@@ -326,6 +348,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **Emission** spread 45° · count 4
 > >           - **EmissionRotationOffProjectileDirection** starting Offset -45 · angle In Between 45 · always Centre yes
 > >         - **Projectile (WindVacuum)** pierce 4
+> >           - **Damage** damage 0 · pops all types
 > >           - **DamageImmunityBypass** properties None
 > >           - **Wind** distance Min 20 · distance Max 40 · chance 100 · speed Multiplier 2
 > >           - **TravelAlongPath** disable Rotate With Path Direction yes · speed 300 · lasts 0.8333s
@@ -351,6 +374,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **Emission** spread 45° · count 4
 > >           - **EmissionRotationOffProjectileDirection** starting Offset -45 · angle In Between 45 · always Centre yes
 > >         - **Projectile (WindVacuum)** pierce 4
+> >           - **Damage** damage 0 · pops all types
 > >           - **DamageImmunityBypass** properties None
 > >           - **Wind** distance Min 20 · distance Max 40 · chance 100 · speed Multiplier 2
 > >           - **TravelAlongPath** disable Rotate With Path Direction yes · speed 300 · lasts 0.8333s
@@ -365,6 +389,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 2**
 
 > [!info]- 1 · Storm's Pulse · $175
+> ![[BTD6 Skywarden 0-1-0.png|100]]
 > *Arrows pulse with Energy, flying faster, and building even more attack speed from successfully hitting Bloons.*
 > E $150 · H $190 · I $210 · XP 175 · total $380
 >
@@ -401,6 +426,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **DamageBasedAttackSpeed** damage Threshold 1 · increase Per Threshold 0.05 · max Stacks 20 · max Time In Frames Without Damage 120 · damage Cap 1
 
 > [!info]- 2 · Thundering Arc · $275
+> ![[BTD6 Skywarden 0-2-0.png|100]]
 > *Arrows unleash a burst of plasma that grows in size over distance. Can fire over walls and be set to target a location.*
 > E $235 · H $295 · I $330 · XP 650 · total $655
 >
@@ -453,6 +479,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **DamageBasedAttackSpeed** damage Threshold 1 · increase Per Threshold 0.05 · max Stacks 20 · max Time In Frames Without Damage 120 · damage Cap 1
 
 > [!info]- 3 · Galvanic Conduit · $2,500
+> ![[BTD6 Skywarden 0-3-0.png|100]]
 > *Lightning Combo attack charges hit Bloons to attract Energy and Plasma Projectiles, then to produce chain lightning when hit by Sharp or Shatter damage, then strikes the target with high damage stun.*
 > E $2,125 · H $2,700 · I $3,000 · XP 3,000 · total $3,155
 >
@@ -509,6 +536,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **DamageBasedAttackSpeed** damage Threshold 1 · increase Per Threshold 0.05 · max Stacks 20 · max Time In Frames Without Damage 120 · damage Cap 1
 
 > [!info]- 4 · Thunder's Decree · $3,500
+> ![[BTD6 Skywarden 0-4-0.png|100]]
 > *Combo attacks can stun ZOMGs. Thunder Charge Ability: Electrically charges nearby Monkeys, granting them faster, ricocheting projectiles that can pop Frozen Bloons.*
 > E $2,975 · H $3,780 · I $4,200 · XP 12,000 · total $6,655
 >
@@ -556,6 +584,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **ActivateDamageBypassSupportZone** range 48 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 9s · use Tower Range yes · properties Frozen
 
 > [!info]- 5 · Stormwrath Archon · $32,000
+> ![[BTD6 Skywarden 0-5-0.png|100]]
 > *Spent arrows serve as volatile conduits, lashing out in crackling fury when nearby Bloons are struck by Energy or Plasma. Thunder Charge weaves a lethal web of lightning between all conduits, obliterating anything caught in the crossfire.*
 > E $27,200 · H $34,560 · I $38,400 · XP 36,000 · total $38,655
 >
@@ -642,6 +671,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 3**
 
 > [!info]- 1 · Shatterpoint · $150
+> ![[BTD6 Skywarden 0-0-1.png|100]]
 > *Improved pierce and accuracy. Low tier Frozen Bloons are shattered instantly.*
 > E $130 · H $160 · I $180 · XP 200 · total $355
 >
@@ -676,6 +706,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **DamageBasedAttackSpeed** damage Threshold 1 · increase Per Threshold 0.05 · max Stacks 10 · max Time In Frames Without Damage 120 · damage Cap 1
 
 > [!info]- 2 · Icebore · $250
+> ![[BTD6 Skywarden 0-0-2.png|100]]
 > *Arrows of ice more easily pierce through and deal bonus damage to Frozen Bloons.*
 > E $215 · H $270 · I $300 · XP 500 · total $605
 >
@@ -710,6 +741,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **StatePoppedBasedPierce** bloon States Freeze · buff Duration 1 · pierce Multiplier 1.5
 
 > [!info]- 3 · Coldchain · $1,500
+> ![[BTD6 Skywarden 0-0-3.png|100]]
 > *Ice Combo attack first slows targets, then causes Bloons to slow other nearby Bloons, then will produce freezing shrapnel from the target.*
 > E $1,275 · H $1,620 · I $1,800 · XP 2,750 · total $2,105
 >
@@ -766,6 +798,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **StatePoppedBasedPierce** bloon States Freeze · buff Duration 1 · pierce Multiplier 1.5
 
 > [!info]- 4 · Frozen Verdict · $3,900
+> ![[BTD6 Skywarden 0-0-4.png|100]]
 > *Destroying a Frozen Bloon leaves volatile icesplosive remains on the track to slow Bloons and explode in an icy burst when they expire.*
 > E $3,315 · H $4,210 · I $4,680 · XP 14,000 · total $6,005
 >
@@ -858,6 +891,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **StatePoppedBasedPierce** bloon States Freeze · buff Duration 1 · pierce Multiplier 1.5
 
 > [!info]- 5 · Winter's Mercy · $20,000
+> ![[BTD6 Skywarden 0-0-5.png|100]]
 > *Winter's bite deepens in the presence of more frozen Bloons, drawing a brief surge of damage from shattered foes. Frozen MOABs burst in ruinous iceplosions.*
 > E $17,000 · H $21,600 · I $24,000 · XP 32,000 · total $26,005
 >
@@ -1069,9 +1103,9 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 |---|---|---|---|---|
 | **1** Aerial Attunement | can't damage Lead, Purple<br>TravelStraitSlowdown: speed +225 (450→675)<br>TravelStraitSlowdown: lifespan −0.0644 (0.1933→0.1289)<br>speed +225 (450→675)<br>lifespan −0.0644 (0.1933→0.1289)<br>DamageBasedAttackSpeed: max Stacks +10 (10→20) | Attack (Attack_SkywardenAttack): attack Through Walls yes<br>new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes<br>new RandomArcEmission: spread 12° · count 1<br>new Projectile: max pierce 1 · pierce 4<br>new DamageImmunityBypass: properties None<br>*… +20 more, see below* | RandomArcEmission: spread −9 (12→3)<br>pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>Projectile (LongProjectile): pierce +2 (4→6) | RandomArcEmission: spread −9 (12→3)<br>pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 1 · apply Over Max Damage yes<br>*… +3 more, see below* |
 | **2** Zephyr Sense | can't damage Lead, Purple<br>TravelStraitSlowdown: speed +225 (450→675)<br>TravelStraitSlowdown: lifespan −0.0644 (0.1933→0.1289)<br>speed +225 (450→675)<br>lifespan −0.0644 (0.1933→0.1289)<br>DamageBasedAttackSpeed: max Stacks +10 (10→20) | Attack (Attack_SkywardenAttack): attack Through Walls yes<br>new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes<br>new RandomArcEmission: spread 12° · count 1<br>new Projectile: max pierce 1 · pierce 4<br>new DamageImmunityBypass: properties None<br>*… +19 more, see below* | RandomArcEmission: spread −9 (12→3)<br>pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>Projectile (LongProjectile): pierce +2 (4→6) | RandomArcEmission: spread −9 (12→3)<br>pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 1 · apply Over Max Damage yes<br>*… +2 more, see below* |
-| **3** Wind Weaver | can't damage Lead, Purple<br>TravelStraitSlowdown: speed +225 (450→675)<br>TravelStraitSlowdown: lifespan −0.0644 (0.1933→0.1289)<br>TravelStraitSlowdown: lifespan −0.043 (0.1289→0.0859)<br>TravelStraitSlowdown: max Distance −3.75 (60→56.25)<br>*… +3 more, see below* | Attack (Attack_SkywardenAttack): attack Through Walls yes<br>new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes<br>new RandomArcEmission: spread 12° · count 1<br>new EmissionRotationOffProjectileDirection: starting Offset 45 · angle In Between -45 · always Centre yes<br>new Projectile: max pierce 1 · pierce 4<br>*… +38 more, see below* | RandomArcEmission: spread −9 (12→3)<br>pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>Projectile (WindlashArrow): pierce +2 (4→6)<br>*… +2 more, see below* | RandomArcEmission: spread −9 (12→3)<br>pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 1 · apply Over Max Damage yes<br>*… +4 more, see below* |
-| **4** Galesage | can't damage Lead, Purple<br>TravelStraitSlowdown: speed +225 (450→675)<br>TravelStraitSlowdown: lifespan −0.0644 (0.1933→0.1289)<br>TravelStraitSlowdown: lifespan −0.043 (0.1289→0.0859)<br>TravelStraitSlowdown: max Distance −3.75 (60→56.25)<br>*… +3 more, see below* | Attack (Attack_SkywardenAttack): attack Through Walls yes<br>new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes<br>new RandomArcEmission: spread 12° · count 1<br>new EmissionRotationOffProjectileDirection: starting Offset 45 · angle In Between -45 · always Centre yes<br>new Projectile: max pierce 1 · pierce 4<br>*… +40 more, see below* | pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>Projectile (WindlashArrow): pierce +2 (4→6)<br>Projectile (WindVacuum): pierce +2 (4→6)<br>*… +2 more, see below* | pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 2 · apply Over Max Damage yes<br>Projectile (WindlashArrow): pierce +2 (4→6)<br>*… +4 more, see below* |
-| **5** Farwind Seer | can't damage Lead, Purple<br>TravelStraitSlowdown: speed +225 (450→675)<br>TravelStraitSlowdown: lifespan −0.0644 (0.1933→0.1289)<br>TravelStraitSlowdown: lifespan −0.043 (0.1289→0.0859)<br>TravelStraitSlowdown: max Distance −3.75 (60→56.25)<br>*… +4 more, see below* | Attack (Attack_SkywardenAttack): attack Through Walls yes<br>new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes<br>new RandomArcEmission: spread 12° · count 1<br>new EmissionRotationOffProjectileDirection: starting Offset 45 · angle In Between -45 · always Centre yes<br>new Projectile: max pierce 1 · pierce 4<br>*… +38 more, see below* | pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>Projectile (WindlashArrow): pierce +2 (4→6)<br>Projectile (WindVacuum): pierce +2 (4→6)<br>*… +3 more, see below* | pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 5 · apply Over Max Damage yes<br>Projectile (WindlashArrow): pierce +2 (4→6)<br>*… +5 more, see below* |
+| **3** Wind Weaver | can't damage Lead, Purple<br>TravelStraitSlowdown: speed +225 (450→675)<br>TravelStraitSlowdown: lifespan −0.0644 (0.1933→0.1289)<br>TravelStraitSlowdown: lifespan −0.043 (0.1289→0.0859)<br>TravelStraitSlowdown: max Distance −3.75 (60→56.25)<br>*… +3 more, see below* | Attack (Attack_SkywardenAttack): attack Through Walls yes<br>new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes<br>new RandomArcEmission: spread 12° · count 1<br>new EmissionRotationOffProjectileDirection: starting Offset 45 · angle In Between -45 · always Centre yes<br>new Projectile: max pierce 1 · pierce 4<br>*… +39 more, see below* | RandomArcEmission: spread −9 (12→3)<br>pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>Projectile (WindlashArrow): pierce +2 (4→6)<br>*… +2 more, see below* | RandomArcEmission: spread −9 (12→3)<br>pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 1 · apply Over Max Damage yes<br>*… +4 more, see below* |
+| **4** Galesage | can't damage Lead, Purple<br>TravelStraitSlowdown: speed +225 (450→675)<br>TravelStraitSlowdown: lifespan −0.0644 (0.1933→0.1289)<br>TravelStraitSlowdown: lifespan −0.043 (0.1289→0.0859)<br>TravelStraitSlowdown: max Distance −3.75 (60→56.25)<br>*… +3 more, see below* | Attack (Attack_SkywardenAttack): attack Through Walls yes<br>new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes<br>new RandomArcEmission: spread 12° · count 1<br>new EmissionRotationOffProjectileDirection: starting Offset 45 · angle In Between -45 · always Centre yes<br>new Projectile: max pierce 1 · pierce 4<br>*… +41 more, see below* | pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>Projectile (WindlashArrow): pierce +2 (4→6)<br>Projectile (WindVacuum): pierce +2 (4→6)<br>*… +2 more, see below* | pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 2 · apply Over Max Damage yes<br>Projectile (WindlashArrow): pierce +2 (4→6)<br>*… +4 more, see below* |
+| **5** Farwind Seer | can't damage Lead, Purple<br>TravelStraitSlowdown: speed +225 (450→675)<br>TravelStraitSlowdown: lifespan −0.0644 (0.1933→0.1289)<br>TravelStraitSlowdown: lifespan −0.043 (0.1289→0.0859)<br>TravelStraitSlowdown: max Distance −3.75 (60→56.25)<br>*… +4 more, see below* | Attack (Attack_SkywardenAttack): attack Through Walls yes<br>new Weapon (ArcWeapon): cooldown 1.55s · store Target On Animation Start yes<br>new RandomArcEmission: spread 12° · count 1<br>new EmissionRotationOffProjectileDirection: starting Offset 45 · angle In Between -45 · always Centre yes<br>new Projectile: max pierce 1 · pierce 4<br>*… +39 more, see below* | pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>Projectile (WindlashArrow): pierce +2 (4→6)<br>Projectile (WindVacuum): pierce +2 (4→6)<br>*… +3 more, see below* | pierce +2 (4→6)<br>DamageModifierForBloonStateAndType: damage Additive 7<br>DamageImmunityBypass: properties None → Frozen<br>new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 5 · apply Over Max Damage yes<br>Projectile (WindlashArrow): pierce +2 (4→6)<br>*… +5 more, see below* |
 
 > [!abstract]- All changes of the long crosspaths · path 1
 > **1-2-0** vs 1-0-0
@@ -1175,6 +1209,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 1 · apply Over Max Damage yes
 > - new Emission: count 2
 > - new Projectile (WindVacuum): pierce 4
+> - new Damage: damage 0 · pops all types
 > - new Wind: distance Min 20 · distance Max 40 · chance 100 · speed Multiplier 2
 > - new TravelAlongPath: disable Rotate With Path Direction yes · speed 300 · lasts 0.8333s
 > - new EmissionAtClosestPathSegment: count 1
@@ -1250,6 +1285,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new DamageModifierForBloonState: bloon State Freeze · bloon States Freeze · damage Multiplier 1 · damage Additive 2 · apply Over Max Damage yes
 > - new Emission: count 2
 > - new Projectile (WindVacuum): pierce 4
+> - new Damage: damage 0 · pops all types
 > - new Wind: distance Min 20 · distance Max 40 · chance 100 · speed Multiplier 2
 > - new TravelAlongPath: disable Rotate With Path Direction yes · speed 300 · lasts 0.8333s
 > - new EmissionAtClosestPathSegment: count 1
@@ -1327,6 +1363,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new TravelStraitSlowdown: speed 675 · lasts 0.0859s · min Speed 50 · max Distance 56.25
 > - new Emission: count 4
 > - new Projectile (WindVacuum): pierce 4
+> - new Damage: damage 0 · pops all types
 > - new Wind: distance Min 20 · distance Max 40 · chance 100 · speed Multiplier 2
 > - new TravelAlongPath: disable Rotate With Path Direction yes · speed 300 · lasts 0.8333s
 > - new EmissionAtClosestPathSegment: count 1

@@ -23,6 +23,18 @@ role: "Spirit Walker"
 ![[BTD6 Corvus.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | From level | Help from others |
+|---|---|---|---|
+| **Lead** | ✓ | — | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✗ | level 3 | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✓ | — | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
 ## Stats by level
 
 Main attack only; open a level card below for everything. XP is the total from level 1, before Monkey Knowledge. Terms: [[Reading Stat Blocks]].
@@ -140,6 +152,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **FilterOutTag (Haunt) #2** tag Golden
 
 > [!info]- Level 3 · 913 XP
+> ![[BTD6 Corvus L3.png|100]]
 > *Soul Harvest ability: Harvests nearby Bloons in an instant. Learns: Echo, Haste.*
 > XP for this level 656 · total 913
 >
@@ -151,7 +164,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > - new Attack (SoulHarvestAttack): camo ✗ · range 50 · attack Through Walls yes
 > - new Weapon: cooldown 99,999s
 > - new Projectile (BaseProjectile): pierce 20
-> - new Damage: damage 20
+> - new Damage: damage 20 · pops all types
 > - new Lifetime: lasts 0.05s
 > - new AddCorvusMana: amount On Emit 100
 >
@@ -186,7 +199,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **Attack (SoulHarvestAttack)** camo ✗ · range 50 · attack Through Walls yes
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (BaseProjectile)** pierce 20
-> >           - **Damage** damage 20
+> >           - **Damage** damage 20 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **AddCorvusMana** amount On Emit 100
 > > - **Attack (Haunt)** camo ✗ · attack Through Walls yes
@@ -211,8 +224,9 @@ Main attack only; open a level card below for everything. XP is the total from l
 > - new Trample: locs Id Trample · initial Mana Cost 180 · spell Type 13 · unlocks At Level 4 · corvus Animation State 1 · spirit Animation State 8 · cooldown 45s · speed Bonus -25 · speed Bonus Frames -0.4167
 > - new Projectile (Trample): pierce 150
 > - new CorvusSpellProjectile: spell Type 13
-> - new Damage: damage 15 · ignore Immunity Destroy yes
+> - new Damage: damage 15 · pops all types · ignore Immunity Destroy yes
 > - new Lifetime: rounds ∞ · lasts ∞s
+> - new CorvusOnSpellEndEffects: state On Spirit 1
 > - Ability (Soul Harvest): cooldown -1% (40→39.5s)
 >
 > > [!abstract]- Full stats level 4
@@ -242,17 +256,18 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Trample** locs Id Trample · initial Mana Cost 180 · spell Type 13 · unlocks At Level 4 · corvus Animation State 1 · spirit Animation State 8 · cooldown 45s · speed Bonus -25 · speed Bonus Frames -0.4167
 > >   - **Projectile (Trample)** pierce 150
 > >     - **CorvusSpellProjectile** spell Type 13
-> >     - **Damage** damage 15 · ignore Immunity Destroy yes
+> >     - **Damage** damage 15 · pops all types · ignore Immunity Destroy yes
 > >     - **Lifetime** rounds ∞ · lasts ∞s
 > > - **TowerCreateTower** is Air Based Tower yes
 > >   - **Tower (SpiritTower)** tower SpiritTower
+> > - **CorvusOnSpellEndEffects** state On Spirit 1
 > > - **SpiritualWill** mana Per Second 2
 > > - **Attack** camo ✗ · attack Through Walls yes
 > > - **Ability (Soul Harvest)** cooldown 39.5s
 > >     - **Attack (SoulHarvestAttack)** camo ✗ · range 50 · attack Through Walls yes
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (BaseProjectile)** pierce 20
-> >           - **Damage** damage 20
+> >           - **Damage** damage 20 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **AddCorvusMana** amount On Emit 100
 > > - **Attack (Haunt)** camo ✗ · attack Through Walls yes
@@ -311,7 +326,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Trample** locs Id Trample · initial Mana Cost 180 · spell Type 13 · unlocks At Level 4 · corvus Animation State 1 · spirit Animation State 8 · cooldown 45s · speed Bonus -25 · speed Bonus Frames -0.4167
 > >   - **Projectile (Trample)** pierce 150
 > >     - **CorvusSpellProjectile** spell Type 13
-> >     - **Damage** damage 15 · ignore Immunity Destroy yes
+> >     - **Damage** damage 15 · pops all types · ignore Immunity Destroy yes
 > >     - **Lifetime** rounds ∞ · lasts ∞s
 > > - **Frostbound** locs Id Frostbound · initial Mana Cost 220 · spell Type 7 · unlocks At Level 5 · corvus Animation State 1 · spirit Animation State 9 · duration 10 · cooldown 60s
 > >   - **Projectile (Freeze)** pierce 10
@@ -324,13 +339,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Vision** locs Id Vision · initial Mana Cost 170 · spell Type 15 · unlocks At Level 5 · corvus Animation State 1 · spirit Animation State 11 · duration 15 · cooldown 30s
 > > - **TowerCreateTower** is Air Based Tower yes
 > >   - **Tower (SpiritTower)** tower SpiritTower
+> > - **CorvusOnSpellEndEffects** state On Spirit 1
 > > - **SpiritualWill** mana Per Second 2
 > > - **Attack** camo ✗ · attack Through Walls yes
 > > - **Ability (Soul Harvest)** cooldown 39s
 > >     - **Attack (SoulHarvestAttack)** camo ✗ · range 50 · attack Through Walls yes
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (BaseProjectile)** pierce 20
-> >           - **Damage** damage 20
+> >           - **Damage** damage 20 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **AddCorvusMana** amount On Emit 100
 > > - **Attack (Haunt)** camo ✗ · attack Through Walls yes
@@ -390,7 +406,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Trample** locs Id Trample · initial Mana Cost 180 · spell Type 13 · unlocks At Level 4 · corvus Animation State 1 · spirit Animation State 8 · cooldown 45s · speed Bonus -25 · speed Bonus Frames -0.4167
 > >   - **Projectile (Trample)** pierce 150
 > >     - **CorvusSpellProjectile** spell Type 13
-> >     - **Damage** damage 15 · ignore Immunity Destroy yes
+> >     - **Damage** damage 15 · pops all types · ignore Immunity Destroy yes
 > >     - **Lifetime** rounds ∞ · lasts ∞s
 > > - **Frostbound** locs Id Frostbound · initial Mana Cost 220 · spell Type 7 · unlocks At Level 5 · corvus Animation State 1 · spirit Animation State 9 · duration 10 · cooldown 60s
 > >   - **Projectile (Freeze)** pierce 10
@@ -411,13 +427,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **RefreshPierce** every 0.2
 > > - **TowerCreateTower** is Air Based Tower yes
 > >   - **Tower (SpiritTower)** tower SpiritTower
+> > - **CorvusOnSpellEndEffects** state On Spirit 1
 > > - **SpiritualWill** mana Per Second 2
 > > - **Attack** camo ✗ · attack Through Walls yes
 > > - **Ability (Soul Harvest)** cooldown 38.5s
 > >     - **Attack (SoulHarvestAttack)** camo ✗ · range 50 · attack Through Walls yes
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (BaseProjectile)** pierce 20
-> >           - **Damage** damage 20
+> >           - **Damage** damage 20 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **AddCorvusMana** amount On Emit 100
 > > - **Attack (Haunt)** camo ✗ · attack Through Walls yes
@@ -434,6 +451,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **FilterOutTag (Haunt) #2** tag Golden
 
 > [!info]- Level 7 · 17,045 XP
+> ![[BTD6 Corvus L7.png|100]]
 > *Spirit Walk ability: Corvus can shift to a valid location. Learns: Ancestral Might, Malevolence*
 > XP for this level 7,382 · total 17,045
 >
@@ -451,12 +469,16 @@ Main attack only; open a level card below for everything. XP is the total from l
 > - new Projectile: max pierce 1 · pierce 1
 > - new Projectile (AoE): pierce 14
 > - new Damage: damage 50 · can't damage Purple
+> - new CorvusOnSpellEndEffects (AncestralMightEnd): state On Spirit 20
+> - new CorvusOnSpellEndEffects (MalevolenceEnd): state On Spirit 21
+> - new CorvusOnSpellEndEffects (TrampleEnd): state On Spirit 1
 > - new LinkProjectileRadiusToTowerRange: base Tower Range 50 · display Radius 55
 > - Ability (Soul Harvest): cooldown -1% (38.5→38s)
 > - new Attack (AncestralMight_AncestralMight): camo ✗ · attack Through Walls yes
 > - new Ability (Spirit Walk): cooldown 20s
 > - new Darkshift: tower Spawn Delay 0.25
 > - new Attack (MalevolenceAttack_Malevolence): camo ✗ · attack Through Walls yes
+> - loses CorvusOnSpellEndEffects
 >
 > > [!abstract]- Full stats level 7
 > > - **Tower** range 50
@@ -485,7 +507,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Trample** locs Id Trample · initial Mana Cost 180 · spell Type 13 · unlocks At Level 4 · corvus Animation State 1 · spirit Animation State 8 · cooldown 45s · speed Bonus -25 · speed Bonus Frames -0.4167
 > >   - **Projectile (Trample)** pierce 150
 > >     - **CorvusSpellProjectile** spell Type 13
-> >     - **Damage** damage 15 · ignore Immunity Destroy yes
+> >     - **Damage** damage 15 · pops all types · ignore Immunity Destroy yes
 > >     - **Lifetime** rounds ∞ · lasts ∞s
 > > - **Frostbound** locs Id Frostbound · initial Mana Cost 220 · spell Type 7 · unlocks At Level 5 · corvus Animation State 1 · spirit Animation State 9 · duration 10 · cooldown 60s
 > >   - **Projectile (Freeze)** pierce 10
@@ -521,6 +543,9 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **Lifetime** lasts 0.05s
 > > - **TowerCreateTower** is Air Based Tower yes
 > >   - **Tower (SpiritTower)** tower SpiritTower
+> > - **CorvusOnSpellEndEffects (AncestralMightEnd)** state On Spirit 20
+> > - **CorvusOnSpellEndEffects (MalevolenceEnd)** state On Spirit 21
+> > - **CorvusOnSpellEndEffects (TrampleEnd)** state On Spirit 1
 > > - **LinkProjectileRadiusToTowerRange** base Tower Range 50 · display Radius 55
 > >   - **Projectile (Pulse)** pierce 80
 > >     - **Lifetime** lasts 0.05s
@@ -532,7 +557,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **Attack (SoulHarvestAttack)** camo ✗ · range 50 · attack Through Walls yes
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (BaseProjectile)** pierce 20
-> >           - **Damage** damage 20
+> >           - **Damage** damage 20 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **AddCorvusMana** amount On Emit 100
 > > - **Attack (Haunt)** camo ✗ · attack Through Walls yes
@@ -580,6 +605,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > - new Travel: speed 100 · lasts 0.6s
 > - new Balance: max Generation Mana Pool Threshold 0.1 · max Generation Rate 3 · min Generation Mana Pool Threshold 0.35 · min Generation Rate 1
 > - Ability (Soul Harvest): cooldown -1% (38→37.5s)
+> - loses CorvusOnSpellEndEffects (MalevolenceEnd)
 >
 > > [!abstract]- Full stats level 8
 > > - **Tower** range 50
@@ -608,7 +634,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Trample** locs Id Trample · initial Mana Cost 180 · spell Type 13 · unlocks At Level 4 · corvus Animation State 1 · spirit Animation State 8 · cooldown 45s · speed Bonus -25 · speed Bonus Frames -0.4167
 > >   - **Projectile (Trample)** pierce 150
 > >     - **CorvusSpellProjectile** spell Type 13
-> >     - **Damage** damage 15 · ignore Immunity Destroy yes
+> >     - **Damage** damage 15 · pops all types · ignore Immunity Destroy yes
 > >     - **Lifetime** rounds ∞ · lasts ∞s
 > > - **Frostbound** locs Id Frostbound · initial Mana Cost 220 · spell Type 7 · unlocks At Level 5 · corvus Animation State 1 · spirit Animation State 9 · duration 10 · cooldown 60s
 > >   - **Projectile (Freeze)** pierce 10
@@ -652,6 +678,8 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **TowerCreateTower** is Air Based Tower yes
 > >   - **Tower (SpiritTower)** tower SpiritTower
 > > - **Balance** max Generation Mana Pool Threshold 0.1 · max Generation Rate 3 · min Generation Mana Pool Threshold 0.35 · min Generation Rate 1
+> > - **CorvusOnSpellEndEffects (AncestralMightEnd)** state On Spirit 20
+> > - **CorvusOnSpellEndEffects (TrampleEnd)** state On Spirit 1
 > > - **LinkProjectileRadiusToTowerRange** base Tower Range 50 · display Radius 55
 > >   - **Projectile (Pulse)** pierce 80
 > >     - **Lifetime** lasts 0.05s
@@ -663,7 +691,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **Attack (SoulHarvestAttack)** camo ✗ · range 50 · attack Through Walls yes
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (BaseProjectile)** pierce 20
-> >           - **Damage** damage 20
+> >           - **Damage** damage 20 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **AddCorvusMana** amount On Emit 100
 > > - **Attack (Haunt)** camo ✗ · attack Through Walls yes
@@ -737,7 +765,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Trample** locs Id Trample · initial Mana Cost 180 · spell Type 13 · unlocks At Level 4 · corvus Animation State 1 · spirit Animation State 8 · cooldown 45s · speed Bonus -25 · speed Bonus Frames -0.4167
 > >   - **Projectile (Trample)** pierce 150
 > >     - **CorvusSpellProjectile** spell Type 13
-> >     - **Damage** damage 15 · ignore Immunity Destroy yes
+> >     - **Damage** damage 15 · pops all types · ignore Immunity Destroy yes
 > >     - **Lifetime** rounds ∞ · lasts ∞s
 > > - **Frostbound** locs Id Frostbound · initial Mana Cost 220 · spell Type 7 · unlocks At Level 5 · corvus Animation State 1 · spirit Animation State 9 · duration 10 · cooldown 60s
 > >   - **Projectile (Freeze)** pierce 10
@@ -793,6 +821,8 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **TowerCreateTower** is Air Based Tower yes
 > >   - **Tower (SpiritTower)** tower SpiritTower
 > > - **Balance** max Generation Mana Pool Threshold 0.1 · max Generation Rate 3 · min Generation Mana Pool Threshold 0.35 · min Generation Rate 1
+> > - **CorvusOnSpellEndEffects (AncestralMightEnd)** state On Spirit 20
+> > - **CorvusOnSpellEndEffects (TrampleEnd)** state On Spirit 1
 > > - **LinkProjectileRadiusToTowerRange** base Tower Range 50 · display Radius 55
 > >   - **Projectile (Pulse)** pierce 80
 > >     - **Lifetime** lasts 0.05s
@@ -804,7 +834,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **Attack (SoulHarvestAttack)** camo ✗ · range 50 · attack Through Walls yes
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (BaseProjectile)** pierce 20
-> >           - **Damage** damage 20
+> >           - **Damage** damage 20 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **AddCorvusMana** amount On Emit 100
 > > - **Attack (Haunt)** camo ✗ · attack Through Walls yes
@@ -836,6 +866,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Bonus damage (Ceramic)** +1 damage vs Ceramic
 
 > [!info]- Level 10 · 61,677 XP
+> ![[BTD6 Corvus L10.png|100]]
 > *Dark Ritual ability: Harvests a huge number of Bloons near Corvus. Trample does more damage to more Bloons. Learns: Recovery*
 > XP for this level 19,409 · total 61,677
 >
@@ -843,6 +874,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > - Projectile (Trample): pierce +150 (150→300)
 > - damage +25 (15→40)
 > - new Recovery: locs Id Recovery · initial Mana Cost 140 · spell Type 5 · unlocks At Level 10 · corvus Animation State 4 · spirit Animation State 16 · duration 90 · cooldown 30s · spell Recovery Rate 2 · absorption Duration 0.3
+> - new CorvusOnSpellEndEffects (RecoveryEnd): state On Spirit 19
 > - Ability (Soul Harvest): cooldown -1% (37→36.5s)
 > - new Ability (Dark Ritual): cooldown 90s
 > - new Attack (DarkRitualAttack): camo ✗ · range 50 · attack Through Walls yes
@@ -881,7 +913,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Trample** locs Id Trample · initial Mana Cost 180 · spell Type 13 · unlocks At Level 4 · corvus Animation State 1 · spirit Animation State 8 · cooldown 45s · speed Bonus -25 · speed Bonus Frames -0.4167
 > >   - **Projectile (Trample)** pierce 300
 > >     - **CorvusSpellProjectile** spell Type 13
-> >     - **Damage** damage 40 · ignore Immunity Destroy yes
+> >     - **Damage** damage 40 · pops all types · ignore Immunity Destroy yes
 > >     - **Lifetime** rounds ∞ · lasts ∞s
 > > - **Frostbound** locs Id Frostbound · initial Mana Cost 220 · spell Type 7 · unlocks At Level 5 · corvus Animation State 1 · spirit Animation State 9 · duration 10 · cooldown 60s
 > >   - **Projectile (Freeze)** pierce 10
@@ -938,6 +970,9 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **TowerCreateTower** is Air Based Tower yes
 > >   - **Tower (SpiritTower)** tower SpiritTower
 > > - **Balance** max Generation Mana Pool Threshold 0.1 · max Generation Rate 3 · min Generation Mana Pool Threshold 0.35 · min Generation Rate 1
+> > - **CorvusOnSpellEndEffects (AncestralMightEnd)** state On Spirit 20
+> > - **CorvusOnSpellEndEffects (RecoveryEnd)** state On Spirit 19
+> > - **CorvusOnSpellEndEffects (TrampleEnd)** state On Spirit 1
 > > - **LinkProjectileRadiusToTowerRange** base Tower Range 50 · display Radius 55
 > >   - **Projectile (Pulse)** pierce 80
 > >     - **Lifetime** lasts 0.05s
@@ -949,7 +984,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **Attack (SoulHarvestAttack)** camo ✗ · range 50 · attack Through Walls yes
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (BaseProjectile)** pierce 20
-> >           - **Damage** damage 20
+> >           - **Damage** damage 20 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **AddCorvusMana** amount On Emit 100
 > > - **Attack (Haunt)** camo ✗ · attack Through Walls yes
@@ -1028,7 +1063,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Trample** locs Id Trample · initial Mana Cost 180 · spell Type 13 · unlocks At Level 4 · corvus Animation State 1 · spirit Animation State 8 · cooldown 45s · speed Bonus -25 · speed Bonus Frames -0.4167
 > >   - **Projectile (Trample)** pierce 300
 > >     - **CorvusSpellProjectile** spell Type 13
-> >     - **Damage** damage 40 · ignore Immunity Destroy yes
+> >     - **Damage** damage 40 · pops all types · ignore Immunity Destroy yes
 > >     - **Lifetime** rounds ∞ · lasts ∞s
 > > - **Frostbound** locs Id Frostbound · initial Mana Cost 220 · spell Type 7 · unlocks At Level 5 · corvus Animation State 1 · spirit Animation State 9 · duration 10 · cooldown 60s
 > >   - **Projectile (Freeze)** pierce 10
@@ -1087,6 +1122,9 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **TowerCreateTower** is Air Based Tower yes
 > >   - **Tower (SpiritTower)** tower SpiritTower
 > > - **Balance** max Generation Mana Pool Threshold 0.1 · max Generation Rate 3 · min Generation Mana Pool Threshold 0.35 · min Generation Rate 1
+> > - **CorvusOnSpellEndEffects (AncestralMightEnd)** state On Spirit 20
+> > - **CorvusOnSpellEndEffects (RecoveryEnd)** state On Spirit 19
+> > - **CorvusOnSpellEndEffects (TrampleEnd)** state On Spirit 1
 > > - **LinkProjectileRadiusToTowerRange** base Tower Range 50 · display Radius 55
 > >   - **Projectile (Pulse)** pierce 80
 > >     - **Lifetime** lasts 0.05s
@@ -1098,7 +1136,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **Attack (SoulHarvestAttack)** camo ✗ · range 50 · attack Through Walls yes
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (BaseProjectile)** pierce 20
-> >           - **Damage** damage 30
+> >           - **Damage** damage 30 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **AddCorvusMana** amount On Emit 100
 > >           - **Bonus damage (Ceramic)** +10 damage vs Ceramic
@@ -1181,7 +1219,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Trample** locs Id Trample · initial Mana Cost 180 · spell Type 13 · unlocks At Level 4 · corvus Animation State 1 · spirit Animation State 8 · cooldown 45s · speed Bonus -25 · speed Bonus Frames -0.4167
 > >   - **Projectile (Trample)** pierce 300
 > >     - **CorvusSpellProjectile** spell Type 13
-> >     - **Damage** damage 40 · ignore Immunity Destroy yes
+> >     - **Damage** damage 40 · pops all types · ignore Immunity Destroy yes
 > >     - **Lifetime** rounds ∞ · lasts ∞s
 > > - **Frostbound** locs Id Frostbound · initial Mana Cost 220 · spell Type 7 · unlocks At Level 5 · corvus Animation State 1 · spirit Animation State 9 · duration 10 · cooldown 60s
 > >   - **Projectile (Freeze)** pierce 10
@@ -1240,6 +1278,9 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **TowerCreateTower** is Air Based Tower yes
 > >   - **Tower (SpiritTower)** tower SpiritTower
 > > - **Balance** max Generation Mana Pool Threshold 0.1 · max Generation Rate 3 · min Generation Mana Pool Threshold 0.35 · min Generation Rate 1
+> > - **CorvusOnSpellEndEffects (AncestralMightEnd)** state On Spirit 20
+> > - **CorvusOnSpellEndEffects (RecoveryEnd)** state On Spirit 19
+> > - **CorvusOnSpellEndEffects (TrampleEnd)** state On Spirit 1
 > > - **LinkProjectileRadiusToTowerRange** base Tower Range 50 · display Radius 55
 > >   - **Projectile (Pulse)** pierce 80
 > >     - **Lifetime** lasts 0.05s
@@ -1251,7 +1292,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **Attack (SoulHarvestAttack)** camo ✗ · range 50 · attack Through Walls yes
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (BaseProjectile)** pierce 20
-> >           - **Damage** damage 30
+> >           - **Damage** damage 30 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **AddCorvusMana** amount On Emit 100
 > >           - **Bonus damage (Ceramic)** +10 damage vs Ceramic
@@ -1305,6 +1346,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > - new Damage: damage 700 · override Distribute Blocker yes · can't damage Purple
 > - new Lifetime: lasts 0.05s
 > - new CorvusSpellProjectile: spell Type 9
+> - new CorvusOnSpellEndEffects (OverloadEnd): state On Spirit 18
 > - Ability (Soul Harvest): cooldown -1% (35.5→35s)
 >
 > > [!abstract]- Full stats level 13
@@ -1334,7 +1376,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Trample** locs Id Trample · initial Mana Cost 180 · spell Type 13 · unlocks At Level 4 · corvus Animation State 1 · spirit Animation State 8 · cooldown 45s · speed Bonus -25 · speed Bonus Frames -0.4167
 > >   - **Projectile (Trample)** pierce 300
 > >     - **CorvusSpellProjectile** spell Type 13
-> >     - **Damage** damage 40 · ignore Immunity Destroy yes
+> >     - **Damage** damage 40 · pops all types · ignore Immunity Destroy yes
 > >     - **Lifetime** rounds ∞ · lasts ∞s
 > > - **Frostbound** locs Id Frostbound · initial Mana Cost 220 · spell Type 7 · unlocks At Level 5 · corvus Animation State 1 · spirit Animation State 9 · duration 10 · cooldown 60s
 > >   - **Projectile (Freeze)** pierce 10
@@ -1398,6 +1440,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **TowerCreateTower** is Air Based Tower yes
 > >   - **Tower (SpiritTower)** tower SpiritTower
 > > - **Balance** max Generation Mana Pool Threshold 0.1 · max Generation Rate 3 · min Generation Mana Pool Threshold 0.35 · min Generation Rate 1
+> > - **CorvusOnSpellEndEffects (AncestralMightEnd)** state On Spirit 20
+> > - **CorvusOnSpellEndEffects (RecoveryEnd)** state On Spirit 19
+> > - **CorvusOnSpellEndEffects (OverloadEnd)** state On Spirit 18
+> > - **CorvusOnSpellEndEffects (TrampleEnd)** state On Spirit 1
 > > - **LinkProjectileRadiusToTowerRange** base Tower Range 50 · display Radius 55
 > >   - **Projectile (Pulse)** pierce 80
 > >     - **Lifetime** lasts 0.05s
@@ -1409,7 +1455,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **Attack (SoulHarvestAttack)** camo ✗ · range 50 · attack Through Walls yes
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (BaseProjectile)** pierce 20
-> >           - **Damage** damage 30
+> >           - **Damage** damage 30 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **AddCorvusMana** amount On Emit 100
 > >           - **Bonus damage (Ceramic)** +10 damage vs Ceramic
@@ -1489,7 +1535,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Trample** locs Id Trample · initial Mana Cost 180 · spell Type 13 · unlocks At Level 4 · corvus Animation State 1 · spirit Animation State 8 · cooldown 45s · speed Bonus -25 · speed Bonus Frames -0.4167
 > >   - **Projectile (Trample)** pierce 300
 > >     - **CorvusSpellProjectile** spell Type 13
-> >     - **Damage** damage 40 · ignore Immunity Destroy yes
+> >     - **Damage** damage 40 · pops all types · ignore Immunity Destroy yes
 > >     - **Lifetime** rounds ∞ · lasts ∞s
 > > - **Frostbound** locs Id Frostbound · initial Mana Cost 220 · spell Type 7 · unlocks At Level 5 · corvus Animation State 1 · spirit Animation State 9 · duration 10 · cooldown 60s
 > >   - **Projectile (Freeze)** pierce 10
@@ -1553,6 +1599,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **TowerCreateTower** is Air Based Tower yes
 > >   - **Tower (SpiritTower)** tower SpiritTower
 > > - **Balance** max Generation Mana Pool Threshold 0.1 · max Generation Rate 3 · min Generation Mana Pool Threshold 0.35 · min Generation Rate 1
+> > - **CorvusOnSpellEndEffects (AncestralMightEnd)** state On Spirit 20
+> > - **CorvusOnSpellEndEffects (RecoveryEnd)** state On Spirit 19
+> > - **CorvusOnSpellEndEffects (OverloadEnd)** state On Spirit 18
+> > - **CorvusOnSpellEndEffects (TrampleEnd)** state On Spirit 1
 > > - **LinkProjectileRadiusToTowerRange** base Tower Range 50 · display Radius 55
 > >   - **Projectile (Pulse)** pierce 80
 > >     - **Lifetime** lasts 0.05s
@@ -1564,7 +1614,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **Attack (SoulHarvestAttack)** camo ✗ · range 50 · attack Through Walls yes
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (BaseProjectile)** pierce 20
-> >           - **Damage** damage 30
+> >           - **Damage** damage 30 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **AddCorvusMana** amount On Emit 100
 > >           - **Bonus damage (Ceramic)** +10 damage vs Ceramic
@@ -1609,6 +1659,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 
 %% col-break:33,b:blue-soft,sb:1,bc:blue %%
 > [!info]- Level 15 · 173,897 XP
+> ![[BTD6 Corvus L15.png|100]]
 > *Ember's fire drops more often and does more damage. Nourishment gives more Cash per Mana.*
 > XP for this level 23,342 · total 173,897
 >
@@ -1645,7 +1696,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Trample** locs Id Trample · initial Mana Cost 180 · spell Type 13 · unlocks At Level 4 · corvus Animation State 1 · spirit Animation State 8 · cooldown 45s · speed Bonus -25 · speed Bonus Frames -0.4167
 > >   - **Projectile (Trample)** pierce 300
 > >     - **CorvusSpellProjectile** spell Type 13
-> >     - **Damage** damage 40 · ignore Immunity Destroy yes
+> >     - **Damage** damage 40 · pops all types · ignore Immunity Destroy yes
 > >     - **Lifetime** rounds ∞ · lasts ∞s
 > > - **Frostbound** locs Id Frostbound · initial Mana Cost 220 · spell Type 7 · unlocks At Level 5 · corvus Animation State 1 · spirit Animation State 9 · duration 10 · cooldown 60s
 > >   - **Projectile (Freeze)** pierce 10
@@ -1709,6 +1760,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **TowerCreateTower** is Air Based Tower yes
 > >   - **Tower (SpiritTower)** tower SpiritTower
 > > - **Balance** max Generation Mana Pool Threshold 0.1 · max Generation Rate 3 · min Generation Mana Pool Threshold 0.35 · min Generation Rate 1
+> > - **CorvusOnSpellEndEffects (AncestralMightEnd)** state On Spirit 20
+> > - **CorvusOnSpellEndEffects (RecoveryEnd)** state On Spirit 19
+> > - **CorvusOnSpellEndEffects (OverloadEnd)** state On Spirit 18
+> > - **CorvusOnSpellEndEffects (TrampleEnd)** state On Spirit 1
 > > - **LinkProjectileRadiusToTowerRange** base Tower Range 50 · display Radius 55
 > >   - **Projectile (Pulse)** pierce 80
 > >     - **Lifetime** lasts 0.05s
@@ -1720,7 +1775,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **Attack (SoulHarvestAttack)** camo ✗ · range 50 · attack Through Walls yes
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (BaseProjectile)** pierce 20
-> >           - **Damage** damage 30
+> >           - **Damage** damage 30 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **AddCorvusMana** amount On Emit 100
 > >           - **Bonus damage (Ceramic)** +10 damage vs Ceramic
@@ -1804,7 +1859,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Trample** locs Id Trample · initial Mana Cost 180 · spell Type 13 · unlocks At Level 4 · corvus Animation State 1 · spirit Animation State 8 · cooldown 45s · speed Bonus -25 · speed Bonus Frames -0.4167
 > >   - **Projectile (Trample)** pierce 300
 > >     - **CorvusSpellProjectile** spell Type 13
-> >     - **Damage** damage 40 · ignore Immunity Destroy yes
+> >     - **Damage** damage 40 · pops all types · ignore Immunity Destroy yes
 > >     - **Lifetime** rounds ∞ · lasts ∞s
 > > - **Frostbound** locs Id Frostbound · initial Mana Cost 220 · spell Type 7 · unlocks At Level 5 · corvus Animation State 1 · spirit Animation State 9 · duration 10 · cooldown 60s
 > >   - **Projectile (Freeze)** pierce 10
@@ -1868,6 +1923,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **TowerCreateTower** is Air Based Tower yes
 > >   - **Tower (SpiritTower)** tower SpiritTower
 > > - **Balance** max Generation Mana Pool Threshold 0.1 · max Generation Rate 3 · min Generation Mana Pool Threshold 0.35 · min Generation Rate 1
+> > - **CorvusOnSpellEndEffects (AncestralMightEnd)** state On Spirit 20
+> > - **CorvusOnSpellEndEffects (RecoveryEnd)** state On Spirit 19
+> > - **CorvusOnSpellEndEffects (OverloadEnd)** state On Spirit 18
+> > - **CorvusOnSpellEndEffects (TrampleEnd)** state On Spirit 1
 > > - **LinkProjectileRadiusToTowerRange** base Tower Range 58 · display Radius 55
 > >   - **Projectile (Pulse)** pierce 80
 > >     - **Lifetime** lasts 0.05s
@@ -1879,7 +1938,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **Attack (SoulHarvestAttack)** camo ✗ · range 58 · attack Through Walls yes
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (BaseProjectile)** pierce 20
-> >           - **Damage** damage 30
+> >           - **Damage** damage 30 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **AddCorvusMana** amount On Emit 100
 > >           - **Bonus damage (Ceramic)** +10 damage vs Ceramic
@@ -1958,7 +2017,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Trample** locs Id Trample · initial Mana Cost 180 · spell Type 13 · unlocks At Level 4 · corvus Animation State 1 · spirit Animation State 8 · cooldown 45s · speed Bonus -25 · speed Bonus Frames -0.4167
 > >   - **Projectile (Trample)** pierce 300
 > >     - **CorvusSpellProjectile** spell Type 13
-> >     - **Damage** damage 40 · ignore Immunity Destroy yes
+> >     - **Damage** damage 40 · pops all types · ignore Immunity Destroy yes
 > >     - **Lifetime** rounds ∞ · lasts ∞s
 > > - **Frostbound** locs Id Frostbound · initial Mana Cost 220 · spell Type 7 · unlocks At Level 5 · corvus Animation State 1 · spirit Animation State 9 · duration 10 · cooldown 60s
 > >   - **Projectile (Freeze)** pierce 10
@@ -2022,6 +2081,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **TowerCreateTower** is Air Based Tower yes
 > >   - **Tower (SpiritTower)** tower SpiritTower
 > > - **Balance** max Generation Mana Pool Threshold 0.1 · max Generation Rate 3 · min Generation Mana Pool Threshold 0.35 · min Generation Rate 1
+> > - **CorvusOnSpellEndEffects (AncestralMightEnd)** state On Spirit 20
+> > - **CorvusOnSpellEndEffects (RecoveryEnd)** state On Spirit 19
+> > - **CorvusOnSpellEndEffects (OverloadEnd)** state On Spirit 18
+> > - **CorvusOnSpellEndEffects (TrampleEnd)** state On Spirit 1
 > > - **LinkProjectileRadiusToTowerRange** base Tower Range 58 · display Radius 55
 > >   - **Projectile (Pulse)** pierce 80
 > >     - **Lifetime** lasts 0.05s
@@ -2033,7 +2096,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **Attack (SoulHarvestAttack)** camo ✗ · range 58 · attack Through Walls yes
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (BaseProjectile)** pierce 20
-> >           - **Damage** damage 30
+> >           - **Damage** damage 30 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **AddCorvusMana** amount On Emit 100
 > >           - **Bonus damage (Ceramic)** +10 damage vs Ceramic
@@ -2113,7 +2176,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Trample** locs Id Trample · initial Mana Cost 180 · spell Type 13 · unlocks At Level 4 · corvus Animation State 1 · spirit Animation State 8 · cooldown 45s · speed Bonus -25 · speed Bonus Frames -0.4167
 > >   - **Projectile (Trample)** pierce 300
 > >     - **CorvusSpellProjectile** spell Type 13
-> >     - **Damage** damage 40 · ignore Immunity Destroy yes
+> >     - **Damage** damage 40 · pops all types · ignore Immunity Destroy yes
 > >     - **Lifetime** rounds ∞ · lasts ∞s
 > > - **Frostbound** locs Id Frostbound · initial Mana Cost 220 · spell Type 7 · unlocks At Level 5 · corvus Animation State 1 · spirit Animation State 9 · duration 10 · cooldown 60s
 > >   - **Projectile (Freeze)** pierce 10
@@ -2177,6 +2240,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **TowerCreateTower** is Air Based Tower yes
 > >   - **Tower (SpiritTower)** tower SpiritTower
 > > - **Balance** max Generation Mana Pool Threshold 0.1 · max Generation Rate 3 · min Generation Mana Pool Threshold 0.35 · min Generation Rate 1
+> > - **CorvusOnSpellEndEffects (AncestralMightEnd)** state On Spirit 20
+> > - **CorvusOnSpellEndEffects (RecoveryEnd)** state On Spirit 19
+> > - **CorvusOnSpellEndEffects (OverloadEnd)** state On Spirit 18
+> > - **CorvusOnSpellEndEffects (TrampleEnd)** state On Spirit 1
 > > - **LinkProjectileRadiusToTowerRange** base Tower Range 58 · display Radius 55
 > >   - **Projectile (Pulse)** pierce 80
 > >     - **Lifetime** lasts 0.05s
@@ -2188,7 +2255,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **Attack (SoulHarvestAttack)** camo ✗ · range 58 · attack Through Walls yes
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (BaseProjectile)** pierce 20
-> >           - **Damage** damage 30
+> >           - **Damage** damage 30 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **AddCorvusMana** amount On Emit 100
 > >           - **Bonus damage (Ceramic)** +10 damage vs Ceramic
@@ -2268,7 +2335,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Trample** locs Id Trample · initial Mana Cost 180 · spell Type 13 · unlocks At Level 4 · corvus Animation State 1 · spirit Animation State 8 · cooldown 45s · speed Bonus -25 · speed Bonus Frames -0.4167
 > >   - **Projectile (Trample)** pierce 800
 > >     - **CorvusSpellProjectile** spell Type 13
-> >     - **Damage** damage 130 · ignore Immunity Destroy yes
+> >     - **Damage** damage 130 · pops all types · ignore Immunity Destroy yes
 > >     - **Lifetime** rounds ∞ · lasts ∞s
 > > - **Frostbound** locs Id Frostbound · initial Mana Cost 220 · spell Type 7 · unlocks At Level 5 · corvus Animation State 1 · spirit Animation State 9 · duration 10 · cooldown 60s
 > >   - **Projectile (Freeze)** pierce 10
@@ -2332,6 +2399,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **TowerCreateTower** is Air Based Tower yes
 > >   - **Tower (SpiritTower)** tower SpiritTower
 > > - **Balance** max Generation Mana Pool Threshold 0.1 · max Generation Rate 3 · min Generation Mana Pool Threshold 0.35 · min Generation Rate 1
+> > - **CorvusOnSpellEndEffects (AncestralMightEnd)** state On Spirit 20
+> > - **CorvusOnSpellEndEffects (RecoveryEnd)** state On Spirit 19
+> > - **CorvusOnSpellEndEffects (OverloadEnd)** state On Spirit 18
+> > - **CorvusOnSpellEndEffects (TrampleEnd)** state On Spirit 1
 > > - **LinkProjectileRadiusToTowerRange** base Tower Range 58 · display Radius 55
 > >   - **Projectile (Pulse)** pierce 80
 > >     - **Lifetime** lasts 0.05s
@@ -2343,7 +2414,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **Attack (SoulHarvestAttack)** camo ✗ · range 58 · attack Through Walls yes
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (BaseProjectile)** pierce 20
-> >           - **Damage** damage 30
+> >           - **Damage** damage 30 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **AddCorvusMana** amount On Emit 100
 > >           - **Bonus damage (Ceramic)** +10 damage vs Ceramic
@@ -2387,6 +2458,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Bonus damage (Ceramic)** +5 damage vs Ceramic
 
 > [!info]- Level 20 · 304,329 XP
+> ![[BTD6 Corvus L20.png|100]]
 > *The Spirit base damage increases and does extra damage to MOABs. Ancestral Might does more damage. Overload does more damage. Nourishment gives more Cash.*
 > XP for this level 24,624 · total 304,329
 >
@@ -2424,7 +2496,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Trample** locs Id Trample · initial Mana Cost 180 · spell Type 13 · unlocks At Level 4 · corvus Animation State 1 · spirit Animation State 8 · cooldown 45s · speed Bonus -25 · speed Bonus Frames -0.4167
 > >   - **Projectile (Trample)** pierce 800
 > >     - **CorvusSpellProjectile** spell Type 13
-> >     - **Damage** damage 130 · ignore Immunity Destroy yes
+> >     - **Damage** damage 130 · pops all types · ignore Immunity Destroy yes
 > >     - **Lifetime** rounds ∞ · lasts ∞s
 > > - **Frostbound** locs Id Frostbound · initial Mana Cost 220 · spell Type 7 · unlocks At Level 5 · corvus Animation State 1 · spirit Animation State 9 · duration 10 · cooldown 60s
 > >   - **Projectile (Freeze)** pierce 10
@@ -2488,6 +2560,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **TowerCreateTower** is Air Based Tower yes
 > >   - **Tower (SpiritTower)** tower SpiritTower
 > > - **Balance** max Generation Mana Pool Threshold 0.1 · max Generation Rate 3 · min Generation Mana Pool Threshold 0.35 · min Generation Rate 1
+> > - **CorvusOnSpellEndEffects (AncestralMightEnd)** state On Spirit 20
+> > - **CorvusOnSpellEndEffects (RecoveryEnd)** state On Spirit 19
+> > - **CorvusOnSpellEndEffects (OverloadEnd)** state On Spirit 18
+> > - **CorvusOnSpellEndEffects (TrampleEnd)** state On Spirit 1
 > > - **LinkProjectileRadiusToTowerRange** base Tower Range 58 · display Radius 55
 > >   - **Projectile (Pulse)** pierce 80
 > >     - **Lifetime** lasts 0.05s
@@ -2499,7 +2575,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **Attack (SoulHarvestAttack)** camo ✗ · range 58 · attack Through Walls yes
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (BaseProjectile)** pierce 20
-> >           - **Damage** damage 30
+> >           - **Damage** damage 30 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **AddCorvusMana** amount On Emit 100
 > >           - **Bonus damage (Ceramic)** +10 damage vs Ceramic

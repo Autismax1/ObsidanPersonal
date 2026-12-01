@@ -47,6 +47,22 @@ paragon: "Herald of Everfrost"
 ![[BTD6 Ice Monkey.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | Own upgrades | Help from others |
+|---|---|---|---|
+| **Lead** | ✗ | 2-0-0 Cold Snap · 0-5-0 Absolute Zero | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✗ | 3-0-0 Ice Shards · 0-0-4 Icicles · 0-4-0 Snowstorm | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | 2-0-0 Cold Snap · 0-4-0 Snowstorm | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
+**Helps other towers**
+- Camo: removes camo from bloons it hits (permanently) (3-0-0 Ice Shards)
+- Lead: bloons it hits lose Lead immunity for 2s, so any tower can pop them (4-0-0 Embrittlement (stronger at 5-0-0))
+
 ## Stats by tier
 
 Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
@@ -78,6 +94,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 1**
 
 > [!info]- 1 · Permafrost · $150
+> ![[BTD6 Ice Monkey 1-0-0.png|100]]
 > *Bloons move slowly even after thawing out.*
 > E $130 · H $160 · I $180 · XP 160 · total $550
 >
@@ -119,6 +136,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterOutTag** tag Moabs
 
 > [!info]- 2 · Cold Snap · $350
+> ![[BTD6 Ice Monkey 2-0-0.png|100]]
 > *Can freeze and pop Lead and Camo Bloons.*
 > E $300 · H $380 · I $420 · XP 500 · total $900
 >
@@ -158,6 +176,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterOutTag** tag Moabs
 
 > [!info]- 3 · Ice Shards · $1,500
+> ![[BTD6 Ice Monkey 3-0-0.png|100]]
 > *Removes Camo and Regrow properties when damaging Bloons. Razor sharp shards fly out when Frozen Bloons pop.*
 > E $1,275 · H $1,620 · I $1,800 · XP 2,500 · total $2,400
 >
@@ -216,6 +235,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterOutTag** tag Moabs
 
 > [!info]- 4 · Embrittlement · $2,300
+> ![[BTD6 Ice Monkey 4-0-0.png|100]]
 > *Can hit MOAB-class Bloons. All hit Bloons become brittle, taking extra damage while frozen, and losing Lead immunity for a short time.*
 > E $1,955 · H $2,485 · I $2,760 · XP 8,250 · total $4,700
 >
@@ -279,13 +299,14 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **SlowModifierForTag (MoabPermafrost)** tag Moabs · slow Id Permafrost · slow Multiplier 0.75 · prevent Mutation yes
 
 > [!info]- 5 · Super Brittle · $28,000
+> ![[BTD6 Ice Monkey 5-0-0.png|100]]
 > *Bloons take huge damage while frozen, while Ice Shards rip through Ceramic Bloons like paper!*
 > E $23,800 · H $30,240 · I $33,600 · XP 25,000 · total $32,700
 >
 > **Changes**
 > - Slow: layers +3 (3→6)
 > - damage +4 (1→5)
-> - ~~can't damage White~~
+> - now pops all types
 > - Applies to bloon: layers +3 (3→6)
 > - damage +3 (2→5)
 > - lifespan +0.08 (0.08→0.16)
@@ -308,7 +329,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Projectile (BaseProjectile)** pierce 40
 > >     - **Slow** layers 6 · cascade Mutators yes · lasts ∞s · multiplier 1
 > >     - **Lifetime** lasts 0.05s
-> >     - **Damage** damage 5 · max damage -1
+> >     - **Damage** damage 5 · max damage -1 · pops all types
 > >     - **Applies to bloon** layers 6 · lasts 1.5s
 > >       - **EmitOnPop** pierce Override -1 · ignore Same Frame Degrade yes
 > >         - **Projectile (Shard)** max pierce 3 · pierce 3
@@ -318,7 +339,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **Emission** spread 360° · count 6
 > >     - **RemoveDamageTypeModifier** lasts 3s · layers 6 · bloon Properties To Remove 17
 > >     - **Freeze** layers 6 · cascade Mutators yes · apply After Damage yes · lasts 1.5s
-> >       - **Damage** damage 5 · max damage -1
+> >       - **Damage** damage 5 · max damage -1 · pops all types
 > >     - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Only If Damaged yes
 > >     - **AddBonusDamagePerHitToBloon** lasts 3s · per Hit Damage Addition 4 · layers 6
 > >       - **FilterMutatedTarget** mutation Ids Ice:Debuff:ParagonBrittle
@@ -332,7 +353,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **Projectile (BaseProjectile)** pierce 40
 > >       - **Slow** layers 6 · cascade Mutators yes · lasts ∞s · multiplier 1
 > >       - **Lifetime** lasts 0.05s
-> >       - **Damage** damage 5 · max damage -1
+> >       - **Damage** damage 5 · max damage -1 · pops all types
 > >       - **Applies to bloon** layers 6 · lasts 1.5s
 > >         - **EmitOnPop** pierce Override -1 · ignore Same Frame Degrade yes
 > >           - **Projectile (Shard)** max pierce 3 · pierce 3
@@ -342,7 +363,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Emission** spread 360° · count 6
 > >       - **RemoveDamageTypeModifier** lasts 3s · layers 6 · bloon Properties To Remove 17
 > >       - **Freeze** layers 6 · cascade Mutators yes · apply After Damage yes · lasts 1.5s
-> >         - **Damage** damage 5 · max damage -1
+> >         - **Damage** damage 5 · max damage -1 · pops all types
 > >       - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Only If Damaged yes
 > >       - **AddBonusDamagePerHitToBloon** lasts 3s · per Hit Damage Addition 4 · layers 6
 > >         - **FilterMutatedTarget** mutation Ids Ice:Debuff:ParagonBrittle
@@ -355,6 +376,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 2**
 
 > [!info]- 1 · Enhanced Freeze · $200
+> ![[BTD6 Ice Monkey 0-1-0.png|100]]
 > *Attacks faster and freezes for longer.*
 > E $170 · H $215 · I $240 · XP 160 · total $600
 >
@@ -395,6 +417,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterOutTag** tag Moabs
 
 > [!info]- 2 · Deep Freeze · $300
+> ![[BTD6 Ice Monkey 0-2-0.png|100]]
 > *Increases pierce, freezes an extra layer and freeze lasts longer.*
 > E $255 · H $325 · I $360 · XP 500 · total $900
 >
@@ -436,6 +459,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterOutTag** tag Moabs
 
 > [!info]- 3 · Arctic Wind · $2,750
+> ![[BTD6 Ice Monkey 0-3-0.png|100]]
 > *Gains a super cold aura that slows Bloons and freezes water nearby.*
 > E $2,340 · H $2,970 · I $3,300 · XP 2,500 · total $3,650
 >
@@ -481,6 +505,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **FilterMoab** flip yes
 
 > [!info]- 4 · Snowstorm · $4,750
+> ![[BTD6 Ice Monkey 0-4-0.png|100]]
 > *Snowstorm Ability: Freezes all regular Bloons on screen, briefly freezes White, Zebra, and Camo, and slows MOAB-class.*
 > E $4,040 · H $5,130 · I $5,700 · XP 8,500 · total $8,400
 >
@@ -551,6 +576,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **AddHeatToBloon** heat Amount -2000
 
 > [!info]- 5 · Absolute Zero · $21,000
+> ![[BTD6 Ice Monkey 0-5-0.png|100]]
 > *Each attack freezes all Bloons everywhere for a short time. Snowstorm freezes all Bloon types for even longer while greatly increasing attack speed of all Ice Monkeys for the duration.*
 > E $17,850 · H $22,680 · I $25,200 · XP 27,500 · total $29,400
 >
@@ -577,7 +603,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Weapon: cooldown 99,999s
 > - new Projectile (SnowstormProjectile): pierce ∞
 > - new Freeze: layers 8 · can Freeze Moabs yes · cascade Mutators yes · apply After Damage yes · lasts 10s
-> - new Damage: damage 1 · ignore Immunity Destroy yes
+> - new Damage: damage 1 · pops all types · ignore Immunity Destroy yes
 > - new AddHeatToBloon: heat Amount -6000
 > - new DamageModifierForBloonState: bloon State Ice · bloon States Ice · damage Multiplier 1 · damage Additive 4 · must Be Modified yes
 > - new ActivateRateSupportZone: range ∞ · rate Modifier 0.6667 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s
@@ -644,8 +670,8 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **Projectile (SnowstormProjectile)** pierce ∞
 > >           - **Lifetime** lasts 0.05s
 > >           - **Freeze** layers 8 · can Freeze Moabs yes · cascade Mutators yes · apply After Damage yes · lasts 10s
-> >             - **Damage** damage 1 · ignore Immunity Destroy yes
-> >           - **Damage** damage 1 · ignore Immunity Destroy yes
+> >             - **Damage** damage 1 · pops all types · ignore Immunity Destroy yes
+> >           - **Damage** damage 1 · pops all types · ignore Immunity Destroy yes
 > >           - **AddHeatToBloon** heat Amount -6000
 > >           - **DamageModifierForBloonState** bloon State Ice · bloon States Ice · damage Multiplier 1 · damage Additive 4 · must Be Modified yes
 > >   - **ActivateRateSupportZone** range ∞ · rate Modifier 0.6667 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s
@@ -655,6 +681,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 3**
 
 > [!info]- 1 · Larger Radius · $150
+> ![[BTD6 Ice Monkey 0-0-1.png|100]]
 > *Larger freeze area.*
 > E $130 · H $160 · I $180 · XP 160 · total $550
 >
@@ -696,6 +723,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterOutTag** tag Moabs
 
 > [!info]- 2 · Re-Freeze · $200
+> ![[BTD6 Ice Monkey 0-0-2.png|100]]
 > *Can re-freeze Bloons that are already frozen.*
 > E $170 · H $215 · I $240 · XP 500 · total $750
 >
@@ -735,6 +763,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterOutTag** tag Moabs
 
 > [!info]- 3 · Cryo Cannon · $1,900
+> ![[BTD6 Ice Monkey 0-0-3.png|100]]
 > *Rapidly shoots smaller ice bombs over longer range.*
 > E $1,615 · H $2,050 · I $2,280 · XP 2,500 · total $2,650
 >
@@ -783,6 +812,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterOutTag** tag Moabs
 
 > [!info]- 4 · Icicles · $2,750
+> ![[BTD6 Ice Monkey 0-0-4.png|100]]
 > *Does bonus damage to MOAB-Class Bloons. Frozen Bloons grow sharp icicles that can pop Bloons that touch them.*
 > E $2,340 · H $2,970 · I $3,300 · XP 9,000 · total $5,400
 >
@@ -835,6 +865,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **AddHeatToBloon** heat Amount -50
 
 > [!info]- 5 · Icicle Impale · $30,000
+> ![[BTD6 Ice Monkey 0-0-5.png|100]]
 > *Shoots huge icicle spikes that do huge damage to MOAB-Class Bloons and freezes them.*
 > E $25,500 · H $32,400 · I $36,000 · XP 30,000 · total $35,400
 >
@@ -934,7 +965,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 | **1** Enhanced Freeze | new Slow: layers 2 · cascade Mutators yes · lasts ∞s · multiplier 0.5 | can't damage White<br>new Slow: layers 2 · cascade Mutators yes · lasts ∞s · multiplier 0.5<br>camo ✓<br>loses FilterBloonIfDamageType | range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27) | range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27) |
 | **2** Deep Freeze | new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5 | can't damage White<br>new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5<br>camo ✓<br>loses FilterBloonIfDamageType | range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27) | range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27) |
 | **3** Arctic Wind | new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5 | can't damage White<br>new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5<br>camo ✓<br>new FilterOutTag: tag Ice · disable When Support Mutator IDs false<br>loses FilterBloonIfDamageType<br>*… +2 more, see below* | range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27)<br>SlowBloonsZone: zone Radius +7 (25→32) | range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (20→27)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27)<br>SlowBloonsZone: zone Radius +7 (25→32) |
-| **4** Snowstorm | new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5<br>loses FilterOveridingMutatedTarget | can't damage White<br>new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5<br>camo ✓<br>new FilterOutTag: tag Ice · disable When Support Mutator IDs false<br>~~can't damage Lead, Frozen~~<br>*… +4 more, see below* | range +7 (30→37)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (30→37)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27)<br>SlowBloonsZone: zone Radius +7 (35→42)<br>loses FilterOveridingMutatedTarget | range +7 (30→37)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (30→37)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27)<br>SlowBloonsZone: zone Radius +7 (35→42)<br>loses FilterOveridingMutatedTarget |
+| **4** Snowstorm | new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5<br>loses FilterOveridingMutatedTarget | can't damage White<br>new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5<br>camo ✓<br>new FilterOutTag: tag Ice · disable When Support Mutator IDs false<br>now pops all types<br>*… +4 more, see below* | range +7 (30→37)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (30→37)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27)<br>SlowBloonsZone: zone Radius +7 (35→42)<br>loses FilterOveridingMutatedTarget | range +7 (30→37)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (30→37)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27)<br>SlowBloonsZone: zone Radius +7 (35→42)<br>loses FilterOveridingMutatedTarget |
 | **5** Absolute Zero | new Slow: layers 8 · cascade Mutators yes · lasts ∞s · multiplier 1<br>~~prevent Mutation yes~~<br>new SlowModifierForTag (RegularBloonPermafrost): tag Moabs · slow Id Permafrost · slow Multiplier 0.5 · make Not Tag yes<br>new SlowModifierForTag (MoabPermafrost): tag Moabs · slow Id Permafrost · slow Multiplier 0.75 | can't damage White<br>new Slow: layers 8 · cascade Mutators yes · lasts ∞s · multiplier 1<br>~~prevent Mutation yes~~<br>camo ✓<br>new SlowModifierForTag (RegularBloonPermafrost): tag Moabs · slow Id Permafrost · slow Multiplier 0.5 · make Not Tag yes<br>*… +2 more, see below* | range +7 (40→47)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (40→47)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27) | range +7 (40→47)<br>LinkProjectileRadiusToTowerRange: base Tower Range +7 (40→47)<br>LinkProjectileRadiusToTowerRange: display Radius +7 (20→27) |
 
 > [!abstract]- All changes of the long crosspaths · path 2
@@ -952,7 +983,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5
 > - camo ✓
 > - new FilterOutTag: tag Ice · disable When Support Mutator IDs false
-> - ~~can't damage Lead, Frozen~~
+> - now pops all types
 > - loses FilterOveridingMutatedTarget
 > - loses FilterBloonIfDamageType
 > - loses FilterOutTag (ArcticWindZoneBloon)
@@ -974,8 +1005,8 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 | **1** Larger Radius | new Slow: layers 2 · cascade Mutators yes · lasts ∞s · multiplier 0.5 | new Slow: layers 2 · cascade Mutators yes · lasts ∞s · multiplier 0.5<br>can't damage White<br>camo ✓<br>loses FilterBloonIfDamageType | Freeze: lifespan +0.25 (1.5→1.75)<br>cooldown -25% (2.4→1.8s) | Projectile (BaseProjectile): pierce +5 (40→45)<br>Freeze: layers +1 (2→3)<br>Freeze: lifespan +0.7 (1.5→2.2)<br>cooldown -25% (2.4→1.8s) |
 | **2** Re-Freeze | new Slow: layers 2 · cascade Mutators yes · lasts ∞s · multiplier 0.5 | new Slow: layers 2 · cascade Mutators yes · lasts ∞s · multiplier 0.5<br>can't damage White<br>camo ✓<br>loses FilterBloonIfDamageType | Freeze: lifespan +0.25 (1.5→1.75)<br>cooldown -25% (2.4→1.8s) | Projectile (BaseProjectile): pierce +5 (40→45)<br>Freeze: layers +1 (2→3)<br>Freeze: lifespan +0.7 (1.5→2.2)<br>cooldown -25% (2.4→1.8s) |
 | **3** Cryo Cannon | new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5 | camo ✓<br>can't damage White<br>new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5<br>loses FilterBloonIfDamageType | cooldown -25% (1.2→0.9s)<br>Freeze: lifespan +0.25 (1.5→1.75) | cooldown -25% (1.2→0.9s)<br>Projectile (BaseProjectile): pierce +5 (40→45)<br>Freeze: layers +1 (3→4)<br>Freeze: lifespan +0.7 (1.5→2.2) |
-| **4** Icicles | new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5 | camo ✓<br>can't damage White<br>new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5<br>~~can't damage Lead~~<br>loses FilterBloonIfDamageType | cooldown -25% (0.75→0.5625s)<br>Freeze: lifespan +0.25 (1.5→1.75)<br>Applies to bloon: lifespan +0.25 (1.5→1.75) | cooldown -25% (0.75→0.5625s)<br>Projectile (BaseProjectile): pierce +5 (40→45)<br>Freeze: layers +1 (3→4)<br>Freeze: lifespan +0.7 (1.5→2.2)<br>Applies to bloon: lifespan +0.7 (1.5→2.2) |
-| **5** Icicle Impale | new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 1 | camo ✓<br>~~can't damage Lead~~<br>new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 1<br>loses FilterBloonIfDamageType | cooldown -25% (0.75→0.5625s)<br>Freeze: lifespan +0.25 (1.5→1.75)<br>Applies to bloon: lifespan +0.25 (1.5→1.75) | cooldown -25% (0.75→0.5625s)<br>Projectile (BaseProjectile): pierce +5 (40→45)<br>Freeze: layers +1 (3→4)<br>Freeze: lifespan +0.7 (1.5→2.2)<br>Applies to bloon: lifespan +0.7 (1.5→2.2) |
+| **4** Icicles | new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5 | camo ✓<br>can't damage White<br>new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 0.5<br>now pops all types<br>loses FilterBloonIfDamageType | cooldown -25% (0.75→0.5625s)<br>Freeze: lifespan +0.25 (1.5→1.75)<br>Applies to bloon: lifespan +0.25 (1.5→1.75) | cooldown -25% (0.75→0.5625s)<br>Projectile (BaseProjectile): pierce +5 (40→45)<br>Freeze: layers +1 (3→4)<br>Freeze: lifespan +0.7 (1.5→2.2)<br>Applies to bloon: lifespan +0.7 (1.5→2.2) |
+| **5** Icicle Impale | new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 1 | camo ✓<br>now pops all types<br>new Slow: layers 3 · cascade Mutators yes · lasts ∞s · multiplier 1<br>loses FilterBloonIfDamageType | cooldown -25% (0.75→0.5625s)<br>Freeze: lifespan +0.25 (1.5→1.75)<br>Applies to bloon: lifespan +0.25 (1.5→1.75) | cooldown -25% (0.75→0.5625s)<br>Projectile (BaseProjectile): pierce +5 (40→45)<br>Freeze: layers +1 (3→4)<br>Freeze: lifespan +0.7 (1.5→2.2)<br>Applies to bloon: lifespan +0.7 (1.5→2.2) |
 
 ## Paragon
 
@@ -989,7 +1020,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >   - **Projectile (BaseProjectile)** pierce 40
 >     - **Slow** layers 6 · cascade Mutators yes · lasts ∞s · multiplier 1
 >     - **Lifetime** lasts 0.05s
->     - **Damage** damage 5 · max damage -1
+>     - **Damage** damage 5 · max damage -1 · pops all types
 >     - **Applies to bloon** layers 6 · lasts 1.5s
 >       - **EmitOnPop** pierce Override -1 · ignore Same Frame Degrade yes
 >         - **Projectile (Shard)** max pierce 3 · pierce 3
@@ -999,7 +1030,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >         - **Emission** spread 360° · count 6
 >     - **RemoveDamageTypeModifier** lasts 3s · layers 6 · bloon Properties To Remove 17
 >     - **Freeze** layers 6 · cascade Mutators yes · apply After Damage yes · lasts 1.5s
->       - **Damage** damage 5 · max damage -1
+>       - **Damage** damage 5 · max damage -1 · pops all types
 >     - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Only If Damaged yes
 >     - **AddBonusDamagePerHitToBloon** lasts 3s · per Hit Damage Addition 4 · layers 6
 >       - **FilterMutatedTarget** mutation Ids Ice:Debuff:ParagonBrittle
@@ -1014,12 +1045,12 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >     - **Projectile (BaseProjectile)** pierce ∞
 >       - **Splits into** fraction 1
 >         - **Projectile (BeamHitProjectile)** pierce 500
->           - **Damage** damage 600
+>           - **Damage** damage 600 · pops all types
 >           - **Bonus damage (Boss)** +6000 damage vs Boss
 >           - **Applies to bloon** layers ∞ · lasts 1.5s
 >               - **Projectile (Icicle)** pierce ∞
 >                 - **FilterMutatedTarget** mutation Ids Icicles
->                 - **Damage** damage 10
+>                 - **Damage** damage 10 · pops all types
 >                 - **Bonus damage (Moabs)** +40 damage vs Moabs
 >                 - **Bonus damage (Boss)** +300 damage vs Boss · apply Over Max Damage yes
 >                 - **Lifetime** lasts ∞s
@@ -1027,16 +1058,16 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >                 - **ClearHitBloons** every 0.2
 >           - **AddHeatToBloon** heat Amount -600
 >           - **Freeze** layers 6 · can Freeze Moabs yes · cascade Mutators yes · lasts 10s
->             - **Damage** damage 600
+>             - **Damage** damage 600 · pops all types
 >           - **Lifetime** lasts 0.05s
 >         - **LineProjectileEmission** use Tower Rotation yes · end Projectile Shares Pierce yes
 >           - **Projectile (BeamHitProjectile)** pierce 500
->             - **Damage** damage 600
+>             - **Damage** damage 600 · pops all types
 >             - **Bonus damage (Boss)** +6000 damage vs Boss
 >             - **Applies to bloon** layers ∞ · lasts 1.5s
 >                 - **Projectile (Icicle)** pierce ∞
 >                   - **FilterMutatedTarget** mutation Ids Icicles
->                   - **Damage** damage 10
+>                   - **Damage** damage 10 · pops all types
 >                   - **Bonus damage (Moabs)** +40 damage vs Moabs
 >                   - **Bonus damage (Boss)** +300 damage vs Boss · apply Over Max Damage yes
 >                   - **Lifetime** lasts ∞s
@@ -1044,7 +1075,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >                   - **ClearHitBloons** every 0.2
 >             - **AddHeatToBloon** heat Amount -600
 >             - **Freeze** layers 6 · can Freeze Moabs yes · cascade Mutators yes · lasts 10s
->               - **Damage** damage 600
+>               - **Damage** damage 600 · pops all types
 >             - **Lifetime** lasts 0.05s
 >       - **Splits into #2** fraction 1
 >         - **Projectile (ShardSpawnerSpawner)** pierce ∞ · cant Create Sub Projectiles yes
@@ -1053,7 +1084,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >             - **Projectile (ShardSpawner)** pierce ∞
 >               - **Lifetime** lasts 0.5s
 >                 - **Projectile (Shard)** pierce 25
->                   - **Damage** damage 25 · max damage -1
+>                   - **Damage** damage 25 · max damage -1 · pops all types
 >                   - **Bonus damage (Moabs)** +50 damage vs Moabs
 >                   - **Bonus damage (Boss)** +125 damage vs Boss
 >                   - **TravelStraitSlowdown** speed 350 · lasts 0.1143s · slowdown Speed 35 · min Speed 50 · max Distance 40.83
@@ -1062,10 +1093,10 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >       - **Lifetime** lasts 0.05s
 >     - **AlternateProjectile** every 5
 >       - **Projectile (SnowstormProjectile)** pierce ∞
->         - **Damage** damage 10
+>         - **Damage** damage 10 · pops all types
 >         - **Lifetime** lasts 0.05s
 >         - **Freeze** layers 8 · can Freeze Moabs yes · cascade Mutators yes · apply After Damage yes · lasts 10s
->           - **Damage** damage 10
+>           - **Damage** damage 10 · pops all types
 >         - **FreezeModifierForTags** freeze Time Multiplier 0.5
 >         - **Slow** layers 6 · lasts ∞s · multiplier 1
 >         - **AddHeatToBloon** heat Amount -6000

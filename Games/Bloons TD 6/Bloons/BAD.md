@@ -38,6 +38,10 @@ leak_lives: 55760
 | normal | 20000 | 55,760 | 4.5 | 2× [[ZOMG]], 3× [[DDT]] | 55,760 |
 | Fortified | 40000 | 98,360 | 4.5 | 2× [[ZOMG]], 3× [[DDT]] | 98,360 |
 
+## Who can pop it
+
+Every damage type can. Its **camo** variants need camo detection: see [[Damage and Immunities#Help with Camo]] and the Camo column in [[Damage and Immunities#Who pops what]].
+
 %% col-start %%
 %% col-break:50,b:red-soft,sb:1,bc:red %%
 > [!info]- Variant properties

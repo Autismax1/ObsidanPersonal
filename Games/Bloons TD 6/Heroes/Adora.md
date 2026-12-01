@@ -26,6 +26,18 @@ role: "High Priestess"
 ![[BTD6 Adora.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | From level | Help from others |
+|---|---|---|---|
+| **Lead** | ✓ | — | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✗ | level 10 | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | never | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
 ## Stats by level
 
 Main attack only; open a level card below for everything. XP is the total from level 1, before Monkey Knowledge. Terms: [[Reading Stat Blocks]].
@@ -87,12 +99,13 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **AdoraTrackTarget** rotation 9 · minimum Speed 70 · maximum Speed 360 · acceleration 20 · accelerate In Angle 5 · start Decelerating If Angle Greater Than 30 · lasts 1.5s
 
 > [!info]- Level 3 · 1,095 XP
+> ![[BTD6 Adora L3.png|100]]
 > *The Long Arm of Light: Greatly increases attack range and power for a short time & damages all Bloon Types.*
 > XP for this level 787 · total 1,095
 >
 > **Changes**
 > - new Ability (The Long Arm of Light): cooldown 45s
-> - new LongArmOfLight: multiplier 2 · projectile Radius Multiplier 1.5 · lasts 10s
+> - new LongArmOfLight: multiplier 2 · projectile Radius Multiplier 1.5 · pops all types · lasts 10s
 >
 > > [!abstract]- Full stats level 3
 > > - **Tower** range 49
@@ -103,7 +116,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Damage** damage 1 · can't damage Purple
 > >       - **AdoraTrackTarget** rotation 9 · minimum Speed 70 · maximum Speed 360 · acceleration 20 · accelerate In Angle 5 · start Decelerating If Angle Greater Than 30 · lasts 1.5s
 > > - **Ability (The Long Arm of Light)** cooldown 45s
-> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · lasts 10s
+> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · pops all types · lasts 10s
 
 > [!info]- Level 4 · 2,805 XP
 > *Shoots double Divine Bolts.*
@@ -121,7 +134,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Damage** damage 1 · can't damage Purple
 > >       - **AdoraTrackTarget** rotation 9 · minimum Speed 70 · maximum Speed 360 · acceleration 20 · accelerate In Angle 5 · start Decelerating If Angle Greater Than 30 · lasts 1.5s
 > > - **Ability (The Long Arm of Light)** cooldown 45s
-> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · lasts 10s
+> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · pops all types · lasts 10s
 
 > [!info]- Level 5 · 5,986 XP
 > *Divine bolts pierce through more Bloons.*
@@ -139,7 +152,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Damage** damage 1 · can't damage Purple
 > >       - **AdoraTrackTarget** rotation 9 · minimum Speed 70 · maximum Speed 360 · acceleration 20 · accelerate In Angle 5 · start Decelerating If Angle Greater Than 30 · lasts 1.5s
 > > - **Ability (The Long Arm of Light)** cooldown 45s
-> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · lasts 10s
+> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · pops all types · lasts 10s
 
 > [!info]- Level 6 · 11,595 XP
 > *Shoots 3 Divine Bolts at a time.*
@@ -157,9 +170,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Damage** damage 1 · can't damage Purple
 > >       - **AdoraTrackTarget** rotation 9 · minimum Speed 70 · maximum Speed 360 · acceleration 20 · accelerate In Angle 5 · start Decelerating If Angle Greater Than 30 · lasts 1.5s
 > > - **Ability (The Long Arm of Light)** cooldown 45s
-> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · lasts 10s
+> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · pops all types · lasts 10s
 
 > [!info]- Level 7 · 20,453 XP
+> ![[BTD6 Adora L7.png|100]]
 > *Blood Sacrifice: Sacrifice a targeted Tower to grant Adora large amounts of XP and boost her attack range and rate of fire for a short time.*
 > XP for this level 8,858 · total 20,453
 >
@@ -176,7 +190,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Damage** damage 1 · can't damage Purple
 > >       - **AdoraTrackTarget** rotation 9 · minimum Speed 70 · maximum Speed 360 · acceleration 20 · accelerate In Angle 5 · start Decelerating If Angle Greater Than 30 · lasts 1.5s
 > > - **Ability (The Long Arm of Light)** cooldown 45s
-> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · lasts 10s
+> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · pops all types · lasts 10s
 > > - **Ability (Blood Sacrifice)** cooldown 30s
 > >   - **BloodSacrifice** xp Multiplier 4 · rate Bonus Multiplier 0.1 · range Bonus Multiplier 0.1 · buff Duration 10 · buff Duration Frames 600 · bonus Multiplier Per Sacrifice 0.01 · bonus Sacrifice Amount 100 · max Bonus Count 15
 
@@ -197,7 +211,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Damage** damage 1 · can't damage Purple
 > >       - **AdoraTrackTarget** rotation 9 · minimum Speed 70 · maximum Speed 360 · acceleration 20 · accelerate In Angle 5 · start Decelerating If Angle Greater Than 30 · lasts 1.5s
 > > - **Ability (The Long Arm of Light)** cooldown 45s
-> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · lasts 10s
+> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · pops all types · lasts 10s
 > > - **Ability (Blood Sacrifice)** cooldown 30s
 > >   - **BloodSacrifice** xp Multiplier 4 · rate Bonus Multiplier 0.1 · range Bonus Multiplier 0.1 · buff Duration 10 · buff Duration Frames 600 · bonus Multiplier Per Sacrifice 0.01 · bonus Sacrifice Amount 100 · max Bonus Count 15
 
@@ -221,9 +235,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Blood Sacrifice)** cooldown 30s
 > >   - **BloodSacrifice** xp Multiplier 4 · rate Bonus Multiplier 0.1 · range Bonus Multiplier 0.1 · buff Duration 10 · buff Duration Frames 600 · bonus Multiplier Per Sacrifice 0.01 · bonus Sacrifice Amount 100 · max Bonus Count 15
 > > - **Ability (The Long Arm of Light)** cooldown 45s
-> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · lasts 10s
+> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · pops all types · lasts 10s
 
 > [!info]- Level 10 · 74,010 XP
+> ![[BTD6 Adora L10.png|100]]
 > *Ball of Light: Brings forth a powerful ball of energy to strike down the Bloons.*
 > XP for this level 23,290 · total 74,010
 >
@@ -242,7 +257,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **AdoraTrackTarget** rotation 9 · minimum Speed 70 · maximum Speed 360 · acceleration 20 · accelerate In Angle 5 · start Decelerating If Angle Greater Than 30 · lasts 1.5s
 > >       - **Bonus damage (Fortified)** +1 damage vs Fortified · must Include All Tags yes
 > > - **Ability (The Long Arm of Light)** cooldown 45s
-> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · lasts 10s
+> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · pops all types · lasts 10s
 > > - **Ability (Blood Sacrifice)** cooldown 30s
 > >   - **BloodSacrifice** xp Multiplier 4 · rate Bonus Multiplier 0.1 · range Bonus Multiplier 0.1 · buff Duration 10 · buff Duration Frames 600 · bonus Multiplier Per Sacrifice 0.01 · bonus Sacrifice Amount 100 · max Bonus Count 15
 > > - **Ability (Ball of Light)** cooldown 60s
@@ -266,7 +281,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **AdoraTrackTarget** rotation 9 · minimum Speed 70 · maximum Speed 360 · acceleration 20 · accelerate In Angle 5 · start Decelerating If Angle Greater Than 30 · lasts 1.5s
 > >       - **Bonus damage (Fortified)** +1 damage vs Fortified · must Include All Tags yes
 > > - **Ability (The Long Arm of Light)** cooldown 45s
-> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · lasts 10s
+> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · pops all types · lasts 10s
 > > - **Ability (Blood Sacrifice)** cooldown 30s
 > >   - **BloodSacrifice** xp Multiplier 4 · rate Bonus Multiplier 0.1 · range Bonus Multiplier 0.1 · buff Duration 10 · buff Duration Frames 600 · bonus Multiplier Per Sacrifice 0.01 · bonus Sacrifice Amount 100 · max Bonus Count 15
 > > - **Ability (Ball of Light)** cooldown 60s
@@ -290,7 +305,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **AdoraTrackTarget** rotation 9 · minimum Speed 70 · maximum Speed 360 · acceleration 20 · accelerate In Angle 5 · start Decelerating If Angle Greater Than 30 · lasts 1.5s
 > >       - **Bonus damage (Fortified)** +1 damage vs Fortified · must Include All Tags yes
 > > - **Ability (The Long Arm of Light)** cooldown 45s
-> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · lasts 10s
+> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · pops all types · lasts 10s
 > > - **Ability (Blood Sacrifice)** cooldown 30s
 > >   - **BloodSacrifice** xp Multiplier 4 · rate Bonus Multiplier 0.1 · range Bonus Multiplier 0.1 · buff Duration 10 · buff Duration Frames 600 · bonus Multiplier Per Sacrifice 0.01 · bonus Sacrifice Amount 100 · max Bonus Count 15
 > > - **Ability (Ball of Light)** cooldown 60s
@@ -315,7 +330,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **AdoraTrackTarget** rotation 9 · minimum Speed 70 · maximum Speed 360 · acceleration 20 · accelerate In Angle 5 · start Decelerating If Angle Greater Than 30 · lasts 1.5s
 > >       - **Bonus damage (Fortified)** +2 damage vs Fortified · must Include All Tags yes
 > > - **Ability (The Long Arm of Light)** cooldown 45s
-> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · lasts 10s
+> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · pops all types · lasts 10s
 > > - **Ability (Blood Sacrifice)** cooldown 30s
 > >   - **BloodSacrifice** xp Multiplier 4 · rate Bonus Multiplier 0.1 · range Bonus Multiplier 0.1 · buff Duration 10 · buff Duration Frames 600 · bonus Multiplier Per Sacrifice 0.01 · bonus Sacrifice Amount 100 · max Bonus Count 15
 > > - **Ability (Ball of Light)** cooldown 60s
@@ -339,7 +354,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **AdoraTrackTarget** rotation 9 · minimum Speed 70 · maximum Speed 360 · acceleration 20 · accelerate In Angle 5 · start Decelerating If Angle Greater Than 30 · lasts 1.5s
 > >       - **Bonus damage (Fortified)** +2 damage vs Fortified · must Include All Tags yes
 > > - **Ability (The Long Arm of Light)** cooldown 45s
-> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · lasts 10s
+> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · pops all types · lasts 10s
 > > - **Ability (Blood Sacrifice)** cooldown 30s
 > >   - **BloodSacrifice** xp Multiplier 4 · rate Bonus Multiplier 0.1 · range Bonus Multiplier 0.1 · buff Duration 10 · buff Duration Frames 600 · bonus Multiplier Per Sacrifice 0.01 · bonus Sacrifice Amount 100 · max Bonus Count 15
 > > - **Ability (Ball of Light)** cooldown 60s
@@ -364,7 +379,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **AdoraTrackTarget** rotation 9 · minimum Speed 70 · maximum Speed 360 · acceleration 20 · accelerate In Angle 5 · start Decelerating If Angle Greater Than 30 · lasts 1.5s
 > >       - **Bonus damage (Fortified)** +2 damage vs Fortified · must Include All Tags yes
 > > - **Ability (The Long Arm of Light)** cooldown 45s
-> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · lasts 10s
+> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · pops all types · lasts 10s
 > > - **Ability (Blood Sacrifice)** cooldown 30s
 > >   - **BloodSacrifice** xp Multiplier 4 · rate Bonus Multiplier 0.1 · range Bonus Multiplier 0.1 · buff Duration 10 · buff Duration Frames 600 · bonus Multiplier Per Sacrifice 0.01 · bonus Sacrifice Amount 100 · max Bonus Count 15
 > > - **Ability (Ball of Light)** cooldown 60s
@@ -389,7 +404,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **AdoraTrackTarget** rotation 9 · minimum Speed 70 · maximum Speed 360 · acceleration 20 · accelerate In Angle 5 · start Decelerating If Angle Greater Than 30 · lasts 1.5s
 > >       - **Bonus damage (Fortified)** +2 damage vs Fortified · must Include All Tags yes
 > > - **Ability (The Long Arm of Light)** cooldown 45s
-> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · damage Increase 2 · lasts 15s
+> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · pops all types · damage Increase 2 · lasts 15s
 > > - **Ability (Blood Sacrifice)** cooldown 30s
 > >   - **BloodSacrifice** xp Multiplier 4 · rate Bonus Multiplier 0.1 · range Bonus Multiplier 0.1 · buff Duration 10 · buff Duration Frames 600 · bonus Multiplier Per Sacrifice 0.01 · bonus Sacrifice Amount 100 · max Bonus Count 15
 > > - **Ability (Ball of Light)** cooldown 60s
@@ -413,7 +428,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **AdoraTrackTarget** rotation 9 · minimum Speed 70 · maximum Speed 360 · acceleration 20 · accelerate In Angle 5 · start Decelerating If Angle Greater Than 30 · lasts 1.5s
 > >       - **Bonus damage (Fortified)** +2 damage vs Fortified · must Include All Tags yes
 > > - **Ability (The Long Arm of Light)** cooldown 45s
-> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · damage Increase 2 · lasts 15s
+> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · pops all types · damage Increase 2 · lasts 15s
 > > - **Ability (Blood Sacrifice)** cooldown 30s
 > >   - **BloodSacrifice** xp Multiplier 4 · rate Bonus Multiplier 0.1 · range Bonus Multiplier 0.1 · buff Duration 10 · buff Duration Frames 600 · bonus Multiplier Per Sacrifice 0.01 · bonus Sacrifice Amount 100 · max Bonus Count 15
 > > - **Ability (Ball of Light)** cooldown 60s
@@ -437,7 +452,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **AdoraTrackTarget** rotation 9 · minimum Speed 70 · maximum Speed 360 · acceleration 20 · accelerate In Angle 5 · start Decelerating If Angle Greater Than 30 · lasts 1.5s
 > >       - **Bonus damage (Fortified)** +2 damage vs Fortified · must Include All Tags yes
 > > - **Ability (The Long Arm of Light)** cooldown 45s
-> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · damage Increase 2 · lasts 15s
+> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · pops all types · damage Increase 2 · lasts 15s
 > > - **Ability (Blood Sacrifice)** cooldown 30s
 > >   - **BloodSacrifice** xp Multiplier 4 · rate Bonus Multiplier 0.1 · range Bonus Multiplier 0.1 · buff Duration 10 · buff Duration Frames 600 · bonus Multiplier Per Sacrifice 0.01 · bonus Sacrifice Amount 100 · max Bonus Count 15
 > > - **Ability (Ball of Light)** cooldown 60s
@@ -462,7 +477,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **AdoraTrackTarget** rotation 9 · minimum Speed 70 · maximum Speed 360 · acceleration 20 · accelerate In Angle 5 · start Decelerating If Angle Greater Than 30 · lasts 1.5s
 > >       - **Bonus damage (Fortified)** +3 damage vs Fortified · must Include All Tags yes
 > > - **Ability (The Long Arm of Light)** cooldown 45s
-> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · damage Increase 2 · lasts 15s
+> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · pops all types · damage Increase 2 · lasts 15s
 > > - **Ability (Blood Sacrifice)** cooldown 30s
 > >   - **BloodSacrifice** xp Multiplier 4 · rate Bonus Multiplier 0.1 · range Bonus Multiplier 0.1 · buff Duration 10 · buff Duration Frames 600 · bonus Multiplier Per Sacrifice 0.01 · bonus Sacrifice Amount 100 · max Bonus Count 15
 > > - **Ability (Ball of Light)** cooldown 60s
@@ -470,12 +485,13 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **Tower (BallOfLightTower)** tower BallOfLightTower
 
 > [!info]- Level 20 · 365,190 XP
+> ![[BTD6 Adora L20.png|100]]
 > *Ball of Light is greatly improved, plus increased rate of fire, range, and duration buffs from Sacrifices.*
 > XP for this level 29,549 · total 365,190
 >
 > **Changes**
 > - new AdoraSunGodTransformation: damage Bonus 24 · pierce Bonus 30 · ball Of Light Damage Bonus 180 · ball Of Light Pierce Bonus 5 · upgrade Animation 4 · weapon Delay 5 · upgrade Animation Dark Path 4
-> - new LongArmOfLight: multiplier 2 · projectile Radius Multiplier 1.5 · damage Increase 2 · lasts 15s
+> - new LongArmOfLight: multiplier 2 · projectile Radius Multiplier 1.5 · pops all types · damage Increase 2 · lasts 15s
 > - new Tower (BallOfLightTower): tower BallOfLightTower
 > - BloodSacrifice: buff Duration +50 (10→60)
 > - BloodSacrifice: buff Duration Frames +3000 (600→3600)
@@ -484,7 +500,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > [!abstract]- Full stats level 20
 > > - **Tower** range 59
 > > - **AdoraSunGodTransformation** damage Bonus 24 · pierce Bonus 30 · ball Of Light Damage Bonus 180 · ball Of Light Pierce Bonus 5 · upgrade Animation 4 · weapon Delay 5 · upgrade Animation Dark Path 4
-> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · damage Increase 2 · lasts 15s
+> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · pops all types · damage Increase 2 · lasts 15s
 > >   - **Tower (BallOfLightTower)** tower BallOfLightTower
 > > - **Attack** camo ✗ · attack Through Walls yes
 > >   - **Weapon** cooldown 0.7s
@@ -494,7 +510,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **AdoraTrackTarget** rotation 9 · minimum Speed 70 · maximum Speed 360 · acceleration 20 · accelerate In Angle 5 · start Decelerating If Angle Greater Than 30 · lasts 1.5s
 > >       - **Bonus damage (Fortified)** +3 damage vs Fortified · must Include All Tags yes
 > > - **Ability (The Long Arm of Light)** cooldown 45s
-> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · damage Increase 2 · lasts 15s
+> >   - **LongArmOfLight** multiplier 2 · projectile Radius Multiplier 1.5 · pops all types · damage Increase 2 · lasts 15s
 > > - **Ability (Blood Sacrifice)** cooldown 30s
 > >   - **BloodSacrifice** xp Multiplier 4 · rate Bonus Multiplier 0.1 · range Bonus Multiplier 0.1 · buff Duration 60 · buff Duration Frames 3600 · bonus Multiplier Per Sacrifice 0.01 · bonus Sacrifice Amount 100 · max Bonus Count 40
 > > - **Ability (Ball of Light)** cooldown 60s

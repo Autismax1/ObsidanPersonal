@@ -26,6 +26,21 @@ role: "Mystic Shopkeeper"
 ![[BTD6 Geraldo.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | From level | Help from others |
+|---|---|---|---|
+| **Lead** | ✗ | never | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✗ | never | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | never | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
+**Helps other towers**
+- Camo: shop item See Invisibility Potion: one tower sees camo for a while (level 3)
+
 ## Stats by level
 
 Main attack only; open a level card below for everything. XP is the total from level 1, before Monkey Knowledge. Terms: [[Reading Stat Blocks]].
@@ -93,6 +108,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · lasts 0.1s
 
 > [!info]- Level 3 · 640 XP
+> ![[BTD6 Geraldo L3.png|100]]
 > *New Item! See Invisibility Potion - grants short term camo detection to a Monkey Tower or Hero. Geraldo's attack range increases.*
 > XP for this level 460 · total 640
 >
@@ -169,6 +185,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · lasts 0.1s
 
 > [!info]- Level 7 · 11,960 XP
+> ![[BTD6 Geraldo L7.png|100]]
 > *New Item! Blade Trap - when a visible Bloon touches the trap, a Blade Maelstrom goes off. Geraldo's main attack increases in damage and pierce.*
 > XP for this level 5,180 · total 11,960
 >
@@ -228,6 +245,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · lasts 0.1s
 
 > [!info]- Level 10 · 43,280 XP
+> ![[BTD6 Geraldo L10.png|100]]
 > *New Item! Pet Rabbit - aww what a cute widdle bunny wabbit!*
 > XP for this level 13,620 · total 43,280
 >
@@ -422,6 +440,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** rounds 1 · lasts 0.1s
 
 > [!info]- Level 20 · 213,560 XP
+> ![[BTD6 Geraldo L20.png|100]]
 > *New Item! Paragon Power Totem - adds paragon power to the next paragon created. Shop restocks fully! Geraldo's main attack does more damage.*
 > XP for this level 17,280 · total 213,560
 >

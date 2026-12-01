@@ -48,6 +48,18 @@ paragon: "Root of all Nature"
 ![[BTD6 Druid (BTD6).png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | Own upgrades | Help from others |
+|---|---|---|---|
+| **Lead** | ✗ | 1-0-0 Hard Thorns | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | 4-0-0 Ball Lightning | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
 ## Stats by tier
 
 Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
@@ -79,12 +91,13 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 1**
 
 > [!info]- 1 · Hard Thorns · $350
+> ![[BTD6 Druid (BTD6) 1-0-0.png|100]]
 > *Hard thorns can pop 2 Bloons each and pop any Bloon type.*
 > E $300 · H $380 · I $420 · XP 150 · total $750
 >
 > **Changes**
 > - Projectile (BaseProjectile): pierce +1 (1→2)
-> - ~~can't damage Lead, Frozen~~
+> - now pops all types
 >
 > > [!abstract]- Full stats 1-0-0
 > > - **Tower** range 35
@@ -92,12 +105,13 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Weapon** cooldown 1.1s
 > >     - **Emission** spread 25° · count 5 · start Offset 4
 > >     - **Projectile (BaseProjectile)** pierce 2
-> >       - **Damage** damage 1
+> >       - **Damage** damage 1 · pops all types
 > >       - **Travel** speed 340 · lasts 0.3s
 > >       - **RemoveBloonModifiers** cleanse Only If Damaged yes
 > >     - **Offset** range 45
 
 > [!info]- 2 · Heart of Thunder · $850
+> ![[BTD6 Druid (BTD6) 2-0-0.png|100]]
 > *Unleashes regular blasts of forked lightning that arc from Bloon to Bloon.*
 > E $725 · H $920 · I $1,020 · XP 750 · total $1,600
 >
@@ -114,7 +128,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Weapon** cooldown 1.1s
 > >     - **Emission** spread 25° · count 5 · start Offset 4
 > >     - **Projectile (BaseProjectile)** pierce 2
-> >       - **Damage** damage 1
+> >       - **Damage** damage 1 · pops all types
 > >       - **Travel** speed 340 · lasts 0.3s
 > >       - **RemoveBloonModifiers** cleanse Only If Damaged yes
 > >     - **Offset** range 45
@@ -125,6 +139,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **RemoveBloonModifiers** cleanse Only If Damaged yes
 
 > [!info]- 3 · Druid of the Storm · $1,700
+> ![[BTD6 Druid (BTD6) 3-0-0.png|100]]
 > *Gusts of wind blow Bloons off the track away from the exit.*
 > E $1,445 · H $1,835 · I $2,040 · XP 2,500 · total $3,300
 >
@@ -136,7 +151,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new FilterOutTag (Projectile): tag Ddt
 > - new FilterOutTag (Projectile) #2: tag Moabs
 > - new FilterBloonIfDamageType: if Cant Hit Bloon Properties 12
-> - new Damage: can't damage White, Purple
+> - new Damage: damage 0 · can't damage White, Purple
 > - new Travel: speed 72 · lasts 1.042s
 > - new Wind: distance Min 100 · distance Max 200 · chance 1 · speed Multiplier 1
 > - new RemoveMutatorsFromBloon (RemoveGlue): key Glue, SolverDot, LiquifierDot, DissolverDot, CorrosiveDot · keys Glue, SolverDot, LiquifierDot, DissolverDot, CorrosiveDot
@@ -152,7 +167,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Weapon** cooldown 1.1s
 > >     - **Emission** spread 25° · count 5 · start Offset 4
 > >     - **Projectile (BaseProjectile)** pierce 2
-> >       - **Damage** damage 1
+> >       - **Damage** damage 1 · pops all types
 > >       - **Travel** speed 340 · lasts 0.3s
 > >       - **RemoveBloonModifiers** cleanse Only If Damaged yes
 > >     - **Offset** range 45
@@ -168,7 +183,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **FilterOutTag (Projectile)** tag Ddt
 > >       - **FilterOutTag (Projectile) #2** tag Moabs
 > >       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 12
-> >       - **Damage** can't damage White, Purple
+> >       - **Damage** damage 0 · can't damage White, Purple
 > >       - **Travel** speed 72 · lasts 1.042s
 > >         - **FilterMutatedTarget** mutation Ids Wind
 > >         - **FilterOutTag (Projectile)** tag Ddt
@@ -183,6 +198,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterOutTag** tag Moabs
 
 > [!info]- 4 · Ball Lightning · $4,500
+> ![[BTD6 Druid (BTD6) 4-0-0.png|100]]
 > *Able to perceive Camo Bloons. Creates powerful balls of lightning that can freeze Bloons. Additional lightning bolts arc off main attack to nearby Bloons.*
 > E $3,825 · H $4,860 · I $5,400 · XP 12,000 · total $7,800
 >
@@ -199,7 +215,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Lightning: splits 2 · split Range 43 · delay 0.05
 > - new RemoveBloonModifiers: cleanse Only If Damaged yes
 > - new Freeze: layers 4 · percent Chance To Freeze 1 · lasts 4.5s
-> - new Damage: can't damage White, Purple
+> - new Damage: damage 0 · can't damage White, Purple
 > - damage +1 (2→3)
 > - Attack (TornadoAttack): camo ✓
 > - pierce +25 (35→60)
@@ -213,7 +229,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Weapon** cooldown 1.1s
 > >     - **Emission** spread 25° · count 5 · start Offset 4
 > >     - **Projectile (BaseProjectile)** pierce 2
-> >       - **Damage** damage 1
+> >       - **Damage** damage 1 · pops all types
 > >       - **Travel** speed 340 · lasts 0.3s
 > >       - **RemoveBloonModifiers** cleanse Only If Damaged yes
 > >     - **Offset** range 45
@@ -230,8 +246,8 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Lightning** splits 2 · split Range 43 · delay 0.05
 > >           - **RemoveBloonModifiers** cleanse Only If Damaged yes
 > >       - **Freeze** layers 4 · percent Chance To Freeze 1 · lasts 4.5s
-> >         - **Damage** can't damage White, Purple
-> >       - **Damage** can't damage White, Purple
+> >         - **Damage** damage 0 · can't damage White, Purple
+> >       - **Damage** damage 0 · can't damage White, Purple
 > >   - **Weapon (Lightning)** cooldown 2.3s
 > >     - **Projectile (LightningProj)** max pierce 5 · pierce 5
 > >       - **Damage** damage 3 · can't damage Purple
@@ -244,7 +260,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **FilterOutTag (Projectile)** tag Ddt
 > >       - **FilterOutTag (Projectile) #2** tag Moabs
 > >       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 12
-> >       - **Damage** can't damage White, Purple
+> >       - **Damage** damage 0 · can't damage White, Purple
 > >       - **Travel** speed 72 · lasts 1.042s
 > >         - **FilterMutatedTarget** mutation Ids Wind
 > >         - **FilterOutTag (Projectile)** tag Ddt
@@ -258,6 +274,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterOutTag** tag Moabs
 
 > [!info]- 5 · Monarch of Storms · $60,000
+> ![[BTD6 Druid (BTD6) 5-0-0.png|100]]
 > *Calls forth a relentless barrage of superstorms. Blasts all Bloon types for massive damage and blows them away from the exit.*
 > E $51,000 · H $64,800 · I $72,000 · XP 35,000 · total $67,800
 >
@@ -266,7 +283,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Weapon (SuperstormTornado): cooldown 4s
 > - new Projectile: pierce 200
 > - new FilterOutTag: tag Boss
-> - new Damage: damage 100
+> - new Damage: damage 100 · pops all types
 > - new Travel: speed 35 · lasts 12.86s
 > - new Wind: distance Min 100 · distance Max 400 · chance 1 · affect Moab yes · distance Scale For Tags 0.5 · distance Scale For Tags Tags Zomg · distance Scale For Tags Tags List Zomg · speed Multiplier 2
 > - new RemoveMutatorsFromBloon (RemoveGlue): key Glue, SolverDot, LiquifierDot, DissolverDot, CorrosiveDot · keys Glue, SolverDot, LiquifierDot, DissolverDot, CorrosiveDot
@@ -285,7 +302,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Damage: damage 10 · can't damage Purple
 > - new Lightning: splits 2 · split Range 43 · delay 0.05
 > - new Freeze: layers 4 · percent Chance To Freeze 1 · lasts 4.5s
-> - new Damage: can't damage White, Purple
+> - new Damage: damage 0 · can't damage White, Purple
 > - new Emission: spread 120° · count 1
 > - new ClearHitBloons: every 1
 > - damage +27 (3→30)
@@ -296,7 +313,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Weapon** cooldown 1.1s
 > >     - **Emission** spread 25° · count 5 · start Offset 4
 > >     - **Projectile (BaseProjectile)** pierce 2
-> >       - **Damage** damage 1
+> >       - **Damage** damage 1 · pops all types
 > >       - **Travel** speed 340 · lasts 0.3s
 > >       - **RemoveBloonModifiers** cleanse Only If Damaged yes
 > >     - **Offset** range 45
@@ -313,12 +330,12 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Lightning** splits 2 · split Range 43 · delay 0.05
 > >           - **RemoveBloonModifiers** cleanse Only If Damaged yes
 > >       - **Freeze** layers 4 · percent Chance To Freeze 1 · lasts 4.5s
-> >         - **Damage** can't damage White, Purple
-> >       - **Damage** can't damage White, Purple
+> >         - **Damage** damage 0 · can't damage White, Purple
+> >       - **Damage** damage 0 · can't damage White, Purple
 > >   - **Weapon (SuperstormTornado)** cooldown 4s
 > >     - **Projectile** pierce 200
 > >       - **FilterOutTag** tag Boss
-> >       - **Damage** damage 100
+> >       - **Damage** damage 100 · pops all types
 > >       - **Travel** speed 35 · lasts 12.86s
 > >         - **FilterOutTag** tag Boss
 > >       - **Wind** distance Min 100 · distance Max 400 · chance 1 · affect Moab yes · distance Scale For Tags 0.5 · distance Scale For Tags Tags Zomg · distance Scale For Tags Tags List Zomg · speed Multiplier 2
@@ -341,8 +358,8 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >               - **Lightning** splits 2 · split Range 43 · delay 0.05
 > >               - **RemoveBloonModifiers** cleanse Only If Damaged yes
 > >           - **Freeze** layers 4 · percent Chance To Freeze 1 · lasts 4.5s
-> >             - **Damage** can't damage White, Purple
-> >           - **Damage** can't damage White, Purple
+> >             - **Damage** damage 0 · can't damage White, Purple
+> >           - **Damage** damage 0 · can't damage White, Purple
 > >         - **Emission** spread 120° · count 1
 > >       - **ClearHitBloons** every 1
 > >   - **Weapon (Lightning)** cooldown 2.3s
@@ -357,7 +374,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **FilterOutTag (Projectile)** tag Ddt
 > >       - **FilterOutTag (Projectile) #2** tag Moabs
 > >       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 12
-> >       - **Damage** can't damage White, Purple
+> >       - **Damage** damage 0 · can't damage White, Purple
 > >       - **Travel** speed 72 · lasts 1.042s
 > >         - **FilterMutatedTarget** mutation Ids Wind
 > >         - **FilterOutTag (Projectile)** tag Ddt
@@ -374,6 +391,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 2**
 
 > [!info]- 1 · Thorn Swarm · $250
+> ![[BTD6 Druid (BTD6) 0-1-0.png|100]]
 > *Shoots 8 thorns per shot instead of 5.*
 > E $215 · H $270 · I $300 · XP 140 · total $650
 >
@@ -392,6 +410,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **Offset** range 45
 
 > [!info]- 2 · Heart of Oak · $350
+> ![[BTD6 Druid (BTD6) 0-2-0.png|100]]
 > *Attacks convert Regrow Bloons into normal Bloons. Gains 1% pierce for every life gained from the starting value after the upgrade. Maxes at 100% and diminishes if lives are lost.*
 > E $300 · H $380 · I $420 · XP 600 · total $1,000
 >
@@ -412,6 +431,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **PierceFromLivesGained** pierce Percent Per Life 0.01 · life Cap 100
 
 > [!info]- 3 · Druid of the Jungle · $1,050
+> ![[BTD6 Druid (BTD6) 0-3-0.png|100]]
 > *Calls a vine from the ground to entangle and crush Bloons one at a time, leaving behind a deadly thorn pile.*
 > E $895 · H $1,135 · I $1,260 · XP 2,000 · total $2,050
 >
@@ -468,6 +488,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterWithTags** inclusive yes
 
 > [!info]- 4 · Jungle's Bounty · $4,900
+> ![[BTD6 Druid (BTD6) 0-4-0.png|100]]
 > *Vines create stronger thorn piles. Druid generates cash and lives at the end of each round, plus extra cash per Banana Farm near the Druid. Vine Crush Ability: Vines grab many Bloons at once, following Druid's target priority.*
 > E $4,165 · H $5,290 · I $5,880 · XP 11,000 · total $6,950
 >
@@ -546,6 +567,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **FilterWithTags** inclusive yes
 
 > [!info]- 5 · Spirit of the Forest · $35,000
+> ![[BTD6 Druid (BTD6) 0-5-0.png|100]]
 > *Grows thorned vines along the path that deal constant damage and bonus damage to ceramics. Vines nearest the Spirit of the Forest do more damage. Activated ability grabs more Bloons.*
 > E $29,750 · H $37,800 · I $42,000 · XP 40,000 · total $41,950
 >
@@ -636,6 +658,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 3**
 
 > [!info]- 1 · Druidic Reach · $100
+> ![[BTD6 Druid (BTD6) 0-0-1.png|100]]
 > *Increases range by a large amount.*
 > E $85 · H $110 · I $120 · XP 120 · total $500
 >
@@ -655,6 +678,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **Offset** range 45
 
 > [!info]- 2 · Heart of Vengeance · $300
+> ![[BTD6 Druid (BTD6) 0-0-2.png|100]]
 > *Gains 10% attack speed and 1% for every life lost from the starting value after the upgrade. Maxes at 50% and diminishes if lives are restored.*
 > E $255 · H $325 · I $360 · XP 550 · total $800
 >
@@ -674,6 +698,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **LifeBasedAttackSpeed** rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1
 
 > [!info]- 3 · Druid of Wrath · $600
+> ![[BTD6 Druid (BTD6) 0-0-3.png|100]]
 > *Gains attack speed during the round as long as the Druid is attacking Bloons.*
 > E $510 · H $650 · I $720 · XP 1,700 · total $1,400
 >
@@ -694,6 +719,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **LifeBasedAttackSpeed** rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1
 
 > [!info]- 4 · Poplust · $2,350
+> ![[BTD6 Druid (BTD6) 0-0-4.png|100]]
 > *Boosts attack speed and pierce for other Druids in the radius. Can stack up to 5 times on any single Druid.*
 > E $2,000 · H $2,540 · I $2,820 · XP 14,000 · total $3,750
 >
@@ -715,20 +741,24 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **LifeBasedAttackSpeed** rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1
 
 > [!info]- 5 · Avatar of Wrath · $45,000
+> ![[BTD6 Druid (BTD6) 0-0-5.png|100]]
 > *The more Bloons there are, the more damage it does!*
 > E $38,250 · H $48,600 · I $54,000 · XP 33,000 · total $48,750
 >
 > **Changes**
 > - range +5 (45→50)
+> - new DruidVengeanceEffect: small Glow Effect Stacks 2 · medium Glow Effect Stacks 9 · epic Glow Effect Stacks 17
+> - new DamageModifierWrath: rbe Threshold 3000 · damage 1 · max Damage Boost 30
 > - cooldown -50% (1.1→0.55s)
 > - damage +3 (1→4)
 > - lifespan +0.4 (0.4→0.8)
-> - new DamageModifierWrath: rbe Threshold 3000 · damage 1 · max Damage Boost 30
 >
 > > [!abstract]- Full stats 0-0-5
 > > - **Tower** range 50
 > > - **PoplustSupport** max Stack Size 5 · max Stacks 5 · rate Percent Increase 0.15 · pierce Percent Increase 0.15
 > > - **DamageBasedAttackSpeed** damage Threshold 10 · increase Per Threshold 0.05 · max Stacks 20 · max Time In Frames Without Damage 120
+> > - **DruidVengeanceEffect** small Glow Effect Stacks 2 · medium Glow Effect Stacks 9 · epic Glow Effect Stacks 17
+> >   - **DamageModifierWrath** rbe Threshold 3000 · damage 1 · max Damage Boost 30
 > > - **Attack** camo ✗
 > >   - **Weapon** cooldown 0.55s
 > >     - **Emission** spread 25° · count 5 · start Offset 4
@@ -760,16 +790,16 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 
 | Tier | + Hard Thorns (1-x-0) | + Heart of Thunder (2-x-0) | + Druidic Reach (0-x-1) | + Heart of Vengeance (0-x-2) |
 |---|---|---|---|---|
-| **1** Thorn Swarm | Projectile (BaseProjectile): pierce +1 (1→2)<br>~~can't damage Lead, Frozen~~ | Projectile (BaseProjectile): pierce +1 (1→2)<br>~~can't damage Lead, Frozen~~<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +2 more, see below* | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4) | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4)<br>new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1 |
-| **2** Heart of Oak | Projectile (BaseProjectile): pierce +1 (1→2)<br>~~can't damage Lead, Frozen~~ | Projectile (BaseProjectile): pierce +1 (1→2)<br>~~can't damage Lead, Frozen~~<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +3 more, see below* | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4) | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4)<br>new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1 |
-| **3** Druid of the Jungle | Projectile (BaseProjectile): pierce +1 (1→2)<br>~~can't damage Lead, Frozen~~ | Projectile (BaseProjectile): pierce +1 (1→2)<br>~~can't damage Lead, Frozen~~<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +3 more, see below* | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4)<br>Lifetime: lifespan +1.5 (4.5→6) | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4)<br>new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1<br>Lifetime: lifespan +1.5 (4.5→6) |
-| **4** Jungle's Bounty | Projectile (BaseProjectile): pierce +1 (1→2)<br>~~can't damage Lead, Frozen~~<br>new FilterOutOffscreen #2: include Bloon Radius yes | Projectile (BaseProjectile): pierce +1 (1→2)<br>~~can't damage Lead, Frozen~~<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +4 more, see below* | range +10 (45→55)<br>lifespan +0.1 (0.3→0.4)<br>Lifetime: lifespan +3 (9→12)<br>new FilterOutOffscreen #2: include Bloon Radius yes | range +10 (45→55)<br>lifespan +0.1 (0.3→0.4)<br>new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1<br>Lifetime: lifespan +3 (9→12)<br>new FilterOutOffscreen #2: include Bloon Radius yes |
-| **5** Spirit of the Forest | ~~can't damage Lead, Frozen~~<br>Projectile (BaseProjectile): pierce +1 (1→2)<br>cooldown -75% (2.6→0.65s)<br>new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1 | ~~can't damage Lead, Frozen~~<br>Projectile (BaseProjectile): pierce +1 (1→2)<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +4 more, see below* | range +10 (45→55)<br>lifespan +0.1 (0.3→0.4)<br>Lifetime: lifespan +3 (9→12) | range +10 (45→55)<br>lifespan +0.1 (0.3→0.4)<br>new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1<br>Lifetime: lifespan +3 (9→12) |
+| **1** Thorn Swarm | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +2 more, see below* | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4) | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4)<br>new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1 |
+| **2** Heart of Oak | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +3 more, see below* | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4) | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4)<br>new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1 |
+| **3** Druid of the Jungle | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +3 more, see below* | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4)<br>Lifetime: lifespan +1.5 (4.5→6) | range +10 (35→45)<br>lifespan +0.1 (0.3→0.4)<br>new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1<br>Lifetime: lifespan +1.5 (4.5→6) |
+| **4** Jungle's Bounty | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>new FilterOutOffscreen #2: include Bloon Radius yes | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +4 more, see below* | range +10 (45→55)<br>lifespan +0.1 (0.3→0.4)<br>Lifetime: lifespan +3 (9→12)<br>new FilterOutOffscreen #2: include Bloon Radius yes | range +10 (45→55)<br>lifespan +0.1 (0.3→0.4)<br>new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1<br>Lifetime: lifespan +3 (9→12)<br>new FilterOutOffscreen #2: include Bloon Radius yes |
+| **5** Spirit of the Forest | DamageOverTimeCustom: now pops all types<br>Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>cooldown -75% (2.6→0.65s)<br>new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1 | DamageOverTimeCustom: now pops all types<br>Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>*… +5 more, see below* | range +10 (45→55)<br>lifespan +0.1 (0.3→0.4)<br>Lifetime: lifespan +3 (9→12) | range +10 (45→55)<br>lifespan +0.1 (0.3→0.4)<br>new LifeBasedAttackSpeed: rate Per Life 0.01 · life Cap 40 · base Rate Increase 0.1<br>Lifetime: lifespan +3 (9→12) |
 
 > [!abstract]- All changes of the long crosspaths · path 2
 > **2-1-0** vs 0-1-0
 > - Projectile (BaseProjectile): pierce +1 (1→2)
-> - ~~can't damage Lead, Frozen~~
+> - now pops all types
 > - new Weapon (Lightning): cooldown 2.3s
 > - new Projectile (LightningProj): max pierce 5 · pierce 5
 > - new Damage: damage 2 · can't damage Purple
@@ -778,7 +808,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 >
 > **2-2-0** vs 0-2-0
 > - Projectile (BaseProjectile): pierce +1 (1→2)
-> - ~~can't damage Lead, Frozen~~
+> - now pops all types
 > - new Weapon (Lightning): cooldown 2.3s
 > - new Projectile (LightningProj): max pierce 5 · pierce 5
 > - new Damage: damage 2 · can't damage Purple
@@ -788,7 +818,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 >
 > **2-3-0** vs 0-3-0
 > - Projectile (BaseProjectile): pierce +1 (1→2)
-> - ~~can't damage Lead, Frozen~~
+> - now pops all types
 > - new Weapon (Lightning): cooldown 2.3s
 > - new Projectile (LightningProj): max pierce 5 · pierce 5
 > - new Damage: damage 2 · can't damage Purple
@@ -798,7 +828,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 >
 > **2-4-0** vs 0-4-0
 > - Projectile (BaseProjectile): pierce +1 (1→2)
-> - ~~can't damage Lead, Frozen~~
+> - now pops all types
 > - new Weapon (Lightning): cooldown 2.3s
 > - new Projectile (LightningProj): max pierce 5 · pierce 5
 > - new Damage: damage 2 · can't damage Purple
@@ -808,8 +838,9 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new FilterOutOffscreen #2: include Bloon Radius yes
 >
 > **2-5-0** vs 0-5-0
-> - ~~can't damage Lead, Frozen~~
+> - DamageOverTimeCustom: now pops all types
 > - Projectile (BaseProjectile): pierce +1 (1→2)
+> - now pops all types
 > - new Weapon (Lightning): cooldown 2.3s
 > - new Projectile (LightningProj): max pierce 5 · pierce 5
 > - new Damage: damage 2 · can't damage Purple
@@ -822,16 +853,16 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 
 | Tier | + Hard Thorns (1-0-x) | + Heart of Thunder (2-0-x) | + Thorn Swarm (0-1-x) | + Heart of Oak (0-2-x) |
 |---|---|---|---|---|
-| **1** Druidic Reach | Projectile (BaseProjectile): pierce +1 (1→2)<br>~~can't damage Lead, Frozen~~ | Projectile (BaseProjectile): pierce +1 (1→2)<br>~~can't damage Lead, Frozen~~<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +2 more, see below* | Emission: count +3 (5→8) | Emission: count +3 (5→8)<br>RemoveBloonModifiers: cleanse Regen yes<br>new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100 |
-| **2** Heart of Vengeance | Projectile (BaseProjectile): pierce +1 (1→2)<br>~~can't damage Lead, Frozen~~ | Projectile (BaseProjectile): pierce +1 (1→2)<br>~~can't damage Lead, Frozen~~<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +3 more, see below* | Emission: count +3 (5→8) | Emission: count +3 (5→8)<br>RemoveBloonModifiers: cleanse Regen yes<br>new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100 |
-| **3** Druid of Wrath | Projectile (BaseProjectile): pierce +1 (1→2)<br>~~can't damage Lead, Frozen~~ | Projectile (BaseProjectile): pierce +1 (1→2)<br>~~can't damage Lead, Frozen~~<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +3 more, see below* | Emission: count +3 (5→8) | Emission: count +3 (5→8)<br>RemoveBloonModifiers: cleanse Regen yes<br>new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100 |
-| **4** Poplust | Projectile (BaseProjectile): pierce +1 (1→2)<br>~~can't damage Lead, Frozen~~ | Projectile (BaseProjectile): pierce +1 (1→2)<br>~~can't damage Lead, Frozen~~<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +3 more, see below* | Emission: count +3 (5→8) | Emission: count +3 (5→8)<br>RemoveBloonModifiers: cleanse Regen yes<br>new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100 |
-| **5** Avatar of Wrath | Projectile (BaseProjectile): pierce +1 (1→2)<br>~~can't damage Lead, Frozen~~ | Projectile (BaseProjectile): pierce +1 (1→2)<br>~~can't damage Lead, Frozen~~<br>new Weapon (Lightning): cooldown 1.15s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +4 more, see below* | Emission: count +3 (5→8) | Emission: count +3 (5→8)<br>RemoveBloonModifiers: cleanse Regen yes<br>new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100 |
+| **1** Druidic Reach | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +2 more, see below* | Emission: count +3 (5→8) | Emission: count +3 (5→8)<br>RemoveBloonModifiers: cleanse Regen yes<br>new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100 |
+| **2** Heart of Vengeance | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +3 more, see below* | Emission: count +3 (5→8) | Emission: count +3 (5→8)<br>RemoveBloonModifiers: cleanse Regen yes<br>new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100 |
+| **3** Druid of Wrath | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +3 more, see below* | Emission: count +3 (5→8) | Emission: count +3 (5→8)<br>RemoveBloonModifiers: cleanse Regen yes<br>new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100 |
+| **4** Poplust | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>new Weapon (Lightning): cooldown 2.3s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +3 more, see below* | Emission: count +3 (5→8) | Emission: count +3 (5→8)<br>RemoveBloonModifiers: cleanse Regen yes<br>new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100 |
+| **5** Avatar of Wrath | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types | Projectile (BaseProjectile): pierce +1 (1→2)<br>now pops all types<br>new Weapon (Lightning): cooldown 1.15s<br>new Projectile (LightningProj): max pierce 5 · pierce 5<br>new Damage: damage 2 · can't damage Purple<br>*… +4 more, see below* | Emission: count +3 (5→8) | Emission: count +3 (5→8)<br>RemoveBloonModifiers: cleanse Regen yes<br>new PierceFromLivesGained: pierce Percent Per Life 0.01 · life Cap 100 |
 
 > [!abstract]- All changes of the long crosspaths · path 3
 > **2-0-1** vs 0-0-1
 > - Projectile (BaseProjectile): pierce +1 (1→2)
-> - ~~can't damage Lead, Frozen~~
+> - now pops all types
 > - new Weapon (Lightning): cooldown 2.3s
 > - new Projectile (LightningProj): max pierce 5 · pierce 5
 > - new Damage: damage 2 · can't damage Purple
@@ -840,7 +871,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 >
 > **2-0-2** vs 0-0-2
 > - Projectile (BaseProjectile): pierce +1 (1→2)
-> - ~~can't damage Lead, Frozen~~
+> - now pops all types
 > - new Weapon (Lightning): cooldown 2.3s
 > - new Projectile (LightningProj): max pierce 5 · pierce 5
 > - new Damage: damage 2 · can't damage Purple
@@ -850,7 +881,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 >
 > **2-0-3** vs 0-0-3
 > - Projectile (BaseProjectile): pierce +1 (1→2)
-> - ~~can't damage Lead, Frozen~~
+> - now pops all types
 > - new Weapon (Lightning): cooldown 2.3s
 > - new Projectile (LightningProj): max pierce 5 · pierce 5
 > - new Damage: damage 2 · can't damage Purple
@@ -860,7 +891,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 >
 > **2-0-4** vs 0-0-4
 > - Projectile (BaseProjectile): pierce +1 (1→2)
-> - ~~can't damage Lead, Frozen~~
+> - now pops all types
 > - new Weapon (Lightning): cooldown 2.3s
 > - new Projectile (LightningProj): max pierce 5 · pierce 5
 > - new Damage: damage 2 · can't damage Purple
@@ -870,7 +901,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 >
 > **2-0-5** vs 0-0-5
 > - Projectile (BaseProjectile): pierce +1 (1→2)
-> - ~~can't damage Lead, Frozen~~
+> - now pops all types
 > - new Weapon (Lightning): cooldown 1.15s
 > - new Projectile (LightningProj): max pierce 5 · pierce 5
 > - new Damage: damage 2 · can't damage Purple
@@ -890,7 +921,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 > - **IncreaseAttackSpeedWhileAttacking** max Time Without Attacking 0.51 · increase Per Attack 0.05 · max Stacks 20 · max Time In Frames Without Attacking 30
 > - **SpiritOfTheForest** objects To Place Far f5bc4ccc4e2dd904781bf69c7d7b95f2, 915b1a14c924b6b4085f50961ab4dc23, 6ca47313faba44a4dbee41cfb8d9b383, f5bc4ccc4e2dd904781bf69c7d7b95f2 · objects To Place Middle abd2a5f14ed8e5f419151c5626b9a0b9, 18f9c6e698956334b8c4aabee856e8da, 1812610ab02ce0f46820ef6f6dc7d78c, abd2a5f14ed8e5f419151c5626b9a0b9 · objects To Place Close 6a121796e7ae4c14dbbb302545b20337, 61778009e11d59344a268aa4f1842689, dc1b5994a9383c84d8ce6e1af17c31bd, 6a121796e7ae4c14dbbb302545b20337 · middle Range 100 · close Range 50 · spacing Min 12 · spacing Max 15 · scale Min 0.8 · scale Max 1.2 · rotation Min 145 · rotation Max 210 · offset Max 1 · circle Radius 360 · generate Radius 6 · time 120 · amount Per Frame 0.05 · max Scale 1 · scale Time 0.5 · max Scale Vector3 1 · spirit Of The Forest Model 38 1 · spirit Of The Forest Model 39 1
 >   - **DamageOverTimeZone** only Affect Onscreen yes
->     - **DamageOverTimeCustom** damage 30 · every 0.5 · trigger Immediate yes · bloon Tags List Ceramic, Moabs · multiplier 1 · additive 300
+>     - **DamageOverTimeCustom** damage 30 · pops all types · every 0.5 · trigger Immediate yes · bloon Tags List Ceramic, Moabs · multiplier 1 · additive 300
 >       - **DamageModifierForCashAmount (TrackForestZoneFar)** damage Multiplier 1.25 · cash Threshold 1,000,000 · stack Id druid_paragon
 >       - **DamageModifierForCashAmount (TrackForestZoneFar) #2** damage Multiplier 1.5 · cash Threshold 2,500,000 · stack Id druid_paragon
 >       - **DamageModifierForCashAmount (TrackForestZoneFar) #3** damage Multiplier 2 · cash Threshold 5,000,000 · stack Id druid_paragon
@@ -906,7 +937,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >   - **Weapon** cooldown 0.5s
 >     - **Emission** count 7
 >     - **Projectile (BaseProjectile)** pierce 3
->       - **Damage** damage 70
+>       - **Damage** damage 70 · pops all types
 >       - **Travel** speed 300 · lasts 0.6667s
 >       - **Bonus damage (Boss)** +130 damage vs Boss · must Include All Tags yes · apply Over Max Damage yes
 >       - **Bounces to new target** distance 60 · max Bounces ∞ · delay 0.05
@@ -931,7 +962,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 > - **Ability (Primordial Wrath)** cooldown 9s
 >   - **PrimordialWrath** end Animation State 3 · cash Per Second Min 1000 · cash Per Second Max 10,000 · depletion Percent 1 · range Multiplier 1.35 · attack Spread Multiplier 0.2 · buff Rbe Threshold 30,000 · extra Rbe Per Boss Skull 50,000 · damage Multiplier Per Threshold 0.5 · max Multiplier 5 · tree Subtower Id DruidParagonTree · cash Gen Buff Icon Name BuffIconRootOfAllNatureBananaFarm · cash Gen Buff Locs Name BuffIconRootOfAllNatureBananaFarm · depletion As Multiplier 0.01
 >     - **Projectile (BaseProjectile)** pierce 3
->       - **Damage** damage 70
+>       - **Damage** damage 70 · pops all types
 >       - **Travel** speed 300 · lasts 0.6667s
 >       - **Bonus damage (Boss)** +130 damage vs Boss · must Include All Tags yes · apply Over Max Damage yes
 >       - **Bounces to new target** distance 60 · max Bounces ∞ · delay 0.05
@@ -941,7 +972,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >       - **DamageModifierPrimordialWrath** rbe Threshold 30,000 · damage Multiplier 0.5 · max Damage Multiplier 5 · extra Rbe Per Boss Skull 50,000
 >       - **Bonus damage (Grow)** +70 damage vs Grow · apply Over Max Damage yes
 >     - **Projectile** pierce 20
->       - **Damage** damage 20
+>       - **Damage** damage 20 · pops all types
 >       - **Bonus damage (Boss)** +80 damage vs Boss · must Include All Tags yes · apply Over Max Damage yes
 >       - **Travel** speed 35 · lasts 2.857s
 >       - **CollideExtraPierceReduction** bloon Tag Moab · extra Amount 4

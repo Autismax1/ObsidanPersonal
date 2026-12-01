@@ -26,6 +26,18 @@ role: "Courtly Monkey"
 ![[BTD6 Dan D'Monke.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | From level | Help from others |
+|---|---|---|---|
+| **Lead** | ✗ | level 3 | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | level 3 | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
 ## Stats by level
 
 Main attack only; open a level card below for everything. XP is the total from level 1, before Monkey Knowledge. Terms: [[Reading Stat Blocks]].
@@ -85,6 +97,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Travel** speed 500 · lasts 0.075s
 
 > [!info]- Level 3 · 913 XP
+> ![[BTD6 Dan D'Monke L3.png|100]]
 > *Dan D'Monke's fearsome thrusts occasionally send Bloons backwards. Transformation ability: Switch between Dan D'Monke and The Masqued Macaque with a surge of energy that damages nearby Bloons and increases attack speed briefly.*
 > XP for this level 656 · total 913
 >
@@ -206,7 +219,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > - new Ability (Magic Barrier): activate On Pre Leak yes · cooldown 12s
 > - new Projectile (MagicBarrierProjectile): pierce 30 · cant Create Sub Projectiles yes
 > - new FilterBloonIfDamageType: if Cant Hit Bloon Properties 9
-> - new Damage: can't damage Lead, Purple
+> - new Damage: damage 0 · can't damage Lead, Purple
 > - new FilterOutTag: tag Moabs
 > - new PushBack: push Amount 20
 > - new Lifetime: use Round Time yes · lasts 12s
@@ -260,14 +273,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Magic Barrier)** activate On Pre Leak yes · cooldown 12s
 > >     - **Projectile (MagicBarrierProjectile)** pierce 30 · cant Create Sub Projectiles yes
 > >       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >         - **Damage** can't damage Lead, Purple
+> >         - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **FilterOutTag** tag Moabs
-> >       - **Damage** can't damage Lead, Purple
+> >       - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **PushBack** push Amount 20
 > >       - **Lifetime** use Round Time yes · lasts 12s
 > >       - **Slow** layers ∞ · lasts 3s
 > >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >           - **Damage** can't damage Lead, Purple
+> >           - **Damage** damage 0 · can't damage Lead, Purple
 > >         - **FilterOutTag** tag Moabs
 > >     - **SingleEmissionAtTrackExit** distance From Edge 9
 > >   - **LeakDamageMultiplier** multiplier 0.5 · mutation ID magicbarrier:leakdamage · duration Frames 3
@@ -326,14 +339,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Magic Barrier)** activate On Pre Leak yes · cooldown 12s
 > >     - **Projectile (MagicBarrierProjectile)** pierce 30 · cant Create Sub Projectiles yes
 > >       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >         - **Damage** can't damage Lead, Purple
+> >         - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **FilterOutTag** tag Moabs
-> >       - **Damage** can't damage Lead, Purple
+> >       - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **PushBack** push Amount 20
 > >       - **Lifetime** use Round Time yes · lasts 12s
 > >       - **Slow** layers ∞ · lasts 3s
 > >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >           - **Damage** can't damage Lead, Purple
+> >           - **Damage** damage 0 · can't damage Lead, Purple
 > >         - **FilterOutTag** tag Moabs
 > >     - **SingleEmissionAtTrackExit** distance From Edge 9
 > >   - **LeakDamageMultiplier** multiplier 0.5 · mutation ID magicbarrier:leakdamage · duration Frames 3
@@ -395,14 +408,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Magic Barrier)** activate On Pre Leak yes · cooldown 12s
 > >     - **Projectile (MagicBarrierProjectile)** pierce 30 · cant Create Sub Projectiles yes
 > >       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >         - **Damage** can't damage Lead, Purple
+> >         - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **FilterOutTag** tag Moabs
-> >       - **Damage** can't damage Lead, Purple
+> >       - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **PushBack** push Amount 20
 > >       - **Lifetime** use Round Time yes · lasts 12s
 > >       - **Slow** layers ∞ · lasts 3s
 > >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >           - **Damage** can't damage Lead, Purple
+> >           - **Damage** damage 0 · can't damage Lead, Purple
 > >         - **FilterOutTag** tag Moabs
 > >     - **SingleEmissionAtTrackExit** distance From Edge 9
 > >   - **LeakDamageMultiplier** multiplier 0.5 · mutation ID magicbarrier:leakdamage · duration Frames 3
@@ -491,14 +504,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Magic Barrier)** activate On Pre Leak yes · cooldown 12s
 > >     - **Projectile (MagicBarrierProjectile)** pierce 30 · cant Create Sub Projectiles yes
 > >       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >         - **Damage** can't damage Lead, Purple
+> >         - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **FilterOutTag** tag Moabs
-> >       - **Damage** can't damage Lead, Purple
+> >       - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **PushBack** push Amount 20
 > >       - **Lifetime** use Round Time yes · lasts 12s
 > >       - **Slow** layers ∞ · lasts 3s
 > >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >           - **Damage** can't damage Lead, Purple
+> >           - **Damage** damage 0 · can't damage Lead, Purple
 > >         - **FilterOutTag** tag Moabs
 > >     - **SingleEmissionAtTrackExit** distance From Edge 9
 > >   - **LeakDamageMultiplier** multiplier 0.5 · mutation ID magicbarrier:leakdamage · duration Frames 3
@@ -578,20 +591,21 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Magic Barrier)** activate On Pre Leak yes · cooldown 12s
 > >     - **Projectile (MagicBarrierProjectile)** pierce 30 · cant Create Sub Projectiles yes
 > >       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >         - **Damage** can't damage Lead, Purple
+> >         - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **FilterOutTag** tag Moabs
-> >       - **Damage** can't damage Lead, Purple
+> >       - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **PushBack** push Amount 20
 > >       - **Lifetime** use Round Time yes · lasts 12s
 > >       - **Slow** layers ∞ · lasts 3s
 > >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >           - **Damage** can't damage Lead, Purple
+> >           - **Damage** damage 0 · can't damage Lead, Purple
 > >         - **FilterOutTag** tag Moabs
 > >     - **SingleEmissionAtTrackExit** distance From Edge 9
 > >   - **LeakDamageMultiplier** multiplier 0.5 · mutation ID magicbarrier:leakdamage · duration Frames 3
 > >     - **FilterWithTags** inclusive yes
 
 > [!info]- Level 10 · 61,677 XP
+> ![[BTD6 Dan D'Monke L10.png|100]]
 > *Rabble Rouser ability: Dan D'Monke rouses nearby Monkeys. They attack slower, but deal more damage. Passive life loss abilities activate. Buffed Monkeys are immune to enemy debuff mechanics.*
 > XP for this level 19,409 · total 61,677
 >
@@ -672,14 +686,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Magic Barrier)** activate On Pre Leak yes · cooldown 12s
 > >     - **Projectile (MagicBarrierProjectile)** pierce 30 · cant Create Sub Projectiles yes
 > >       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >         - **Damage** can't damage Lead, Purple
+> >         - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **FilterOutTag** tag Moabs
-> >       - **Damage** can't damage Lead, Purple
+> >       - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **PushBack** push Amount 20
 > >       - **Lifetime** use Round Time yes · lasts 12s
 > >       - **Slow** layers ∞ · lasts 3s
 > >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >           - **Damage** can't damage Lead, Purple
+> >           - **Damage** damage 0 · can't damage Lead, Purple
 > >         - **FilterOutTag** tag Moabs
 > >     - **SingleEmissionAtTrackExit** distance From Edge 9
 > >   - **LeakDamageMultiplier** multiplier 0.5 · mutation ID magicbarrier:leakdamage · duration Frames 3
@@ -770,14 +784,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Magic Barrier)** activate On Pre Leak yes · cooldown 12s
 > >     - **Projectile (MagicBarrierProjectile)** pierce 30 · cant Create Sub Projectiles yes
 > >       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >         - **Damage** can't damage Lead, Purple
+> >         - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **FilterOutTag** tag Moabs
-> >       - **Damage** can't damage Lead, Purple
+> >       - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **PushBack** push Amount 20
 > >       - **Lifetime** use Round Time yes · lasts 12s
 > >       - **Slow** layers ∞ · lasts 3s
 > >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >           - **Damage** can't damage Lead, Purple
+> >           - **Damage** damage 0 · can't damage Lead, Purple
 > >         - **FilterOutTag** tag Moabs
 > >     - **SingleEmissionAtTrackExit** distance From Edge 9
 > >   - **LeakDamageMultiplier** multiplier 0.5 · mutation ID magicbarrier:leakdamage · duration Frames 3
@@ -874,14 +888,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Magic Barrier)** activate On Pre Leak yes · cooldown 12s
 > >     - **Projectile (MagicBarrierProjectile)** pierce 30 · cant Create Sub Projectiles yes
 > >       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >         - **Damage** can't damage Lead, Purple
+> >         - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **FilterOutTag** tag Moabs
-> >       - **Damage** can't damage Lead, Purple
+> >       - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **PushBack** push Amount 20
 > >       - **Lifetime** use Round Time yes · lasts 12s
 > >       - **Slow** layers ∞ · lasts 3s
 > >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >           - **Damage** can't damage Lead, Purple
+> >           - **Damage** damage 0 · can't damage Lead, Purple
 > >         - **FilterOutTag** tag Moabs
 > >     - **SingleEmissionAtTrackExit** distance From Edge 9
 > >   - **LeakDamageMultiplier** multiplier 0.5 · mutation ID magicbarrier:leakdamage · duration Frames 3
@@ -978,14 +992,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Magic Barrier)** activate On Pre Leak yes · cooldown 12s
 > >     - **Projectile (MagicBarrierProjectile)** pierce 30 · cant Create Sub Projectiles yes
 > >       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >         - **Damage** can't damage Lead, Purple
+> >         - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **FilterOutTag** tag Moabs
-> >       - **Damage** can't damage Lead, Purple
+> >       - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **PushBack** push Amount 20
 > >       - **Lifetime** use Round Time yes · lasts 12s
 > >       - **Slow** layers ∞ · lasts 3s
 > >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >           - **Damage** can't damage Lead, Purple
+> >           - **Damage** damage 0 · can't damage Lead, Purple
 > >         - **FilterOutTag** tag Moabs
 > >     - **SingleEmissionAtTrackExit** distance From Edge 9
 > >   - **LeakDamageMultiplier** multiplier 0.5 · mutation ID magicbarrier:leakdamage · duration Frames 3
@@ -1084,14 +1098,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Magic Barrier)** activate On Pre Leak yes · cooldown 12s
 > >     - **Projectile (MagicBarrierProjectile)** pierce 30 · cant Create Sub Projectiles yes
 > >       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >         - **Damage** can't damage Lead, Purple
+> >         - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **FilterOutTag** tag Moabs
-> >       - **Damage** can't damage Lead, Purple
+> >       - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **PushBack** push Amount 20
 > >       - **Lifetime** use Round Time yes · lasts 12s
 > >       - **Slow** layers ∞ · lasts 3s
 > >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >           - **Damage** can't damage Lead, Purple
+> >           - **Damage** damage 0 · can't damage Lead, Purple
 > >         - **FilterOutTag** tag Moabs
 > >     - **SingleEmissionAtTrackExit** distance From Edge 9
 > >   - **LeakDamageMultiplier** multiplier 0.5 · mutation ID magicbarrier:leakdamage · duration Frames 3
@@ -1193,14 +1207,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Magic Barrier)** activate On Pre Leak yes · cooldown 12s
 > >     - **Projectile (MagicBarrierProjectile)** pierce 30 · cant Create Sub Projectiles yes
 > >       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >         - **Damage** can't damage Lead, Purple
+> >         - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **FilterOutTag** tag Moabs
-> >       - **Damage** can't damage Lead, Purple
+> >       - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **PushBack** push Amount 20
 > >       - **Lifetime** use Round Time yes · lasts 12s
 > >       - **Slow** layers ∞ · lasts 3s
 > >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >           - **Damage** can't damage Lead, Purple
+> >           - **Damage** damage 0 · can't damage Lead, Purple
 > >         - **FilterOutTag** tag Moabs
 > >     - **SingleEmissionAtTrackExit** distance From Edge 9
 > >   - **LeakDamageMultiplier** multiplier 0.5 · mutation ID magicbarrier:leakdamage · duration Frames 3
@@ -1300,14 +1314,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Magic Barrier)** activate On Pre Leak yes · cooldown 12s
 > >     - **Projectile (MagicBarrierProjectile)** pierce 30 · cant Create Sub Projectiles yes
 > >       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >         - **Damage** can't damage Lead, Purple
+> >         - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **FilterOutTag** tag Moabs
-> >       - **Damage** can't damage Lead, Purple
+> >       - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **PushBack** push Amount 20
 > >       - **Lifetime** use Round Time yes · lasts 12s
 > >       - **Slow** layers ∞ · lasts 3s
 > >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >           - **Damage** can't damage Lead, Purple
+> >           - **Damage** damage 0 · can't damage Lead, Purple
 > >         - **FilterOutTag** tag Moabs
 > >     - **SingleEmissionAtTrackExit** distance From Edge 9
 > >   - **LeakDamageMultiplier** multiplier 0.5 · mutation ID magicbarrier:leakdamage · duration Frames 3
@@ -1409,14 +1423,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Magic Barrier)** activate On Pre Leak yes · cooldown 12s
 > >     - **Projectile (MagicBarrierProjectile)** pierce 30 · cant Create Sub Projectiles yes
 > >       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >         - **Damage** can't damage Lead, Purple
+> >         - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **FilterOutTag** tag Moabs
-> >       - **Damage** can't damage Lead, Purple
+> >       - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **PushBack** push Amount 20
 > >       - **Lifetime** use Round Time yes · lasts 12s
 > >       - **Slow** layers ∞ · lasts 3s
 > >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >           - **Damage** can't damage Lead, Purple
+> >           - **Damage** damage 0 · can't damage Lead, Purple
 > >         - **FilterOutTag** tag Moabs
 > >     - **SingleEmissionAtTrackExit** distance From Edge 9
 > >   - **LeakDamageMultiplier** multiplier 0.5 · mutation ID magicbarrier:leakdamage · duration Frames 3
@@ -1532,14 +1546,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Magic Barrier)** activate On Pre Leak yes · cooldown 12s
 > >     - **Projectile (MagicBarrierProjectile)** pierce 30 · cant Create Sub Projectiles yes
 > >       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >         - **Damage** can't damage Lead, Purple
+> >         - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **FilterOutTag** tag Moabs
-> >       - **Damage** can't damage Lead, Purple
+> >       - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **PushBack** push Amount 20
 > >       - **Lifetime** use Round Time yes · lasts 12s
 > >       - **Slow** layers ∞ · lasts 3s
 > >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >           - **Damage** can't damage Lead, Purple
+> >           - **Damage** damage 0 · can't damage Lead, Purple
 > >         - **FilterOutTag** tag Moabs
 > >     - **SingleEmissionAtTrackExit** distance From Edge 9
 > >   - **LeakDamageMultiplier** multiplier 0.5 · mutation ID magicbarrier:leakdamage · duration Frames 3
@@ -1656,14 +1670,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Magic Barrier)** activate On Pre Leak yes · cooldown 12s
 > >     - **Projectile (MagicBarrierProjectile)** pierce 30 · cant Create Sub Projectiles yes
 > >       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >         - **Damage** can't damage Lead, Purple
+> >         - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **FilterOutTag** tag Moabs
-> >       - **Damage** can't damage Lead, Purple
+> >       - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **PushBack** push Amount 20
 > >       - **Lifetime** use Round Time yes · lasts 12s
 > >       - **Slow** layers ∞ · lasts 3s
 > >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >           - **Damage** can't damage Lead, Purple
+> >           - **Damage** damage 0 · can't damage Lead, Purple
 > >         - **FilterOutTag** tag Moabs
 > >     - **SingleEmissionAtTrackExit** distance From Edge 9
 > >   - **LeakDamageMultiplier** multiplier 0.5 · mutation ID magicbarrier:leakdamage · duration Frames 3
@@ -1687,10 +1701,12 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **BuffBlowbackZone** range ∞ · multiplier 1.4
 
 > [!info]- Level 20 · 304,329 XP
+> ![[BTD6 Dan D'Monke L20.png|100]]
 > *The more perilous the battle, the more powerful Dan D'Monke becomes. Damage increases the more Bloons there are, and attack speed increases the closer Bloons are to leaking.*
 > XP for this level 24,624 · total 304,329
 >
 > **Changes**
+> - new DruidVengeanceEffect: small Glow Effect Stacks 2 · medium Glow Effect Stacks 9 · epic Glow Effect Stacks 17
 > - new DamageModifierWrath: rbe Threshold 20,000 · damage 1 · max Damage Boost 15
 > - damage +14 (6→20)
 > - new LeakDangerAttackSpeed: max Rate Increase Percent 1
@@ -1700,6 +1716,8 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > [!abstract]- Full stats level 20
 > > - **Tower** range 34.5
 > > - **HealLeakOverTime** tick Length 1 · health Per Tick 1 · max Health Recovered 100 · tick Length Frames 60
+> > - **DruidVengeanceEffect** small Glow Effect Stacks 2 · medium Glow Effect Stacks 9 · epic Glow Effect Stacks 17
+> >   - **DamageModifierWrath** rbe Threshold 20,000 · damage 1 · max Damage Boost 15
 > > - **Attack** camo ✗
 > >   - **Weapon** cooldown 0.5s
 > >     - **Projectile (BaseProjectile)** pierce 10
@@ -1787,14 +1805,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Magic Barrier)** activate On Pre Leak yes · cooldown 12s
 > >     - **Projectile (MagicBarrierProjectile)** pierce 30 · cant Create Sub Projectiles yes
 > >       - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >         - **Damage** can't damage Lead, Purple
+> >         - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **FilterOutTag** tag Moabs
-> >       - **Damage** can't damage Lead, Purple
+> >       - **Damage** damage 0 · can't damage Lead, Purple
 > >       - **PushBack** push Amount 20
 > >       - **Lifetime** use Round Time yes · lasts 12s
 > >       - **Slow** layers ∞ · lasts 3s
 > >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 9
-> >           - **Damage** can't damage Lead, Purple
+> >           - **Damage** damage 0 · can't damage Lead, Purple
 > >         - **FilterOutTag** tag Moabs
 > >     - **SingleEmissionAtTrackExit** distance From Edge 9
 > >   - **LeakDamageMultiplier** multiplier 0.5 · mutation ID magicbarrier:leakdamage · duration Frames 3

@@ -48,6 +48,18 @@ paragon: "Crucible of Steel and Flame"
 ![[BTD6 Tack Shooter.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | Own upgrades | Help from others |
+|---|---|---|---|
+| **Lead** | ✗ | 3-0-0 Hot Shots · 0-5-0 Super Maelstrom | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | 0-4-0 Blade Maelstrom | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
 ## Stats by tier
 
 Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
@@ -79,6 +91,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 1**
 
 > [!info]- 1 · Faster Shooting · $150
+> ![[BTD6 Tack Shooter 1-0-0.png|100]]
 > *Shoots tacks faster.*
 > E $130 · H $160 · I $180 · XP 150 · total $410
 >
@@ -95,6 +108,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 160 · lasts 0.2s
 
 > [!info]- 2 · Even Faster Shooting · $220
+> ![[BTD6 Tack Shooter 2-0-0.png|100]]
 > *Shoots tacks even faster.*
 > E $190 · H $235 · I $265 · XP 550 · total $630
 >
@@ -111,13 +125,14 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 160 · lasts 0.2s
 
 > [!info]- 3 · Hot Shots · $600
+> ![[BTD6 Tack Shooter 3-0-0.png|100]]
 > *Shoots superhot tacks that do extra damage and can pop Lead Bloons.*
 > E $510 · H $650 · I $720 · XP 2,400 · total $1,230
 >
 > **Changes**
 > - cooldown -0% (0.63→0.63s)
 > - damage +2 (1→3)
-> - ~~can't damage Lead, Frozen~~
+> - now pops all types
 >
 > > [!abstract]- Full stats 3-0-0
 > > - **Tower** range 23
@@ -125,10 +140,11 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Weapon** cooldown 0.63s
 > >     - **Emission** spread 360° · count 8
 > >     - **Projectile** pierce 1
-> >       - **Damage** damage 3 · max damage -1
+> >       - **Damage** damage 3 · max damage -1 · pops all types
 > >       - **Travel** speed 160 · lasts 0.2s
 
 > [!info]- 4 · Ring of Fire · $3,500
+> ![[BTD6 Tack Shooter 4-0-0.png|100]]
 > *Damages many more Bloons with a deadly ring of flame instead of tacks.*
 > E $2,975 · H $3,780 · I $4,200 · XP 9,500 · total $4,730
 >
@@ -162,6 +178,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 8
 
 > [!info]- 5 · Inferno Ring · $45,500
+> ![[BTD6 Tack Shooter 5-0-0.png|100]]
 > *Deadly inferno of flame roasts Bloons into oblivion.*
 > E $38,675 · H $49,140 · I $54,600 · XP 32,500 · total $50,230
 >
@@ -222,6 +239,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 2**
 
 > [!info]- 1 · Long Range Tacks · $100
+> ![[BTD6 Tack Shooter 0-1-0.png|100]]
 > *Tacks fly out further than normal.*
 > E $85 · H $110 · I $120 · XP 140 · total $360
 >
@@ -240,6 +258,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 187.2 · lasts 0.234s
 
 > [!info]- 2 · Super Range Tacks · $225
+> ![[BTD6 Tack Shooter 0-2-0.png|100]]
 > *Even longer range tacks that can pop more Bloons.*
 > E $190 · H $245 · I $270 · XP 500 · total $585
 >
@@ -258,6 +277,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 187.2 · lasts 0.2631s
 
 > [!info]- 3 · Blade Shooter · $550
+> ![[BTD6 Tack Shooter 0-3-0.png|100]]
 > *Switches tacks out for ultra-sharp, high pierce blades that can shatter frozen Bloons.*
 > E $470 · H $595 · I $660 · XP 2,300 · total $1,135
 >
@@ -277,6 +297,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 187.2 · lasts 0.3419s
 
 > [!info]- 4 · Blade Maelstrom · $2,700
+> ![[BTD6 Tack Shooter 0-4-0.png|100]]
 > *Blade Maelstrom ability: Covers the area in a storm of blades.*
 > E $2,295 · H $2,915 · I $3,240 · XP 9,000 · total $3,835
 >
@@ -309,12 +330,13 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Travel** speed 150 · lasts 2s
 
 > [!info]- 5 · Super Maelstrom · $15,000
+> ![[BTD6 Tack Shooter 0-5-0.png|100]]
 > *Even more powerful Maelstrom ability and lasts longer.*
 > E $12,750 · H $16,200 · I $18,000 · XP 28,000 · total $18,835
 >
 > **Changes**
 > - damage +3 (2→5)
-> - ~~can't damage Lead~~
+> - now pops all types
 > - new Bonus damage (Ceramic): +5 damage vs Ceramic
 > - new Ability (Super Maelstrom): cooldown 20s
 > - new Activates attack: lasts 9s
@@ -340,7 +362,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Weapon** cooldown 1.12s
 > >     - **Emission** spread 360° · count 8
 > >     - **Projectile** pierce 8
-> >       - **Damage** damage 5 · max damage -1
+> >       - **Damage** damage 5 · max damage -1 · pops all types
 > >       - **Travel** speed 187.2 · lasts 0.3419s
 > >       - **Bonus damage (Ceramic)** +5 damage vs Ceramic
 > > - **Ability (Super Maelstrom)** cooldown 20s
@@ -357,6 +379,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 3**
 
 > [!info]- 1 · More Tacks · $150
+> ![[BTD6 Tack Shooter 0-0-1.png|100]]
 > *Shoots 10 tacks instead of 8, plus increases Ring of Fire damage.*
 > E $130 · H $160 · I $180 · XP 150 · total $410
 >
@@ -373,6 +396,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 160 · lasts 0.2s
 
 > [!info]- 2 · Even More Tacks · $150
+> ![[BTD6 Tack Shooter 0-0-2.png|100]]
 > *Shoots out 12 tacks per shot and increases Ring of Fire damage further.*
 > E $130 · H $160 · I $180 · XP 490 · total $560
 >
@@ -389,6 +413,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 160 · lasts 0.2s
 
 > [!info]- 3 · Tack Sprayer · $450
+> ![[BTD6 Tack Shooter 0-0-3.png|100]]
 > *Sprays out 16 higher pierce tacks per volley.*
 > E $385 · H $485 · I $540 · XP 2,450 · total $1,010
 >
@@ -406,6 +431,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 160 · lasts 0.2s
 
 > [!info]- 4 · Overdrive · $3,200
+> ![[BTD6 Tack Shooter 0-0-4.png|100]]
 > *Shoots incredibly fast.*
 > E $2,720 · H $3,455 · I $3,840 · XP 8,750 · total $4,210
 >
@@ -422,6 +448,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 160 · lasts 0.2s
 
 > [!info]- 5 · The Tack Zone · $20,000
+> ![[BTD6 Tack Shooter 0-0-5.png|100]]
 > *Many, many tacks.*
 > E $17,000 · H $21,600 · I $24,000 · XP 26,500 · total $24,210
 >
@@ -501,24 +528,24 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >   - **Weapon** cooldown 0.0325s
 >     - **Emission** spread 180° · count 2
 >     - **Projectile** pierce 5
->       - **Damage** damage 20 · max damage -1
+>       - **Damage** damage 20 · max damage -1 · pops all types
 >       - **Travel** speed 140 · lasts 0.25s
 >       - **Bonus damage (Boss)** +30 damage vs Boss
 >       - **Splits into** fraction 1 · pass On Collided With yes
 >         - **Projectile (SubProjectile)** pierce 3
->           - **Damage** damage 10 · max damage -1
+>           - **Damage** damage 10 · max damage -1 · pops all types
 >           - **Travel** speed 120 · lasts 0.15s
 >           - **Bonus damage (Boss)** +20 damage vs Boss
 >         - **Emission** spread 360° · count 8
 >   - **Weapon (WeaponInverse)** cooldown 0.0325s
 >     - **Emission** spread 180° · count 2
 >     - **Projectile** pierce 5
->       - **Damage** damage 20 · max damage -1
+>       - **Damage** damage 20 · max damage -1 · pops all types
 >       - **Travel** speed 140 · lasts 0.25s
 >       - **Bonus damage (Boss)** +30 damage vs Boss
 >       - **Splits into** fraction 1 · pass On Collided With yes
 >         - **Projectile (SubProjectile)** pierce 3
->           - **Damage** damage 10 · max damage -1
+>           - **Damage** damage 10 · max damage -1 · pops all types
 >           - **Travel** speed 120 · lasts 0.15s
 >           - **Bonus damage (Boss)** +20 damage vs Boss
 >         - **Emission** spread 360° · count 8
@@ -527,7 +554,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >     - **Attack** camo ✓ · range 999 · attack Through Walls yes
 >       - **Weapon** cooldown 1s
 >         - **Projectile** pierce 80
->           - **Damage** damage 250 · max damage -1
+>           - **Damage** damage 250 · max damage -1 · pops all types
 >           - **Bonus damage (Boss)** +250 damage vs Boss
 >           - **Lifetime** rounds 1 · lasts 0.1s
 >   - **Eruption** projectile Lifespan Mult 2.5
@@ -537,11 +564,11 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >         - **Projectile** max pierce 1 · pierce 1
 >           - **Lifetime** lasts 0.6s
 >             - **Projectile (Explosion)** pierce 500
->               - **Damage** damage 60,000
+>               - **Damage** damage 60,000 · pops all types
 >               - **Lifetime** rounds 1 · lasts 0.05s
 >               - **Splits into** fraction 1 · pass On Collided With yes
 >                 - **Projectile (HomingProjectile)** pierce 2
->                   - **Damage** damage 900
+>                   - **Damage** damage 900 · pops all types
 >                   - **Travel** speed 40 · lasts 50s
 >                   - **Seeking** distance 2000 · track New Targets yes · max Seek Angle 360 · ignore Seek Angle yes · turn Rate 360
 >                   - **AdoraTrackTarget** rotation 4 · minimum Speed 20 · maximum Speed 80 · acceleration 2 · accelerate In Angle 5 · start Decelerating If Angle Greater Than 20 · lasts 5s

@@ -26,6 +26,21 @@ role: "Artillery Commander"
 ![[BTD6 Striker Jones.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | From level | Help from others |
+|---|---|---|---|
+| **Lead** | ✓ | — | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✗ | level 3 | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | never | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
+**Helps other towers**
+- Black: bloons it affects lose Black immunity (50% chance), so any tower can pop them (level 5 (stronger at level 19))
+
 ## Stats by level
 
 Main attack only; open a level card below for everything. XP is the total from level 1, before Monkey Knowledge. Terms: [[Reading Stat Blocks]].
@@ -91,6 +106,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **PushBack** push Amount 5 · only If Damaged yes
 
 > [!info]- Level 3 · 640 XP
+> ![[BTD6 Striker Jones L3.png|100]]
 > *Concussive Shell: Shoots a guided shell following target priority, stunning whatever Bloon it hits.*
 > XP for this level 460 · total 640
 >
@@ -102,7 +118,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > - new Travel: speed 180 · lasts 11.11s
 > - new Projectile (Explosion): pierce 36
 > - new Slow: layers ∞ · lasts 1s
-> - new Damage: damage 2
+> - new Damage: damage 2 · pops all types
 > - new Lifetime: lasts 0.1s
 > - new SlowModifierForTag (SlowModifierMoab): tag Moab · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 0.6
 > - new SlowModifierForTag (SlowModifierDdt): tag Ddt · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 0.6
@@ -128,7 +144,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Travel** speed 180 · lasts 11.11s
 > >             - **Projectile (Explosion)** pierce 36
 > >               - **Slow** layers ∞ · lasts 1s
-> >               - **Damage** damage 2
+> >               - **Damage** damage 2 · pops all types
 > >               - **Lifetime** lasts 0.1s
 > >               - **SlowModifierForTag (SlowModifierMoab)** tag Moab · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 0.6
 > >               - **SlowModifierForTag (SlowModifierDdt)** tag Ddt · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 0.6
@@ -162,7 +178,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Travel** speed 180 · lasts 11.11s
 > >             - **Projectile (Explosion)** pierce 36
 > >               - **Slow** layers ∞ · lasts 1s
-> >               - **Damage** damage 2
+> >               - **Damage** damage 2 · pops all types
 > >               - **Lifetime** lasts 0.1s
 > >               - **SlowModifierForTag (SlowModifierMoab)** tag Moab · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 0.6
 > >               - **SlowModifierForTag (SlowModifierDdt)** tag Ddt · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 0.6
@@ -199,7 +215,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Travel** speed 180 · lasts 11.11s
 > >             - **Projectile (Explosion)** pierce 36
 > >               - **Slow** layers ∞ · lasts 1s
-> >               - **Damage** damage 2
+> >               - **Damage** damage 2 · pops all types
 > >               - **Lifetime** lasts 0.1s
 > >               - **SlowModifierForTag (SlowModifierMoab)** tag Moab · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 0.6
 > >               - **SlowModifierForTag (SlowModifierDdt)** tag Ddt · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 0.6
@@ -239,7 +255,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Travel** speed 180 · lasts 11.11s
 > >             - **Projectile (Explosion)** pierce 36
 > >               - **Slow** layers ∞ · lasts 1s
-> >               - **Damage** damage 2
+> >               - **Damage** damage 2 · pops all types
 > >               - **Lifetime** lasts 0.1s
 > >               - **SlowModifierForTag (SlowModifierMoab)** tag Moab · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 0.6
 > >               - **SlowModifierForTag (SlowModifierDdt)** tag Ddt · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 0.6
@@ -283,7 +299,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Travel** speed 180 · lasts 11.11s
 > >             - **Projectile (Explosion)** pierce 36
 > >               - **Slow** layers ∞ · lasts 1s
-> >               - **Damage** damage 2
+> >               - **Damage** damage 2 · pops all types
 > >               - **Lifetime** lasts 0.1s
 > >               - **SlowModifierForTag (SlowModifierMoab)** tag Moab · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 0.6
 > >               - **SlowModifierForTag (SlowModifierDdt)** tag Ddt · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 0.6
@@ -328,7 +344,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Travel** speed 180 · lasts 11.11s
 > >             - **Projectile (Explosion)** pierce 36
 > >               - **Slow** layers ∞ · lasts 1s
-> >               - **Damage** damage 2
+> >               - **Damage** damage 2 · pops all types
 > >               - **Lifetime** lasts 0.1s
 > >               - **SlowModifierForTag (SlowModifierMoab)** tag Moab · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 0.6
 > >               - **SlowModifierForTag (SlowModifierDdt)** tag Ddt · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 0.6
@@ -380,7 +396,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Travel** speed 180 · lasts 11.11s
 > >             - **Projectile (Explosion)** pierce 48
 > >               - **Slow** layers ∞ · lasts 4s
-> >               - **Damage** damage 12
+> >               - **Damage** damage 12 · pops all types
 > >               - **Lifetime** lasts 0.1s
 > >               - **SlowModifierForTag (SlowModifierMoab)** tag Moab · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 2.4
 > >               - **SlowModifierForTag (SlowModifierDdt)** tag Ddt · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 2.4
@@ -402,6 +418,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **SupportRemoveFilterOutTag** is Global yes · is Custom Radius yes · custom Radius ∞ · remove Script With Support Mutator Id HitBlack
 
 > [!info]- Level 10 · 43,280 XP
+> ![[BTD6 Striker Jones L10.png|100]]
 > *Artillery Command: Resets cooldown on all Bomb Shooters and Mortar Monkeys.*
 > XP for this level 13,620 · total 43,280
 >
@@ -425,7 +442,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Travel** speed 180 · lasts 11.11s
 > >             - **Projectile (Explosion)** pierce 48
 > >               - **Slow** layers ∞ · lasts 4s
-> >               - **Damage** damage 12
+> >               - **Damage** damage 12 · pops all types
 > >               - **Lifetime** lasts 0.1s
 > >               - **SlowModifierForTag (SlowModifierMoab)** tag Moab · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 2.4
 > >               - **SlowModifierForTag (SlowModifierDdt)** tag Ddt · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 2.4
@@ -471,7 +488,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Travel** speed 180 · lasts 11.11s
 > >             - **Projectile (Explosion)** pierce 48
 > >               - **Slow** layers ∞ · lasts 4s
-> >               - **Damage** damage 12
+> >               - **Damage** damage 12 · pops all types
 > >               - **Lifetime** lasts 0.1s
 > >               - **SlowModifierForTag (SlowModifierMoab)** tag Moab · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 2.4
 > >               - **SlowModifierForTag (SlowModifierDdt)** tag Ddt · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 2.4
@@ -518,7 +535,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Travel** speed 180 · lasts 11.11s
 > >             - **Projectile (Explosion)** pierce 48
 > >               - **Slow** layers ∞ · lasts 4s
-> >               - **Damage** damage 12
+> >               - **Damage** damage 12 · pops all types
 > >               - **Lifetime** lasts 0.1s
 > >               - **SlowModifierForTag (SlowModifierMoab)** tag Moab · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 2.4
 > >               - **SlowModifierForTag (SlowModifierDdt)** tag Ddt · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 2.4
@@ -564,7 +581,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Travel** speed 180 · lasts 11.11s
 > >             - **Projectile (Explosion)** pierce 48
 > >               - **Slow** layers ∞ · lasts 4s
-> >               - **Damage** damage 12
+> >               - **Damage** damage 12 · pops all types
 > >               - **Lifetime** lasts 0.1s
 > >               - **SlowModifierForTag (SlowModifierMoab)** tag Moab · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 2.4
 > >               - **SlowModifierForTag (SlowModifierDdt)** tag Ddt · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 2.4
@@ -614,7 +631,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Travel** speed 180 · lasts 11.11s
 > >             - **Projectile (Explosion)** pierce 48
 > >               - **Slow** layers ∞ · lasts 6s
-> >               - **Damage** damage 12
+> >               - **Damage** damage 12 · pops all types
 > >               - **Lifetime** lasts 0.1s
 > >               - **SlowModifierForTag (SlowModifierMoab)** tag Moab · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 3.6
 > >               - **SlowModifierForTag (SlowModifierDdt)** tag Ddt · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 3.6
@@ -661,7 +678,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Travel** speed 180 · lasts 11.11s
 > >             - **Projectile (Explosion)** pierce 48
 > >               - **Slow** layers ∞ · lasts 6s
-> >               - **Damage** damage 12
+> >               - **Damage** damage 12 · pops all types
 > >               - **Lifetime** lasts 0.1s
 > >               - **SlowModifierForTag (SlowModifierMoab)** tag Moab · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 3.6
 > >               - **SlowModifierForTag (SlowModifierDdt)** tag Ddt · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 3.6
@@ -707,7 +724,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Travel** speed 180 · lasts 11.11s
 > >             - **Projectile (Explosion)** pierce 48
 > >               - **Slow** layers ∞ · lasts 6s
-> >               - **Damage** damage 12
+> >               - **Damage** damage 12 · pops all types
 > >               - **Lifetime** lasts 0.1s
 > >               - **SlowModifierForTag (SlowModifierMoab)** tag Moab · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 3.6
 > >               - **SlowModifierForTag (SlowModifierDdt)** tag Ddt · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 3.6
@@ -754,7 +771,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Travel** speed 180 · lasts 11.11s
 > >             - **Projectile (Explosion)** pierce 48
 > >               - **Slow** layers ∞ · lasts 6s
-> >               - **Damage** damage 12
+> >               - **Damage** damage 12 · pops all types
 > >               - **Lifetime** lasts 0.1s
 > >               - **SlowModifierForTag (SlowModifierMoab)** tag Moab · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 3.6
 > >               - **SlowModifierForTag (SlowModifierDdt)** tag Ddt · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 3.6
@@ -800,7 +817,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Travel** speed 180 · lasts 11.11s
 > >             - **Projectile (Explosion)** pierce 48
 > >               - **Slow** layers ∞ · lasts 6s
-> >               - **Damage** damage 12
+> >               - **Damage** damage 12 · pops all types
 > >               - **Lifetime** lasts 0.1s
 > >               - **SlowModifierForTag (SlowModifierMoab)** tag Moab · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 3.6
 > >               - **SlowModifierForTag (SlowModifierDdt)** tag Ddt · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 3.6
@@ -847,7 +864,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Travel** speed 180 · lasts 11.11s
 > >             - **Projectile (Explosion)** pierce 48
 > >               - **Slow** layers ∞ · lasts 6s
-> >               - **Damage** damage 12
+> >               - **Damage** damage 12 · pops all types
 > >               - **Lifetime** lasts 0.1s
 > >               - **SlowModifierForTag (SlowModifierMoab)** tag Moab · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 3.6
 > >               - **SlowModifierForTag (SlowModifierDdt)** tag Ddt · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 3.6
@@ -870,6 +887,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Ability (Artillery Command)** cooldown 80s
 
 > [!info]- Level 20 · 213,560 XP
+> ![[BTD6 Striker Jones L20.png|100]]
 > *Artillery Command also gives double damage and pops per shot to all Bomb Shooters and Mortar Monkeys for 10 seconds.*
 > XP for this level 17,280 · total 213,560
 >
@@ -893,7 +911,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Travel** speed 180 · lasts 11.11s
 > >             - **Projectile (Explosion)** pierce 48
 > >               - **Slow** layers ∞ · lasts 6s
-> >               - **Damage** damage 12
+> >               - **Damage** damage 12 · pops all types
 > >               - **Lifetime** lasts 0.1s
 > >               - **SlowModifierForTag (SlowModifierMoab)** tag Moab · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 3.6
 > >               - **SlowModifierForTag (SlowModifierDdt)** tag Ddt · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 3.6

@@ -48,6 +48,21 @@ paragon: "Ascended Shadow"
 ![[BTD6 Ninja Monkey.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | Own upgrades | Help from others |
+|---|---|---|---|
+| **Lead** | ✗ | 0-0-3 Flash Bomb | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✓ | — | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
+**Helps other towers**
+- Camo: removes camo from bloons it hits (permanently) (0-2-0 Counter-Espionage)
+
 ## Stats by tier
 
 Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
@@ -79,6 +94,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 1**
 
 > [!info]- 1 · Ninja Discipline · $350
+> ![[BTD6 Ninja Monkey 1-0-0.png|100]]
 > *Increases attack speed.*
 > E $300 · H $380 · I $420 · XP 150 · total $750
 >
@@ -95,6 +111,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 300 · lasts 0.62s
 
 > [!info]- 2 · Sharp Shurikens · $350
+> ![[BTD6 Ninja Monkey 2-0-0.png|100]]
 > *Shurikens can pop 4 Bloons each.*
 > E $300 · H $380 · I $420 · XP 550 · total $1,100
 >
@@ -111,6 +128,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 300 · lasts 0.62s
 
 > [!info]- 3 · Double Shot · $900
+> ![[BTD6 Ninja Monkey 3-0-0.png|100]]
 > *Throws 2 shurikens at once.*
 > E $765 · H $970 · I $1,080 · XP 2,000 · total $2,000
 >
@@ -130,6 +148,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **RandomAngleOffset** min Offset -5 · max Offset 5
 
 > [!info]- 4 · Bloonjitsu · $2,750
+> ![[BTD6 Ninja Monkey 4-0-0.png|100]]
 > *Throws 5 shurikens at once!*
 > E $2,340 · H $2,970 · I $3,300 · XP 16,000 · total $4,750
 >
@@ -148,6 +167,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **RandomAngleOffset** min Offset -5 · max Offset 5
 
 > [!info]- 5 · Grandmaster Ninja · $35,000
+> ![[BTD6 Ninja Monkey 5-0-0.png|100]]
 > *Throws incredibly fast, 8 shurikens per shot!*
 > E $29,750 · H $37,800 · I $42,000 · XP 50,000 · total $39,750
 >
@@ -172,6 +192,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 2**
 
 > [!info]- 1 · Distraction · $250
+> ![[BTD6 Ninja Monkey 0-1-0.png|100]]
 > *Some Bloons will become distracted and move backwards.*
 > E $215 · H $270 · I $300 · XP 200 · total $650
 >
@@ -189,6 +210,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Wind** distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
 
 > [!info]- 2 · Counter-Espionage · $400
+> ![[BTD6 Ninja Monkey 0-2-0.png|100]]
 > *Ninja attacks can strip camo from Bloons they damage.*
 > E $340 · H $430 · I $480 · XP 600 · total $1,050
 >
@@ -209,6 +231,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Bonus damage (Camo)** +2 damage vs Camo
 
 > [!info]- 3 · Shinobi Tactics · $1,200
+> ![[BTD6 Ninja Monkey 0-3-0.png|100]]
 > *Increases attack speed and pierce of nearby Ninjas. Stacks 20 times.*
 > E $1,020 · H $1,295 · I $1,440 · XP 2,000 · total $2,250
 >
@@ -231,6 +254,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **FilterInBaseTowerId** base Ids NinjaMonkey
 
 > [!info]- 4 · Bloon Sabotage · $5,200
+> ![[BTD6 Ninja Monkey 0-4-0.png|100]]
 > *Sabotage ability: Lasts 15 seconds. During the sabotage, all Bloons move at half speed.*
 > E $4,420 · H $5,615 · I $6,240 · XP 14,000 · total $7,450
 >
@@ -267,6 +291,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **SlowModifierForTag (Miniboss)** tag Miniboss · slow Id Sabotage · slow Multiplier 1 · reset To Unmodified yes
 
 > [!info]- 5 · Grand Saboteur · $22,000
+> ![[BTD6 Ninja Monkey 0-5-0.png|100]]
 > *Ability duration is longer and buffs Shinobi while active, and MOAB-Class Bloons spawn with less health during the sabotage.*
 > E $18,700 · H $23,760 · I $26,400 · XP 35,000 · total $29,450
 >
@@ -278,6 +303,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new FilterMutatedTarget: mutation Ids Sabotage
 > - new FilterWithTags: inclusive yes
 > - new Lifetime: rounds ∞ · use Round Time yes · lasts 30s
+> - new Damage: damage 0 · pops all types
 > - new DamagePercentOfMax: percent 0.25 · damage Bloons Offscreen Only yes
 > - new SlowMinusAbilityDuration: layers ∞ · lasts 30s · multiplier 0.5 · ability Id Grand Sabotage
 > - new SlowModifierForTag: tag Bad · slow Id Sabotage · slow Multiplier 1 · reset To Unmodified yes
@@ -318,6 +344,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Lifetime** rounds ∞ · use Round Time yes · lasts 30s
 > >             - **FilterMutatedTarget** mutation Ids Sabotage
 > >             - **FilterWithTags** inclusive yes
+> >           - **Damage** damage 0 · pops all types
 > >           - **DamagePercentOfMax** percent 0.25 · damage Bloons Offscreen Only yes
 > >           - **SlowMinusAbilityDuration** layers ∞ · lasts 30s · multiplier 0.5 · ability Id Grand Sabotage
 > >           - **SlowModifierForTag** tag Bad · slow Id Sabotage · slow Multiplier 1 · reset To Unmodified yes
@@ -334,6 +361,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 3**
 
 > [!info]- 1 · Seeking Shuriken · $300
+> ![[BTD6 Ninja Monkey 0-0-1.png|100]]
 > *Increases attack range and shurikens will seek out and pop Bloons automatically.*
 > E $255 · H $325 · I $360 · XP 140 · total $700
 >
@@ -352,6 +380,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **TrackTargetWithinTime** distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
 
 > [!info]- 2 · Caltrops · $450
+> ![[BTD6 Ninja Monkey 0-0-2.png|100]]
 > *Throws out spiked caltrops onto the track nearby.*
 > E $385 · H $485 · I $540 · XP 500 · total $1,150
 >
@@ -384,6 +413,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **TargetTrack** max Offset 2
 
 > [!info]- 3 · Flash Bomb · $2,250
+> ![[BTD6 Ninja Monkey 0-0-3.png|100]]
 > *Combination attack! Alternates flash bombs that stun many Bloons and shuriken deal increased damage to stunned targets.*
 > E $1,915 · H $2,430 · I $2,700 · XP 2,500 · total $3,400
 >
@@ -394,7 +424,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Projectile (FlashBomb): max pierce 1 · pierce 1
 > - new Travel: speed 300 · lasts 0.57s
 > - new Projectile (Explosion): pierce 30 · can Collision Be Blocked By Map Los yes
-> - new Damage: damage 3
+> - new Damage: damage 3 · pops all types
 > - new Lifetime: lasts 0.1s
 > - new Slow: layers 1 · match Layers With Damage yes · lasts 1.3s
 > - new SlowModifierForTag: tag Moabs · slow Id Stun:Weak · slow Multiplier 1 · reset To Unmodified yes · prevent Mutation yes
@@ -413,7 +443,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Projectile (FlashBomb)** max pierce 1 · pierce 1
 > >         - **Travel** speed 300 · lasts 0.57s
 > >           - **Projectile (Explosion)** pierce 30 · can Collision Be Blocked By Map Los yes
-> >             - **Damage** damage 3
+> >             - **Damage** damage 3 · pops all types
 > >             - **Lifetime** lasts 0.1s
 > >             - **Slow** layers 1 · match Layers With Damage yes · lasts 1.3s
 > >             - **SlowModifierForTag** tag Moabs · slow Id Stun:Weak · slow Multiplier 1 · reset To Unmodified yes · prevent Mutation yes
@@ -427,6 +457,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **TargetTrack** max Offset 2
 
 > [!info]- 4 · Sticky Bomb · $5,000
+> ![[BTD6 Ninja Monkey 0-0-4.png|100]]
 > *Throws powerful timed charges at MOAB-Class Bloons.*
 > E $4,250 · H $5,400 · I $6,000 · XP 15,500 · total $8,400
 >
@@ -438,11 +469,11 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new FilterMutatedTarget: mutation Ids StickyBomb
 > - new Travel: speed 300 · lasts 1s
 > - new Applies to bloon: layers 1 · lasts 3s
-> - new Damage over time: damage 450 · every 2.95 · rotate Effect With Bloon yes
+> - new Damage over time: damage 450 · pops all types · every 2.95 · rotate Effect With Bloon yes
 > - new Applies to bloon (StickyBombSplash): layers 1 · lasts 3s
 > - new ProjectileOverTime: every 2.95
 > - new Projectile (StickyBombExplosion): pierce 10
-> - new Damage: damage 100
+> - new Damage: damage 100 · pops all types
 > - new Lifetime: lasts 0.05s
 >
 > > [!abstract]- Full stats 0-0-4
@@ -460,7 +491,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Projectile (FlashBomb)** max pierce 1 · pierce 1
 > >         - **Travel** speed 300 · lasts 0.57s
 > >           - **Projectile (Explosion)** pierce 30 · can Collision Be Blocked By Map Los yes
-> >             - **Damage** damage 3
+> >             - **Damage** damage 3 · pops all types
 > >             - **Lifetime** lasts 0.1s
 > >             - **Slow** layers 1 · match Layers With Damage yes · lasts 1.3s
 > >             - **SlowModifierForTag** tag Moabs · slow Id Stun:Weak · slow Multiplier 1 · reset To Unmodified yes · prevent Mutation yes
@@ -479,15 +510,16 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 300 · lasts 1s
 > >         - **FilterMutatedTarget** mutation Ids StickyBomb
 > >       - **Applies to bloon** layers 1 · lasts 3s
-> >         - **Damage over time** damage 450 · every 2.95 · rotate Effect With Bloon yes
+> >         - **Damage over time** damage 450 · pops all types · every 2.95 · rotate Effect With Bloon yes
 > >       - **Applies to bloon (StickyBombSplash)** layers 1 · lasts 3s
 > >         - **ProjectileOverTime** every 2.95
 > >           - **Projectile (StickyBombExplosion)** pierce 10
-> >             - **Damage** damage 100
+> >             - **Damage** damage 100 · pops all types
 > >             - **Lifetime** lasts 0.05s
 > >     - **FilterMutatedTarget** mutation Ids StickyBomb
 
 > [!info]- 5 · Master Bomber · $40,000
+> ![[BTD6 Ninja Monkey 0-0-5.png|100]]
 > *One Monkey MOAB demolition machine.*
 > E $34,000 · H $43,200 · I $48,000 · XP 37,500 · total $48,400
 >
@@ -523,7 +555,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Projectile (FlashBomb)** max pierce 1 · pierce 1
 > >         - **Travel** speed 300 · lasts 0.57s
 > >           - **Projectile (Explosion)** pierce 30 · can Collision Be Blocked By Map Los yes
-> >             - **Damage** damage 10
+> >             - **Damage** damage 10 · pops all types
 > >             - **Lifetime** lasts 0.1s
 > >             - **Slow** layers 1 · match Layers With Damage yes · lasts 1.3s
 > >             - **SlowModifierForTag** tag Moabs · slow Id Stun:Weak · lifespan Override 0.325
@@ -543,12 +575,12 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 300 · lasts 1s
 > >         - **FilterMutatedTarget** mutation Ids MasterSticky
 > >       - **Applies to bloon** layers 1 · lasts 3s
-> >         - **Damage over time** damage 3000 · every 2.95 · rotate Effect With Bloon yes
+> >         - **Damage over time** damage 3000 · pops all types · every 2.95 · rotate Effect With Bloon yes
 > >       - **Slow** layers 1 · lasts 1s
 > >       - **Applies to bloon (StickyBombSplash)** layers 1 · lasts 3s
 > >         - **ProjectileOverTime** every 2.95
 > >           - **Projectile (StickyBombExplosion)** pierce 10
-> >             - **Damage** damage 600
+> >             - **Damage** damage 600 · pops all types
 > >             - **Lifetime** lasts 0.05s
 > >     - **FilterMutatedTarget** mutation Ids MasterSticky
 
@@ -758,7 +790,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >   - **Weapon** cooldown 0.217s
 >     - **Emission** spread 72° · count 8
 >     - **Projectile** pierce 4
->       - **Damage** damage 32
+>       - **Damage** damage 32 · pops all types
 >       - **Travel** speed 300 · lasts 0.62s
 >       - **Wind** distance Min 100 · distance Max 150 · chance 0.15 · distance Scale For Tags 0.5 · distance Scale For Tags Tags Ceramic · distance Scale For Tags Tags List Ceramic · speed Multiplier 1
 >       - **TrackTargetWithinTime** distance ∞ · track New Targets yes · max Seek Angle 144 · turn Rate ∞ · time In Frames 3.48
@@ -773,7 +805,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >     - **Projectile (FlashBomb)** max pierce 1 · pierce 1
 >       - **Travel** speed 300 · lasts 0.57s
 >         - **Projectile (Explosion)** pierce 40 · can Collision Be Blocked By Map Los yes
->           - **Damage** damage 96
+>           - **Damage** damage 96 · pops all types
 >           - **Lifetime** lasts 0.1s
 >           - **Slow** layers 2 · lasts 3s
 >           - **SlowModifierForTag** tag Moabs · slow Id Stun:Strong · slow Multiplier 1 · lifespan Override 1
@@ -782,7 +814,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >           - **Bonus damage (Camo)** +48 damage vs Camo
 >       - **On hit (Shurikens)** pass On Collided With yes
 >         - **Projectile (Shurikens)** pierce 10
->           - **Damage** damage 80
+>           - **Damage** damage 80 · pops all types
 >           - **Travel** speed 300 · lasts 0.62s
 >           - **Bonus damage (Boss)** +80 damage vs Boss
 >           - **TrackTargetWithinTime** distance ∞ · track New Targets yes · max Seek Angle ∞ · turn Rate ∞ · time In Frames 3.48
@@ -800,18 +832,19 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >         - **FilterMutatedTarget** mutation Ids Sabotage
 >         - **FilterWithTags** inclusive yes
 >       - **DamagePercentOfMax** percent 0.25 · damage Bloons Offscreen Only yes
+>       - **Damage** damage 0 · pops all types
 > - **Attack (StickyBombAttack)** camo ✓ · range ∞
 >   - **Weapon** cooldown 8s
 >     - **Projectile (StickyBombProjectile)** max pierce 1 · pierce 1
 >       - **Travel** speed 600 · lasts 0.5s
 >       - **Applies to bloon** layers 1 · lasts 3s
->         - **Damage over time** damage 50,000 · every 2.95 · rotate Effect With Bloon yes · override Distribution Blocker yes
+>         - **Damage over time** damage 50,000 · pops all types · every 2.95 · rotate Effect With Bloon yes · override Distribution Blocker yes
 >           - **Bonus damage (Boss)** +25,000 damage vs Boss
 >           - **Bonus damage (Camo)** +18,750 damage vs Camo
 >       - **Applies to bloon (StickyBombSplash)** layers 1 · lasts 3s
 >         - **ProjectileOverTime** every 2.95 · emit On Destroy yes
 >           - **Projectile (StickyBombExplosion)** pierce 10
->             - **Damage** damage 5000
+>             - **Damage** damage 5000 · pops all types
 >             - **Lifetime** lasts 0.05s
 >             - **Bonus damage (Boss)** +5000 damage vs Boss
 >             - **Wind** distance Min 100 · distance Max 150 · chance 0.15 · speed Multiplier 1

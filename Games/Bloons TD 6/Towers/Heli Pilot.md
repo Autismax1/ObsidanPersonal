@@ -48,6 +48,18 @@ paragon: ""
 ![[BTD6 Heli Pilot.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | Own upgrades | Help from others |
+|---|---|---|---|
+| **Lead** | ✗ | 0-0-3 MOAB Shove · 3-0-0 Razor Rotors · 0-5-0 Special Poperations | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | 0-2-0 IFR · 0-0-4 Comanche Defense | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
 ## Stats by tier
 
 Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
@@ -78,6 +90,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 1**
 
 > [!info]- 1 · Quad Darts · $800
+> ![[BTD6 Heli Pilot 1-0-0.png|100]]
 > *Shoots 4 darts per volley instead of 2.*
 > E $680 · H $865 · I $960 · XP 200 · total $2,300
 >
@@ -114,6 +127,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **HeliMovement** max Speed 40 · rotation Speed 0.08 · strafe Distance 60 · strafe Distance Squared 3600 · other Heli Repulsion Range 30 · other Heli Repulsion Range Squared 900 · movement Force Start 266.7 · movement Force End 133.3 · movement Force End Squared 1.778e+04 · brake Force 177.8 · other Heli Repulson Force 266.7 · slowdown Radius Max 15 · slowdown Radius Max Squared 225 · slowdown Radius Min 0.01 · slowdown Radius Min Squared 0.0001 · min Velocity Cap Scale 0.01 · tilt Angle 25 · patrol Pursuit Radius 40
 
 > [!info]- 2 · Pursuit · $500
+> ![[BTD6 Heli Pilot 2-0-0.png|100]]
 > *A new targeting option enables Heli to seek and pursue the Bloons automatically.*
 > E $425 · H $540 · I $600 · XP 650 · total $2,800
 >
@@ -145,6 +159,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **HeliMovement** max Speed 40 · rotation Speed 0.08 · strafe Distance 60 · strafe Distance Squared 3600 · other Heli Repulsion Range 30 · other Heli Repulsion Range Squared 900 · movement Force Start 266.7 · movement Force End 133.3 · movement Force End Squared 1.778e+04 · brake Force 177.8 · other Heli Repulson Force 266.7 · slowdown Radius Max 15 · slowdown Radius Max Squared 225 · slowdown Radius Min 0.01 · slowdown Radius Min Squared 0.0001 · min Velocity Cap Scale 0.01 · tilt Angle 25 · patrol Pursuit Radius 40
 
 > [!info]- 3 · Razor Rotors · $1,450
+> ![[BTD6 Heli Pilot 3-0-0.png|100]]
 > *Razor Rotor blades rip up Bloons on contact, including Lead and Frozen Bloons.*
 > E $1,235 · H $1,565 · I $1,740 · XP 2,700 · total $4,250
 >
@@ -152,7 +167,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Attack (Rotor Blades_RotorBlades): camo ✗ · range 2000 · attack Through Walls yes
 > - new Weapon (WeaponRotorBlades): cooldown 0.45s
 > - new Projectile: pierce 10
-> - new Damage: damage 2
+> - new Damage: damage 2 · pops all types
 > - new Lifetime: lasts 0.1s
 >
 > > [!abstract]- Full stats 3-0-0
@@ -180,11 +195,12 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **Attack (Rotor Blades_RotorBlades)** camo ✗ · range 2000 · attack Through Walls yes
 > >   - **Weapon (WeaponRotorBlades)** cooldown 0.45s
 > >     - **Projectile** pierce 10
-> >       - **Damage** damage 2
+> >       - **Damage** damage 2 · pops all types
 > >       - **Lifetime** lasts 0.1s
 > >   - **HeliMovement** max Speed 40 · rotation Speed 0.08 · strafe Distance 60 · strafe Distance Squared 3600 · other Heli Repulsion Range 30 · other Heli Repulsion Range Squared 900 · movement Force Start 266.7 · movement Force End 133.3 · movement Force End Squared 1.778e+04 · brake Force 177.8 · other Heli Repulson Force 266.7 · slowdown Radius Max 15 · slowdown Radius Max Squared 225 · slowdown Radius Min 0.01 · slowdown Radius Min Squared 0.0001 · min Velocity Cap Scale 0.01 · tilt Angle 25 · patrol Pursuit Radius 40
 
 > [!info]- 4 · Apache Dartship · $20,000
+> ![[BTD6 Heli Pilot 4-0-0.png|100]]
 > *Adds a large missile array and powerful machine guns.*
 > E $17,000 · H $21,600 · I $24,000 · XP 20,000 · total $24,250
 >
@@ -260,11 +276,12 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **Attack (Rotor Blades_RotorBlades)** camo ✗ · range 2000 · attack Through Walls yes
 > >   - **Weapon (WeaponRotorBlades)** cooldown 0.45s
 > >     - **Projectile** pierce 20
-> >       - **Damage** damage 4
+> >       - **Damage** damage 4 · pops all types
 > >       - **Lifetime** lasts 0.1s
 > >   - **HeliMovement** max Speed 50 · rotation Speed 0.08 · strafe Distance 60 · strafe Distance Squared 3600 · other Heli Repulsion Range 30 · other Heli Repulsion Range Squared 900 · movement Force Start 333.3 · movement Force End 166.7 · movement Force End Squared 2.778e+04 · brake Force 222.2 · other Heli Repulson Force 333.3 · slowdown Radius Max 15 · slowdown Radius Max Squared 225 · slowdown Radius Min 0.01 · slowdown Radius Min Squared 0.0001 · min Velocity Cap Scale 0.01 · tilt Angle 25 · patrol Pursuit Radius 40
 
 > [!info]- 5 · Apache Prime · $45,000
+> ![[BTD6 Heli Pilot 5-0-0.png|100]]
 > *The Apache Prime leaves most Bloons wishing they'd never been inflated.*
 > E $38,250 · H $48,600 · I $54,000 · XP 55,000 · total $69,250
 >
@@ -321,7 +338,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **Attack (Rotor Blades_RotorBlades)** camo ✗ · range 2000 · attack Through Walls yes
 > >   - **Weapon (WeaponRotorBlades)** cooldown 0.45s
 > >     - **Projectile** pierce 40
-> >       - **Damage** damage 8
+> >       - **Damage** damage 8 · pops all types
 > >       - **Lifetime** lasts 0.1s
 > >   - **HeliMovement** max Speed 50 · rotation Speed 0.08 · strafe Distance 60 · strafe Distance Squared 3600 · other Heli Repulsion Range 30 · other Heli Repulsion Range Squared 900 · movement Force Start 333.3 · movement Force End 166.7 · movement Force End Squared 2.778e+04 · brake Force 222.2 · other Heli Repulson Force 333.3 · slowdown Radius Max 15 · slowdown Radius Max Squared 225 · slowdown Radius Min 0.01 · slowdown Radius Min Squared 0.0001 · min Velocity Cap Scale 0.01 · tilt Angle 25 · patrol Pursuit Radius 40
 
@@ -329,6 +346,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 2**
 
 > [!info]- 1 · Bigger Jets · $300
+> ![[BTD6 Heli Pilot 0-1-0.png|100]]
 > *Powerful jets make Heli move much faster.*
 > E $255 · H $325 · I $360 · XP 150 · total $1,800
 >
@@ -353,6 +371,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **HeliMovement** max Speed 70 · rotation Speed 0.08 · strafe Distance 60 · strafe Distance Squared 3600 · other Heli Repulsion Range 30 · other Heli Repulsion Range Squared 900 · movement Force Start 466.7 · movement Force End 233.3 · movement Force End Squared 5.444e+04 · brake Force 311.1 · other Heli Repulson Force 466.7 · slowdown Radius Max 15 · slowdown Radius Max Squared 225 · slowdown Radius Min 0.01 · slowdown Radius Min Squared 0.0001 · min Velocity Cap Scale 0.01 · tilt Angle 25 · patrol Pursuit Radius 40
 
 > [!info]- 2 · IFR · $600
+> ![[BTD6 Heli Pilot 0-2-0.png|100]]
 > *Allows Heli Pilot to detect and shoot Camo Bloons.*
 > E $510 · H $650 · I $720 · XP 650 · total $2,400
 >
@@ -372,6 +391,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **HeliMovement** max Speed 70 · rotation Speed 0.08 · strafe Distance 60 · strafe Distance Squared 3600 · other Heli Repulsion Range 30 · other Heli Repulsion Range Squared 900 · movement Force Start 466.7 · movement Force End 233.3 · movement Force End Squared 5.444e+04 · brake Force 311.1 · other Heli Repulson Force 466.7 · slowdown Radius Max 15 · slowdown Radius Max Squared 225 · slowdown Radius Min 0.01 · slowdown Radius Min Squared 0.0001 · min Velocity Cap Scale 0.01 · tilt Angle 25 · patrol Pursuit Radius 40
 
 > [!info]- 3 · Downdraft · $3,500
+> ![[BTD6 Heli Pilot 0-3-0.png|100]]
 > *Blows Bloons away from the Heli, back toward the entrance.*
 > E $2,975 · H $3,780 · I $4,200 · XP 3,300 · total $5,900
 >
@@ -415,6 +435,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **HeliMovement** max Speed 70 · rotation Speed 0.08 · strafe Distance 60 · strafe Distance Squared 3600 · other Heli Repulsion Range 30 · other Heli Repulsion Range Squared 900 · movement Force Start 466.7 · movement Force End 233.3 · movement Force End Squared 5.444e+04 · brake Force 311.1 · other Heli Repulson Force 466.7 · slowdown Radius Max 15 · slowdown Radius Max Squared 225 · slowdown Radius Min 0.01 · slowdown Radius Min Squared 0.0001 · min Velocity Cap Scale 0.01 · tilt Angle 25 · patrol Pursuit Radius 40
 
 > [!info]- 4 · Support Chinook · $9,500
+> ![[BTD6 Heli Pilot 0-4-0.png|100]]
 > *Blows back many more Bloons and gains abilities: Drops lives and cash crates, and can pick up and redeploy most Monkey types.*
 > E $8,075 · H $10,260 · I $11,400 · XP 15,000 · total $15,400
 >
@@ -498,6 +519,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **ActivateAbilitiesOnAbility** ability To Find Support Drop
 
 > [!info]- 5 · Special Poperations · $30,000
+> ![[BTD6 Heli Pilot 0-5-0.png|100]]
 > *Deploys a powerful special Monkey Marine with a machine gun.*
 > E $25,500 · H $32,400 · I $36,000 · XP 40,000 · total $45,400
 >
@@ -586,6 +608,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 3**
 
 > [!info]- 1 · Faster Darts · $250
+> ![[BTD6 Heli Pilot 0-0-1.png|100]]
 > *Darts are propelled much faster through the air.*
 > E $215 · H $270 · I $300 · XP 140 · total $1,750
 >
@@ -606,6 +629,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **HeliMovement** max Speed 40 · rotation Speed 0.08 · strafe Distance 60 · strafe Distance Squared 3600 · other Heli Repulsion Range 30 · other Heli Repulsion Range Squared 900 · movement Force Start 266.7 · movement Force End 133.3 · movement Force End Squared 1.778e+04 · brake Force 177.8 · other Heli Repulson Force 266.7 · slowdown Radius Max 15 · slowdown Radius Max Squared 225 · slowdown Radius Min 0.01 · slowdown Radius Min Squared 0.0001 · min Velocity Cap Scale 0.01 · tilt Angle 25 · patrol Pursuit Radius 40
 
 > [!info]- 2 · Faster Firing · $350
+> ![[BTD6 Heli Pilot 0-0-2.png|100]]
 > *Faster attack speed for all Heli attacks.*
 > E $300 · H $380 · I $420 · XP 550 · total $2,100
 >
@@ -625,6 +649,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **HeliMovement** max Speed 40 · rotation Speed 0.08 · strafe Distance 60 · strafe Distance Squared 3600 · other Heli Repulsion Range 30 · other Heli Repulsion Range Squared 900 · movement Force Start 266.7 · movement Force End 133.3 · movement Force End Squared 1.778e+04 · brake Force 177.8 · other Heli Repulson Force 266.7 · slowdown Radius Max 15 · slowdown Radius Max Squared 225 · slowdown Radius Min 0.01 · slowdown Radius Min Squared 0.0001 · min Velocity Cap Scale 0.01 · tilt Angle 25 · patrol Pursuit Radius 40
 
 > [!info]- 3 · MOAB Shove · $3,400
+> ![[BTD6 Heli Pilot 0-0-3.png|100]]
 > *Can collide with and shove MOAB-class Bloons, reversing or slowing their movement. Shove is amplified by Bigger Jets and IFR upgrades.*
 > E $2,890 · H $3,670 · I $4,080 · XP 2,500 · total $5,500
 >
@@ -667,6 +692,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **HeliMovement** max Speed 40 · rotation Speed 0.08 · strafe Distance 60 · strafe Distance Squared 3600 · other Heli Repulsion Range 30 · other Heli Repulsion Range Squared 900 · movement Force Start 266.7 · movement Force End 133.3 · movement Force End Squared 1.778e+04 · brake Force 177.8 · other Heli Repulson Force 266.7 · slowdown Radius Max 15 · slowdown Radius Max Squared 225 · slowdown Radius Min 0.01 · slowdown Radius Min Squared 0.0001 · min Velocity Cap Scale 0.01 · tilt Angle 25 · patrol Pursuit Radius 40
 
 > [!info]- 4 · Comanche Defense · $8,500
+> ![[BTD6 Heli Pilot 0-0-4.png|100]]
 > *Automatically calls in mini Comanches when they're most needed.*
 > E $7,225 · H $9,180 · I $10,200 · XP 12,500 · total $14,000
 >
@@ -710,6 +736,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **HeliMovement** max Speed 40 · rotation Speed 0.08 · strafe Distance 60 · strafe Distance Squared 3600 · other Heli Repulsion Range 30 · other Heli Repulsion Range Squared 900 · movement Force Start 266.7 · movement Force End 133.3 · movement Force End Squared 1.778e+04 · brake Force 177.8 · other Heli Repulson Force 266.7 · slowdown Radius Max 15 · slowdown Radius Max Squared 225 · slowdown Radius Min 0.01 · slowdown Radius Min Squared 0.0001 · min Velocity Cap Scale 0.01 · tilt Angle 25 · patrol Pursuit Radius 40
 
 > [!info]- 5 · Comanche Commander · $35,000
+> ![[BTD6 Heli Pilot 0-0-5.png|100]]
 > *Upgraded weapons. Also automatically calls in 3 more Comanches. Permanently.*
 > E $29,750 · H $37,800 · I $42,000 · XP 50,000 · total $49,000
 >

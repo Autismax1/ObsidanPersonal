@@ -26,6 +26,18 @@ role: "Tank"
 ![[BTD6 Captain Churchill.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | From level | Help from others |
+|---|---|---|---|
+| **Lead** | ✓ | — | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✗ | level 5 | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | level 6 | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
 ## Stats by level
 
 Main attack only; open a level card below for everything. XP is the total from level 1, before Monkey Knowledge. Terms: [[Reading Stat Blocks]].
@@ -93,11 +105,13 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Lifetime** lasts 0.1s
 
 > [!info]- Level 3 · 1,095 XP
+> ![[BTD6 Captain Churchill L3.png|100]]
 > *Armor Piercing Shells: Shots can pop Black Bloons and do extra damage to Ceramic Bloons. Duration increases as Churchill levels.*
 > XP for this level 787 · total 1,095
 >
 > **Changes**
 > - new Ability (Armor Piercing Shells): cooldown 30s
+> - new ChangeDamageType: pops all types
 > - new Bonus damage: +9 damage vs Moabs
 > - new Projectile (Explosion): pierce 15
 > - new Damage: damage 3 · can't damage Black
@@ -117,6 +131,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Damage** damage 3 · can't damage Black
 > >           - **Lifetime** lasts 0.1s
 > > - **Ability (Armor Piercing Shells)** cooldown 30s
+> >   - **ChangeDamageType** pops all types
 > >     - **Bonus damage** +9 damage vs Moabs
 > >     - **Projectile (Explosion)** pierce 15
 > >       - **Damage** damage 3 · can't damage Black
@@ -146,6 +161,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >           - **Damage** damage 3 · can't damage Black
 > >           - **Lifetime** lasts 0.1s
 > > - **Ability (Armor Piercing Shells)** cooldown 30s
+> >   - **ChangeDamageType** pops all types
 > >     - **Bonus damage** +9 damage vs Moabs
 > >     - **Projectile (Explosion)** pierce 15
 > >       - **Damage** damage 3 · can't damage Black
@@ -157,6 +173,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **MutateCreateProjectileOnExhaustPierceOnAbility** count Increase 2 · target CPOEPId CreateProjectileOnExhaustPierceModel_MainProjectileCPOEP
 
 > [!info]- Level 5 · 5,986 XP
+> ![[BTD6 Captain Churchill L5.png|100]]
 > *Adds a fast firing machine gun attack to the tank.*
 > XP for this level 3,181 · total 5,986
 >
@@ -184,6 +201,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Damage** damage 2 · can't damage Lead, Frozen
 > >       - **Lifetime** lasts 0.1s
 > > - **Ability (Armor Piercing Shells)** cooldown 30s
+> >   - **ChangeDamageType** pops all types
 > >     - **Bonus damage** +9 damage vs Moabs
 > >     - **Projectile (Explosion)** pierce 15
 > >       - **Damage** damage 3 · can't damage Black
@@ -195,6 +213,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **MutateCreateProjectileOnExhaustPierceOnAbility** count Increase 2 · target CPOEPId CreateProjectileOnExhaustPierceModel_MainProjectileCPOEP
 
 > [!info]- Level 6 · 11,595 XP
+> ![[BTD6 Captain Churchill L6.png|100]]
 > *Binoculars allow Churchill to pop Camo Bloons.*
 > XP for this level 5,609 · total 11,595
 >
@@ -219,6 +238,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Damage** damage 2 · can't damage Lead, Frozen
 > >       - **Lifetime** lasts 0.1s
 > > - **Ability (Armor Piercing Shells)** cooldown 30s
+> >   - **ChangeDamageType** pops all types
 > >     - **Bonus damage** +9 damage vs Moabs
 > >     - **Projectile (Explosion)** pierce 15
 > >       - **Damage** damage 3 · can't damage Black
@@ -255,6 +275,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Damage** damage 4 · can't damage Lead, Frozen
 > >       - **Lifetime** lasts 0.1s
 > > - **Ability (Armor Piercing Shells)** cooldown 30s
+> >   - **ChangeDamageType** pops all types
 > >     - **Bonus damage** +9 damage vs Moabs
 > >     - **Projectile (Explosion)** pierce 15
 > >       - **Damage** damage 6 · can't damage Black
@@ -290,6 +311,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Damage** damage 4 · can't damage Lead, Frozen
 > >       - **Lifetime** lasts 0.1s
 > > - **Ability (Armor Piercing Shells)** cooldown 30s
+> >   - **ChangeDamageType** pops all types
 > >     - **Bonus damage** +9 damage vs Moabs
 > >     - **Projectile (Explosion)** pierce 15
 > >       - **Damage** damage 6 · can't damage Black
@@ -324,6 +346,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Damage** damage 4 · can't damage Lead, Frozen
 > >       - **Lifetime** lasts 0.1s
 > > - **Ability (Armor Piercing Shells)** cooldown 30s
+> >   - **ChangeDamageType** pops all types
 > >     - **Bonus damage** +9 damage vs Moabs
 > >     - **Projectile (Explosion)** pierce 15
 > >       - **Damage** damage 6 · can't damage Black
@@ -335,13 +358,14 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **MutateCreateProjectileOnExhaustPierceOnAbility** count Increase 2 · target CPOEPId CreateProjectileOnExhaustPierceModel_MainProjectileCPOEP
 
 > [!info]- Level 10 · 74,010 XP
+> ![[BTD6 Captain Churchill L10.png|100]]
 > *MOAB Barrage: Launches a barrage of shells at up to 10 MOAB-Class Bloons on screen, dealing massive damage each time.*
 > XP for this level 23,290 · total 74,010
 >
 > **Changes**
 > - new Ability (MOAB Barrage): cooldown 60s
 > - new MoabBarrage: duration Frames 528 · targets 10
-> - new MoabBarrageBloonBehavior: damage 200 · ignore Immunity For Bloon Types true · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
+> - new MoabBarrageBloonBehavior: damage 200 · ignore Immunity For Bloon Types true · pops all types · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
 >
 > > [!abstract]- Full stats level 10
 > > - **Tower** range 75
@@ -360,6 +384,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Damage** damage 4 · can't damage Lead, Frozen
 > >       - **Lifetime** lasts 0.1s
 > > - **Ability (Armor Piercing Shells)** cooldown 30s
+> >   - **ChangeDamageType** pops all types
 > >     - **Bonus damage** +9 damage vs Moabs
 > >     - **Projectile (Explosion)** pierce 15
 > >       - **Damage** damage 6 · can't damage Black
@@ -371,7 +396,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **MutateCreateProjectileOnExhaustPierceOnAbility** count Increase 2 · target CPOEPId CreateProjectileOnExhaustPierceModel_MainProjectileCPOEP
 > > - **Ability (MOAB Barrage)** cooldown 60s
 > >   - **MoabBarrage** duration Frames 528 · targets 10
-> >     - **MoabBarrageBloonBehavior** damage 200 · ignore Immunity For Bloon Types true · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
+> >     - **MoabBarrageBloonBehavior** damage 200 · ignore Immunity For Bloon Types true · pops all types · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
 
 > [!info]- Level 11 · 102,020 XP
 > *Increased popping power per shell.*
@@ -397,6 +422,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Damage** damage 4 · can't damage Lead, Frozen
 > >       - **Lifetime** lasts 0.1s
 > > - **Ability (Armor Piercing Shells)** cooldown 30s
+> >   - **ChangeDamageType** pops all types
 > >     - **Bonus damage** +9 damage vs Moabs
 > >     - **Projectile (Explosion)** pierce 20
 > >       - **Damage** damage 6 · can't damage Black
@@ -408,7 +434,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **MutateCreateProjectileOnExhaustPierceOnAbility** count Increase 2 · target CPOEPId CreateProjectileOnExhaustPierceModel_MainProjectileCPOEP
 > > - **Ability (MOAB Barrage)** cooldown 60s
 > >   - **MoabBarrage** duration Frames 528 · targets 10
-> >     - **MoabBarrageBloonBehavior** damage 200 · ignore Immunity For Bloon Types true · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
+> >     - **MoabBarrageBloonBehavior** damage 200 · ignore Immunity For Bloon Types true · pops all types · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
 
 > [!info]- Level 12 · 126,644 XP
 > *Weapons get additional increased damage and shells can explode 6 times.*
@@ -436,6 +462,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Damage** damage 6 · can't damage Lead, Frozen
 > >       - **Lifetime** lasts 0.1s
 > > - **Ability (Armor Piercing Shells)** cooldown 30s
+> >   - **ChangeDamageType** pops all types
 > >     - **Bonus damage** +9 damage vs Moabs
 > >     - **Projectile (Explosion)** pierce 20
 > >       - **Damage** damage 9 · can't damage Black
@@ -447,7 +474,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **MutateCreateProjectileOnExhaustPierceOnAbility** count Increase 2 · target CPOEPId CreateProjectileOnExhaustPierceModel_MainProjectileCPOEP
 > > - **Ability (MOAB Barrage)** cooldown 60s
 > >   - **MoabBarrage** duration Frames 528 · targets 10
-> >     - **MoabBarrageBloonBehavior** damage 200 · ignore Immunity For Bloon Types true · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
+> >     - **MoabBarrageBloonBehavior** damage 200 · ignore Immunity For Bloon Types true · pops all types · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
 
 > [!info]- Level 13 · 155,116 XP
 > *Armor Piercing Shells pop 3 layers of Bloon and do extra damage to Ceramic and higher. MOAB Barrage damage increased.*
@@ -477,6 +504,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Damage** damage 6 · can't damage Lead, Frozen
 > >       - **Lifetime** lasts 0.1s
 > > - **Ability (Armor Piercing Shells)** cooldown 30s
+> >   - **ChangeDamageType** pops all types
 > >   - **MutateProjectileOnAbility (ArmorPiercingShellsMoab)** damage Increase 2
 > >     - **Bonus damage** +21 damage vs Moabs
 > >     - **Projectile (Explosion)** pierce 20
@@ -490,7 +518,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **MutateCreateProjectileOnExhaustPierceOnAbility** count Increase 2 · target CPOEPId CreateProjectileOnExhaustPierceModel_MainProjectileCPOEP
 > > - **Ability (MOAB Barrage)** cooldown 60s
 > >   - **MoabBarrage** duration Frames 528 · targets 10
-> >     - **MoabBarrageBloonBehavior** damage 300 · ignore Immunity For Bloon Types true · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
+> >     - **MoabBarrageBloonBehavior** damage 300 · ignore Immunity For Bloon Types true · pops all types · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
 
 > [!info]- Level 14 · 180,663 XP
 > *Main Gun can pop 3 additional layers and Machine Gun can pop 1 additional layer per shot.*
@@ -517,6 +545,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Damage** damage 8 · can't damage Lead, Frozen
 > >       - **Lifetime** lasts 0.1s
 > > - **Ability (Armor Piercing Shells)** cooldown 30s
+> >   - **ChangeDamageType** pops all types
 > >   - **MutateProjectileOnAbility (ArmorPiercingShellsMoab)** damage Increase 2
 > >     - **Bonus damage** +21 damage vs Moabs
 > >     - **Projectile (Explosion)** pierce 20
@@ -530,7 +559,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **MutateCreateProjectileOnExhaustPierceOnAbility** count Increase 2 · target CPOEPId CreateProjectileOnExhaustPierceModel_MainProjectileCPOEP
 > > - **Ability (MOAB Barrage)** cooldown 60s
 > >   - **MoabBarrage** duration Frames 528 · targets 10
-> >     - **MoabBarrageBloonBehavior** damage 300 · ignore Immunity For Bloon Types true · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
+> >     - **MoabBarrageBloonBehavior** damage 300 · ignore Immunity For Bloon Types true · pops all types · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
 
 %% col-break:33,b:blue-soft,sb:1,bc:blue %%
 > [!info]- Level 15 · 208,673 XP
@@ -572,6 +601,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Bonus damage (Camo)** +2 damage vs Camo
 > >       - **DamageModifierForBloonState** bloon State Stun · bloon States Stun · damage Multiplier 1 · damage Additive 2 · must Be Modified yes
 > > - **Ability (Armor Piercing Shells)** cooldown 30s
+> >   - **ChangeDamageType** pops all types
 > >   - **MutateProjectileOnAbility (ArmorPiercingShellsMoab)** damage Increase 2
 > >     - **Bonus damage** +21 damage vs Moabs
 > >     - **Projectile (Explosion)** pierce 20
@@ -593,7 +623,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **MutateCreateProjectileOnExhaustPierceOnAbility** count Increase 2 · target CPOEPId CreateProjectileOnExhaustPierceModel_MainProjectileCPOEP
 > > - **Ability (MOAB Barrage)** cooldown 60s
 > >   - **MoabBarrage** duration Frames 528 · targets 10
-> >     - **MoabBarrageBloonBehavior** damage 300 · ignore Immunity For Bloon Types true · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
+> >     - **MoabBarrageBloonBehavior** damage 300 · ignore Immunity For Bloon Types true · pops all types · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
 
 > [!info]- Level 16 · 239,145 XP
 > *Armor Piercing Shells do even more damage. MOAB Barrage damage increased.*
@@ -631,6 +661,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Bonus damage (Camo)** +2 damage vs Camo
 > >       - **DamageModifierForBloonState** bloon State Stun · bloon States Stun · damage Multiplier 1 · damage Additive 2 · must Be Modified yes
 > > - **Ability (Armor Piercing Shells)** cooldown 30s
+> >   - **ChangeDamageType** pops all types
 > >   - **MutateProjectileOnAbility (ArmorPiercingShellsMoab)** damage Increase 4
 > >     - **Bonus damage** +33 damage vs Moabs
 > >     - **Projectile (Explosion)** pierce 20
@@ -652,7 +683,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **MutateCreateProjectileOnExhaustPierceOnAbility** count Increase 2 · target CPOEPId CreateProjectileOnExhaustPierceModel_MainProjectileCPOEP
 > > - **Ability (MOAB Barrage)** cooldown 60s
 > >   - **MoabBarrage** duration Frames 528 · targets 10
-> >     - **MoabBarrageBloonBehavior** damage 600 · ignore Immunity For Bloon Types true · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
+> >     - **MoabBarrageBloonBehavior** damage 600 · ignore Immunity For Bloon Types true · pops all types · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
 
 > [!info]- Level 17 · 272,080 XP
 > *Increased attack speed.*
@@ -686,6 +717,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Bonus damage (Camo)** +2 damage vs Camo
 > >       - **DamageModifierForBloonState** bloon State Stun · bloon States Stun · damage Multiplier 1 · damage Additive 2 · must Be Modified yes
 > > - **Ability (Armor Piercing Shells)** cooldown 30s
+> >   - **ChangeDamageType** pops all types
 > >   - **MutateProjectileOnAbility (ArmorPiercingShellsMoab)** damage Increase 4
 > >     - **Bonus damage** +33 damage vs Moabs
 > >     - **Projectile (Explosion)** pierce 20
@@ -707,7 +739,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **MutateCreateProjectileOnExhaustPierceOnAbility** count Increase 2 · target CPOEPId CreateProjectileOnExhaustPierceModel_MainProjectileCPOEP
 > > - **Ability (MOAB Barrage)** cooldown 60s
 > >   - **MoabBarrage** duration Frames 528 · targets 10
-> >     - **MoabBarrageBloonBehavior** damage 600 · ignore Immunity For Bloon Types true · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
+> >     - **MoabBarrageBloonBehavior** damage 600 · ignore Immunity For Bloon Types true · pops all types · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
 
 > [!info]- Level 18 · 307,477 XP
 > *All shells pop 3 extra layers of Bloon and Machine Gun can pop 1 additional layer.*
@@ -746,6 +778,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Bonus damage (Camo)** +4 damage vs Camo
 > >       - **DamageModifierForBloonState** bloon State Stun · bloon States Stun · damage Multiplier 1 · damage Additive 4 · must Be Modified yes
 > > - **Ability (Armor Piercing Shells)** cooldown 30s
+> >   - **ChangeDamageType** pops all types
 > >   - **MutateProjectileOnAbility (ArmorPiercingShellsMoab)** damage Increase 4
 > >     - **Bonus damage** +33 damage vs Moabs
 > >     - **Projectile (Explosion)** pierce 20
@@ -767,7 +800,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **MutateCreateProjectileOnExhaustPierceOnAbility** count Increase 2 · target CPOEPId CreateProjectileOnExhaustPierceModel_MainProjectileCPOEP
 > > - **Ability (MOAB Barrage)** cooldown 60s
 > >   - **MoabBarrage** duration Frames 528 · targets 10
-> >     - **MoabBarrageBloonBehavior** damage 600 · ignore Immunity For Bloon Types true · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
+> >     - **MoabBarrageBloonBehavior** damage 600 · ignore Immunity For Bloon Types true · pops all types · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
 
 > [!info]- Level 19 · 335,641 XP
 > *Shells can explode 7 times.*
@@ -801,6 +834,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Bonus damage (Camo)** +4 damage vs Camo
 > >       - **DamageModifierForBloonState** bloon State Stun · bloon States Stun · damage Multiplier 1 · damage Additive 4 · must Be Modified yes
 > > - **Ability (Armor Piercing Shells)** cooldown 30s
+> >   - **ChangeDamageType** pops all types
 > >   - **MutateProjectileOnAbility (ArmorPiercingShellsMoab)** damage Increase 4
 > >     - **Bonus damage** +33 damage vs Moabs
 > >     - **Projectile (Explosion)** pierce 20
@@ -822,9 +856,10 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **MutateCreateProjectileOnExhaustPierceOnAbility** count Increase 2 · target CPOEPId CreateProjectileOnExhaustPierceModel_MainProjectileCPOEP
 > > - **Ability (MOAB Barrage)** cooldown 60s
 > >   - **MoabBarrage** duration Frames 528 · targets 10
-> >     - **MoabBarrageBloonBehavior** damage 600 · ignore Immunity For Bloon Types true · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
+> >     - **MoabBarrageBloonBehavior** damage 600 · ignore Immunity For Bloon Types true · pops all types · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
 
 > [!info]- Level 20 · 365,190 XP
+> ![[BTD6 Captain Churchill L20.png|100]]
 > *MOAB Barrage shells, Main Gun, and Machine Gun do massively increased damage per hit.*
 > XP for this level 29,549 · total 365,190
 >
@@ -860,6 +895,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Bonus damage (Camo)** +4 damage vs Camo
 > >       - **DamageModifierForBloonState** bloon State Stun · bloon States Stun · damage Multiplier 1 · damage Additive 4 · must Be Modified yes
 > > - **Ability (Armor Piercing Shells)** cooldown 30s
+> >   - **ChangeDamageType** pops all types
 > >   - **MutateProjectileOnAbility (ArmorPiercingShellsMoab)** damage Increase 4
 > >     - **Bonus damage** +33 damage vs Moabs
 > >     - **Projectile (Explosion)** pierce 20
@@ -881,7 +917,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **MutateCreateProjectileOnExhaustPierceOnAbility** count Increase 2 · target CPOEPId CreateProjectileOnExhaustPierceModel_MainProjectileCPOEP
 > > - **Ability (MOAB Barrage)** cooldown 30s
 > >   - **MoabBarrage** duration Frames 528 · targets 10
-> >     - **MoabBarrageBloonBehavior** damage 1200 · ignore Immunity For Bloon Types true · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
+> >     - **MoabBarrageBloonBehavior** damage 1200 · ignore Immunity For Bloon Types true · pops all types · initial Delay 0.5 · every 0.5 · missile Display Lifespan 1 · explosion Display Lifespan 2 · random Delay Max 0.3 · num Of Missiles 16
 > >   - **MutateDamageOnAbility** damage Increase 3 · target Damage Id DamageModel_Explosion_MainExplosionDamage
 
 %% col-end %%

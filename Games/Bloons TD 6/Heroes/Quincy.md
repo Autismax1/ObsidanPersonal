@@ -26,6 +26,18 @@ role: "Archer"
 ![[BTD6 Quincy.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | From level | Help from others |
+|---|---|---|---|
+| **Lead** | ✗ | level 7 | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | level 5 | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
 ## Stats by level
 
 Main attack only; open a level card below for everything. XP is the total from level 1, before Monkey Knowledge. Terms: [[Reading Stat Blocks]].
@@ -103,6 +115,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Seeking** distance 240 · max Seek Angle 45 · turn Rate 360
 
 > [!info]- Level 3 · 640 XP
+> ![[BTD6 Quincy L3.png|100]]
 > *Rapid Shot: Triple attack speed for a short time.*
 > XP for this level 460 · total 640
 >
@@ -207,6 +220,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **Attack speed boost** multiplier 0.3333 · lasts 8s
 
 > [!info]- Level 7 · 11,960 XP
+> ![[BTD6 Quincy L7.png|100]]
 > *Fires exploding arrows every 3rd shot.*
 > XP for this level 5,180 · total 11,960
 >
@@ -371,6 +385,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **Attack speed boost** multiplier 0.3333 · lasts 8s
 
 > [!info]- Level 10 · 43,280 XP
+> ![[BTD6 Quincy L10.png|100]]
 > *Storm of Arrows: Covers a large area in a deadly rain of arrows.*
 > XP for this level 13,620 · total 43,280
 >
@@ -1054,6 +1069,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >               - **DamageModifierForBloonType** bloon Id Ceramic · bloon Ids Ceramic · damage Multiplier 1 · damage Additive 18 · include Children yes
 
 > [!info]- Level 20 · 213,560 XP
+> ![[BTD6 Quincy L20.png|100]]
 > *Quincy attacks even faster. Storm of Arrows deals more damage per arrow and fires even more arrows.*
 > XP for this level 17,280 · total 213,560
 >

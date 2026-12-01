@@ -44,6 +44,21 @@ paragon: ""
 ![[BTD6 Glue Gunner.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | Own upgrades | Help from others |
+|---|---|---|---|
+| **Lead** | ✗ | 2-0-0 Corrosive Glue · 0-0-5 Super Glue | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✗ | 2-0-0 Corrosive Glue · 0-0-5 Super Glue | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✗ | 2-0-0 Corrosive Glue · 0-0-5 Super Glue | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✗ | 2-0-0 Corrosive Glue · 0-0-5 Super Glue | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | 2-4-0 Glue Strike | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
+**Helps other towers**
+- Lead: bloons it hits lose Lead immunity for 11s, so any tower can pop them (0-4-0 Glue Strike (stronger at 0-4-1))
+
 ## Stats by tier
 
 Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
@@ -74,6 +89,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 1**
 
 > [!info]- 1 · Glue Soak · $200
+> ![[BTD6 Glue Gunner 1-0-0.png|100]]
 > *Glue soaks through all layers of Bloon.*
 > E $170 · H $215 · I $240 · XP 150 · total $425
 >
@@ -99,6 +115,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterOutTag (Attack) #2** tag Boss
 
 > [!info]- 2 · Corrosive Glue · $300
+> ![[BTD6 Glue Gunner 2-0-0.png|100]]
 > *Glued Bloons pop one layer every few seconds.*
 > E $255 · H $325 · I $360 · XP 550 · total $725
 >
@@ -127,6 +144,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterGlueLevel** glue Level 2
 
 > [!info]- 3 · Bloon Dissolver · $2,000
+> ![[BTD6 Glue Gunner 3-0-0.png|100]]
 > *Can glue one additional Bloon per shot and solvents melt two layers every second.*
 > E $1,700 · H $2,160 · I $2,400 · XP 2,500 · total $2,725
 >
@@ -155,6 +173,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterGlueLevel** glue Level 3
 
 > [!info]- 4 · Bloon Liquefier · $5,000
+> ![[BTD6 Glue Gunner 4-0-0.png|100]]
 > *Applies liquefying compounds that do 10 pops every second, and drops powerful acid onto the track after destroying a Bloon.*
 > E $4,250 · H $5,400 · I $6,000 · XP 9,000 · total $7,725
 >
@@ -168,7 +187,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Projectile (Linger): pierce 3 · check Collision Interval 0.3333
 > - new FilterOutTag: tag Boss
 > - new Lifetime: use Round Time yes · lasts 7.7s
-> - new Damage: damage 4
+> - new Damage: damage 4 · pops all types
 > - loses Applies to bloon
 > - loses Damage over time
 > - loses Bonus damage (Ceramic)
@@ -191,10 +210,11 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >             - **FilterOutTag** tag Boss
 > >             - **Lifetime** use Round Time yes · lasts 7.7s
 > >               - **FilterOutTag** tag Boss
-> >             - **Damage** damage 4
+> >             - **Damage** damage 4 · pops all types
 > >     - **FilterGlueLevel** glue Level 4
 
 > [!info]- 5 · The Bloon Solver · $22,500
+> ![[BTD6 Glue Gunner 5-0-0.png|100]]
 > *Bloons a problem? Here's the solution.*
 > E $19,125 · H $24,300 · I $27,000 · XP 37,500 · total $30,225
 >
@@ -223,7 +243,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Projectile (Linger): pierce 3 · check Collision Interval 0.3333
 > - new FilterOutTag: tag Boss
 > - new Lifetime: use Round Time yes · lasts 7.7s
-> - new Damage: damage 15
+> - new Damage: damage 15 · pops all types
 > - damage +11 (4→15)
 >
 > > [!abstract]- Full stats 5-0-0
@@ -257,7 +277,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >                 - **FilterOutTag** tag Boss
 > >                 - **Lifetime** use Round Time yes · lasts 7.7s
 > >                   - **FilterOutTag** tag Boss
-> >                 - **Damage** damage 15
+> >                 - **Damage** damage 15 · pops all types
 > >       - **SlowModifierForTag** tag Moabs · slow Id Glue · slow Multiplier 1 · reset To Unmodified yes
 > >       - **RemoveMutatorsFromBloon** mutator Id List SuperGlue, LiquifierDot, DissolverDot, CorrosiveDot
 > >       - **Applies to bloon (GlueLinger)** layers ∞ · lasts 11s · cascade Mutators yes · dont Copy yes
@@ -265,13 +285,14 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >             - **FilterOutTag** tag Boss
 > >             - **Lifetime** use Round Time yes · lasts 7.7s
 > >               - **FilterOutTag** tag Boss
-> >             - **Damage** damage 15
+> >             - **Damage** damage 15 · pops all types
 > >     - **FilterGlueLevel** glue Level 6
 
 %% col-break:33,b:blue-soft,sb:1,bc:blue %%
 **Path 2**
 
 > [!info]- 1 · Bigger Globs · $100
+> ![[BTD6 Glue Gunner 0-1-0.png|100]]
 > *Can coat 2 Bloons per shot.*
 > E $85 · H $110 · I $120 · XP 120 · total $325
 >
@@ -297,6 +318,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterOutTag (Attack) #2** tag Boss
 
 > [!info]- 2 · Glue Splatter · $650
+> ![[BTD6 Glue Gunner 0-2-0.png|100]]
 > *Splatters glue across up to 5 Bloons per shot.*
 > E $555 · H $700 · I $780 · XP 900 · total $975
 >
@@ -342,6 +364,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterOutTag (Attack) #2** tag Boss
 
 > [!info]- 3 · Glue Hose · $1,950
+> ![[BTD6 Glue Gunner 0-3-0.png|100]]
 > *Shoots glue 3x as fast and in a wider area!*
 > E $1,660 · H $2,105 · I $2,340 · XP 2,500 · total $2,925
 >
@@ -379,6 +402,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterOutTag (Attack) #2** tag Boss
 
 > [!info]- 4 · Glue Strike · $4,500
+> ![[BTD6 Glue Gunner 0-4-0.png|100]]
 > *Glue Strike Ability: Glues all Bloons on screen, removing Lead immunity, and causing them to take more damage from all sources while it lasts.*
 > E $3,825 · H $4,860 · I $5,400 · XP 8,500 · total $7,425
 >
@@ -434,6 +458,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **RemoveDamageTypeModifier** lasts 11s · layers 6 · bloon Properties To Remove 17
 
 > [!info]- 5 · Glue Storm · $16,000
+> ![[BTD6 Glue Gunner 0-5-0.png|100]]
 > *Glue Storm Ability: Pelts the whole screen with glue for 20 seconds.*
 > E $13,600 · H $17,280 · I $19,200 · XP 25,000 · total $23,425
 >
@@ -502,6 +527,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 3**
 
 > [!info]- 1 · Stickier Glue · $280
+> ![[BTD6 Glue Gunner 0-0-1.png|100]]
 > *Makes glue effect last much longer.*
 > E $240 · H $300 · I $335 · XP 130 · total $505
 >
@@ -527,6 +553,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterOutTag (Attack) #2** tag Boss
 
 > [!info]- 2 · Stronger Glue · $400
+> ![[BTD6 Glue Gunner 0-0-2.png|100]]
 > *Slows down Bloons even more.*
 > E $340 · H $430 · I $480 · XP 600 · total $905
 >
@@ -552,6 +579,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterOutTag (Attack) #2** tag Boss
 
 > [!info]- 3 · MOAB Glue · $3,600
+> ![[BTD6 Glue Gunner 0-0-3.png|100]]
 > *Improved glue formula allows it to stick to MOAB-Class Bloons.*
 > E $3,060 · H $3,890 · I $4,320 · XP 2,500 · total $4,505
 >
@@ -587,6 +615,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterOutTag** tag Boss
 
 > [!info]- 4 · Relentless Glue · $4,000
+> ![[BTD6 Glue Gunner 0-0-4.png|100]]
 > *When a glued Bloon is popped, nearby Bloons are stunned.*
 > E $3,400 · H $4,320 · I $4,800 · XP 8,000 · total $8,505
 >
@@ -657,6 +686,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterOutTag (Attack) #2** tag Boss
 
 > [!info]- 5 · Super Glue · $24,000
+> ![[BTD6 Glue Gunner 0-0-5.png|100]]
 > *Glue so strong it temporarily immobilizes all affected Bloons!*
 > E $20,400 · H $25,920 · I $28,800 · XP 30,000 · total $32,505
 >
@@ -845,7 +875,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Projectile (Linger): pierce 3 · check Collision Interval 0.3333
 > - new FilterOutTag: tag Boss
 > - new Lifetime: use Round Time yes · lasts 7.7s
-> - new Damage: damage 4
+> - new Damage: damage 4 · pops all types
 >
 > **4-0-1** vs 4-0-0
 > - Slow: lifespan +7 (11→18)

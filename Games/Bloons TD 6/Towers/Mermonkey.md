@@ -47,6 +47,21 @@ paragon: ""
 ![[BTD6 Mermonkey.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | Own upgrades | Help from others |
+|---|---|---|---|
+| **Lead** | ✗ | 0-3-0 Riptide Champion | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | 0-0-1 Echosense Precision | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
+**Helps other towers**
+- Camo: removes camo from bloons it hits (permanently) (0-0-3 Alluring Melody)
+
 ## Stats by tier
 
 Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
@@ -77,6 +92,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 1**
 
 > [!info]- 1 · Trident Efficiency · $150
+> ![[BTD6 Mermonkey 1-0-0.png|100]]
 > *Acclimation to local water density allows Mermonkey to attack faster with all attacks.*
 > E $130 · H $160 · I $180 · XP 160 · total $450
 >
@@ -96,6 +112,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Lifetime** use Round Time yes · lasts 0.05s
 
 > [!info]- 2 · Trident Swiftness · $250
+> ![[BTD6 Mermonkey 2-0-0.png|100]]
 > *Tridents are thrown faster and travel further.*
 > E $215 · H $270 · I $300 · XP 580 · total $700
 >
@@ -117,6 +134,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Lifetime** use Round Time yes · lasts 0.05s
 
 > [!info]- 3 · Abyss Dweller · $1,800
+> ![[BTD6 Mermonkey 3-0-0.png|100]]
 > *The Abyssal Creature awakens, angrily lashing out at Bloons with powerful tentacles and granting nearby Monkeys a small pierce increase.*
 > E $1,530 · H $1,945 · I $2,160 · XP 2,800 · total $2,500
 >
@@ -244,6 +262,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **PiercePercentageSupport** percent Increase 1.1
 
 > [!info]- 4 · Abyssal Warrior · $4,200
+> ![[BTD6 Mermonkey 4-0-0.png|100]]
 > *Coats tridents in a thick ink that slows Bloons. Abyssal Creature grows in power, destroying most Bloons with ease and enhancing nearby Monkeys with more pierce.*
 > E $3,570 · H $4,535 · I $5,040 · XP 11,000 · total $6,700
 >
@@ -368,6 +387,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **PiercePercentageSupport** percent Increase 1.2
 
 > [!info]- 5 · Lord of the Abyss · $23,000
+> ![[BTD6 Mermonkey 5-0-0.png|100]]
 > *The fully unleashed wrath of the Abyssal Creature brings the power of the depths to the surface, annihilating most Bloons, and greatly enhancing the pierce of nearby Monkeys.*
 > E $19,550 · H $24,840 · I $27,600 · XP 68,000 · total $29,700
 >
@@ -494,6 +514,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 2**
 
 > [!info]- 1 · Sharper Prongs · $200
+> ![[BTD6 Mermonkey 0-1-0.png|100]]
 > *Can pop more Bloons with each attack.*
 > E $170 · H $215 · I $240 · XP 150 · total $500
 >
@@ -515,6 +536,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Lifetime** use Round Time yes · lasts 0.05s
 
 > [!info]- 2 · Tidal Chill · $225
+> ![[BTD6 Mermonkey 0-2-0.png|100]]
 > *Icy tridents are larger and can freeze Bloons.*
 > E $190 · H $245 · I $270 · XP 700 · total $725
 >
@@ -537,6 +559,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >             - **Damage** damage 2 · can't damage Lead
 
 > [!info]- 3 · Riptide Champion · $2,000
+> ![[BTD6 Mermonkey 0-3-0.png|100]]
 > *Mermonkey draws energy from the sea. Tridents can pop Lead Bloons, grow in power as they travel, and crash with devastating force.*
 > E $1,700 · H $2,160 · I $2,400 · XP 2,500 · total $2,725
 >
@@ -594,6 +617,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **FreezeModifierForTags** freeze Id Ice: MermonkeyFreeze · freeze Time Multiplier 0.5
 
 > [!info]- 4 · Arctic Knight · $8,000
+> ![[BTD6 Mermonkey 0-4-0.png|100]]
 > *Tridents grow in power faster. Ice Jet ability: Launches a barrage of bouncing ice balls following target priority, or targeted point.*
 > E $6,800 · H $8,640 · I $9,600 · XP 16,000 · total $10,725
 >
@@ -667,6 +691,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **AddHeatToBloon** heat Amount -50
 
 > [!info]- 5 · Popseidon · $52,000
+> ![[BTD6 Mermonkey 0-5-0.png|100]]
 > *Popseidon's Ice Jet ability draws such power that a rogue wave floods the map with supercooled water, freezing all Bloons and reclaiming the weak for the sea.*
 > E $44,200 · H $56,160 · I $62,400 · XP 70,000 · total $62,725
 >
@@ -813,6 +838,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 3**
 
 > [!info]- 1 · Echosense Precision · $200
+> ![[BTD6 Mermonkey 0-0-1.png|100]]
 > *Mermonkey can detect Camo Bloons and tridents seek their target.*
 > E $170 · H $215 · I $240 · XP 120 · total $500
 >
@@ -834,6 +860,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Seeking** distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 260
 
 > [!info]- 2 · Echosense Network · $280
+> ![[BTD6 Mermonkey 0-0-2.png|100]]
 > *Increases range for all Echosense Mermonkeys. Stacks up to 10 times.*
 > E $240 · H $300 · I $335 · XP 670 · total $780
 >
@@ -859,6 +886,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **FilterInTowerTiers** path1 Max Tier ∞ · path2 Max Tier ∞ · path3 Min Tier 2 · path3 Max Tier ∞
 
 > [!info]- 3 · Alluring Melody · $2,000
+> ![[BTD6 Mermonkey 0-0-3.png|100]]
 > *Entrances non MOAB-Class Bloons with a hypnotic tune, magically detonating all damage over time effects, disrupting Bloon movement, and strips Camo.*
 > E $1,700 · H $2,160 · I $2,400 · XP 3,000 · total $2,780
 >
@@ -868,7 +896,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new FilterOutTag: tag Moabs
 > - new Lifetime: lasts 6s
 > - new TranceBloon: speed Multiplier 3 · moab Orbit Speed 1 · duration 6 · orbit Radius 30 · radius Bloon Size Multiplier 8 · cooldown 4s · max Dot Damage 50
-> - new Damage: can't damage Purple · ignore Immunity Destroy yes
+> - new Damage: damage 0 · can't damage Purple · ignore Immunity Destroy yes
 > - new RefreshPierce: every 0.3 · is Buffed By Rate yes
 > - new ClearHitBloons: every 0.3
 > - new CollideExtraPierceReduction: bloon Tag Ceramic · extra Amount 1
@@ -891,7 +919,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterOutTag** tag Moabs
 > >     - **Lifetime** lasts 6s
 > >     - **TranceBloon** speed Multiplier 3 · moab Orbit Speed 1 · duration 6 · orbit Radius 30 · radius Bloon Size Multiplier 8 · cooldown 4s · max Dot Damage 50
-> >       - **Damage** can't damage Purple · ignore Immunity Destroy yes
+> >       - **Damage** damage 0 · can't damage Purple · ignore Immunity Destroy yes
 > >     - **RefreshPierce** every 0.3 · is Buffed By Rate yes
 > >     - **ClearHitBloons** every 0.3
 > >       - **FilterOutTag** tag Moabs
@@ -915,7 +943,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **FilterOutTag** tag Moabs
 > >       - **Lifetime** lasts 6s
 > >       - **TranceBloon** speed Multiplier 3 · moab Orbit Speed 1 · duration 6 · orbit Radius 30 · radius Bloon Size Multiplier 8 · cooldown 4s · max Dot Damage 50
-> >         - **Damage** can't damage Purple · ignore Immunity Destroy yes
+> >         - **Damage** damage 0 · can't damage Purple · ignore Immunity Destroy yes
 > >       - **RefreshPierce** every 0.3 · is Buffed By Rate yes
 > >       - **ClearHitBloons** every 0.3
 > >         - **FilterOutTag** tag Moabs
@@ -927,6 +955,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterMutatedTarget** mutation Ids Trance
 
 > [!info]- 4 · Symphonic Resonance · $7,600
+> ![[BTD6 Mermonkey 0-0-4.png|100]]
 > *Hypnotic tune can affect low tier MOAB-Class Bloons. Can be set to echo from a nearby point.*
 > E $6,460 · H $8,210 · I $9,120 · XP 14,500 · total $10,380
 >
@@ -970,6 +999,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **FilterInTowerTiers** path1 Max Tier ∞ · path2 Max Tier ∞ · path3 Min Tier 2 · path3 Max Tier ∞
 
 > [!info]- 5 · The Final Harmonic · $25,000
+> ![[BTD6 Mermonkey 0-0-5.png|100]]
 > *This Elder can echo its irresistible tune anywhere. While devastating to Bloons, the call inspires nearby Heroes with improved range and cooldowns, and Magic Monkeys extra pierce.*
 > E $21,250 · H $27,000 · I $30,000 · XP 52,000 · total $35,380
 >

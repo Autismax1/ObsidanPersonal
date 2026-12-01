@@ -26,6 +26,18 @@ role: "Tinkerer"
 ![[BTD6 Rosalia.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | From level | Help from others |
+|---|---|---|---|
+| **Lead** | ✗ | level 2 | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✗ | level 2 | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | level 10 | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
 ## Stats by level
 
 Main attack only; open a level card below for everything. XP is the total from level 1, before Monkey Knowledge. Terms: [[Reading Stat Blocks]].
@@ -75,6 +87,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 24
 
 > [!info]- Level 2 · 257 XP
+> ![[BTD6 Rosalia L2.png|100]]
 > *Grenade attack unlocked! Switch between weapons to deal with all sorts of Bloons.*
 > XP for this level 257 · total 257
 >
@@ -218,6 +231,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 24
 
 > [!info]- Level 5 · 4,989 XP
+> ![[BTD6 Rosalia L5.png|100]]
 > *Rosalia’s attacks are improved, grenades can bounce multiple times, and weapons fire an enhanced shot every 10th attack.*
 > XP for this level 2,651 · total 4,989
 >
@@ -377,6 +391,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 24
 
 > [!info]- Level 7 · 17,045 XP
+> ![[BTD6 Rosalia L7.png|100]]
 > *Upgraded Jet pack! Rosalia hovers above the battlefield. Flight Boost ability: for a short time all nearby aircraft fly faster & Rosalia pursues Bloons over the whole map, using both weapons!*
 > XP for this level 7,382 · total 17,045
 >
@@ -870,6 +885,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 24
 
 > [!info]- Level 13 · 129,265 XP
+> ![[BTD6 Rosalia L13.png|100]]
 > *Rosalia’s attacks are improved with Bouncy Grenades now also creating cluster explosions, Lasers upgrading to Plasma, and even stronger enhanced 10th attacks.*
 > XP for this level 23,726 · total 129,265
 >
@@ -1664,6 +1680,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **RandomPosition** min Distance 4 · max Distance 60 · target Radius 4 · point Distance 4 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 24
 
 > [!info]- Level 20 · 304,329 XP
+> ![[BTD6 Rosalia L20.png|100]]
 > *Guardian Automaton: The Anti-Bloon’s upgrade cost is reduced by 30%. Scatter Missile now fires triple the missiles, and Kinetic Charge damage is greatly increased.*
 > XP for this level 24,624 · total 304,329
 >

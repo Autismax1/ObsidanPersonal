@@ -48,6 +48,21 @@ paragon: "Master Builder"
 ![[BTD6 Engineer Monkey.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | Own upgrades | Help from others |
+|---|---|---|---|
+| **Lead** | ✗ | 4-0-0 Sentry Expert | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | never on its own | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
+**Helps other towers**
+- Camo, Lead: removes camo and lead from bloons it hits (permanently) (0-3-0 Cleansing Foam)
+
 ## Stats by tier
 
 Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
@@ -79,6 +94,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 1**
 
 > [!info]- 1 · Sentry Gun · $500
+> ![[BTD6 Engineer Monkey 1-0-0.png|100]]
 > *Creates temporary sentry guns and deploys them close to track anywhere in radius.*
 > E $425 · H $540 · I $600 · XP 160 · total $850
 >
@@ -107,6 +123,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **RandomPosition** min Distance 8 · max Distance 40 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 36
 
 > [!info]- 2 · Faster Engineering · $400
+> ![[BTD6 Engineer Monkey 2-0-0.png|100]]
 > *Increased efficiency allows the Engineer to produce sentries, foam and bloon traps more often.*
 > E $340 · H $430 · I $480 · XP 550 · total $1,250
 >
@@ -129,6 +146,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **RandomPosition** min Distance 8 · max Distance 40 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 36
 
 > [!info]- 3 · Sprockets · $575
+> ![[BTD6 Engineer Monkey 3-0-0.png|100]]
 > *Increases sentry gun and Engineer attack speed.*
 > E $490 · H $620 · I $690 · XP 1,850 · total $1,825
 >
@@ -151,6 +169,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **RandomPosition** min Distance 8 · max Distance 40 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 36
 
 > [!info]- 4 · Sentry Expert · $2,500
+> ![[BTD6 Engineer Monkey 4-0-0.png|100]]
 > *Sentries deploy with different damage types based on your need.*
 > E $2,125 · H $2,700 · I $3,000 · XP 9,500 · total $4,325
 >
@@ -181,6 +200,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **RandomPosition** min Distance 8 · max Distance 40 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 40
 
 > [!info]- 5 · Sentry Champion · $32,000
+> ![[BTD6 Engineer Monkey 5-0-0.png|100]]
 > *Creates super-powerful but highly unstable sentries.*
 > E $27,200 · H $34,560 · I $38,400 · XP 30,000 · total $36,325
 >
@@ -212,6 +232,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 2**
 
 > [!info]- 1 · Larger Service Area · $250
+> ![[BTD6 Engineer Monkey 0-1-0.png|100]]
 > *Shoots further and deploys sentries in a much larger area. Sentries have longer range.*
 > E $215 · H $270 · I $300 · XP 170 · total $600
 >
@@ -227,6 +248,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 375 · lasts 0.24s
 
 > [!info]- 2 · Deconstruction · $350
+> ![[BTD6 Engineer Monkey 0-2-0.png|100]]
 > *Nail gun and Sentry shots do extra damage to MOAB-class and Fortified Bloons.*
 > E $300 · H $380 · I $420 · XP 500 · total $950
 >
@@ -245,6 +267,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Bonus damage (Moabs)** +1 damage vs Moabs
 
 > [!info]- 3 · Cleansing Foam · $900
+> ![[BTD6 Engineer Monkey 0-3-0.png|100]]
 > *Sprays foam that removes Camo and Regrow and pops Lead Bloons.*
 > E $765 · H $970 · I $1,080 · XP 2,000 · total $1,850
 >
@@ -281,6 +304,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **StartOfRoundRateBuff** modifier 0.25 · duration 1
 
 > [!info]- 4 · Overclock · $13,500
+> ![[BTD6 Engineer Monkey 0-4-0.png|100]]
 > *Overclock Ability: Target another tower to supercharge its attack speed for a short time.*
 > E $11,475 · H $14,580 · I $16,200 · XP 14,000 · total $15,350
 >
@@ -315,6 +339,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Overclock** rate Modifier 0.6 · village Range Modifier 1.1 · mutator Save Id Overclock4 · max Stacks 1 · tier Based Duration Multiplier 1, 1, 1, 1, 0.75, 0.5
 
 > [!info]- 5 · Ultraboost · $72,000
+> ![[BTD6 Engineer Monkey 0-5-0.png|100]]
 > *Ultra-Overclocked Monkeys gain a small but permanent boost every time they are overclocked.*
 > E $61,200 · H $77,760 · I $86,400 · XP 35,000 · total $87,350
 >
@@ -354,6 +379,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 3**
 
 > [!info]- 1 · Oversize Nails · $450
+> ![[BTD6 Engineer Monkey 0-0-1.png|100]]
 > *Massivization allows nails to pop 8 Bloons at once, including frozen. Also increases Foam and Sentry effectiveness.*
 > E $385 · H $485 · I $540 · XP 150 · total $800
 >
@@ -370,6 +396,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 375 · lasts 0.24s
 
 > [!info]- 2 · Pin · $220
+> ![[BTD6 Engineer Monkey 0-0-2.png|100]]
 > *Pins Bloons in place for a short time when struck.*
 > E $190 · H $235 · I $265 · XP 500 · total $1,020
 >
@@ -386,6 +413,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **SlowOnPop** layers 1 · match Layers With Damage yes · lasts 1s
 
 > [!info]- 3 · Double Gun · $450
+> ![[BTD6 Engineer Monkey 0-0-3.png|100]]
 > *Two guns for twice the fun.*
 > E $385 · H $485 · I $540 · XP 1,800 · total $1,470
 >
@@ -410,6 +438,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **ThrowMarkerOffset (Right)** rotation 238.1
 
 > [!info]- 4 · Bloon Trap · $3,600
+> ![[BTD6 Engineer Monkey 0-0-4.png|100]]
 > *Bloon trap captures Bloons until full. Select to empty full trap for cash.*
 > E $3,060 · H $3,890 · I $4,320 · XP 11,000 · total $5,070
 >
@@ -459,6 +488,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **CloseTargetTrack** max Offset 4
 
 > [!info]- 5 · XXXL Trap · $45,000
+> ![[BTD6 Engineer Monkey 0-0-5.png|100]]
 > *Huge Bloon traps can trap some of the largest Bloons in them...*
 > E $38,250 · H $48,600 · I $54,000 · XP 40,000 · total $50,070
 >
@@ -771,21 +801,21 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 > - **Attack (AttackNailgunR)** camo ✓
 >   - **Weapon** cooldown 2s
 >     - **Projectile** pierce 15
->       - **Damage** damage 300
+>       - **Damage** damage 300 · pops all types
 >       - **Travel** speed 375 · lasts 0.1867s
 >       - **Slow** match Layers With Damage yes · lasts 5s
 >       - **Bonus damage (Boss)** +100 damage vs Boss
 > - **Attack (AttackNailgunBackR)** camo ✓
 >   - **Weapon** cooldown 2s
 >     - **Projectile** pierce 15
->       - **Damage** damage 300
+>       - **Damage** damage 300 · pops all types
 >       - **Travel** speed 375 · lasts 0.1867s
 >       - **Slow** match Layers With Damage yes · lasts 5s
 >       - **Bonus damage (Boss)** +100 damage vs Boss
 > - **Attack (AttackNailgunBackL)** camo ✓
 >   - **Weapon** cooldown 2s
 >     - **Projectile** pierce 15
->       - **Damage** damage 300
+>       - **Damage** damage 300 · pops all types
 >       - **Travel** speed 375 · lasts 0.1867s
 >       - **Slow** match Layers With Damage yes · lasts 5s
 >       - **Bonus damage (Boss)** +100 damage vs Boss

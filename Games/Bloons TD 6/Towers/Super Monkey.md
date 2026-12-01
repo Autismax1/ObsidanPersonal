@@ -48,6 +48,21 @@ paragon: ""
 ![[BTD6 Super Monkey.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | Own upgrades | Help from others |
+|---|---|---|---|
+| **Lead** | ✗ | 2-0-0 Plasma Blasts · 0-0-4 Dark Champion · 0-4-0 Tech Terror | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | 0-0-2 Ultravision | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
+**Helps other towers**
+- Camo: removes camo from bloons it hits (permanently) (4-0-0 Sun Temple)
+
 ## Stats by tier
 
 Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
@@ -78,6 +93,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 1**
 
 > [!info]- 1 · Laser Blasts · $2,000
+> ![[BTD6 Super Monkey 1-0-0.png|100]]
 > *Shoots powerful blasts of laser instead of darts.*
 > E $1,700 · H $2,160 · I $2,400 · XP 500 · total $4,500
 >
@@ -95,6 +111,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Damage** damage 1 · can't damage Lead, Purple
 
 > [!info]- 2 · Plasma Blasts · $2,500
+> ![[BTD6 Super Monkey 2-0-0.png|100]]
 > *Plasma vaporizes almost everything it touches.*
 > E $2,125 · H $2,700 · I $3,000 · XP 2,200 · total $7,000
 >
@@ -112,6 +129,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Damage** damage 1 · can't damage Purple
 
 > [!info]- 3 · Sun Avatar · $20,000
+> ![[BTD6 Super Monkey 3-0-0.png|100]]
 > *Channels power from the core of the Sun.*
 > E $17,000 · H $21,600 · I $24,000 · XP 7,000 · total $27,000
 >
@@ -131,6 +149,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Damage** damage 1 · can't damage Purple
 
 > [!info]- 4 · Sun Temple · $100,000
+> ![[BTD6 Super Monkey 4-0-0.png|100]]
 > *Tower sacrifices enhance and modify the Temple's attacks.*
 > E $85,000 · H $108,000 · I $120,000 · XP 50,000 · total $127,000
 >
@@ -143,7 +162,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - pierce +14 (6→20)
 > - new Wind: distance Max ∞ · speed Multiplier 1
 > - damage +4 (1→5)
-> - ~~can't damage Purple~~
+> - now pops all types
 > - new MonkeyTemple: tower Group Count 3 · upgrade Animation 2 · weapon Delay 4 · temple Id Temple · hero Overlap YAdjustment 7
 > - new AddAttackTowerMutator: lasts -1s
 > - new CheckTempleUnderLevel: temple Type Temple
@@ -151,13 +170,13 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Weapon: cooldown 1.3s
 > - new Projectile: pierce 50
 > - new Bounces to new target: distance 150 · max Bounces ∞
-> - new Damage: damage 50
+> - new Damage: damage 50 · pops all types
 > - new FollowPath: path 0, 0, 0, 4.663, 17.84, 0, 7.93, 33.93, 0, 9.912, 48.33, 0, 10.73, 61.09, 0, 10.48, 72.27, 0, 9.297, 81.92, 0, 7.284, 90.08, 0, 4.556, 96.81, 0, 1.228, 102.2, 0, -2.588, 106.2, 0, -6.777, 109, 0, -11.22, 110.5, 0, -15.82, 110.9, 0, -20.44, 110.1, 0, -24.99, 108.3, 0, -29.34, 105.5, 0, -33.37, 101.7, 0, -36.99, 97.06, 0, -40.07, 91.52, 0, -42.49, 85.19, 0, -44.16, 78.1, 0, -44.94, 70.31, 0, -44.73, 61.89, 0, -43.42, 52.87, 0, -40.88, 43.3, 0, -37.01, 33.25, 0, -31.7, 22.77, 0, -24.82, 11.9, 0, -16.27, 0.7, 0 · destroy At End Of Path yes · speed 250
 > - new Travel: speed 250 · lasts 2s
 > - new ReloadTimeTowerMutator: multiplier 0.1 · lasts -1s
 > - new Attack (GoldenGlaivesV2): camo ✗ · range 65 · attack Through Walls yes
 > - new Weapon: cooldown 0.8s
-> - new Damage: damage 100
+> - new Damage: damage 100 · pops all types
 > - new ReloadTimeTowerMutator: multiplier 0.2 · lasts -1s
 > - new Attack (BladeShooter): camo ✗ · range 65 · attack Through Walls yes
 > - new Weapon: cooldown 2s
@@ -167,12 +186,12 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new ReloadTimeTowerMutator: multiplier 0.3 · lasts -1s
 > - new Attack (GoldenGlaivesV3): camo ✗ · range 65 · attack Through Walls yes
 > - new Weapon: cooldown 0.5s
-> - new Damage: damage 150
+> - new Damage: damage 150 · pops all types
 > - new ReloadTimeTowerMutator: multiplier 0.4 · lasts -1s
 > - new Attack (BladeShooterV2): camo ✗ · range 65 · attack Through Walls yes
 > - new Weapon: cooldown 1.5s
 > - new Projectile: pierce 200
-> - new Damage: damage 250
+> - new Damage: damage 250 · pops all types
 > - new Attack (BallisticMissile): camo ✗ · range ∞ · attack Through Walls yes
 > - new Weapon: cooldown 12s
 > - new Projectile: max pierce 1 · pierce 1
@@ -180,7 +199,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Seeking: distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 360
 > - new Projectile (Explosion): pierce 40
 > - new Lifetime: lasts 0.05s
-> - new Damage: damage 1
+> - new Damage: damage 1 · pops all types
 > - new Bonus damage (Moabs): +1999 damage vs Moabs
 > - new FilterWithTag: moab Tag yes · tag Moabs · has Moab Tag yes
 > - new AttackMinimumRange: minimum Range 100
@@ -207,7 +226,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Weapon (Right): cooldown 2s
 > - new SingleEmmisionTowardsTarget: offset 40
 > - new Projectile: pierce 15
-> - new Damage: damage 40
+> - new Damage: damage 40 · pops all types
 > - new Travel: speed 200 · lasts 1.6s
 > - new Seeking: distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > - new Weapon (Left): cooldown 2s
@@ -232,7 +251,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new RemoveBloonModifiers: cleanse Camo yes
 > - new ProjectileSizeTowerMutator: size Modifier 0.3 · asset Size Modifier 0.15 · lasts -1s
 > - new Attack (ArcaneBlastV2): camo ✗ · range 65 · attack Through Walls yes
-> - new Damage: damage 60
+> - new Damage: damage 60 · pops all types
 > - new WindChanceTowerMutator: wind Chance 0.2 · lasts -1s
 > - new Attack (StormBlastV2): camo ✓ · range 65 · attack Through Walls yes
 > - new FilterOutTag (Projectile): tag Zomg
@@ -242,7 +261,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new CollideExtraPierceReduction (Bfb): bloon Tag Bfb · extra Amount 4
 > - new CollideExtraPierceReduction (Ddt): bloon Tag Ddt · extra Amount 4
 > - new Attack (ArcaneBlastV3): camo ✗ · range 65 · attack Through Walls yes
-> - new Damage: damage 80
+> - new Damage: damage 80 · pops all types
 > - new Weapon (Right (2)): cooldown 2s
 > - new SingleEmmisionTowardsTarget: offset 120
 > - new Weapon (Left (2)): cooldown 2s
@@ -283,7 +302,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **Projectile** pierce 20
 > >       - **Travel** speed 500 · lasts 0.6s
 > >       - **Wind** distance Max ∞ · speed Multiplier 1
-> >       - **Damage** damage 5
+> >       - **Damage** damage 5 · pops all types
 > > - **MonkeyTemple** tower Group Count 3 · upgrade Animation 2 · weapon Delay 4 · temple Id Temple · hero Overlap YAdjustment 7
 > >   - **AddAttackTowerMutator** lasts -1s
 > >     - **CheckTempleUnderLevel** temple Type Temple
@@ -291,7 +310,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Weapon** cooldown 1.3s
 > >         - **Projectile** pierce 50
 > >           - **Bounces to new target** distance 150 · max Bounces ∞
-> >           - **Damage** damage 50
+> >           - **Damage** damage 50 · pops all types
 > >           - **FollowPath** path 0, 0, 0, 4.663, 17.84, 0, 7.93, 33.93, 0, 9.912, 48.33, 0, 10.73, 61.09, 0, 10.48, 72.27, 0, 9.297, 81.92, 0, 7.284, 90.08, 0, 4.556, 96.81, 0, 1.228, 102.2, 0, -2.588, 106.2, 0, -6.777, 109, 0, -11.22, 110.5, 0, -15.82, 110.9, 0, -20.44, 110.1, 0, -24.99, 108.3, 0, -29.34, 105.5, 0, -33.37, 101.7, 0, -36.99, 97.06, 0, -40.07, 91.52, 0, -42.49, 85.19, 0, -44.16, 78.1, 0, -44.94, 70.31, 0, -44.73, 61.89, 0, -43.42, 52.87, 0, -40.88, 43.3, 0, -37.01, 33.25, 0, -31.7, 22.77, 0, -24.82, 11.9, 0, -16.27, 0.7, 0 · destroy At End Of Path yes · speed 250
 > >           - **Travel** speed 250 · lasts 2s
 > >   - **ReloadTimeTowerMutator** multiplier 0.1 · lasts -1s
@@ -302,7 +321,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Weapon** cooldown 0.8s
 > >         - **Projectile** pierce 50
 > >           - **Bounces to new target** distance 150 · max Bounces ∞
-> >           - **Damage** damage 100
+> >           - **Damage** damage 100 · pops all types
 > >           - **FollowPath** path 0, 0, 0, 4.663, 17.84, 0, 7.93, 33.93, 0, 9.912, 48.33, 0, 10.73, 61.09, 0, 10.48, 72.27, 0, 9.297, 81.92, 0, 7.284, 90.08, 0, 4.556, 96.81, 0, 1.228, 102.2, 0, -2.588, 106.2, 0, -6.777, 109, 0, -11.22, 110.5, 0, -15.82, 110.9, 0, -20.44, 110.1, 0, -24.99, 108.3, 0, -29.34, 105.5, 0, -33.37, 101.7, 0, -36.99, 97.06, 0, -40.07, 91.52, 0, -42.49, 85.19, 0, -44.16, 78.1, 0, -44.94, 70.31, 0, -44.73, 61.89, 0, -43.42, 52.87, 0, -40.88, 43.3, 0, -37.01, 33.25, 0, -31.7, 22.77, 0, -24.82, 11.9, 0, -16.27, 0.7, 0 · destroy At End Of Path yes · speed 250
 > >           - **Travel** speed 250 · lasts 2s
 > >   - **ReloadTimeTowerMutator** multiplier 0.2 · lasts -1s
@@ -313,7 +332,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Weapon** cooldown 2s
 > >         - **Emission** spread 360° · count 8
 > >         - **Projectile** pierce 100
-> >           - **Damage** damage 100
+> >           - **Damage** damage 100 · pops all types
 > >           - **Travel** speed 160 · lasts 2.188s
 > >   - **ReloadTimeTowerMutator** multiplier 0.3 · lasts -1s
 > >     - **CheckTempleUnderLevel** temple Type Temple
@@ -322,7 +341,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Weapon** cooldown 0.5s
 > >         - **Projectile** pierce 50
 > >           - **Bounces to new target** distance 150 · max Bounces ∞
-> >           - **Damage** damage 150
+> >           - **Damage** damage 150 · pops all types
 > >           - **FollowPath** path 0, 0, 0, 4.663, 17.84, 0, 7.93, 33.93, 0, 9.912, 48.33, 0, 10.73, 61.09, 0, 10.48, 72.27, 0, 9.297, 81.92, 0, 7.284, 90.08, 0, 4.556, 96.81, 0, 1.228, 102.2, 0, -2.588, 106.2, 0, -6.777, 109, 0, -11.22, 110.5, 0, -15.82, 110.9, 0, -20.44, 110.1, 0, -24.99, 108.3, 0, -29.34, 105.5, 0, -33.37, 101.7, 0, -36.99, 97.06, 0, -40.07, 91.52, 0, -42.49, 85.19, 0, -44.16, 78.1, 0, -44.94, 70.31, 0, -44.73, 61.89, 0, -43.42, 52.87, 0, -40.88, 43.3, 0, -37.01, 33.25, 0, -31.7, 22.77, 0, -24.82, 11.9, 0, -16.27, 0.7, 0 · destroy At End Of Path yes · speed 250
 > >           - **Travel** speed 250 · lasts 2s
 > >   - **ReloadTimeTowerMutator** multiplier 0.4 · lasts -1s
@@ -331,7 +350,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Weapon** cooldown 1.5s
 > >         - **Emission** spread 360° · count 8
 > >         - **Projectile** pierce 200
-> >           - **Damage** damage 250
+> >           - **Damage** damage 250 · pops all types
 > >           - **Travel** speed 160 · lasts 2.188s
 > >   - **AddAttackTowerMutator** lasts -1s
 > >     - **CheckTempleUnderLevel** temple Type Temple
@@ -342,7 +361,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 360
 > >             - **Projectile (Explosion)** pierce 40
 > >               - **Lifetime** lasts 0.05s
-> >               - **Damage** damage 1
+> >               - **Damage** damage 1 · pops all types
 > >               - **Bonus damage (Moabs)** +1999 damage vs Moabs
 > >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >       - **AttackMinimumRange** minimum Range 100
@@ -358,7 +377,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 360
 > >             - **Projectile (Explosion)** pierce 40
 > >               - **Lifetime** lasts 0.05s
-> >               - **Damage** damage 1
+> >               - **Damage** damage 1 · pops all types
 > >               - **Bonus damage (Moabs)** +1999 damage vs Moabs
 > >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >       - **AttackMinimumRange** minimum Range 100
@@ -384,7 +403,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 360
 > >             - **Projectile (Explosion)** pierce 40
 > >               - **Lifetime** lasts 0.05s
-> >               - **Damage** damage 1
+> >               - **Damage** damage 1 · pops all types
 > >               - **Bonus damage (Moabs)** +1999 damage vs Moabs
 > >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >       - **AttackMinimumRange** minimum Range 100
@@ -403,25 +422,25 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Weapon (Right)** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset 40
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 40
+> >           - **Damage** damage 40 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >       - **Weapon (Left)** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset -40
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 40
+> >           - **Damage** damage 40 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >       - **Weapon (Right (1))** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset 80
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 40
+> >           - **Damage** damage 40 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >       - **Weapon (Left (1))** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset -80
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 40
+> >           - **Damage** damage 40 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >   - **PierceTowerMutator** pierce 5 · lasts -1s
@@ -458,25 +477,25 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Weapon (Right)** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset 40
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 60
+> >           - **Damage** damage 60 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >       - **Weapon (Left)** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset -40
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 60
+> >           - **Damage** damage 60 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >       - **Weapon (Right (1))** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset 80
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 60
+> >           - **Damage** damage 60 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >       - **Weapon (Left (1))** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset -80
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 60
+> >           - **Damage** damage 60 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >   - **WindChanceTowerMutator** wind Chance 0.2 · lasts -1s
@@ -504,37 +523,37 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Weapon (Right)** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset 40
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 80
+> >           - **Damage** damage 80 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >       - **Weapon (Left)** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset -40
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 80
+> >           - **Damage** damage 80 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >       - **Weapon (Right (1))** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset 80
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 80
+> >           - **Damage** damage 80 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >       - **Weapon (Left (1))** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset -80
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 80
+> >           - **Damage** damage 80 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >       - **Weapon (Right (2))** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset 120
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 80
+> >           - **Damage** damage 80 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >       - **Weapon (Left (2))** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset -120
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 80
+> >           - **Damage** damage 80 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >   - **PierceTowerMutator** pierce 10 · lasts -1s
@@ -578,6 +597,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **Damage buff** increase 1
 
 > [!info]- 5 · True Sun God · $500,000
+> ![[BTD6 Super Monkey 5-0-0.png|100]]
 > *Tremble before the AWESOME power of the TRUE Sun God!!*
 > E $425,000 · H $540,000 · I $600,000 · XP 150,000 · total $627,000
 >
@@ -596,13 +616,13 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Weapon: cooldown 1.3s
 > - new Projectile: pierce 50
 > - new Bounces to new target: distance 150 · max Bounces ∞
-> - new Damage: damage 50
+> - new Damage: damage 50 · pops all types
 > - new FollowPath: path 0, 0, 0, -4.663, 17.84, 0, -7.93, 33.93, 0, -9.912, 48.33, 0, -10.73, 61.09, 0, -10.48, 72.27, 0, -9.297, 81.92, 0, -7.284, 90.08, 0, -4.556, 96.81, 0, -1.228, 102.2, 0, 2.588, 106.2, 0, 6.777, 109, 0, 11.22, 110.5, 0, 15.82, 110.9, 0, 20.44, 110.1, 0, 24.99, 108.3, 0, 29.34, 105.5, 0, 33.37, 101.7, 0, 36.99, 97.06, 0, 40.07, 91.52, 0, 42.49, 85.19, 0, 44.16, 78.1, 0, 44.94, 70.31, 0, 44.73, 61.89, 0, 43.42, 52.87, 0, 40.88, 43.3, 0, 37.01, 33.25, 0, 31.7, 22.77, 0, 24.82, 11.9, 0, 16.27, 0.7, 0 · destroy At End Of Path yes · speed 250
 > - new Travel: speed 250 · lasts 2s
 > - new ReloadTimeTowerMutator: multiplier 0.1 · lasts -1s
 > - new Attack (TrueGoldenGlaivesV2): camo ✗ · range 65 · attack Through Walls yes
 > - new Weapon: cooldown 0.8s
-> - new Damage: damage 100
+> - new Damage: damage 100 · pops all types
 > - new ReloadTimeTowerMutator: multiplier 0.2 · lasts -1s
 > - new Attack (TrueBladeShooter): camo ✗ · range 65 · attack Through Walls yes
 > - new Weapon: cooldown 2s
@@ -612,12 +632,12 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new ReloadTimeTowerMutator: multiplier 0.3 · lasts -1s
 > - new Attack (TrueGoldenGlaivesV3): camo ✗ · range 65 · attack Through Walls yes
 > - new Weapon: cooldown 0.5s
-> - new Damage: damage 150
+> - new Damage: damage 150 · pops all types
 > - new ReloadTimeTowerMutator: multiplier 0.4 · lasts -1s
 > - new Attack (TrueBladeShooterV2): camo ✗ · range 65 · attack Through Walls yes
 > - new Weapon: cooldown 1.5s
 > - new Projectile: pierce 200
-> - new Damage: damage 250
+> - new Damage: damage 250 · pops all types
 > - new Attack (TrueBallisticMissile): camo ✗ · range ∞ · attack Through Walls yes
 > - new Weapon: cooldown 12s
 > - new Projectile: max pierce 1 · pierce 1
@@ -625,7 +645,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Seeking: distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 360
 > - new Projectile (Explosion): pierce 40
 > - new Lifetime: lasts 0.05s
-> - new Damage: damage 1
+> - new Damage: damage 1 · pops all types
 > - new Bonus damage (Moabs): +1999 damage vs Moabs
 > - new FilterWithTag: moab Tag yes · tag Moabs · has Moab Tag yes
 > - new AttackMinimumRange: minimum Range 100
@@ -652,7 +672,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Weapon (Right): cooldown 2s
 > - new SingleEmmisionTowardsTarget: offset 60
 > - new Projectile: pierce 15
-> - new Damage: damage 40
+> - new Damage: damage 40 · pops all types
 > - new Travel: speed 200 · lasts 1.6s
 > - new Seeking: distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > - new Weapon (Left): cooldown 2s
@@ -677,7 +697,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new RemoveBloonModifiers: cleanse Camo yes
 > - new ProjectileSizeTowerMutator: size Modifier 0.3 · asset Size Modifier 0.15 · lasts -1s
 > - new Attack (TrueArcaneBlastV2): camo ✗ · range 65 · attack Through Walls yes
-> - new Damage: damage 60
+> - new Damage: damage 60 · pops all types
 > - new WindChanceTowerMutator: wind Chance 0.2 · lasts -1s
 > - new Attack (TrueStormBlastV2): camo ✓ · range 65 · attack Through Walls yes
 > - new FilterOutTag (Projectile): tag Zomg
@@ -688,7 +708,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new CollideExtraPierceReduction (Bfb): bloon Tag Bfb · extra Amount 4
 > - new CollideExtraPierceReduction (Ddt): bloon Tag Ddt · extra Amount 4
 > - new Attack (TrueArcaneBlastV3): camo ✗ · range 65 · attack Through Walls yes
-> - new Damage: damage 80
+> - new Damage: damage 80 · pops all types
 > - new Weapon (Right (2)): cooldown 2s
 > - new SingleEmmisionTowardsTarget: offset 140
 > - new Weapon (Left (2)): cooldown 2s
@@ -806,7 +826,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **Projectile** pierce 20
 > >       - **Travel** speed 500 · lasts 0.3s
 > >       - **Wind** distance Max ∞ · speed Multiplier 1
-> >       - **Damage** damage 15
+> >       - **Damage** damage 15 · pops all types
 > > - **MonkeyTemple** tower Group Count 4 · upgrade Animation 3 · weapon Delay 5 · temple Id TrueTemple · transformation Animation 2 · transformation Weapon Delay 5 · hero Overlap YAdjustment 7
 > >   - **AddAttackTowerMutator** lasts -1s
 > >     - **CheckTempleUnderLevel** temple Type TrueTemple
@@ -814,7 +834,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Weapon** cooldown 1.3s
 > >         - **Projectile** pierce 50
 > >           - **Bounces to new target** distance 150 · max Bounces ∞
-> >           - **Damage** damage 50
+> >           - **Damage** damage 50 · pops all types
 > >           - **FollowPath** path 0, 0, 0, -4.663, 17.84, 0, -7.93, 33.93, 0, -9.912, 48.33, 0, -10.73, 61.09, 0, -10.48, 72.27, 0, -9.297, 81.92, 0, -7.284, 90.08, 0, -4.556, 96.81, 0, -1.228, 102.2, 0, 2.588, 106.2, 0, 6.777, 109, 0, 11.22, 110.5, 0, 15.82, 110.9, 0, 20.44, 110.1, 0, 24.99, 108.3, 0, 29.34, 105.5, 0, 33.37, 101.7, 0, 36.99, 97.06, 0, 40.07, 91.52, 0, 42.49, 85.19, 0, 44.16, 78.1, 0, 44.94, 70.31, 0, 44.73, 61.89, 0, 43.42, 52.87, 0, 40.88, 43.3, 0, 37.01, 33.25, 0, 31.7, 22.77, 0, 24.82, 11.9, 0, 16.27, 0.7, 0 · destroy At End Of Path yes · speed 250
 > >           - **Travel** speed 250 · lasts 2s
 > >   - **ReloadTimeTowerMutator** multiplier 0.1 · lasts -1s
@@ -825,7 +845,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Weapon** cooldown 0.8s
 > >         - **Projectile** pierce 50
 > >           - **Bounces to new target** distance 150 · max Bounces ∞
-> >           - **Damage** damage 100
+> >           - **Damage** damage 100 · pops all types
 > >           - **FollowPath** path 0, 0, 0, -4.663, 17.84, 0, -7.93, 33.93, 0, -9.912, 48.33, 0, -10.73, 61.09, 0, -10.48, 72.27, 0, -9.297, 81.92, 0, -7.284, 90.08, 0, -4.556, 96.81, 0, -1.228, 102.2, 0, 2.588, 106.2, 0, 6.777, 109, 0, 11.22, 110.5, 0, 15.82, 110.9, 0, 20.44, 110.1, 0, 24.99, 108.3, 0, 29.34, 105.5, 0, 33.37, 101.7, 0, 36.99, 97.06, 0, 40.07, 91.52, 0, 42.49, 85.19, 0, 44.16, 78.1, 0, 44.94, 70.31, 0, 44.73, 61.89, 0, 43.42, 52.87, 0, 40.88, 43.3, 0, 37.01, 33.25, 0, 31.7, 22.77, 0, 24.82, 11.9, 0, 16.27, 0.7, 0 · destroy At End Of Path yes · speed 250
 > >           - **Travel** speed 250 · lasts 2s
 > >   - **ReloadTimeTowerMutator** multiplier 0.2 · lasts -1s
@@ -836,7 +856,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Weapon** cooldown 2s
 > >         - **Emission** spread 360° · offset 22.5 · count 8
 > >         - **Projectile** pierce 100
-> >           - **Damage** damage 100
+> >           - **Damage** damage 100 · pops all types
 > >           - **Travel** speed 160 · lasts 3.125s
 > >   - **ReloadTimeTowerMutator** multiplier 0.3 · lasts -1s
 > >     - **CheckTempleUnderLevel** temple Type TrueTemple
@@ -845,7 +865,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Weapon** cooldown 0.5s
 > >         - **Projectile** pierce 50
 > >           - **Bounces to new target** distance 150 · max Bounces ∞
-> >           - **Damage** damage 150
+> >           - **Damage** damage 150 · pops all types
 > >           - **FollowPath** path 0, 0, 0, -4.663, 17.84, 0, -7.93, 33.93, 0, -9.912, 48.33, 0, -10.73, 61.09, 0, -10.48, 72.27, 0, -9.297, 81.92, 0, -7.284, 90.08, 0, -4.556, 96.81, 0, -1.228, 102.2, 0, 2.588, 106.2, 0, 6.777, 109, 0, 11.22, 110.5, 0, 15.82, 110.9, 0, 20.44, 110.1, 0, 24.99, 108.3, 0, 29.34, 105.5, 0, 33.37, 101.7, 0, 36.99, 97.06, 0, 40.07, 91.52, 0, 42.49, 85.19, 0, 44.16, 78.1, 0, 44.94, 70.31, 0, 44.73, 61.89, 0, 43.42, 52.87, 0, 40.88, 43.3, 0, 37.01, 33.25, 0, 31.7, 22.77, 0, 24.82, 11.9, 0, 16.27, 0.7, 0 · destroy At End Of Path yes · speed 250
 > >           - **Travel** speed 250 · lasts 2s
 > >   - **ReloadTimeTowerMutator** multiplier 0.4 · lasts -1s
@@ -854,7 +874,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Weapon** cooldown 1.5s
 > >         - **Emission** spread 360° · offset 22.5 · count 8
 > >         - **Projectile** pierce 200
-> >           - **Damage** damage 250
+> >           - **Damage** damage 250 · pops all types
 > >           - **Travel** speed 160 · lasts 3.125s
 > >   - **AddAttackTowerMutator** lasts -1s
 > >     - **CheckTempleUnderLevel** temple Type TrueTemple
@@ -865,7 +885,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 360
 > >             - **Projectile (Explosion)** pierce 40
 > >               - **Lifetime** lasts 0.05s
-> >               - **Damage** damage 1
+> >               - **Damage** damage 1 · pops all types
 > >               - **Bonus damage (Moabs)** +1999 damage vs Moabs
 > >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >       - **AttackMinimumRange** minimum Range 100
@@ -881,7 +901,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 360
 > >             - **Projectile (Explosion)** pierce 40
 > >               - **Lifetime** lasts 0.05s
-> >               - **Damage** damage 1
+> >               - **Damage** damage 1 · pops all types
 > >               - **Bonus damage (Moabs)** +1999 damage vs Moabs
 > >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >       - **AttackMinimumRange** minimum Range 100
@@ -907,7 +927,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 360
 > >             - **Projectile (Explosion)** pierce 40
 > >               - **Lifetime** lasts 0.05s
-> >               - **Damage** damage 1
+> >               - **Damage** damage 1 · pops all types
 > >               - **Bonus damage (Moabs)** +1999 damage vs Moabs
 > >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >       - **AttackMinimumRange** minimum Range 100
@@ -926,25 +946,25 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Weapon (Right)** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset 60
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 40
+> >           - **Damage** damage 40 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >       - **Weapon (Left)** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset -60
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 40
+> >           - **Damage** damage 40 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >       - **Weapon (Right (1))** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset 100
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 40
+> >           - **Damage** damage 40 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >       - **Weapon (Left (1))** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset -100
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 40
+> >           - **Damage** damage 40 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >   - **PierceTowerMutator** pierce 5 · lasts -1s
@@ -981,25 +1001,25 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Weapon (Right)** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset 60
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 60
+> >           - **Damage** damage 60 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >       - **Weapon (Left)** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset -60
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 60
+> >           - **Damage** damage 60 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >       - **Weapon (Right (1))** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset 100
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 60
+> >           - **Damage** damage 60 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >       - **Weapon (Left (1))** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset -100
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 60
+> >           - **Damage** damage 60 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >   - **WindChanceTowerMutator** wind Chance 0.2 · lasts -1s
@@ -1027,37 +1047,37 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Weapon (Right)** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset 60
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 80
+> >           - **Damage** damage 80 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >       - **Weapon (Left)** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset -60
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 80
+> >           - **Damage** damage 80 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >       - **Weapon (Right (1))** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset 100
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 80
+> >           - **Damage** damage 80 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >       - **Weapon (Left (1))** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset -100
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 80
+> >           - **Damage** damage 80 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >       - **Weapon (Right (2))** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset 140
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 80
+> >           - **Damage** damage 80 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >       - **Weapon (Left (2))** cooldown 2s
 > >         - **SingleEmmisionTowardsTarget** offset -140
 > >         - **Projectile** pierce 15
-> >           - **Damage** damage 80
+> >           - **Damage** damage 80 · pops all types
 > >           - **Travel** speed 200 · lasts 1.6s
 > >           - **Seeking** distance ∞ · track New Targets yes · max Seek Angle 180 · turn Rate 620
 > >   - **PierceTowerMutator** pierce 10 · lasts -1s
@@ -1105,6 +1125,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 2**
 
 > [!info]- 1 · Super Range · $1,500
+> ![[BTD6 Super Monkey 0-1-0.png|100]]
 > *Super Monkeys need Super Range.*
 > E $1,275 · H $1,620 · I $1,800 · XP 300 · total $4,000
 >
@@ -1122,6 +1143,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Damage** damage 1 · can't damage Lead, Frozen
 
 > [!info]- 2 · Epic Range · $1,900
+> ![[BTD6 Super Monkey 0-2-0.png|100]]
 > *Why settle for super when you can have EPIC?*
 > E $1,615 · H $2,050 · I $2,280 · XP 1,300 · total $5,900
 >
@@ -1140,6 +1162,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Damage** damage 1 · can't damage Lead, Frozen
 
 > [!info]- 3 · Robo Monkey · $7,500
+> ![[BTD6 Super Monkey 0-3-0.png|100]]
 > *Half Super Monkey, half killer robot of death. Shoots from 2 guns at once and can crit!*
 > E $6,375 · H $8,100 · I $9,000 · XP 6,000 · total $13,400
 >
@@ -1171,6 +1194,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **CritMultiplier** damage 10 · lower 15 · upper 20
 
 > [!info]- 4 · Tech Terror · $25,000
+> ![[BTD6 Super Monkey 0-4-0.png|100]]
 > *Annihilation ability: Destroys most Bloons completely and utterly within blast radius.*
 > E $21,250 · H $27,000 · I $30,000 · XP 35,000 · total $38,400
 >
@@ -1181,7 +1205,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Attack (TechTerror): camo ✗ · attack Through Walls yes
 > - new Weapon: cooldown 99,999s
 > - new Projectile: pierce 2000
-> - new Damage: damage 2600
+> - new Damage: damage 2600 · pops all types
 > - new Lifetime: lasts 0.05s
 > - new DistributeToChildrenBloonModifier: bloon Tag Moabs · bloon Tags Moabs
 > - new CritMultiplier: damage 3900 · lower 3 · upper 3
@@ -1206,12 +1230,13 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **Attack (TechTerror)** camo ✗ · attack Through Walls yes
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile** pierce 2000
-> >           - **Damage** damage 2600
+> >           - **Damage** damage 2600 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **DistributeToChildrenBloonModifier** bloon Tag Moabs · bloon Tags Moabs
 > >         - **CritMultiplier** damage 3900 · lower 3 · upper 3
 
 > [!info]- 5 · The Anti-Bloon · $70,000
+> ![[BTD6 Super Monkey 0-5-0.png|100]]
 > *<Program Directive> <Eradicate Bloons> <INITIATE>*
 > E $59,500 · H $75,600 · I $84,000 · XP 85,000 · total $108,400
 >
@@ -1219,7 +1244,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - range +10 (72→82)
 > - pierce +5 (7→12)
 > - damage +4 (1→5)
-> - ~~can't damage Purple~~
+> - now pops all types
 > - CritMultiplier: damage +40 (10→50)
 > - CritMultiplier: lower −2 (15→13)
 > - CritMultiplier: upper −3 (20→17)
@@ -1227,7 +1252,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Attack (TechTerror): camo ✗ · attack Through Walls yes
 > - new Weapon: cooldown 99,999s
 > - new Projectile: pierce 2000
-> - new Damage: damage 10,400
+> - new Damage: damage 10,400 · pops all types
 > - new Lifetime: lasts 0.05s
 > - new DistributeToChildrenBloonModifier: bloon Tag Moabs · bloon Tags Moabs
 > - new CritMultiplier: damage 15,600 · lower 3 · upper 3
@@ -1247,20 +1272,20 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **RandomArcEmission** count 1 · random Angle 8 · start Offset 1
 > >     - **Projectile** pierce 12
 > >       - **Travel** speed 350 · lasts 0.6s
-> >       - **Damage** damage 5
+> >       - **Damage** damage 5 · pops all types
 > >     - **CritMultiplier** damage 50 · lower 13 · upper 17
 > > - **Attack (OffHandAttack)** camo ✗
 > >   - **Weapon** cooldown 0.045s
 > >     - **RandomArcEmission** count 1 · random Angle 8 · start Offset 1
 > >     - **Projectile** pierce 12
 > >       - **Travel** speed 350 · lasts 0.6s
-> >       - **Damage** damage 5
+> >       - **Damage** damage 5 · pops all types
 > >     - **CritMultiplier** damage 50 · lower 13 · upper 17
 > > - **Ability (The Anti-Bloon)** cooldown 30s
 > >     - **Attack (TechTerror)** camo ✗ · attack Through Walls yes
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile** pierce 2000
-> >           - **Damage** damage 10,400
+> >           - **Damage** damage 10,400 · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **DistributeToChildrenBloonModifier** bloon Tag Moabs · bloon Tags Moabs
 > >         - **CritMultiplier** damage 15,600 · lower 3 · upper 3
@@ -1269,6 +1294,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 3**
 
 > [!info]- 1 · Knockback · $3,000
+> ![[BTD6 Super Monkey 0-0-1.png|100]]
 > *Bloons get pushed backwards or slowed after each hit.*
 > E $2,550 · H $3,240 · I $3,600 · XP 550 · total $5,500
 >
@@ -1286,6 +1312,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Knockback** moab Multiplier 0.3 · lasts 0.5s
 
 > [!info]- 2 · Ultravision · $1,200
+> ![[BTD6 Super Monkey 0-0-2.png|100]]
 > *Enables Super Monkey to shoot slightly further, see and do more damage to Camo Bloons.*
 > E $1,020 · H $1,295 · I $1,440 · XP 2,000 · total $6,700
 >
@@ -1308,6 +1335,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Bonus damage (Camo)** +1 damage vs Camo
 
 > [!info]- 3 · Dark Knight · $5,600
+> ![[BTD6 Super Monkey 0-0-3.png|100]]
 > *Dark blades increase knockback and pierce and deal extra damage to MOAB-class Bloons. Gains Darkshift ability to shift to a nearby location.*
 > E $4,760 · H $6,050 · I $6,720 · XP 6,500 · total $12,300
 >
@@ -1333,6 +1361,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Darkshift** restrict To Tower Radius yes · placement Zone Asset Radius 40 · tower Spawn Delay 0.25
 
 > [!info]- 4 · Dark Champion · $55,555
+> ![[BTD6 Super Monkey 0-0-4.png|100]]
 > *Champion's dark blades excel at puncturing and ruining all Bloon types. Darkshift ability extends mapwide.*
 > E $47,225 · H $60,000 · I $66,665 · XP 47,500 · total $67,855
 >
@@ -1342,7 +1371,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Emission: projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
 > - pierce +4 (4→8)
 > - damage +1 (1→2)
-> - ~~can't damage Lead, Frozen~~
+> - now pops all types
 > - Bonus damage (Moabs): +3 damage vs Moabs (was +2)
 > - new Bonus damage (Ceramic): +2 damage vs Ceramic
 > - Bonus damage (Camo): +2 damage vs Camo (was +1)
@@ -1361,7 +1390,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
 > >     - **Projectile** pierce 8
 > >       - **Travel** speed 250 · lasts 0.6s
-> >       - **Damage** damage 2
+> >       - **Damage** damage 2 · pops all types
 > >       - **Bonus damage (Moabs)** +3 damage vs Moabs
 > >       - **Knockback** moab Multiplier 0.3 · lasts 0.5s
 > >       - **Bonus damage (Ceramic)** +2 damage vs Ceramic
@@ -1371,6 +1400,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Darkshift** tower Spawn Delay 0.25
 
 > [!info]- 5 · Legend of the Night · $165,650
+> ![[BTD6 Super Monkey 0-0-5.png|100]]
 > *We turn to him, when all hope is lost...*
 > E $140,805 · H $178,900 · I $198,780 · XP 100,000 · total $233,505
 >
@@ -1392,7 +1422,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
 > >     - **Projectile** pierce 16
 > >       - **Travel** speed 250 · lasts 0.6s
-> >       - **Damage** damage 10
+> >       - **Damage** damage 10 · pops all types
 > >       - **Bonus damage (Moabs)** +25 damage vs Moabs
 > >       - **Knockback** moab Multiplier 0.3 · lasts 0.5s
 > >       - **Bonus damage (Ceramic)** +4 damage vs Ceramic
@@ -1447,7 +1477,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Attack (TechTerror): camo ✗ · attack Through Walls yes
 > - new Weapon: cooldown 99,999s
 > - new Projectile: pierce 2000
-> - new Damage: damage 10,400
+> - new Damage: damage 10,400 · pops all types
 > - new Lifetime: lasts 0.05s
 > - new DistributeToChildrenBloonModifier: bloon Tag Moabs · bloon Tags Moabs
 > - new CritMultiplier: damage 15,600 · lower 3 · upper 3
@@ -1471,7 +1501,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Attack (TechTerror): camo ✓ · attack Through Walls yes
 > - new Weapon: cooldown 99,999s
 > - new Projectile: pierce 2000
-> - new Damage: damage 10,400
+> - new Damage: damage 10,400 · pops all types
 > - new Lifetime: lasts 0.05s
 > - new DistributeToChildrenBloonModifier: bloon Tag Moabs · bloon Tags Moabs
 > - new Knockback: moab Multiplier 25 · lasts 0.2s

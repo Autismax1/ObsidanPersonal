@@ -47,6 +47,21 @@ paragon: ""
 ![[BTD6 Mortar Monkey.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | Own upgrades | Help from others |
+|---|---|---|---|
+| **Lead** | ✓ | — | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✗ | 0-0-2 Burny Stuff · 0-3-0 Heavy Shells · 4-0-0 The Big One | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | 0-0-1 Increased Accuracy | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
+**Helps other towers**
+- Camo: removes camo from bloons it hits (permanently) (0-0-3 Signal Flare)
+
 ## Stats by tier
 
 Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
@@ -77,6 +92,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 1**
 
 > [!info]- 1 · Bigger Blast · $300
+> ![[BTD6 Mortar Monkey 1-0-0.png|100]]
 > *Bigger shells deliver a bigger blast radius.*
 > E $255 · H $325 · I $360 · XP 180 · total $900
 >
@@ -97,6 +113,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **ChipMapBasedObject** chip Tag ChipCaveMonkey
 
 > [!info]- 2 · Bloon Buster · $500
+> ![[BTD6 Mortar Monkey 2-0-0.png|100]]
 > *Smash through 3 layers of Bloons at once!*
 > E $425 · H $540 · I $600 · XP 600 · total $1,400
 >
@@ -117,6 +134,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **ChipMapBasedObject** chip Tag ChipCaveMonkey
 
 > [!info]- 3 · Shell Shock · $825
+> ![[BTD6 Mortar Monkey 3-0-0.png|100]]
 > *Blast shockwave stuns Bloons at impact, pops bloons in a wider area, and increases Burny Stuff damage.*
 > E $700 · H $890 · I $990 · XP 2,500 · total $2,225
 >
@@ -170,6 +188,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **DamageInRingRadius** damage 1 · can't damage Black · inner Ring Radius 0.5
 
 > [!info]- 4 · The Big One · $7,000
+> ![[BTD6 Mortar Monkey 4-0-0.png|100]]
 > *Devastating explosions pop 10 layers. Increases Burny Stuff damage further.*
 > E $5,950 · H $7,560 · I $8,400 · XP 15,000 · total $9,225
 >
@@ -180,7 +199,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - Slow: lifespan +0.25 (0.5→0.75)
 > - Projectile (Shockwave): pierce +40 (45→85)
 > - DamageInRingRadius: damage +1 (1→2)
-> - ~~can't damage Black~~
+> - DamageInRingRadius: now pops all types
 > - new Bonus damage (Ceramic): +2 damage vs Ceramic
 > - loses FilterOutTag
 >
@@ -207,10 +226,11 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Splits into (Shockwave)** fraction 1
 > >         - **Projectile (Shockwave)** pierce 85
 > >           - **Lifetime** lasts 0.05s
-> >           - **DamageInRingRadius** damage 2 · inner Ring Radius 0.5
+> >           - **DamageInRingRadius** damage 2 · pops all types · inner Ring Radius 0.5
 > >           - **Bonus damage (Ceramic)** +2 damage vs Ceramic
 
 > [!info]- 5 · The Biggest One · $36,000
+> ![[BTD6 Mortar Monkey 5-0-0.png|100]]
 > *Blasts deeply through Bloons and layers over a huge area, plus powerful Burny Stuff damage.*
 > E $30,600 · H $38,880 · I $43,200 · XP 29,000 · total $45,225
 >
@@ -253,13 +273,14 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Splits into (Shockwave)** fraction 1
 > >         - **Projectile (Shockwave)** pierce 200
 > >           - **Lifetime** lasts 0.05s
-> >           - **DamageInRingRadius** damage 2 · inner Ring Radius 0.5
+> >           - **DamageInRingRadius** damage 2 · pops all types · inner Ring Radius 0.5
 > >           - **Bonus damage (Ceramic)** +20 damage vs Ceramic
 
 %% col-break:33,b:blue-soft,sb:1,bc:blue %%
 **Path 2**
 
 > [!info]- 1 · Faster Reload · $400
+> ![[BTD6 Mortar Monkey 0-1-0.png|100]]
 > *Increases the attack speed of the Mortar.*
 > E $340 · H $430 · I $480 · XP 150 · total $1,000
 >
@@ -280,6 +301,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **ChipMapBasedObject** chip Tag ChipCaveMonkey
 
 > [!info]- 2 · Rapid Reload · $500
+> ![[BTD6 Mortar Monkey 0-2-0.png|100]]
 > *Even faster reload.*
 > E $425 · H $540 · I $600 · XP 600 · total $1,500
 >
@@ -300,12 +322,13 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **ChipMapBasedObject** chip Tag ChipCaveMonkey
 
 > [!info]- 3 · Heavy Shells · $900
+> ![[BTD6 Mortar Monkey 0-3-0.png|100]]
 > *Heavy shells do extra damage to Ceramic, Lead, Fortified, MOABs, and stunned Bloons. Attacks faster and can also pop Black Bloons.*
 > E $765 · H $970 · I $1,080 · XP 2,300 · total $2,400
 >
 > **Changes**
 > - cooldown -25% (1.08→0.81s)
-> - ~~can't damage Black~~
+> - now pops all types
 > - new Bonus damage (Ceramic): +3 damage vs Ceramic · must Include All Tags yes
 > - new Bonus damage (Moabs): +1 damage vs Moabs
 > - new DamageModifierForBloonState: bloon State Stun · bloon States Stun · damage Multiplier 1 · damage Additive 2 · must Be Modified yes
@@ -321,7 +344,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Lifetime** lasts 0.5s
 > >       - **Splits into** fraction 1
 > >         - **Projectile (Explosion)** pierce 25
-> >           - **Damage** damage 2 · max damage ∞
+> >           - **Damage** damage 2 · max damage ∞ · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **Bonus damage (Ceramic)** +3 damage vs Ceramic · must Include All Tags yes
 > >           - **Bonus damage (Moabs)** +1 damage vs Moabs
@@ -331,6 +354,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Bonus damage (Fortified)** +1 damage vs Fortified
 
 > [!info]- 4 · Artillery Battery · $6,500
+> ![[BTD6 Mortar Monkey 0-4-0.png|100]]
 > *Bombardment Ability: Unleashes a rapid fire attack in a slightly wider area. Upgrades to 3 barrels for incredibly fast attacks.*
 > E $5,525 · H $7,020 · I $7,800 · XP 12,500 · total $8,900
 >
@@ -350,7 +374,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Lifetime** lasts 0.5s
 > >       - **Splits into** fraction 1
 > >         - **Projectile (Explosion)** pierce 25
-> >           - **Damage** damage 2 · max damage ∞
+> >           - **Damage** damage 2 · max damage ∞ · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **Bonus damage (Ceramic)** +3 damage vs Ceramic · must Include All Tags yes
 > >           - **Bonus damage (Moabs)** +1 damage vs Moabs
@@ -362,6 +386,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Attack speed boost** multiplier 0.25 · lasts 8s · projectile Radius Scale Bonus 0.15 · dont Remove Mutator On Destroy yes
 
 > [!info]- 5 · Pop and Awe · $38,000
+> ![[BTD6 Mortar Monkey 0-5-0.png|100]]
 > *Pop and Awe has permanent rapid attack speed. Pop and Awe Ability: rains explosions over the whole screen, damaging Bloons and stunning them periodically.*
 > E $32,300 · H $41,040 · I $45,600 · XP 32,000 · total $46,900
 >
@@ -374,7 +399,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Weapon: cooldown 99,999s
 > - new Projectile: pierce ∞
 > - new Slow: layers ∞ · lasts 1s
-> - new Damage: damage 20
+> - new Damage: damage 20 · pops all types
 > - new Lifetime: rounds ∞ · use Round Time yes · lasts 8s
 > - new ClearHitBloons: every 1
 > - new DamageModifierSupport: is Global yes
@@ -395,7 +420,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Lifetime** lasts 0.5s
 > >       - **Splits into** fraction 1
 > >         - **Projectile (Explosion)** pierce 25
-> >           - **Damage** damage 2 · max damage ∞
+> >           - **Damage** damage 2 · max damage ∞ · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **Bonus damage (Ceramic)** +3 damage vs Ceramic · must Include All Tags yes
 > >           - **Bonus damage (Moabs)** +1 damage vs Moabs
@@ -408,7 +433,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Weapon** cooldown 99,999s
 > >         - **Projectile** pierce ∞
 > >           - **Slow** layers ∞ · lasts 1s
-> >           - **Damage** damage 20
+> >           - **Damage** damage 20 · pops all types
 > >           - **Lifetime** rounds ∞ · use Round Time yes · lasts 8s
 > >           - **ClearHitBloons** every 1
 > > - **DamageModifierSupport** is Global yes
@@ -420,6 +445,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 3**
 
 > [!info]- 1 · Increased Accuracy · $200
+> ![[BTD6 Mortar Monkey 0-0-1.png|100]]
 > *Makes the shots more accurate, enough to hit Camo Bloons!*
 > E $170 · H $215 · I $240 · XP 140 · total $800
 >
@@ -441,6 +467,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **ChipMapBasedObject** chip Tag ChipCaveMonkey
 
 > [!info]- 2 · Burny Stuff · $400
+> ![[BTD6 Mortar Monkey 0-0-2.png|100]]
 > *Damaged Bloons are set ablaze momentarily with each hit.*
 > E $340 · H $430 · I $480 · XP 650 · total $1,200
 >
@@ -470,6 +497,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **ChipMapBasedObject** chip Tag ChipCaveMonkey
 
 > [!info]- 3 · Signal Flare · $1,100
+> ![[BTD6 Mortar Monkey 0-0-3.png|100]]
 > *Camo Bloons popped by flares lose their camouflage permanently.*
 > E $935 · H $1,190 · I $1,320 · XP 2,200 · total $2,300
 >
@@ -504,6 +532,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **ChipMapBasedObject** chip Tag ChipCaveMonkey
 
 > [!info]- 4 · Shattering Shells · $9,500
+> ![[BTD6 Mortar Monkey 0-0-4.png|100]]
 > *Shattering shells strip special Bloon properties off all but the biggest bloons. Burny stuff melts through 5 layers with each shot and burns MOAB-class Bloons for extra damage.*
 > E $8,075 · H $10,260 · I $11,400 · XP 12,000 · total $11,800
 >
@@ -520,7 +549,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Projectile (MoabBurn): pierce 25
 > - new FilterWithTag: moab Tag yes · tag Moabs · has Moab Tag yes
 > - new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes
-> - new Damage over time: damage 20 · every 1.25
+> - new Damage over time: damage 20 · pops all types · every 1.25
 >
 > > [!abstract]- Full stats 0-0-4
 > > - **Tower** range 30
@@ -552,27 +581,28 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **Projectile (MoabBurn)** pierce 25
 > >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >           - **Applies to bloon** layers ∞ · lasts 3.85s · apply Only If Damaged yes
-> >             - **Damage over time** damage 20 · every 1.25
+> >             - **Damage over time** damage 20 · pops all types · every 1.25
 > >           - **Lifetime** lasts 0.05s
 > >             - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 
 > [!info]- 5 · Blooncineration · $40,000
+> ![[BTD6 Mortar Monkey 0-0-5.png|100]]
 > *Superhot burny stuff that incinerates MOAB-Class Bloons with ease.*
 > E $34,000 · H $43,200 · I $48,000 · XP 35,000 · total $51,800
 >
 > **Changes**
 > - RemoveBloonModifiers: bloon Tag Exclude List Zomg, Bad
-> - ~~can't damage Black~~
+> - now pops all types
 > - new Splits into (NormalBurn): fraction 1
 > - new Projectile (NormalBurn): pierce 25
 > - new FilterOutTag: tag Moabs
 > - new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes
-> - new Damage over time: damage 5 · every 0.75
+> - new Damage over time: damage 5 · pops all types · every 0.75
 > - new Lifetime: lasts 0.05s
 > - new Splits into (MoabBurn): fraction 1
 > - new Projectile (MoabBurn): pierce 25
 > - new FilterWithTag: moab Tag yes · tag Moabs · has Moab Tag yes
-> - new Damage over time: damage 100 · every 0.75
+> - new Damage over time: damage 100 · pops all types · every 0.75
 > - new Splits into (WallOfFire): fraction 1
 > - new Projectile (WallOfFire): pierce 20
 > - new Lifetime: lasts 4.5s
@@ -606,7 +636,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes
 > >       - **Splits into** fraction 1
 > >         - **Projectile (Explosion)** pierce 25
-> >           - **Damage** damage 2 · max damage ∞
+> >           - **Damage** damage 2 · max damage ∞ · pops all types
 > >           - **Lifetime** lasts 0.05s
 > >           - **RemoveBloonModifiers** cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Zomg, Bad, Ddt
 > >           - **ChipMapBasedObject** chip Tag ChipCaveMonkey
@@ -614,14 +644,14 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **Projectile (NormalBurn)** pierce 25
 > >           - **FilterOutTag** tag Moabs
 > >           - **Applies to bloon** layers ∞ · lasts 3.85s · apply Only If Damaged yes
-> >             - **Damage over time** damage 5 · every 0.75
+> >             - **Damage over time** damage 5 · pops all types · every 0.75
 > >           - **Lifetime** lasts 0.05s
 > >             - **FilterOutTag** tag Moabs
 > >       - **Splits into (MoabBurn)** fraction 1
 > >         - **Projectile (MoabBurn)** pierce 25
 > >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >           - **Applies to bloon** layers ∞ · lasts 3.85s · apply Only If Damaged yes
-> >             - **Damage over time** damage 100 · every 0.75
+> >             - **Damage over time** damage 100 · pops all types · every 0.75
 > >           - **Lifetime** lasts 0.05s
 > >             - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >       - **Splits into (WallOfFire)** fraction 1
@@ -644,8 +674,8 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 | **1** Bigger Blast | cooldown -25% (2→1.5s) | cooldown -46% (2→1.08s) | camo ✓<br>RandomTargetSpread: spread −10 (18→8) | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes<br>new FilterOutTag (Filters): tag Ddt · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim<br>new FilterOutTag (Filters) #2: tag Black · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim<br>*… +2 more, see below* |
 | **2** Bloon Buster | cooldown -25% (2→1.5s) | cooldown -46% (2→1.08s) | camo ✓<br>RandomTargetSpread: spread −10 (18→8) | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes<br>new FilterOutTag (Filters): tag Ddt · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim<br>new FilterOutTag (Filters) #2: tag Black · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim<br>*… +2 more, see below* |
 | **3** Shell Shock | cooldown -25% (2→1.5s) | cooldown -46% (2→1.08s) | camo ✓<br>RandomTargetSpread: spread −10 (18→8) | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes<br>new FilterOutTag (Filters): tag Ddt · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim<br>new FilterOutTag (Filters) #2: tag Black · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim<br>*… +2 more, see below* |
-| **4** The Big One | cooldown -25% (2→1.5s) | cooldown -46% (2→1.08s) | camo ✓<br>RandomTargetSpread: spread −10 (18→8) | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes<br>new Damage over time: damage 12 · every 0.625 |
-| **5** The Biggest One | cooldown -25% (2→1.5s) | cooldown -46% (2→1.08s) | camo ✓<br>RandomTargetSpread: spread −10 (18→8) | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes<br>new Damage over time: damage 65 · every 0.625 |
+| **4** The Big One | cooldown -25% (2→1.5s) | cooldown -46% (2→1.08s) | camo ✓<br>RandomTargetSpread: spread −10 (18→8) | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes<br>new Damage over time: damage 12 · pops all types · every 0.625 |
+| **5** The Biggest One | cooldown -25% (2→1.5s) | cooldown -46% (2→1.08s) | camo ✓<br>RandomTargetSpread: spread −10 (18→8) | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes<br>new Damage over time: damage 65 · pops all types · every 0.625 |
 
 > [!abstract]- All changes of the long crosspaths · path 1
 > **1-0-2** vs 1-0-0
@@ -681,9 +711,9 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 |---|---|---|---|---|
 | **1** Faster Reload | Projectile (Explosion): pierce +20 (25→45) | Projectile (Explosion): pierce +20 (25→45)<br>damage +1 (2→3) | camo ✓<br>RandomTargetSpread: spread −10 (18→8) | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes<br>new FilterOutTag (Filters): tag Ddt · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim<br>new FilterOutTag (Filters) #2: tag Black · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim<br>*… +2 more, see below* |
 | **2** Rapid Reload | Projectile (Explosion): pierce +20 (25→45) | Projectile (Explosion): pierce +20 (25→45)<br>damage +1 (2→3) | camo ✓<br>RandomTargetSpread: spread −10 (18→8) | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes<br>new FilterOutTag (Filters): tag Ddt · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim<br>new FilterOutTag (Filters) #2: tag Black · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim<br>*… +2 more, see below* |
-| **3** Heavy Shells | Projectile (Explosion): pierce +20 (25→45) | Projectile (Explosion): pierce +20 (25→45)<br>damage +1 (2→3) | camo ✓<br>RandomTargetSpread: spread −10 (18→8) | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes<br>new Damage over time: damage 4 · every 1.25 |
-| **4** Artillery Battery | Projectile (Explosion): pierce +20 (25→45) | Projectile (Explosion): pierce +20 (25→45)<br>damage +1 (2→3) | camo ✓<br>RandomTargetSpread: spread −10 (18→8) | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes<br>new Damage over time: damage 6 · every 1.25 |
-| **5** Pop and Awe | Projectile (Explosion): pierce +20 (25→45)<br>loses RemoveMutatorOnUpgrade #2 | Projectile (Explosion): pierce +20 (25→45)<br>damage +1 (2→3)<br>loses RemoveMutatorOnUpgrade #2 | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>loses RemoveMutatorOnUpgrade #2 | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 7.6s · apply Only If Damaged yes<br>new Damage over time: damage 20 · every 1.25<br>new FilterOutTag (Filters): tag Ddt · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim<br>*… +4 more, see below* |
+| **3** Heavy Shells | Projectile (Explosion): pierce +20 (25→45) | Projectile (Explosion): pierce +20 (25→45)<br>damage +1 (2→3) | camo ✓<br>RandomTargetSpread: spread −10 (18→8) | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes<br>new Damage over time: damage 4 · pops all types · every 1.25 |
+| **4** Artillery Battery | Projectile (Explosion): pierce +20 (25→45) | Projectile (Explosion): pierce +20 (25→45)<br>damage +1 (2→3) | camo ✓<br>RandomTargetSpread: spread −10 (18→8) | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 3.85s · apply Only If Damaged yes<br>new Damage over time: damage 6 · pops all types · every 1.25 |
+| **5** Pop and Awe | Projectile (Explosion): pierce +20 (25→45)<br>loses RemoveMutatorOnUpgrade #2 | Projectile (Explosion): pierce +20 (25→45)<br>damage +1 (2→3)<br>loses RemoveMutatorOnUpgrade #2 | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>loses RemoveMutatorOnUpgrade #2 | camo ✓<br>RandomTargetSpread: spread −10 (18→8)<br>new Applies to bloon: layers ∞ · lasts 7.6s · apply Only If Damaged yes<br>new Damage over time: damage 20 · pops all types · every 1.25<br>new FilterOutTag (Filters): tag Ddt · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim<br>*… +4 more, see below* |
 
 > [!abstract]- All changes of the long crosspaths · path 2
 > **0-1-2** vs 0-1-0
@@ -708,7 +738,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - camo ✓
 > - RandomTargetSpread: spread −10 (18→8)
 > - new Applies to bloon: layers ∞ · lasts 7.6s · apply Only If Damaged yes
-> - new Damage over time: damage 20 · every 1.25
+> - new Damage over time: damage 20 · pops all types · every 1.25
 > - new FilterOutTag (Filters): tag Ddt · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim
 > - new FilterOutTag (Filters) #2: tag Black · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim
 > - new FilterOutTag (Filters) #3: tag Zebra · disable When Support Mutator IDs MibMutator, Striker:Level9BlackBuff, HitBlack, TakeAim

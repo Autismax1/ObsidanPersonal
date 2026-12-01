@@ -9,6 +9,7 @@ import sys
 import html
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from popping import PROPS, legal_combos, sources, pops, need, minimal, Helpers
 from render import Flattener, full_lines, diff_lines, delta_bits, fmt, flags, ROOT_LABEL  # noqa: E402
 
 FLAT, LOC_XML, OUT, VERSION = sys.argv[1:5]
@@ -159,8 +160,134 @@ def image_name(file):
     return f'BTD6 {file}.png'
 
 
+def card_picture(img):
+    """Embed a tier/level portrait if images.py exported one."""
+    return [f'![[{img}|100]]'] if os.path.exists(os.path.join(OUT, 'Images', img)) else []
+
+
 def stat_block(t):
     return full_lines(F.flatten(t))
+
+
+# ---------------------------------------------------------------- what can pop what
+POP = {}    # tower id -> {upgrade state: damage sources}
+HPOP = {}   # hero id -> [damage sources per level]
+HELP = []   # effects that let other towers pop something
+UPN = {}    # tower id -> {(path, tier): upgrade name}
+FILES = {}  # tower/hero id -> note name
+
+
+def all_sources(model, seen=()):
+    """Damage sources of a tower including the sub-towers it places (sentries, beasts, drones, totems)."""
+    fl = F.flatten(model)
+    out = list(sources(fl))
+    for f in fl.values():
+        sub = f.get('tower')
+        if sub and sub in TOWERS and sub not in seen and len(seen) < 4:
+            out += all_sources(TOWERS[sub], seen + (sub,))
+    return out
+
+
+def state_label(tid, s):
+    if not any(s):
+        return 'base'
+    p = max(range(3), key=lambda i: s[i])
+    return f'{"-".join(map(str, s))} {UPN[tid].get((p, s[p]), "")}'.strip()
+
+
+def precompute(shop, heroes):
+    H = Helpers(flat, TOWERS, name)
+    for tid in shop:
+        FILES[tid] = FILE_NAME.get(name(tid), name(tid))
+        UPN[tid] = {}
+        for p in range(3):
+            prev = TOWERS[tid]
+            for tier in range(1, 6):
+                tt = [0, 0, 0]
+                tt[p] = tier
+                t = tower_variant(tid, tuple(tt))
+                up = t and upgrade_into(prev, t)
+                if up:
+                    UPN[tid][(p, tier)] = LOC.get(up['_name'], up['_name'])
+                prev = t or prev
+        POP[tid] = {s: all_sources(m) for s in legal_combos() for m in [tower_variant(tid, s)] if m}
+        for (props, text), states in H.for_tower(tid, tower_variant).items():
+            HELP.append(dict(file=FILES[tid], props=props, text=text, sort=min(sum(x) for x in states),
+                             where=' · '.join(state_label(tid, x) for x in sorted(states, key=sum))))
+    for hid in heroes:
+        FILES[hid] = name(hid)
+        lv = [t for t, _ in hero_levels(hid)]
+        HPOP[hid] = [all_sources(t) for t in lv]
+        for (props, text), lvl in H.for_hero(lv).items():
+            HELP.append(dict(file=FILES[hid], props=props, text=text, sort=lvl, where=f'level {lvl}'))
+        for i in range(1, 21):  # Geraldo's shop items live outside the tower models
+            d = LOC.get(f'{hid} Level {i} Description', '')
+            if 'See Invisibility Potion' in d and 'New Item' in d:
+                HELP.append(dict(file=FILES[hid], props=('Camo',), sort=i, where=f'level {i}',
+                                 text='shop item See Invisibility Potion: one tower sees camo for a while'))
+    merge_help()
+
+
+def merge_help():
+    """One line per effect: the cheapest place it appears, later stronger versions noted."""
+    groups = {}
+    for h in sorted(HELP, key=lambda h: h['sort']):
+        key = (h['file'], h['props'], re.sub(r' \(\d+% chance\)| for [\d.]+s', '', h['text']))
+        if key in groups:
+            first = groups[key]
+            if h['text'] != first['text']:
+                first.setdefault('later', []).append(h['where'].split(' ')[0] if h['where'].startswith('level') is False else h['where'])
+        else:
+            groups[key] = h
+    HELP[:] = list(groups.values())
+    for h in HELP:
+        if h.get('later'):
+            h['where'] += f' (stronger at {", ".join(dict.fromkeys(h["later"]))})'
+
+
+def tower_pops(tid, props):
+    """'✓' if the base tower pops it, else the cheapest upgrade states, else None."""
+    bits, camo = need(props)
+    st = POP[tid]
+    if pops(st.get((0, 0, 0), []), bits, camo):
+        return '✓'
+    good = minimal(list(st), lambda x: pops(st[x], bits, camo))
+    return ' · '.join(state_label(tid, x) for x in sorted(good, key=sum)) or None
+
+
+def hero_pops(hid, props):
+    bits, camo = need(props)
+    return next((i for i, s in enumerate(HPOP[hid], 1) if pops(s, bits, camo)), None)
+
+
+def help_for(props):
+    return sorted((h for h in HELP if set(props) & set(h['props'])), key=lambda h: (h['file'], h['sort']))
+
+
+def help_line(h, props=None):
+    shown = [p for p in h['props'] if not props or p in props]
+    return f'- [[{h["file"]}]] {h["where"]}: {h["text"]}' + (f' (covers {", ".join(shown)})' if props is None or len(props) > 1 else '')
+
+
+def pop_section(kind, ident):
+    """Table of Lead/Black/White/Purple/Camo for a tower or hero note."""
+    L = ['## What it can pop', '',
+         'Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in '
+         '[[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.', '',
+         '| | Default | ' + ('Own upgrades' if kind == 'tower' else 'From level') + ' | Help from others |', '|---|---|---|---|']
+    for p in PROPS:
+        n = len(help_for([p]))
+        helpers = f'[[Damage and Immunities#Help with {p}\\|{n} effects]]'
+        if kind == 'tower':
+            r = tower_pops(ident, [p])
+            L.append(f'| **{p}** | {"✓" if r == "✓" else "✗"} | {"—" if r == "✓" else (r or "never on its own")} | {helpers} |')
+        else:
+            lvl = hero_pops(ident, [p])
+            L.append(f'| **{p}** | {"✓" if lvl == 1 else "✗"} | {"—" if lvl == 1 else (f"level {lvl}" if lvl else "never")} | {helpers} |')
+    mine = [h for h in HELP if h['file'] == FILES[ident]]
+    if mine:
+        L += ['', '**Helps other towers**'] + [f'- {", ".join(h["props"])}: {h["text"]} ({h["where"]})' for h in sorted(mine, key=lambda h: h['sort'])]
+    return L + ['']
 
 
 # ---------------------------------------------------------------- towers
@@ -240,6 +367,7 @@ def tower_note(tid):
                 f'{fmt(m.get("cooldown", "—"))} | {fmt(m.get("range", "—"))} | {"✓" if m.get("camo") else "✗"} | '
                 f'{", ".join(m.get("cant_damage", [])) or "—"} |')
 
+    L += pop_section('tower', tid)
     # 1. one table with the headline stats of every tier
     L += ['## Stats by tier', '',
           'Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. '
@@ -264,7 +392,7 @@ def tower_note(tid):
         for tier, t, up, dl, fl, total in tiers:
             tt = [0, 0, 0]
             tt[p] = tier
-            body = []
+            body = card_picture(f'BTD6 {FILES[tid]} {code(tt)}.png')
             ud = LOC.get(f'{up["_name"]} Description', '') if up else ''
             if ud:
                 body.append(f'*{ud}*')
@@ -304,11 +432,13 @@ def tower_note(tid):
         if more:
             L += [f'> [!abstract]- All changes of the long crosspaths · path {p + 1}'] + quote(more[:-1]) + ['']
     if para:
-        L += ['## Paragon', '', f'**{para_name}**' + (f' · {cost_line(para_up["cost"])}' if para_up else '')]
+        L += ['## Paragon', '', '%% col-start %%', '%% col-break:78 %%', f'**{para_name}**' + (f' · {cost_line(para_up["cost"])}' if para_up else '')]
         pd = LOC.get(f'{para_up["_name"]} Description', '') if para_up else ''
         if pd:
             L += [f'*{pd}*']
-        L += ['Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.', '',
+        L += ['Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.']
+        pic = f'BTD6 {FILES[tid]} Paragon.png'
+        L += (['%% col-break:22 %%', f'![[{pic}|180]]'] if os.path.exists(os.path.join(OUT, 'Images', pic)) else []) + ['%% col-end %%', '',
               '> [!abstract]- Full stats (degree 1)'] + quote(stat_block(para))
     fname = FILE_NAME.get(disp, disp)
     write(f'Towers/{safe(fname)}.md', '\n'.join(add_picture(L, fname)))
@@ -337,6 +467,7 @@ def hero_note(hid):
     L += [f'> **Cost** {cost_line(t0["cost"])} · **XP to level 20** {total_xp:,} (×{fmt(scale)} of Quincy, [[Costs and XP#Hero XP|hero XP]])',
           f'> **Placed on** {", ".join(placement(t0))} · **Range** {fmt(ms.get("range"))} · **Damage** {fmt(ms.get("damage", "—"))} · '
           f'**Pierce** {fmt(ms.get("pierce", "—"))} · **Cooldown** {fmt(ms.get("cooldown", "—"))}s · **Camo** {"✓" if ms.get("camo") else "✗"}', '',
+          ] + pop_section('hero', hid) + [
           '## Stats by level', '',
           'Main attack only; open a level card below for everything. XP is the total from level 1, before Monkey Knowledge. '
           'Terms: [[Reading Stat Blocks]].', '',
@@ -356,7 +487,7 @@ def hero_note(hid):
         L += ['%% col-break:33,b:blue-soft,sb:1,bc:blue %%']
         for i in g:
             fl = flats[i - 1]
-            body = [f'*{LOC.get(f"{hid} Level {i} Description", "")}*', f'XP for this level {levels[i - 1][1]:,} · total {totals[i - 1]:,}', '']
+            body = card_picture(f'BTD6 {disp} L{i}.png') + [f'*{LOC.get(f"{hid} Level {i} Description", "")}*', f'XP for this level {levels[i - 1][1]:,} · total {totals[i - 1]:,}', '']
             if i > 1:
                 body += ['**Changes**'] + ([f'- {b}' for b in delta_bits(flats[i - 2], fl)] or ['- none in the model']) + ['']
             body += [f'> [!abstract]- Full stats level {i}'] + quote(full_lines(fl))
@@ -430,6 +561,31 @@ def speed_text(s):
     return f'{fmt(s)} ({fmt(s / 25)}× red)'
 
 
+def who_pops(props):
+    """Section for a bloon note: which towers/heroes can pop a bloon with these properties, and who helps."""
+    if not props:
+        return ['', '## Who can pop it', '', 'Every damage type can. Its **camo** variants need camo detection: '
+                'see [[Damage and Immunities#Help with Camo]] and the Camo column in [[Damage and Immunities#Who pops what]].']
+    L = ['', '## Who can pop it', '',
+         f'Needs **{" + ".join(props)}** in one damage source' + (' that can target camo' if 'Camo' in props else '')
+         + '. Cheapest own upgrades per tower; [[Damage and Immunities]] explains the types.', '',
+         '%% col-start %%', '%% col-break:50,b:green-soft,sb:1,bc:green %%', '| Tower | Pops it |', '|---|---|']
+    never = []
+    for tid in POP:
+        x = tower_pops(tid, props)
+        if x:
+            L.append(f'| [[{FILES[tid]}]] | {"base tower" if x == "✓" else x} |')
+        else:
+            never.append(f'[[{FILES[tid]}]]')
+    L += ['', '**Heroes** ' + ' · '.join(f'[[{FILES[h]}]] {"✓" if lv == 1 else f"lvl {lv}"}'
+                                        for h in HPOP for lv in [hero_pops(h, props)] if lv)]
+    if never:
+        L += ['', '**Never on their own** ' + ' · '.join(never)]
+    L += ['%% col-break:50,b:yellow-soft,sb:1,bc:yellow %%', '**Help from other towers**', '']
+    L += [help_line(h, props) for h in help_for(props)] or ['- none']
+    return L + ['%% col-end %%']
+
+
 def bloon_note(base):
     vs = [b for b in BLOONS.values() if b.get('baseId') == base and b.get('legendsType', -1) == -1]
     vs.sort(key=lambda b: (len(b['_name']), b['_name']))
@@ -459,6 +615,9 @@ def bloon_note(base):
         notes.append(f'- **Fortified** health {b0.get("maxHealth")} → {f.get("maxHealth")}.')
     if any(b.get('isCamo') for b in vs):
         notes.append('- **Camo** only towers with camo detection can target it.')
+    spawned = {c for b in BLOONS.values() for c in children(b)}
+    always_camo = b0.get('isCamo') or (base not in spawned and base + 'Camo' in spawned)  # DDTs only ever spawn as camo
+    L += who_pops(imm + (['Camo'] if always_camo else []))
     ROOT_LABEL[0] = 'Bloon'
     L += ['', '%% col-start %%', '%% col-break:50,b:red-soft,sb:1,bc:red %%',
           '> [!info]- Variant properties'] + quote(notes or ['- no variants'])
@@ -582,18 +741,40 @@ def index_notes(trows, hrows, brows, boss_rows):
          '> Every damage source lists bloon properties it **can\'t damage**. Every bloon has properties. '
          'If they overlap, that hit does not damage the bloon. '
          'Upgrades often remove a property from the list, e.g. Juggernaut can then pop Lead.', '',
-         '| Property | Bloons that have it | Base towers that can\'t damage it |', '|---|---|---|']
+         '| Property | Bloons that have it |', '|---|---|']
     for flag in ['Lead', 'Black', 'White', 'Purple', 'Frozen']:
         bl = [link(r).replace('|', '\\|') for r in brows if flag in r['immune_to']]
         if flag == 'Frozen':
             bl = ['any bloon frozen by an ice attack']
-        tw = [link(r).replace('|', '\\|') for r in trows if flag in r.get('cant_damage', [])]
-        L.append(f'| **{flag}** | {", ".join(bl) or "—"} | {", ".join(tw) or "—"} |')
+        L.append(f'| **{flag}** | {", ".join(bl) or "—"} |')
     L += ['', 'Black bloons are immune to explosions, White to cold, Purple to energy, fire and plasma, Lead to sharp. '
           'The game stores only the property flags above; names like "Sharp" are the community labels for common combinations '
           '(Sharp = can\'t damage Lead and Frozen).', '',
           '**Camo** is not a damage property: a tower needs camo detection to target camo bloons at all '
-          '(shown as `camo ✓/✗` on each attack). **Fortified** raises a bloon\'s health (see each bloon note).']
+          '(shown as `camo ✓/✗` on each attack). **Fortified** raises a bloon\'s health (see each bloon note).', '',
+          '## Who pops what', '',
+          '✓ = the base tower can. Otherwise the cheapest upgrade states that can (any damage source of the tower, abilities included); '
+          '✗ = never on its own, needs help from below.', '',
+          '| Tower | ' + ' | '.join(PROPS) + ' |', '|---|' + '---|' * len(PROPS)]
+    for r in trows:
+        cells = []
+        for p in PROPS:
+            x = tower_pops(r['id'], [p])
+            cells.append('✓' if x == '✓' else (', '.join(re.findall(r'\d-\d-\d', x)) if x else '✗'))
+        L.append(f'| {link(r).replace("|", "\\|")} | ' + ' | '.join(cells) + ' |')
+    L += ['', '| Hero | ' + ' | '.join(PROPS) + ' |', '|---|' + '---|' * len(PROPS)]
+    for r in hrows:
+        cells = []
+        for p in PROPS:
+            lv = hero_pops(r['id'], [p])
+            cells.append('✓' if lv == 1 else (f'lvl {lv}' if lv else '✗'))
+        L.append(f'| {link(r)} | ' + ' | '.join(cells) + ' |')
+    L += ['', 'Bloons with two properties (Zebra: Black + White, DDT: Lead + Black + camo) need one damage source that covers both; '
+          'their notes list exactly who can.', '']
+    for p in PROPS:
+        L += [f'## Help with {p}', '', f'Effects from other towers and heroes that let towers pop **{p}** bloons'
+              + (' (see camo bloons)' if p == 'Camo' else '') + '. Cheapest upgrade state or hero level first.', '']
+        L += [help_line(h, [p]) for h in help_for([p])] + ['']
     write('Reference/Damage and Immunities.md', '\n'.join(L))
 
     L = ['---', 'tags:', '  - btd6/reference', '---', '# Costs and XP', '',
@@ -619,6 +800,7 @@ if __name__ == '__main__':
     skipped = [t for t in shop + heroes if f'{t} Description' not in LOC]
     shop = [t for t in shop if t not in skipped]
     heroes = [h for h in heroes if h not in skipped]
+    precompute(shop, heroes)
     trows = [tower_note(t) for t in shop]
     hrows = [hero_note(h) for h in heroes]
     brows = [bloon_note(b) for b in BASE_BLOONS if b in BLOONS]

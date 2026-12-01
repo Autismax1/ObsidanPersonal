@@ -48,6 +48,21 @@ paragon: "Magus Perfectus"
 ![[BTD6 Wizard Monkey.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | Own upgrades | Help from others |
+|---|---|---|---|
+| **Lead** | ✗ | 0-1-0 Fireball · 0-0-4 Necromancer: Unpopped Army · 4-0-0 Arcane Spike | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✗ | 0-1-0 Fireball · 0-0-4 Necromancer: Unpopped Army | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | 0-0-2 Monkey Sense | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
+**Helps other towers**
+- Camo: removes camo from bloons it hits (permanently) (0-0-3 Shimmer · 5-0-0 Archmage)
+
 ## Stats by tier
 
 Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
@@ -79,6 +94,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 1**
 
 > [!info]- 1 · Guided Magic · $175
+> ![[BTD6 Wizard Monkey 1-0-0.png|100]]
 > *Magic shots last longer and seek out the Bloons, even behind cover.*
 > E $150 · H $190 · I $210 · XP 110 · total $425
 >
@@ -97,6 +113,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Seeking** distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
 
 > [!info]- 2 · Arcane Blast · $450
+> ![[BTD6 Wizard Monkey 2-0-0.png|100]]
 > *Bigger, more powerful magic blasts pop through 2 layers of Bloon.*
 > E $385 · H $485 · I $540 · XP 600 · total $875
 >
@@ -113,6 +130,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Seeking** distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
 
 > [!info]- 3 · Arcane Mastery · $1,450
+> ![[BTD6 Wizard Monkey 3-0-0.png|100]]
 > *Faster attacks with increased range, damage, and popping power.*
 > E $1,235 · H $1,565 · I $1,740 · XP 2,300 · total $2,325
 >
@@ -133,6 +151,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Seeking** distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
 
 > [!info]- 4 · Arcane Spike · $10,000
+> ![[BTD6 Wizard Monkey 4-0-0.png|100]]
 > *Faster firing magic does huge damage to most Bloon types, especially to MOABs.*
 > E $8,500 · H $10,800 · I $12,000 · XP 11,000 · total $12,325
 >
@@ -153,6 +172,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Bonus damage (Moabs)** +10 damage vs Moabs
 
 > [!info]- 5 · Archmage · $32,000
+> ![[BTD6 Wizard Monkey 5-0-0.png|100]]
 > *A true master of magical wizardry. Attacks faster and does more damage to MOAB-class Bloons.*
 > E $27,200 · H $34,560 · I $38,400 · XP 35,000 · total $44,325
 >
@@ -202,6 +222,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 2**
 
 > [!info]- 1 · Fireball · $300
+> ![[BTD6 Wizard Monkey 0-1-0.png|100]]
 > *Every few seconds casts an explosive fireball spell.*
 > E $255 · H $325 · I $360 · XP 130 · total $550
 >
@@ -232,6 +253,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Lifetime** lasts 0.1s
 
 > [!info]- 2 · Wall of Fire · $800
+> ![[BTD6 Wizard Monkey 0-2-0.png|100]]
 > *Creates a super hot wall of fire across the track to roast the Bloons as they pass.*
 > E $680 · H $865 · I $960 · XP 700 · total $1,350
 >
@@ -270,6 +292,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **TargetTrackOrDefault** use Tower Range yes · force Target Track yes · use Closest Track yes · max Track Offset 4
 
 > [!info]- 3 · Dragon's Breath · $3,300
+> ![[BTD6 Wizard Monkey 0-3-0.png|100]]
 > *Spews endless flames at nearby Bloons and enhances Fireball and Wall of Fire.*
 > E $2,805 · H $3,565 · I $3,960 · XP 2,600 · total $4,650
 >
@@ -321,6 +344,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **Damage over time** damage 1 · can't damage Purple · every 1.5 · is Fire Based yes
 
 > [!info]- 4 · Summon Phoenix · $6,000
+> ![[BTD6 Wizard Monkey 0-4-0.png|100]]
 > *Summon Phoenix ability: Powerful phoenix wreaks Bloon havoc for 20 seconds.*
 > E $5,100 · H $6,480 · I $7,200 · XP 13,000 · total $10,650
 >
@@ -368,6 +392,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **Tower (Phoenix)** tower Phoenix
 
 > [!info]- 5 · Wizard Lord Phoenix · $50,000
+> ![[BTD6 Wizard Monkey 0-5-0.png|100]]
 > *Wizard Lord becomes a master of the flame, turning into a super powerful Lava Phoenix for a short time.*
 > E $42,500 · H $54,000 · I $60,000 · XP 35,000 · total $60,650
 >
@@ -432,6 +457,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 3**
 
 > [!info]- 1 · Intense Magic · $300
+> ![[BTD6 Wizard Monkey 0-0-1.png|100]]
 > *More powerful magic shots move faster and can pop more Bloons.*
 > E $255 · H $325 · I $360 · XP 140 · total $550
 >
@@ -448,6 +474,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 400 · lasts 0.4s
 
 > [!info]- 2 · Monkey Sense · $300
+> ![[BTD6 Wizard Monkey 0-0-2.png|100]]
 > *Increases range slightly and allows the Wizard to hit Camo Bloons.*
 > E $255 · H $325 · I $360 · XP 500 · total $850
 >
@@ -466,6 +493,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 400 · lasts 0.4s
 
 > [!info]- 3 · Shimmer · $1,500
+> ![[BTD6 Wizard Monkey 0-0-3.png|100]]
 > *Gains a dark magic attack that periodically reveals location of all nearby Camo Bloons permanently.*
 > E $1,275 · H $1,620 · I $1,800 · XP 2,200 · total $2,350
 >
@@ -492,6 +520,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Lifetime** lasts 0.05s
 
 > [!info]- 4 · Necromancer: Unpopped Army · $2,800
+> ![[BTD6 Wizard Monkey 0-0-4.png|100]]
 > *Reanimate recently popped enemies as servants that can destroy Bloons of any type.*
 > E $2,380 · H $3,025 · I $3,360 · XP 10,000 · total $5,150
 >
@@ -505,7 +534,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Weapon: cooldown 1.5s
 > - new NecromancerEmission: min Bloons Spawned Per Wave 1 · max Bloons Spawned Per Wave 5 · max Rbe Spawned Per Second 50 · max Path Random Range 50 · max Pierce Per Bloon 10 · max Path Offset 5 · max Rbe Stored 500 · rate Stack Max 5 · rate Rbe Per Stack 100 · damage Stack Max 10 · damage Rbe Per Stack 200 · rounds Before Decay 2
 > - new Projectile: pierce 1
-> - new Damage: damage 2
+> - new Damage: damage 2 · pops all types
 > - new TravelAlongPath: reverse yes · disable Rotate With Path Direction yes · speed 25 · lasts 7s
 >
 > > [!abstract]- Full stats 0-0-4
@@ -530,10 +559,11 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Weapon** cooldown 1.5s
 > >     - **NecromancerEmission** min Bloons Spawned Per Wave 1 · max Bloons Spawned Per Wave 5 · max Rbe Spawned Per Second 50 · max Path Random Range 50 · max Pierce Per Bloon 10 · max Path Offset 5 · max Rbe Stored 500 · rate Stack Max 5 · rate Rbe Per Stack 100 · damage Stack Max 10 · damage Rbe Per Stack 200 · rounds Before Decay 2
 > >     - **Projectile** pierce 1
-> >       - **Damage** damage 2
+> >       - **Damage** damage 2 · pops all types
 > >       - **TravelAlongPath** reverse yes · disable Rotate With Path Direction yes · speed 25 · lasts 7s
 
 > [!info]- 5 · Prince of Darkness · $26,500
+> ![[BTD6 Wizard Monkey 0-0-5.png|100]]
 > *Reanimate even more powerful Bloon servants to obliterate the enemy and enhances all other Necromancers.*
 > E $22,525 · H $28,620 · I $31,800 · XP 30,000 · total $31,650
 >
@@ -550,10 +580,10 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Weapon (Weapon Ghost Moab ): cooldown 3s
 > - new PrinceOfDarknessEmission: max Path Random Range 50 · min Pierce Per Bloon 40 · max Path Offset 7
 > - new Projectile (ProjectileBfb): pierce 50
-> - new Damage: damage 100
+> - new Damage: damage 100 · pops all types
 > - new TravelAlongPath: reverse yes · speed 15 · lasts 10s
 > - new Projectile (ProjectileMoab): pierce 20
-> - new Damage: damage 40
+> - new Damage: damage 40 · pops all types
 > - new TravelAlongPath: reverse yes · speed 15 · lasts 15s
 > - new NecroEmissionFilter: is Price Of Dakrness Emission yes
 >
@@ -580,15 +610,15 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Weapon** cooldown 1.5s
 > >     - **NecromancerEmission** min Bloons Spawned Per Wave 1 · max Bloons Spawned Per Wave 5 · max Rbe Spawned Per Second 200 · max Path Random Range 50 · max Pierce Per Bloon 10 · max Path Offset 5 · max Rbe Stored 3000 · rate Stack Max 5 · rate Rbe Per Stack 100 · damage Stack Max 10 · damage Rbe Per Stack 300 · rounds Before Decay 3
 > >     - **Projectile** pierce 1
-> >       - **Damage** damage 2
+> >       - **Damage** damage 2 · pops all types
 > >       - **TravelAlongPath** reverse yes · disable Rotate With Path Direction yes · speed 25 · lasts 7s
 > >   - **Weapon (Weapon Ghost Moab )** cooldown 3s
 > >     - **PrinceOfDarknessEmission** max Path Random Range 50 · min Pierce Per Bloon 40 · max Path Offset 7
 > >       - **Projectile (ProjectileBfb)** pierce 50
-> >         - **Damage** damage 100
+> >         - **Damage** damage 100 · pops all types
 > >         - **TravelAlongPath** reverse yes · speed 15 · lasts 10s
 > >     - **Projectile (ProjectileMoab)** pierce 20
-> >       - **Damage** damage 40
+> >       - **Damage** damage 40 · pops all types
 > >       - **TravelAlongPath** reverse yes · speed 15 · lasts 15s
 > >     - **NecroEmissionFilter** is Price Of Dakrness Emission yes
 
@@ -1106,10 +1136,10 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >     - **Projectile** pierce 25
 >       - **SpawnZombieOnBloonDestroyed** graveyard Mana Cost 250
 >         - **Projectile (ZombieBloonProjectile)** pierce 50
->           - **Damage** damage 150
+>           - **Damage** damage 150 · pops all types
 >           - **Bonus damage (Boss)** +150 damage vs Boss · apply Over Max Damage yes
 >           - **TravelAlongPath** reverse yes · disable Rotate With Path Direction yes · speed 25 · lasts 16s
->       - **Damage** damage 100
+>       - **Damage** damage 100 · pops all types
 >       - **Travel** speed 200 · lasts 1.4s
 >       - **Seeking** distance 80 · track New Targets yes · max Seek Angle 360 · turn Rate 360
 >       - **Bonus damage (Moabs)** +300 damage vs Moabs
@@ -1119,7 +1149,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >   - **Weapon** cooldown 0.05s · custom Start Cooldown -1
 >     - **LineProjectileEmission** use Target As End Point yes · display Length 86.83 · effect At End Rate 0.07 · dont Use Tower Position yes
 >     - **Projectile** pierce 1
->       - **Damage** damage 100
+>       - **Damage** damage 100 · pops all types
 >       - **Lifetime** lasts 0.05s
 >     - **WeaponRateMin** min 0.05
 >     - **MagusPerfectusGraveyard** graveyard Mana Change 250
@@ -1127,7 +1157,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >   - **Weapon** cooldown 0.1s
 >     - **ParallelEmission** spread Length 5 · count 2 · offset Start -2.5
 >     - **Projectile** pierce 100
->       - **Damage** damage 500
+>       - **Damage** damage 500 · pops all types
 >       - **Travel** speed 200 · lasts 1.4s
 >       - **Bonus damage (Boss)** +800 damage vs Boss
 > - **Attack (Attack Walls of Fire)** camo ✓ · attack Through Walls yes
@@ -1137,7 +1167,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >       - **On pierce used up** pierce Interval 1 · count 5 · minimum Time Difference In Frames 6 · destroy Projectile yes
 >         - **Projectile (GroundProjectile)** pierce 60
 >           - **Lifetime** lasts 9s
->           - **Damage** damage 25
+>           - **Damage** damage 25 · pops all types
 >           - **RefreshPierce** every 0.1
 >           - **ClearHitBloons** every 0.1
 > - **TowerCreateParagonTower** is Air Based Tower yes
@@ -1160,22 +1190,22 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >         - **Damage over time** damage 3500 · can't damage Purple · every 0.5 · is Fire Based yes
 >       - **Lifetime** lasts 0.1s
 >     - **Projectile (ZombieZOMGProjectile)** pierce 200
->       - **Damage** damage 8000
+>       - **Damage** damage 8000 · pops all types
 >       - **Bonus damage (Boss)** +8000 damage vs Boss · apply Over Max Damage yes
 >       - **TravelAlongPath** reverse yes · speed 25 · lasts 10s
 >         - **Projectile (ZombieBFBProjectile)** pierce 50
->           - **Damage** damage 1400
+>           - **Damage** damage 1400 · pops all types
 >           - **TravelAlongPath** reverse yes · speed 25 · lasts 7s
 >           - **Lifetime** rounds ∞ · lasts ∞s
 >         - **EmissionAtClosestPathSegment** count 4 · spacing 6.675
 >       - **Splits into** fraction 1 · pass On Collided With yes
 >         - **Projectile (ZombieBFBProjectile)** pierce 50
->           - **Damage** damage 1400
+>           - **Damage** damage 1400 · pops all types
 >           - **TravelAlongPath** reverse yes · speed 25 · lasts 7s
 >           - **Lifetime** rounds ∞ · lasts ∞s
 >         - **EmissionAtClosestPathSegment** count 4 · spacing 6.675
 >       - **Lifetime** rounds ∞ · lasts ∞s
 >     - **Projectile (ZombieBFBProjectile)** pierce 50
->       - **Damage** damage 1400
+>       - **Damage** damage 1400 · pops all types
 >       - **TravelAlongPath** reverse yes · speed 25 · lasts 7s
 >       - **Lifetime** rounds ∞ · lasts ∞s

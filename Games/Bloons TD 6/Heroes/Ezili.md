@@ -26,6 +26,23 @@ role: "Voodoo Monkey"
 ![[BTD6 Ezili.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | From level | Help from others |
+|---|---|---|---|
+| **Lead** | ✓ | — | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✗ | never | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✓ | — | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
+**Helps other towers**
+- Purple: bloons it affects lose Purple immunity, so any tower can pop them (level 3)
+- Camo: towers in its range see camo (level 7)
+- Camo: removes camo from bloons it hits (permanently) (level 9)
+
 ## Stats by level
 
 Main attack only; open a level card below for everything. XP is the total from level 1, before Monkey Knowledge. Terms: [[Reading Stat Blocks]].
@@ -99,6 +116,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **Bonus damage (Moabs)** must Include All Tags yes
 
 > [!info]- Level 3 · 913 XP
+> ![[BTD6 Ezili L3.png|100]]
 > *Heartstopper: allows Purple popping and prevents any regrow from happening for 10 seconds.*
 > XP for this level 656 · total 913
 >
@@ -245,6 +263,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >             - **IgnoreDmgImmunity** remove Bloon Properties 72 · chance 1
 
 > [!info]- Level 7 · 17,045 XP
+> ![[BTD6 Ezili L7.png|100]]
 > *Sacrificial Totem: A totem that gives Camo detection, extra pierce, attack range, attack speed, and projectile speed to nearby Monkeys, especially Wizard Monkeys. Drains 10 lives.*
 > XP for this level 7,382 · total 17,045
 >
@@ -386,6 +405,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **TargetTrack** max Offset 5
 
 > [!info]- Level 10 · 61,677 XP
+> ![[BTD6 Ezili L10.png|100]]
 > *MOAB Hex: places a curse on a MOAB-Class Bloon, it takes damage every second until annihilated.*
 > XP for this level 19,409 · total 61,677
 >
@@ -759,6 +779,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 
 > [!info]- Level 16 · 199,291 XP
+> ![[BTD6 Ezili L16.png|100]]
 > *Sacrificial Totem lasts longer and costs only 1 life to use. Main attack removes Camo from DDTs.*
 > XP for this level 25,394 · total 199,291
 >
@@ -1005,6 +1026,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 
 > [!info]- Level 20 · 304,329 XP
+> ![[BTD6 Ezili L20.png|100]]
 > *MOAB Hex works faster and can destroy BAD Bloons.*
 > XP for this level 24,624 · total 304,329
 >

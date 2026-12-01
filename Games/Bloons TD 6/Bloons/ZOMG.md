@@ -37,6 +37,10 @@ leak_lives: 16656
 | normal | 4000 | 16,656 | 4.5 | 4× [[BFB]] | 16,656 |
 | Fortified | 8000 | 27,296 | 4.5 | 4× [[BFB]] | 27,296 |
 
+## Who can pop it
+
+Every damage type can. Its **camo** variants need camo detection: see [[Damage and Immunities#Help with Camo]] and the Camo column in [[Damage and Immunities#Who pops what]].
+
 %% col-start %%
 %% col-break:50,b:red-soft,sb:1,bc:red %%
 > [!info]- Variant properties

@@ -48,6 +48,18 @@ paragon: "Navarch of the Seas"
 ![[BTD6 Monkey Buccaneer.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | Own upgrades | Help from others |
+|---|---|---|---|
+| **Lead** | ✗ | 0-2-0 Hot Shot · 4-0-0 Aircraft Carrier | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | 0-0-2 Crow's Nest · 4-0-0 Aircraft Carrier | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
 ## Stats by tier
 
 Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
@@ -79,6 +91,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 1**
 
 > [!info]- 1 · Faster Shooting · $275
+> ![[BTD6 Monkey Buccaneer 1-0-0.png|100]]
 > *All weapons on board shoot faster.*
 > E $235 · H $295 · I $330 · XP 150 · total $675
 >
@@ -104,6 +117,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterTargetAngleFilter** field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 41
 
 > [!info]- 2 · Double Shot · $425
+> ![[BTD6 Monkey Buccaneer 2-0-0.png|100]]
 > *Increases ship weapons fired.*
 > E $360 · H $460 · I $510 · XP 700 · total $1,100
 >
@@ -133,6 +147,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterTargetAngleFilter** field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 41
 
 > [!info]- 3 · Destroyer · $3,350
+> ![[BTD6 Monkey Buccaneer 3-0-0.png|100]]
 > *Attacks super duper fast!*
 > E $2,850 · H $3,620 · I $4,020 · XP 3,000 · total $4,450
 >
@@ -160,6 +175,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterTargetAngleFilter** field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 6
 
 > [!info]- 4 · Aircraft Carrier · $8,000
+> ![[BTD6 Monkey Buccaneer 4-0-0.png|100]]
 > *Launches waves of fighter planes that strafe their targets and fire missiles at MOAB class Bloons.*
 > E $6,800 · H $8,640 · I $9,600 · XP 12,500 · total $12,450
 >
@@ -197,6 +213,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **SubTowerFilter** base Sub Tower Id BuccaneerPlane · base Sub Tower Ids BuccaneerPlane · max Number Of Sub Towers 3
 
 > [!info]- 5 · Carrier Flagship · $26,000
+> ![[BTD6 Monkey Buccaneer 5-0-0.png|100]]
 > *Does extra damage. Can place other Monkeys on the upper decks of the ship and increases attack speed of all water based Monkeys and Monkey Aces.*
 > E $22,100 · H $28,080 · I $31,200 · XP 37,000 · total $38,450
 >
@@ -237,6 +254,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 2**
 
 > [!info]- 1 · Grape Shot · $550
+> ![[BTD6 Monkey Buccaneer 0-1-0.png|100]]
 > *Adds a spray of 5 sharpened grapes to the ship.*
 > E $470 · H $595 · I $660 · XP 200 · total $950
 >
@@ -286,6 +304,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterTargetAngleFilter** field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 77
 
 > [!info]- 2 · Hot Shot · $500
+> ![[BTD6 Monkey Buccaneer 0-2-0.png|100]]
 > *Burning hot grape shot can pop Lead Bloons and set Bloons on fire.*
 > E $425 · H $540 · I $600 · XP 650 · total $1,450
 >
@@ -331,6 +350,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterTargetAngleFilter** field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 77
 
 > [!info]- 3 · Cannon Ship · $900
+> ![[BTD6 Monkey Buccaneer 0-3-0.png|100]]
 > *Adds a powerful cannon that shoots out powerful bombs.*
 > E $765 · H $970 · I $1,080 · XP 2,700 · total $2,350
 >
@@ -418,6 +438,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FireWhenAlternateWeaponIsReady** weapon Id 3
 
 > [!info]- 4 · Monkey Pirates · $3,900
+> ![[BTD6 Monkey Buccaneer 0-4-0.png|100]]
 > *Adds 2 cannons to the ship and attacks do more damage. MOAB Takedown Ability: harpoons a MOAB class Bloon and brings it down.*
 > E $3,315 · H $4,210 · I $4,680 · XP 13,000 · total $6,250
 >
@@ -539,6 +560,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **FilterWithTags** inclusive yes
 
 > [!info]- 5 · Pirate Lord · $29,000
+> ![[BTD6 Monkey Buccaneer 0-5-0.png|100]]
 > *Greatly improved power and can shoot many grappling hooks at once, plundering extra cash from each MOAB-class Bloon taken down.*
 > E $24,650 · H $31,320 · I $34,800 · XP 35,000 · total $35,250
 >
@@ -649,6 +671,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 3**
 
 > [!info]- 1 · Long Range · $200
+> ![[BTD6 Monkey Buccaneer 0-0-1.png|100]]
 > *Much longer range, and projectiles fly faster and pierce more.*
 > E $170 · H $215 · I $240 · XP 150 · total $600
 >
@@ -675,6 +698,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterTargetAngleFilter** field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 56
 
 > [!info]- 2 · Crow's Nest · $350
+> ![[BTD6 Monkey Buccaneer 0-0-2.png|100]]
 > *Allows the ship to hit Camo Bloons.*
 > E $300 · H $380 · I $420 · XP 600 · total $950
 >
@@ -699,6 +723,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterTargetAngleFilter** field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 56
 
 > [!info]- 3 · Merchantman · $2,400
+> ![[BTD6 Monkey Buccaneer 0-0-3.png|100]]
 > *Generates cash each round automatically, and deals more damage when over 10,000 saved cash.*
 > E $2,040 · H $2,590 · I $2,880 · XP 3,100 · total $3,350
 >
@@ -727,6 +752,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **PerRoundCashBonusTower** cash Per Round 200 · lasts 1s
 
 > [!info]- 4 · Favored Trades · $5,500
+> ![[BTD6 Monkey Buccaneer 0-0-4.png|100]]
 > *Attacks faster and deals more damage when over 50,000 saved cash. Generates lots of money per round. Monkeys in radius have increased sell value.*
 > E $4,675 · H $5,940 · I $6,600 · XP 10,000 · total $8,850
 >
@@ -763,6 +789,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **CashbackZone** max Stack Size 3 · cashback Zone Multiplier 0.04 · cashback Max Percent 0.95 · group Name Buccaneer · max Stacks 3
 
 > [!info]- 5 · Trade Empire · $23,000
+> ![[BTD6 Monkey Buccaneer 0-0-5.png|100]]
 > *Generates more cash per round. Grants up to 20 Merchantmen bonus damage and an income bonus that increases with every Merchantman owned up to 20 times.*
 > E $19,550 · H $24,840 · I $27,600 · XP 40,000 · total $31,850
 >
@@ -1240,14 +1267,14 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >     - **Projectile** max pierce 1 · pierce 1
 >       - **Travel** speed 200 · lasts 0.7s
 >         - **Projectile (Explosion)** pierce 28
->           - **Damage** damage 60
+>           - **Damage** damage 60 · pops all types
 >           - **Lifetime** lasts 0.05s
 >           - **Bonus damage (Moabs)** +60 damage vs Moabs
 >           - **Bonus damage (Boss)** +80 damage vs Boss
 >   - **Weapon (WeaponGrapeShot)** cooldown 0.25s
 >     - **Emission** spread 90° · count 6
 >     - **Projectile** pierce 10
->       - **Damage** damage 25
+>       - **Damage** damage 25 · pops all types
 >       - **Travel** speed 200 · lasts 0.6s
 >       - **Bonus damage (Moabs)** +30 damage vs Moabs
 >       - **Bonus damage (Boss)** +30 damage vs Boss
@@ -1258,14 +1285,14 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >     - **Projectile** max pierce 1 · pierce 1
 >       - **Travel** speed 200 · lasts 0.7s
 >         - **Projectile (Explosion)** pierce 28
->           - **Damage** damage 60
+>           - **Damage** damage 60 · pops all types
 >           - **Lifetime** lasts 0.05s
 >           - **Bonus damage (Moabs)** +60 damage vs Moabs
 >           - **Bonus damage (Boss)** +80 damage vs Boss
 >   - **Weapon (WeaponGrapeShot)** cooldown 0.25s
 >     - **Emission** spread 90° · count 6
 >     - **Projectile** pierce 10
->       - **Damage** damage 25
+>       - **Damage** damage 25 · pops all types
 >       - **Travel** speed 200 · lasts 0.6s
 >       - **Bonus damage (Moabs)** +30 damage vs Moabs
 >       - **Bonus damage (Boss)** +30 damage vs Boss
@@ -1276,14 +1303,14 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >     - **Projectile** max pierce 1 · pierce 1
 >       - **Travel** speed 200 · lasts 0.7s
 >         - **Projectile (Explosion)** pierce 28
->           - **Damage** damage 60
+>           - **Damage** damage 60 · pops all types
 >           - **Lifetime** lasts 0.05s
 >           - **Bonus damage (Moabs)** +60 damage vs Moabs
 >           - **Bonus damage (Boss)** +80 damage vs Boss
 >   - **Weapon (WeaponGrapeShot)** cooldown 0.25s
 >     - **Emission** spread 90° · count 6
 >     - **Projectile** pierce 10
->       - **Damage** damage 25
+>       - **Damage** damage 25 · pops all types
 >       - **Travel** speed 200 · lasts 0.6s
 >       - **Bonus damage (Moabs)** +30 damage vs Moabs
 >       - **Bonus damage (Boss)** +30 damage vs Boss
@@ -1294,14 +1321,14 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >     - **Projectile** max pierce 1 · pierce 1
 >       - **Travel** speed 200 · lasts 0.7s
 >         - **Projectile (Explosion)** pierce 28
->           - **Damage** damage 60
+>           - **Damage** damage 60 · pops all types
 >           - **Lifetime** lasts 0.05s
 >           - **Bonus damage (Moabs)** +60 damage vs Moabs
 >           - **Bonus damage (Boss)** +80 damage vs Boss
 >   - **Weapon (WeaponGrapeShot)** cooldown 0.25s
 >     - **Emission** spread 90° · count 6
 >     - **Projectile** pierce 10
->       - **Damage** damage 25
+>       - **Damage** damage 25 · pops all types
 >       - **Travel** speed 200 · lasts 0.6s
 >       - **Bonus damage (Moabs)** +30 damage vs Moabs
 >       - **Bonus damage (Boss)** +30 damage vs Boss
@@ -1312,14 +1339,14 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >     - **Projectile** max pierce 1 · pierce 1
 >       - **Travel** speed 200 · lasts 0.7s
 >         - **Projectile (Explosion)** pierce 28
->           - **Damage** damage 60
+>           - **Damage** damage 60 · pops all types
 >           - **Lifetime** lasts 0.05s
 >           - **Bonus damage (Moabs)** +60 damage vs Moabs
 >           - **Bonus damage (Boss)** +80 damage vs Boss
 >   - **Weapon (WeaponGrapeShot)** cooldown 0.25s
 >     - **Emission** spread 90° · count 6
 >     - **Projectile** pierce 10
->       - **Damage** damage 25
+>       - **Damage** damage 25 · pops all types
 >       - **Travel** speed 200 · lasts 0.6s
 >       - **Bonus damage (Moabs)** +30 damage vs Moabs
 >       - **Bonus damage (Boss)** +30 damage vs Boss
@@ -1330,14 +1357,14 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >     - **Projectile** max pierce 1 · pierce 1
 >       - **Travel** speed 200 · lasts 0.7s
 >         - **Projectile (Explosion)** pierce 28
->           - **Damage** damage 60
+>           - **Damage** damage 60 · pops all types
 >           - **Lifetime** lasts 0.05s
 >           - **Bonus damage (Moabs)** +60 damage vs Moabs
 >           - **Bonus damage (Boss)** +80 damage vs Boss
 >   - **Weapon (WeaponGrapeShot)** cooldown 0.25s
 >     - **Emission** spread 90° · count 6
 >     - **Projectile** pierce 10
->       - **Damage** damage 25
+>       - **Damage** damage 25 · pops all types
 >       - **Travel** speed 200 · lasts 0.6s
 >       - **Bonus damage (Moabs)** +30 damage vs Moabs
 >       - **Bonus damage (Boss)** +30 damage vs Boss

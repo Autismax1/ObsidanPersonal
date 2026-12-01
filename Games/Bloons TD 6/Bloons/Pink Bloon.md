@@ -36,6 +36,10 @@ leak_lives: 5
 | Regrow | 1 | 5 | 87.5 | 1× [[Yellow Bloon]] | 5 |
 | Camo + Regrow | 1 | 5 | 87.5 | 1× [[Yellow Bloon]] | 5 |
 
+## Who can pop it
+
+Every damage type can. Its **camo** variants need camo detection: see [[Damage and Immunities#Help with Camo]] and the Camo column in [[Damage and Immunities#Who pops what]].
+
 %% col-start %%
 %% col-break:50,b:red-soft,sb:1,bc:red %%
 > [!info]- Variant properties

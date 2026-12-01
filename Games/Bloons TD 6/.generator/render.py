@@ -9,7 +9,7 @@ import re
 NOISE_TYPE = re.compile(
     r'Display|Sound|Effect(?!.*(Bloon|Tower))|Animation|Rotate|Prefab|Sprite|Audio|Footprint|Emote|Icon|Projector|'
     r'Indicator|Particle|ShowText|ShowDamageText|UI|Camera|Shake|Visual|Glow|Fx|^Target(First|Last|Close|Strong)|'
-    r'^Curve$|AssetPath|Bake|Spin|Leash|Selected|Cosmetic|Mesh|Shadow|Banner|Highlight|Hint|Tutorial|PlayAnim|'
+    r'^Curve$|AssetPath|Bake|Spin|Selected|Cosmetic|Mesh|Shadow|Banner|Highlight|Hint|Tutorial|PlayAnim|'
     r'^CreateSoundOn|^CreateEffectOn|Ui$|DamageState|SpawnDeathAnim|^Hero$|^DistributeCash$|^ParagonTower$')
 NOISE_FIELD = {
     '_name', '$type', 'childDependants', 'runtimeTypeIndex', 'isTower', 'ejectX', 'ejectY', 'ejectZ', 'eject', 'animation',
@@ -45,6 +45,8 @@ NOISE_FIELD = {
     'hasChildrenWithDifferentTotalHealths', 'depletionEffects', 'damageDisplayStates', 'isCamo', 'isGrow', 'isFortified',
     'maxActivationsPerGame', 'startOffCooldown', 'clearCollidedWith', 'collisionPass', 'mutationId', 'overlayType', 'isSaved', 'heavyMultiplier', 'lightMultiplier', 'sharedCooldown', 'additionalCharges', 'livesCost', 'canActivateBetweenRounds',
 }
+# gameplay models whose names look like visuals
+KEEP_TYPE = {'PsiEffect', 'CorvusOnSpellEndEffects', 'BigSqueezeFortifiedEffect', 'ControlledEffectZone', 'DruidVengeanceEffect'}
 # fields whose "empty" value still carries meaning
 KEEP_ZERO = {'damage', 'immuneBloonProperties'}
 BIG = 9_999_000
@@ -158,7 +160,7 @@ class Flattener:
         if not isinstance(o, dict):
             return
         t = o.get('$type', '')
-        if t and NOISE_TYPE.search(t.replace('Model', '')):
+        if t and t.replace('Model', '') not in KEEP_TYPE and NOISE_TYPE.search(t.replace('Model', '')):
             return
         node = out.setdefault(path, {})
         if t in ('AttackModel', 'AttackAirUnitModel'):
@@ -196,17 +198,24 @@ class Flattener:
                 continue
             if isinstance(x, str) and re.fullmatch(r'[0-9a-f]{32}', x):
                 continue
-            if x in (None, '', [], False) or (x == 0 and k not in KEEP_ZERO) or (k == 'maxPierce' and x <= 0):
+            if x is None or x is False or x == '' or x == [] or (x == 0 and x is not True and k not in KEEP_ZERO) or (k == 'maxPierce' and x <= 0):
                 continue
             node[k] = x
         return out
 
     def flatten(self, model):
+        cache = self.__dict__.setdefault('_cache', {})
+        if id(model) in cache:
+            return cache[id(model)]
+        cache[id(model)] = res = self._flatten(model)
+        return res
+
+    def _flatten(self, model):
         self.attack = {}
         out = self.walk(model, '', {})
         top = out.get('', {}).get('range')
         for p, f in out.items():
-            if p.startswith('Attack') and ' › ' not in p and f.get('range') == top:
+            if top is not None and p.startswith('Attack') and ' › ' not in p and f.get('range') == top:
                 f.pop('range')
         # drop empty containers, fold camo flags upward to the attack
         return {p: f for p, f in out.items() if f}

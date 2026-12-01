@@ -48,6 +48,18 @@ paragon: ""
 ![[BTD6 Desperado.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | Own upgrades | Help from others |
+|---|---|---|---|
+| **Lead** | ✗ | 0-3-0 Deadeye · 3-0-0 Big Iron · 0-0-5 The Desert Phantom | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | 0-1-0 Eagle Eye | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
 ## Stats by tier
 
 Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
@@ -78,6 +90,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 1**
 
 > [!info]- 1 · Quickdraw · $200
+> ![[BTD6 Desperado 1-0-0.png|100]]
 > *Attacks faster the further Bloons are from Desperado.*
 > E $170 · H $215 · I $240 · XP 200 · total $500
 >
@@ -94,6 +107,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **BloonDistanceRateBonus** rate Bonus Per Range 0.01 · range Max 50
 
 > [!info]- 2 · Standoff · $200
+> ![[BTD6 Desperado 2-0-0.png|100]]
 > *Attacks faster the fewer Bloons are in range.*
 > E $170 · H $215 · I $240 · XP 450 · total $700
 >
@@ -111,12 +125,13 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **Standoff** max Rate Increase 0.6 · rate Decrease Per Bloon 0.1
 
 > [!info]- 3 · Big Iron · $1,200
+> ![[BTD6 Desperado 3-0-0.png|100]]
 > *Upgrades pistol to a 6-shot revolver that can pop Lead Bloons. Attacks even faster the fewer Bloons are in range.*
 > E $1,020 · H $1,295 · I $1,440 · XP 2,100 · total $1,900
 >
 > **Changes**
 > - damage +1 (1→2)
-> - ~~can't damage Lead, Frozen~~
+> - now pops all types
 > - BurstWeaponBehavior: count +4 (2→6)
 > - Standoff: max Rate Increase +0.6 (0.6→1.2)
 > - Standoff: rate Decrease Per Bloon +0.1 (0.1→0.2)
@@ -126,12 +141,13 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **Attack** camo ✗
 > >   - **Weapon** cooldown 1.2s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 2
+> >       - **Damage** damage 2 · pops all types
 > >     - **BurstWeaponBehavior** every 0.1 · count 6
 > >     - **BloonDistanceRateBonus** rate Bonus Per Range 0.01 · range Max 50
 > >     - **Standoff** max Rate Increase 1.2 · rate Decrease Per Bloon 0.2
 
 > [!info]- 4 · Twin Sixes · $5,800
+> ![[BTD6 Desperado 4-0-0.png|100]]
 > *Gains twin higher damage revolvers.*
 > E $4,930 · H $6,265 · I $6,960 · XP 9,500 · total $7,700
 >
@@ -147,12 +163,13 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Weapon** cooldown 1.2s
 > >     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 6
+> >       - **Damage** damage 6 · pops all types
 > >     - **BurstWeaponBehavior** every 0.05 · count 12
 > >     - **BloonDistanceRateBonus** rate Bonus Per Range 0.01 · range Max 50
 > >     - **Standoff** max Rate Increase 1.2 · rate Decrease Per Bloon 0.2
 
 > [!info]- 5 · The Blazing Sun · $16,500
+> ![[BTD6 Desperado 5-0-0.png|100]]
 > *They say Desperado shoots so fast them revolvers catch alight.*
 > E $14,025 · H $17,820 · I $19,800 · XP 29,000 · total $24,200
 >
@@ -173,7 +190,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Weapon** cooldown 0.3s
 > >     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 20
+> >       - **Damage** damage 20 · pops all types
 > >       - **Bonus damage (Ceramic)** +40 damage vs Ceramic
 > >     - **BurstWeaponBehavior** every 0.05 · count 12
 > >     - **BloonDistanceRateBonus** rate Bonus Per Range 0.01 · range Max 50
@@ -190,6 +207,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 2**
 
 > [!info]- 1 · Eagle Eye · $150
+> ![[BTD6 Desperado 0-1-0.png|100]]
 > *Desperado can see Camo Bloons.*
 > E $130 · H $160 · I $180 · XP 200 · total $450
 >
@@ -213,6 +231,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **TargetDesperadoStrong** can Prioritise Camo yes
 
 > [!info]- 2 · Bullseye · $350
+> ![[BTD6 Desperado 0-2-0.png|100]]
 > *Shots get a chance to Crit. Chance to Crit goes up when target Bloon is further away.*
 > E $300 · H $380 · I $420 · XP 650 · total $800
 >
@@ -233,6 +252,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **TargetDesperadoStrong** can Prioritise Camo yes
 
 > [!info]- 3 · Deadeye · $3,000
+> ![[BTD6 Desperado 0-3-0.png|100]]
 > *Take Aim ability: target Monkey gains improved range, accuracy, and Camo detection. Desperado gains a long range rifle to use against distant targets. Rifle shots excel against Fortified targets and can pop Lead Bloons.*
 > E $2,550 · H $3,240 · I $3,600 · XP 3,750 · total $3,800
 >
@@ -242,13 +262,13 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - draw Range Circle yes
 > - fixed Range yes
 > - damage +5 (1→6)
-> - ~~can't damage Lead, Frozen~~
+> - now pops all types
 > - new FilterIfAttackHasTarget: attack Name AttackModel_AttackRifle_
 > - new Attack (AttackRifle): camo ✓
 > - new Weapon: cooldown 1.59s
 > - new LineProjectileEmission: effect At End Rate 0.4 · dont Use Tower Position yes · emit From Target yes · emit From Target Length 24
 > - new Projectile: pierce 4
-> - new Damage: damage 10
+> - new Damage: damage 10 · pops all types
 > - new Bonus damage (Fortified): +10 damage vs Fortified
 > - new Lifetime: lasts 0.05s
 > - new CritRollWithDistance: damage Multiplier 4 · chance 0.025 · bonus Per Distance 0.004
@@ -265,7 +285,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **Attack** camo ✓ · range 40 · draw Range Circle yes · fixed Range yes
 > >   - **Weapon** cooldown 1.2s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 6
+> >       - **Damage** damage 6 · pops all types
 > >     - **BurstWeaponBehavior** every 0.1 · count 2
 > >     - **CritRollWithDistance** damage Multiplier 4 · chance 0.025 · bonus Per Distance 0.0025
 > >     - **FilterIfAttackHasTarget** attack Name AttackModel_AttackRifle_
@@ -277,7 +297,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Weapon** cooldown 1.59s
 > >     - **LineProjectileEmission** effect At End Rate 0.4 · dont Use Tower Position yes · emit From Target yes · emit From Target Length 24
 > >     - **Projectile** pierce 4
-> >       - **Damage** damage 10
+> >       - **Damage** damage 10 · pops all types
 > >       - **Bonus damage (Fortified)** +10 damage vs Fortified
 > >       - **Lifetime** lasts 0.05s
 > >     - **CritRollWithDistance** damage Multiplier 4 · chance 0.025 · bonus Per Distance 0.004
@@ -290,6 +310,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **TakeAim** range Modifier 1.25 · spread Modifier 0.5 · mutator Priority 3
 
 > [!info]- 4 · Bounty Hunter · $6,000
+> ![[BTD6 Desperado 0-4-0.png|100]]
 > *Marked to Pop ability: Marks extra Bloons, then proceeds to attack all Marked Bloons. Marked Bloons take more damage and give more cash. All Desperados can target Marked Bloons.*
 > E $5,100 · H $6,480 · I $7,200 · XP 18,000 · total $9,800
 >
@@ -322,7 +343,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Projectile: max pierce 1 · pierce 1
 > - new Attack (ExecutionAttack): camo ✓ · range ∞
 > - new Weapon: cooldown 0.05s
-> - new Damage: damage 30
+> - new Damage: damage 30 · pops all types
 > - new CritRollWithDistance: damage Multiplier 4 · chance 0.025 · bonus Per Distance 0.0025
 > - new FilterMutatedTarget: mutation Ids DesperadoMark · inverse yes
 > - loses Bonus damage (Fortified)
@@ -335,7 +356,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **Attack** camo ✓ · range 40 · draw Range Circle yes · fixed Range yes
 > >   - **Weapon** cooldown 1.2s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 6
+> >       - **Damage** damage 6 · pops all types
 > >       - **Bonus damage (Ceramic)** +6 damage vs Ceramic
 > >     - **BurstWeaponBehavior** every 0.1 · count 2
 > >     - **CritRollWithDistance** damage Multiplier 4 · chance 0.025 · bonus Per Distance 0.0025
@@ -348,7 +369,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Weapon** cooldown 1.59s
 > >     - **LineProjectileEmission** effect At End Rate 0.4 · dont Use Tower Position yes · emit From Target yes · emit From Target Length 36
 > >     - **Projectile** pierce 4
-> >       - **Damage** damage 10
+> >       - **Damage** damage 10 · pops all types
 > >       - **Bonus damage (Fortified, Ceramic)** +10 damage vs Fortified, Ceramic
 > >       - **Lifetime** lasts 0.05s
 > >     - **CritRollWithDistance** damage Multiplier 4 · chance 0.025 · bonus Per Distance 0.004
@@ -385,7 +406,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **Attack (ExecutionAttack)** camo ✓ · range ∞
 > >       - **Weapon** cooldown 0.05s
 > >         - **Projectile** max pierce 1 · pierce 1
-> >           - **Damage** damage 30
+> >           - **Damage** damage 30 · pops all types
 > >         - **CritRollWithDistance** damage Multiplier 4 · chance 0.025 · bonus Per Distance 0.0025
 > >         - **FilterMutatedTarget** mutation Ids DesperadoMark · inverse yes
 > >       - **TargetDesperadoFirst** can Target Marked yes · can Prioritise Camo yes
@@ -394,6 +415,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **TargetDesperadoStrong** can Target Marked yes · can Prioritise Camo yes
 
 > [!info]- 5 · Golden Justice · $42,000
+> ![[BTD6 Desperado 0-5-0.png|100]]
 > *They say Desperado's longarm can hit clean through an army of Bloons.*
 > E $35,700 · H $45,360 · I $50,400 · XP 40,000 · total $51,800
 >
@@ -401,7 +423,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - damage +18 (6→24)
 > - Bonus damage (Ceramic): +24 damage vs Ceramic (was +6)
 > - new Projectile (Explosion): pierce 8 · can Collision Be Blocked By Map Los yes
-> - new Damage: damage 24
+> - new Damage: damage 24 · pops all types
 > - new Lifetime: rounds 1 · lasts 0.1s
 > - new Bonus damage (Ceramic): +24 damage vs Ceramic
 > - new Applies to bloon: layers 1 · lasts ∞s · dont Remove On Bloon Degrade yes
@@ -430,7 +452,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new TargetDesperadoStrong: can Target Marked yes · can Prioritise Camo yes
 > - new Attack (ExecutionAttack): camo ✓ · range ∞
 > - new Weapon: cooldown 0.05s
-> - new Damage: damage 300
+> - new Damage: damage 300 · pops all types
 > - new CritRollWithDistance: damage Multiplier 8 · chance 0.025 · bonus Per Distance 0.0025
 > - new FilterMutatedTarget: mutation Ids DesperadoMark · inverse yes
 > - loses BountyHunterZone
@@ -455,10 +477,10 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **Attack** camo ✓ · range 40 · draw Range Circle yes · fixed Range yes
 > >   - **Weapon** cooldown 1.2s
 > >     - **Projectile** max pierce 1 · pierce 1
-> >       - **Damage** damage 24
+> >       - **Damage** damage 24 · pops all types
 > >       - **Bonus damage (Ceramic)** +24 damage vs Ceramic
 > >         - **Projectile (Explosion)** pierce 8 · can Collision Be Blocked By Map Los yes
-> >           - **Damage** damage 24
+> >           - **Damage** damage 24 · pops all types
 > >           - **Lifetime** rounds 1 · lasts 0.1s
 > >           - **Bonus damage (Ceramic)** +24 damage vs Ceramic
 > >       - **Applies to bloon** layers 1 · lasts ∞s · dont Remove On Bloon Degrade yes
@@ -474,7 +496,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Weapon** cooldown 3.18s
 > >     - **LineProjectileEmission** display Length 86.23 · dont Use Tower Position yes
 > >     - **Projectile** pierce ∞
-> >       - **Damage** damage 280
+> >       - **Damage** damage 280 · pops all types
 > >       - **Bonus damage (Fortified, Ceramic)** +280 damage vs Fortified, Ceramic
 > >       - **Lifetime** lasts 0.05s
 > >     - **CritRollWithDistance** damage Multiplier 8 · chance 0.025 · bonus Per Distance 0.004
@@ -511,7 +533,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **Attack (ExecutionAttack)** camo ✓ · range ∞
 > >       - **Weapon** cooldown 0.05s
 > >         - **Projectile** max pierce 1 · pierce 1
-> >           - **Damage** damage 300
+> >           - **Damage** damage 300 · pops all types
 > >         - **CritRollWithDistance** damage Multiplier 8 · chance 0.025 · bonus Per Distance 0.0025
 > >         - **FilterMutatedTarget** mutation Ids DesperadoMark · inverse yes
 > >       - **TargetDesperadoFirst** can Target Marked yes · can Prioritise Camo yes
@@ -523,6 +545,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 3**
 
 > [!info]- 1 · Wanderer · $220
+> ![[BTD6 Desperado 0-0-1.png|100]]
 > *Wanderers work best with their own. Each weapon gains 5 fire rate buff stacks, but loses one for each non-Wanderer monkey in that weapon's radius.*
 > E $190 · H $235 · I $265 · XP 150 · total $520
 >
@@ -539,6 +562,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **VagrantWeaponBehavior** no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · buff Locs Full Name BuffIconWanderer
 
 > [!info]- 2 · Nomad · $280
+> ![[BTD6 Desperado 0-0-2.png|100]]
 > *Attacks faster the more Bloons are in range. When lives are lost gets temporary range and attack speed increase, plus a small amount of cash if a Bloon leaked.*
 > E $240 · H $300 · I $335 · XP 600 · total $800
 >
@@ -558,6 +582,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **VagrantWeaponBehavior** no Towers Rate Bonus 0.45 · tower Range Bonus Reduction 0.09 · bloon In Range Attack Speed Buff 0.02 · max Bloon Attack Speed Buff 0.5 · buff Locs Full Name BuffIconWanderer
 
 > [!info]- 3 · Enforcer · $2,100
+> ![[BTD6 Desperado 0-0-3.png|100]]
 > *Uses a shotgun that can knock back Bloons when they get within close range.*
 > E $1,785 · H $2,270 · I $2,520 · XP 3,000 · total $2,900
 >
@@ -595,6 +620,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **BurstWeaponBehavior** every 0.2 · count 2 · always Empty Clip yes
 
 > [!info]- 4 · Avenger · $9,500
+> ![[BTD6 Desperado 0-0-4.png|100]]
 > *Shotgun hits release shrapnel and can even knock back MOABs. When lives are lost, weaker Bloons only take 1 life each for a short time.*
 > E $8,075 · H $10,260 · I $11,400 · XP 14,000 · total $12,400
 >
@@ -634,6 +660,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **BurstWeaponBehavior** every 0.2 · count 2 · always Empty Clip yes
 
 > [!info]- 5 · The Desert Phantom · $31,000
+> ![[BTD6 Desperado 0-0-5.png|100]]
 > *They say Desperado hits so hard it's like a mine blast.*
 > E $26,350 · H $33,480 · I $37,200 · XP 29,000 · total $43,400
 >

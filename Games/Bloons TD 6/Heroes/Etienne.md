@@ -23,6 +23,21 @@ role: "Drone Operator"
 ![[BTD6 Etienne.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | From level | Help from others |
+|---|---|---|---|
+| **Lead** | ✗ | level 10 | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✓ | — | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
+**Helps other towers**
+- Camo: towers in its range see camo (level 8)
+
 ## Stats by level
 
 Main attack only; open a level card below for everything. XP is the total from level 1, before Monkey Knowledge. Terms: [[Reading Stat Blocks]].
@@ -80,6 +95,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Range buff** multiplier 0.1
 
 > [!info]- Level 3 · 640 XP
+> ![[BTD6 Etienne L3.png|100]]
 > *Drone Swarm: Etienne launches 4 more temporary drones to wreak some Bloon popping havoc.*
 > XP for this level 460 · total 640
 >
@@ -159,6 +175,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Range buff** multiplier 0.1
 
 > [!info]- Level 7 · 11,960 XP
+> ![[BTD6 Etienne L7.png|100]]
 > *Etienne now controls 2 drones at once.*
 > XP for this level 5,180 · total 11,960
 >
@@ -237,6 +254,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Range buff** multiplier 0.1
 
 > [!info]- Level 10 · 43,280 XP
+> ![[BTD6 Etienne L10.png|100]]
 > *UCAV: high altitude surveillance drone becomes devastating combat drone for a short time.*
 > XP for this level 13,620 · total 43,280
 >
@@ -560,6 +578,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > > - **Range buff (RangeSupport2)** multiplier 0.1
 
 > [!info]- Level 20 · 213,560 XP
+> ![[BTD6 Etienne L20.png|100]]
 > *Perma-UCAV: Surveillance drone becomes permanent UCAV. When activated becomes more powerful for a short time and can pop all Bloon types.*
 > XP for this level 17,280 · total 213,560
 >

@@ -6,6 +6,7 @@ Reads .generator/index.json (written by generate.py) for the ids and note names.
 import glob
 import json
 import os
+import re
 import sys
 
 import UnityPy
@@ -51,4 +52,57 @@ for kind in ('towers', 'heroes', 'bloons', 'bosses'):
         img = max(imgs, key=lambda im: im.width * im.height)
         img.thumbnail((256, 256))
         img.save(os.path.join(OUT, 'Images', r['image']), optimize=True)
-print('images missing:', missing or 'none')
+
+
+def best(objs):
+    imgs = []
+    for o in objs:
+        try:
+            imgs.append(o.read().image)
+        except ValueError:
+            pass
+    return max(imgs, key=lambda im: im.width * im.height) if imgs else None
+
+
+# portraits per upgrade tier (towers) and per level (heroes), smaller, for the cards
+extra = 0
+for r in idx['towers']:
+    base = next((c for c in candidates('towers', r['id']) if c.lower() in sprites), None)
+    suffix = base.split('-', 1)[1] if base else r['id']
+    for p in range(3):
+        for t in range(1, 6):
+            code = ''.join(str(t if i == p else 0) for i in range(3))
+            objs = sprites.get(f'{code}-{suffix}'.lower())
+            img = best(objs) if objs else None
+            if img:
+                img.thumbnail((160, 160))
+                img.save(os.path.join(OUT, 'Images', f'BTD6 {r["file"]} {"-".join(code)}.png'), optimize=True)
+                extra += 1
+for r in idx['heroes']:
+    stem = (ALIAS.get(r['id'], [r['id']])[0]).lower()
+    for n, objs in sprites.items():
+        m = re.fullmatch(re.escape(stem) + r'(portrait)?lvl?(\d+)', n)
+        img = best(objs) if m else None
+        if img:
+            img.thumbnail((160, 160))
+            img.save(os.path.join(OUT, 'Images', f'BTD6 {r["file"]} L{int(m.group(2))}.png'), optimize=True)
+            extra += 1
+# paragon portraits have no common naming pattern (the Tack one still uses an old name)
+PARAGON = {'DartMonkey': 'Paragon-ApexPlasmaMaster', 'BoomerangMonkey': 'ParagonGlaiveDominus',
+           'BombShooter': 'Paragon-BallisticObliterationMissileBunker', 'TackShooter': 'Paragon-CycloneOfFireAndMetal',
+           'IceMonkey': 'Paragon-HeraldOfEverfrost', 'SniperMonkey': 'Paragon-SniperMonkey', 'MonkeySub': 'Paragon-NauticSeigeCore',
+           'MonkeyBuccaneer': 'Paragon-NavarchOfTheSeas', 'MonkeyAce': 'Paragon-GoliathDoomship', 'WizardMonkey': 'ParagonMagusPerfectus',
+           'NinjaMonkey': 'Paragon-AscendedShadow', 'Druid': 'Paragon-RootOfAllNature', 'SpikeFactory': 'SpikeFactoryParagon',
+           'EngineerMonkey': 'Paragon - MasterBuilder'}
+for r in idx['towers']:
+    if not r.get('paragon'):
+        continue
+    objs = sprites.get(PARAGON.get(r['id'], '').lower())
+    img = best(objs) if objs else None
+    if img:
+        img.thumbnail((256, 256))
+        img.save(os.path.join(OUT, 'Images', f'BTD6 {r["file"]} Paragon.png'), optimize=True)
+        extra += 1
+    else:
+        missing.append(r['id'] + ' paragon')
+print('images missing:', missing or 'none', '· tier/level/paragon portraits:', extra)

@@ -47,6 +47,18 @@ paragon: "Ballistic Obliteration Missile Bunker"
 ![[BTD6 Bomb Shooter.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | Own upgrades | Help from others |
+|---|---|---|---|
+| **Lead** | ✓ | — | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✗ | 0-0-2 Frag Bombs · 5-0-0 Bloon Crush | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | never on its own | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
 ## Stats by tier
 
 Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
@@ -78,6 +90,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 1**
 
 > [!info]- 1 · Bigger Bombs · $250
+> ![[BTD6 Bomb Shooter 1-0-0.png|100]]
 > *Shoots larger bombs, they have a larger blast area and more popping power.*
 > E $215 · H $270 · I $300 · XP 200 · total $625
 >
@@ -95,6 +108,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Lifetime** rounds 1 · lasts 0.1s
 
 > [!info]- 2 · Heavy Bombs · $650
+> ![[BTD6 Bomb Shooter 2-0-0.png|100]]
 > *Heavy duty bombs can smash through 2 layers of Bloon at once and pop more Bloons.*
 > E $555 · H $700 · I $780 · XP 1,000 · total $1,275
 >
@@ -113,6 +127,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Lifetime** rounds 1 · lasts 0.1s
 
 > [!info]- 3 · Really Big Bombs · $1,100
+> ![[BTD6 Bomb Shooter 3-0-0.png|100]]
 > *Huge bombs deal greater damage in a large area and knock Bloons back along the path.*
 > E $935 · H $1,190 · I $1,320 · XP 3,000 · total $2,375
 >
@@ -133,6 +148,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **PushBack** push Amount 20 · only If Damaged yes
 
 > [!info]- 4 · Bloon Impact · $2,800
+> ![[BTD6 Bomb Shooter 4-0-0.png|100]]
 > *Explosions become so violent Bloons are stunned for a short time when they are hit. Range is increased and frags are even more effective.*
 > E $2,380 · H $3,025 · I $3,360 · XP 10,000 · total $5,175
 >
@@ -158,13 +174,14 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **PushBack** push Amount 20 · only If Damaged yes
 
 > [!info]- 5 · Bloon Crush · $55,000
+> ![[BTD6 Bomb Shooter 5-0-0.png|100]]
 > *Bloon shattering explosions do massive damage and can stun MOAB-Class Bloons.*
 > E $46,750 · H $59,400 · I $66,000 · XP 37,500 · total $60,175
 >
 > **Changes**
 > - Slow: lifespan +0.6 (1.4→2)
 > - damage +20 (4→24)
-> - ~~can't damage Black~~
+> - now pops all types
 > - PushBack: multiplier MOAB 0.25
 > - PushBack: multiplier BFB 0.25
 > - PushBack: multiplier DDT 0.25
@@ -180,7 +197,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 180 · lasts 0.6s
 > >         - **Projectile (Explosion)** pierce 80 · can Collision Be Blocked By Map Los yes
 > >           - **Slow** layers ∞ · lasts 2s
-> >           - **Damage** damage 24
+> >           - **Damage** damage 24 · pops all types
 > >           - **Lifetime** rounds 1 · lasts 0.1s
 > >           - **PushBack** push Amount 20 · multiplier MOAB 0.25 · multiplier BFB 0.25 · multiplier DDT 0.25 · multiplier ZOMG 0.25 · only If Damaged yes
 
@@ -188,6 +205,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 2**
 
 > [!info]- 1 · Faster Reload · $250
+> ![[BTD6 Bomb Shooter 0-1-0.png|100]]
 > *Reloads faster.*
 > E $215 · H $270 · I $300 · XP 180 · total $625
 >
@@ -205,6 +223,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Lifetime** rounds 1 · lasts 0.1s
 
 > [!info]- 2 · Missile Launcher · $400
+> ![[BTD6 Bomb Shooter 0-2-0.png|100]]
 > *Exchanges bombs for missiles, which fire faster, fly faster, and increase range.*
 > E $340 · H $430 · I $480 · XP 650 · total $1,025
 >
@@ -224,6 +243,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Lifetime** rounds 1 · lasts 0.1s
 
 > [!info]- 3 · MOAB Mauler · $1,000
+> ![[BTD6 Bomb Shooter 0-3-0.png|100]]
 > *MOAB Maulers do much more damage to MOAB-Class Bloons.*
 > E $850 · H $1,080 · I $1,200 · XP 2,700 · total $2,025
 >
@@ -243,6 +263,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Bonus damage (Moabs)** +15 damage vs Moabs
 
 > [!info]- 4 · MOAB Assassin · $3,450
+> ![[BTD6 Bomb Shooter 0-4-0.png|100]]
 > *Assassinate MOAB Ability: Special missile flies out and does massive damage to MOAB class Bloons. Regular attack range and MOAB-class damage also increased.*
 > E $2,935 · H $3,725 · I $4,140 · XP 10,000 · total $5,475
 >
@@ -292,6 +313,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Damage** damage 750 · override Distribute Blocker yes · can't damage Black
 
 > [!info]- 5 · MOAB Eliminator · $26,000
+> ![[BTD6 Bomb Shooter 0-5-0.png|100]]
 > *Massive damage to MOABs and Assassinate ability deals 6x damage with a short cooldown.*
 > E $22,100 · H $28,080 · I $31,200 · XP 35,000 · total $31,475
 >
@@ -356,6 +378,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 3**
 
 > [!info]- 1 · Extra Range · $200
+> ![[BTD6 Bomb Shooter 0-0-1.png|100]]
 > *Increases attack range.*
 > E $170 · H $215 · I $240 · XP 150 · total $575
 >
@@ -373,6 +396,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Lifetime** rounds 1 · lasts 0.1s
 
 > [!info]- 2 · Frag Bombs · $300
+> ![[BTD6 Bomb Shooter 0-0-2.png|100]]
 > *Explosions throw out sharp fragments that can pop more Bloons.*
 > E $255 · H $325 · I $360 · XP 600 · total $875
 >
@@ -402,6 +426,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **Emission** spread 360° · count 8
 
 > [!info]- 3 · Cluster Bombs · $700
+> ![[BTD6 Bomb Shooter 0-0-3.png|100]]
 > *Throws out secondary bombs instead of sharp fragments every shot.*
 > E $595 · H $755 · I $840 · XP 2,500 · total $1,575
 >
@@ -436,6 +461,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **Emission** spread 360° · count 8
 
 > [!info]- 4 · Recursive Cluster · $2,500
+> ![[BTD6 Bomb Shooter 0-0-4.png|100]]
 > *Every second shot the cluster bombs send out more cluster bombs for even more destruction.*
 > E $2,125 · H $2,700 · I $3,000 · XP 10,000 · total $4,075
 >
@@ -500,6 +526,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Emission** spread 360° · count 8
 
 > [!info]- 5 · Bomb Blitz · $30,000
+> ![[BTD6 Bomb Shooter 0-0-5.png|100]]
 > *Deals much more damage and gains the passive Bomb Storm Ability - when lives would be lost, the Bomb Storm automatically triggers, which destroys all but the biggest of Bloons.*
 > E $25,500 · H $32,400 · I $36,000 · XP 25,000 · total $34,075
 >
@@ -752,7 +779,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >       - **Seeking** distance 2000 · track New Targets yes · max Seek Angle 360 · ignore Seek Angle yes · turn Rate 360
 >       - **Splits into** fraction 1
 >         - **Projectile (Explosion)** pierce 80
->           - **Damage** damage 250
+>           - **Damage** damage 250 · pops all types
 >           - **Lifetime** rounds 1 · lasts 0.05s
 >           - **Bonus damage (Moabs)** +2500 damage vs Moabs
 >           - **Bonus damage (Boss)** +3500 damage vs Boss
@@ -763,7 +790,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >           - **RandomRangeTravelStrait** min Range 30 · max Range 50 · speed 80
 >           - **Splits into** fraction 1
 >             - **Projectile (Explosion)** pierce 8
->               - **Damage** damage 100
+>               - **Damage** damage 100 · pops all types
 >               - **Lifetime** rounds 1 · lasts 0.05s
 >               - **Bonus damage (Moabs)** +1000 damage vs Moabs
 >               - **Bonus damage (Boss)** +1250 damage vs Boss
@@ -773,7 +800,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >               - **RandomRangeTravelStrait** min Range 20 · max Range 40 · speed 70
 >               - **Splits into** fraction 1
 >                 - **Projectile (Explosion)** pierce 8
->                   - **Damage** damage 50
+>                   - **Damage** damage 50 · pops all types
 >                   - **Lifetime** rounds 1 · lasts 0.05s
 >                   - **Bonus damage (Moabs)** +500 damage vs Moabs
 >                   - **Bonus damage (Boss)** +600 damage vs Boss
@@ -787,15 +814,16 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >       - **Weapon** cooldown 99,999s
 >         - **Projectile** pierce ∞
 >           - **Travel** speed 100 · lasts 9s
+>           - **Damage** damage 0 · pops all types
 >           - **On expire** use Target Position yes
 >             - **Projectile (ExplosionFinal)** pierce 40
->               - **Damage** damage 150,000
+>               - **Damage** damage 150,000 · pops all types
 >               - **Lifetime** lasts 0.1s
 >               - **Slow** layers ∞ · lasts 5s
 >           - **Seeking** distance 2000 · track New Targets yes · max Seek Angle 360 · ignore Seek Angle yes · expire On Contact Target yes · turn Rate 360
 >           - **CreateProjectileOnInterval** range 16
 >             - **Projectile (ExplosionPeriodic)** pierce 60
->               - **Damage** damage 500
+>               - **Damage** damage 500 · pops all types
 >               - **Lifetime** lasts 0.1s
 >               - **Bonus damage (Moabs)** +9500 damage vs Moabs
 >               - **PushBack** push Amount 20 · multiplier MOAB 1 · multiplier BFB 1 · multiplier DDT 1 · multiplier ZOMG 1 · only If Damaged yes

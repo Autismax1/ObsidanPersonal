@@ -46,6 +46,22 @@ paragon: ""
 ![[BTD6 Alchemist.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | Own upgrades | Help from others |
+|---|---|---|---|
+| **Lead** | ✓ | — | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | never on its own | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
+**Helps other towers**
+- Lead: dips nearby towers: they can pop Lead for a few attacks (+1 damage vs Ceramic and MOAB-class) (2-0-0 Acidic Mixture Dip)
+- Lead, Black, White, Purple: bloons it hits lose Lead/Black/White/Purple immunity for 14s, so any tower can pop them (0-0-4 Rubber to Gold)
+
 ## Stats by tier
 
 Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
@@ -76,6 +92,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 1**
 
 > [!info]- 1 · Larger Potions · $250
+> ![[BTD6 Alchemist 1-0-0.png|100]]
 > *Potions splash over more Bloons in a larger area.*
 > E $215 · H $270 · I $300 · XP 140 · total $800
 >
@@ -99,6 +116,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Lifetime** lasts 5s
 
 > [!info]- 2 · Acidic Mixture Dip · $350
+> ![[BTD6 Alchemist 2-0-0.png|100]]
 > *Throws a helpful potion at nearby Monkeys that allows them to pop Lead Bloons and do extra damage to Ceramic and MOAB-class Bloons. Wears off after several attacks.*
 > E $300 · H $380 · I $420 · XP 550 · total $1,150
 >
@@ -138,6 +156,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Bonus damage (Lead,Fortified)** +1 damage vs Lead,Fortified · must Include All Tags yes
 
 > [!info]- 3 · Berserker Brew · $1,400
+> ![[BTD6 Alchemist 3-0-0.png|100]]
 > *Throws special brew to a nearby Monkey giving it increased damage, range, and attack speed briefly. Multiple Monkeys can be buffed at once.*
 > E $1,190 · H $1,510 · I $1,680 · XP 2,250 · total $2,550
 >
@@ -179,6 +198,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **BerserkerBrewCheck** max Count 25
 
 > [!info]- 4 · Stronger Stimulant · $2,850
+> ![[BTD6 Alchemist 4-0-0.png|100]]
 > *Extra strong berserker brew has even more powerful effect on the target. Lasts even longer.*
 > E $2,425 · H $3,080 · I $3,420 · XP 10,000 · total $5,400
 >
@@ -223,6 +243,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **BerserkerBrewCheck** max Count 40
 
 > [!info]- 5 · Permanent Brew · $48,000
+> ![[BTD6 Alchemist 5-0-0.png|100]]
 > *Berserker brew becomes PERMANENT on Monkeys who drink it.*
 > E $40,800 · H $51,840 · I $57,600 · XP 30,000 · total $53,400
 >
@@ -283,6 +304,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 2**
 
 > [!info]- 1 · Stronger Acid · $250
+> ![[BTD6 Alchemist 0-1-0.png|100]]
 > *Acid potions dissolve Bloons faster.*
 > E $215 · H $270 · I $300 · XP 140 · total $800
 >
@@ -305,6 +327,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Lifetime** lasts 5s
 
 > [!info]- 2 · Perishing Potions · $475
+> ![[BTD6 Alchemist 0-2-0.png|100]]
 > *Attack potions deal more damage to MOAB-class Bloons and strip Fortified off smaller Bloons. Buff potions last longer.*
 > E $405 · H $515 · I $570 · XP 500 · total $1,275
 >
@@ -331,6 +354,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Lifetime** lasts 5s
 
 > [!info]- 3 · Unstable Concoction · $2,800
+> ![[BTD6 Alchemist 0-3-0.png|100]]
 > *Coats MOAB-Class in an explosive substance that causes a large explosion when they are popped.*
 > E $2,380 · H $3,025 · I $3,360 · XP 2,500 · total $4,075
 >
@@ -345,6 +369,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Applies to bloon: layers 2 · lasts -1s
 > - new UnstableConcoctionSplash: pierce Override -1 · default Bloon Dmg 4 · boss To Moab Dmg 1000 · default Moab Dmg 20
 > - new Projectile (MoabExplode): pierce 50
+> - new Damage: damage 0 · pops all types
 > - new CollideExtraPierceReduction (Moab): bloon Tag Moab · extra Amount 1
 > - new CollideExtraPierceReduction (Bfb): bloon Tag Bfb · extra Amount 1
 > - new CollideExtraPierceReduction (Zomg): bloon Tag Zomg · extra Amount 3
@@ -379,14 +404,17 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >             - **UnstableConcoctionSplash** pierce Override -1 · default Bloon Dmg 4 · boss To Moab Dmg 1000 · default Moab Dmg 20
 > >               - **Projectile (MoabExplode)** pierce 50
 > >                 - **Lifetime** lasts 0.05s
+> >                 - **Damage** damage 0 · pops all types
 > >                 - **CollideExtraPierceReduction (Moab)** bloon Tag Moab · extra Amount 1
 > >                 - **CollideExtraPierceReduction (Bfb)** bloon Tag Bfb · extra Amount 1
 > >                 - **CollideExtraPierceReduction (Zomg)** bloon Tag Zomg · extra Amount 3
 > >                 - **CollideExtraPierceReduction (Bad)** bloon Tag Bad · extra Amount 9
 > >                 - **CollideExtraPierceReduction (Ddt)** bloon Tag Ddt · extra Amount 3
+> >           - **Damage** damage 0 · pops all types
 > >     - **FilterMutatedTarget** mutation Ids UnstableExplosion
 
 > [!info]- 4 · Transforming Tonic · $4,200
+> ![[BTD6 Alchemist 0-4-0.png|100]]
 > *Transformation ability: Turns Alchemist into powerful attack Monster for 20 seconds.*
 > E $3,570 · H $4,535 · I $5,040 · XP 10,000 · total $8,275
 >
@@ -428,11 +456,13 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >             - **UnstableConcoctionSplash** pierce Override -1 · default Bloon Dmg 4 · boss To Moab Dmg 1000 · default Moab Dmg 20
 > >               - **Projectile (MoabExplode)** pierce 50
 > >                 - **Lifetime** lasts 0.05s
+> >                 - **Damage** damage 0 · pops all types
 > >                 - **CollideExtraPierceReduction (Moab)** bloon Tag Moab · extra Amount 1
 > >                 - **CollideExtraPierceReduction (Bfb)** bloon Tag Bfb · extra Amount 1
 > >                 - **CollideExtraPierceReduction (Zomg)** bloon Tag Zomg · extra Amount 3
 > >                 - **CollideExtraPierceReduction (Bad)** bloon Tag Bad · extra Amount 9
 > >                 - **CollideExtraPierceReduction (Ddt)** bloon Tag Ddt · extra Amount 3
+> >           - **Damage** damage 0 · pops all types
 > >     - **FilterMutatedTarget** mutation Ids UnstableExplosion
 > > - **Ability (Transforming Tonic)** cooldown 60s
 > >   - **Activates attack** turn Off Existing yes · end On Defeat Screen yes · lasts 20s
@@ -445,6 +475,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **IncreaseRange** multiplier 1 · addative 27 · end On Defeat Screen yes
 
 > [!info]- 5 · Total Transformation · $45,000
+> ![[BTD6 Alchemist 0-5-0.png|100]]
 > *Transforms five Monkeys nearby into crazy attack monsters for 20 seconds.*
 > E $38,250 · H $48,600 · I $54,000 · XP 28,000 · total $53,275
 >
@@ -496,11 +527,13 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >             - **UnstableConcoctionSplash** pierce Override -1 · default Bloon Dmg 4 · boss To Moab Dmg 1000 · default Moab Dmg 20
 > >               - **Projectile (MoabExplode)** pierce 50
 > >                 - **Lifetime** lasts 0.05s
+> >                 - **Damage** damage 0 · pops all types
 > >                 - **CollideExtraPierceReduction (Moab)** bloon Tag Moab · extra Amount 1
 > >                 - **CollideExtraPierceReduction (Bfb)** bloon Tag Bfb · extra Amount 1
 > >                 - **CollideExtraPierceReduction (Zomg)** bloon Tag Zomg · extra Amount 3
 > >                 - **CollideExtraPierceReduction (Bad)** bloon Tag Bad · extra Amount 9
 > >                 - **CollideExtraPierceReduction (Ddt)** bloon Tag Ddt · extra Amount 3
+> >           - **Damage** damage 0 · pops all types
 > >     - **FilterMutatedTarget** mutation Ids UnstableExplosion
 > > - **Ability (Total Transforming Tonic)** cooldown 40s
 > >   - **MorphTower** mutate All yes · max Tier 3 · max Cost ∞ · max Towers 5 · affect List DartMonkey,IceMonkey,BoomerangMonkey,EngineerMonkey,NinjaMonkey,Alchemist,Druid,SuperMonkey,WizardMonkey,Dartling,SniperMonkey,GlueGunner,Mermonkey,Desperado,Skywarden · affect List Array DartMonkey, IceMonkey, BoomerangMonkey, EngineerMonkey, NinjaMonkey, Alchemist, Druid, SuperMonkey, WizardMonkey, Dartling, SniperMonkey, GlueGunner, Mermonkey, Desperado, Skywarden · reset On Defeat Screen yes · ignore With Mutators MonkeyFanClub,MonkeyFanClubPlasma · ignore With Mutators List MonkeyFanClub, MonkeyFanClubPlasma · lasts 20s
@@ -518,6 +551,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 3**
 
 > [!info]- 1 · Faster Throwing · $650
+> ![[BTD6 Alchemist 0-0-1.png|100]]
 > *Throws potions and attacks faster.*
 > E $555 · H $700 · I $780 · XP 145 · total $1,200
 >
@@ -539,6 +573,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Lifetime** lasts 5s
 
 > [!info]- 2 · Acid Pool · $450
+> ![[BTD6 Alchemist 0-0-2.png|100]]
 > *Every few attacks spills an acid pool on the track, and if no Bloons are nearby Alchemist can drench nearby track with acid.*
 > E $385 · H $485 · I $540 · XP 700 · total $1,650
 >
@@ -565,6 +600,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Lifetime** lasts 5s
 
 > [!info]- 3 · Lead to Gold · $1,000
+> ![[BTD6 Alchemist 0-0-3.png|100]]
 > *Converts Lead Bloons to GOLD! Special solvents do extra damage to Lead Bloons, destroying them in one shot and generating cash.*
 > E $850 · H $1,080 · I $1,200 · XP 2,000 · total $2,650
 >
@@ -597,6 +633,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Lifetime** lasts 5s
 
 > [!info]- 4 · Rubber to Gold · $2,750
+> ![[BTD6 Alchemist 0-0-4.png|100]]
 > *Converts all Bloons partially into gold, disabling Bloon immunity and getting more cash per pop from affected Bloons.*
 > E $2,340 · H $2,970 · I $3,300 · XP 8,500 · total $5,400
 >
@@ -651,6 +688,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterOutTag** tag Bad
 
 > [!info]- 5 · Bloon Master Alchemist · $40,000
+> ![[BTD6 Alchemist 0-0-5.png|100]]
 > *Secret shrink potion converts all affected Bloons to Red Bloons.*
 > E $34,000 · H $43,200 · I $48,000 · XP 24,000 · total $45,400
 >

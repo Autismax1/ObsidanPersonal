@@ -26,6 +26,21 @@ role: "Forest Guardian"
 ![[BTD6 Obyn Greenfoot.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | From level | Help from others |
+|---|---|---|---|
+| **Lead** | ✓ | — | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✗ | level 3 | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | never | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
+**Helps other towers**
+- Camo: towers in its range see camo (only Druid, Skywarden) (level 8)
+
 ## Stats by level
 
 Main attack only; open a level card below for everything. XP is the total from level 1, before Monkey Knowledge. Terms: [[Reading Stat Blocks]].
@@ -90,6 +105,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **FilterInBaseTowerId** base Ids Druid, Skywarden
 
 > [!info]- Level 3 · 640 XP
+> ![[BTD6 Obyn Greenfoot L3.png|100]]
 > *Brambles: Creates a spiked bush on the track that can pop 50 Bloons. Lasts multiple rounds if not destroyed.*
 > XP for this level 460 · total 640
 >
@@ -360,6 +376,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **FilterInBaseTowerId** base Ids Druid, Skywarden
 
 > [!info]- Level 10 · 43,280 XP
+> ![[BTD6 Obyn Greenfoot L10.png|100]]
 > *Wall of Trees: Summons a wall of trees across the track that destroy all Bloons that enter. When full, the trees burst into money.*
 > XP for this level 13,620 · total 43,280
 >
@@ -759,7 +776,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 >
 > **Changes**
 > - pierce +400 (100→500)
-> - ~~can't damage Lead, Frozen~~
+> - now pops all types
 >
 > > [!abstract]- Full stats level 16
 > > - **Tower** range 43
@@ -774,7 +791,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **Attack (Attack_BramblesAttack)** camo ✗ · range 43 · attack Through Walls yes
 > >       - **Weapon** fire Between Rounds yes · cooldown 99,999s
 > >         - **Projectile** pierce 500
-> >           - **Damage** damage 1
+> >           - **Damage** damage 1 · pops all types
 > >           - **Lifetime** rounds 5 · use Round Time yes · lasts 120s
 > >           - **ClearHitBloons** every 0.001
 > >       - **TargetTrackOrDefault** use Tower Range yes
@@ -836,7 +853,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **Attack (Attack_BramblesAttack)** camo ✗ · range 43 · attack Through Walls yes
 > >       - **Weapon** fire Between Rounds yes · cooldown 99,999s
 > >         - **Projectile** pierce 500
-> >           - **Damage** damage 1
+> >           - **Damage** damage 1 · pops all types
 > >           - **Lifetime** rounds 5 · use Round Time yes · lasts 120s
 > >           - **ClearHitBloons** every 0.001
 > >       - **TargetTrackOrDefault** use Tower Range yes
@@ -899,7 +916,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **Attack (Attack_BramblesAttack)** camo ✗ · range 43 · attack Through Walls yes
 > >       - **Weapon** fire Between Rounds yes · cooldown 99,999s
 > >         - **Projectile** pierce 500
-> >           - **Damage** damage 1
+> >           - **Damage** damage 1 · pops all types
 > >           - **Lifetime** rounds 5 · use Round Time yes · lasts 120s
 > >           - **ClearHitBloons** every 0.001
 > >       - **TargetTrackOrDefault** use Tower Range yes
@@ -963,7 +980,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **Attack (Attack_BramblesAttack)** camo ✗ · range 43 · attack Through Walls yes
 > >       - **Weapon** fire Between Rounds yes · cooldown 99,999s
 > >         - **Projectile** pierce 500
-> >           - **Damage** damage 1
+> >           - **Damage** damage 1 · pops all types
 > >           - **Lifetime** rounds 5 · use Round Time yes · lasts 120s
 > >           - **ClearHitBloons** every 0.001
 > >       - **TargetTrackOrDefault** use Tower Range yes
@@ -1008,6 +1025,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **FilterInSet** tower Sets 4
 
 > [!info]- Level 20 · 213,560 XP
+> ![[BTD6 Obyn Greenfoot L20.png|100]]
 > *Wall of Trees can hold a lot more Bloons, and has shorter cooldown.*
 > XP for this level 17,280 · total 213,560
 >
@@ -1028,7 +1046,7 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >     - **Attack (Attack_BramblesAttack)** camo ✗ · range 43 · attack Through Walls yes
 > >       - **Weapon** fire Between Rounds yes · cooldown 99,999s
 > >         - **Projectile** pierce 500
-> >           - **Damage** damage 1
+> >           - **Damage** damage 1 · pops all types
 > >           - **Lifetime** rounds 5 · use Round Time yes · lasts 120s
 > >           - **ClearHitBloons** every 0.001
 > >       - **TargetTrackOrDefault** use Tower Range yes

@@ -48,6 +48,18 @@ paragon: ""
 ![[BTD6 Dartling Gunner.png|180]]
 %% col-end %%
 
+## What it can pop
+
+Own damage only, cheapest upgrade states that do it (crosspaths included). Help from other towers is listed in [[Damage and Immunities]]; it works on any tower in range unless the line says otherwise.
+
+| | Default | Own upgrades | Help from others |
+|---|---|---|---|
+| **Lead** | ✗ | 0-3-0 Hydra Rocket Pods · 4-0-0 Plasma Accelerator | [[Damage and Immunities#Help with Lead\|8 effects]] |
+| **Black** | ✓ | — | [[Damage and Immunities#Help with Black\|5 effects]] |
+| **White** | ✓ | — | [[Damage and Immunities#Help with White\|5 effects]] |
+| **Purple** | ✓ | — | [[Damage and Immunities#Help with Purple\|5 effects]] |
+| **Camo** | ✗ | 0-1-0 Advanced Targeting | [[Damage and Immunities#Help with Camo\|16 effects]] |
+
 ## Stats by tier
 
 Main attack only; open a tier card below for everything. Cost is Medium, total includes the tower. Terms: [[Reading Stat Blocks]].
@@ -78,6 +90,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 1**
 
 > [!info]- 1 · Focused Firing · $300
+> ![[BTD6 Dartling Gunner 1-0-0.png|100]]
 > *Increases accuracy of the Dartling Gun.*
 > E $255 · H $325 · I $360 · XP 150 · total $1,150
 >
@@ -96,6 +109,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **TargetPointer** custom Name Normal
 
 > [!info]- 2 · Laser Shock · $900
+> ![[BTD6 Dartling Gunner 2-0-0.png|100]]
 > *Laser tipped shots shock Bloons into popping again 1 second after being struck.*
 > E $765 · H $970 · I $1,080 · XP 600 · total $2,050
 >
@@ -118,6 +132,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **TargetPointer** custom Name Normal
 
 > [!info]- 3 · Laser Cannon · $3,000
+> ![[BTD6 Dartling Gunner 3-0-0.png|100]]
 > *Rapidly fires much more powerful laser blasts that can pop Frozen Bloons, and deal increased MOAB damage.*
 > E $2,550 · H $3,240 · I $3,600 · XP 2,600 · total $5,050
 >
@@ -146,6 +161,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **TargetPointer** custom Name Normal
 
 > [!info]- 4 · Plasma Accelerator · $11,750
+> ![[BTD6 Dartling Gunner 4-0-0.png|100]]
 > *Concentrates a powerful beam of energy to a single point.*
 > E $9,990 · H $12,690 · I $14,100 · XP 12,500 · total $16,800
 >
@@ -189,6 +205,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **TargetPointer** custom Name Normal
 
 > [!info]- 5 · Ray of Doom · $75,000
+> ![[BTD6 Dartling Gunner 5-0-0.png|100]]
 > *Creates a solid line of annihilation. You can erase most Bloons at your leisure.*
 > E $63,750 · H $81,000 · I $90,000 · XP 75,000 · total $91,800
 >
@@ -196,16 +213,17 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - ~~use Target As End Point yes~~
 > - ~~use Tower Rotation yes~~
 > - new Projectile (ProjectileInitialHit): max pierce 1 · pierce 1
-> - new Damage: damage 140
+> - new Damage: damage 140 · pops all types
 > - new Lifetime: lasts 0.05s
 > - new Applies to bloon: layers ∞ · lasts 30s · cascade Mutators yes
-> - new Damage over time: damage 20 · every 0.95
+> - new Damage over time: damage 20 · pops all types · every 0.95
 > - new DamageModifierForBloonState: bloon State LaserShock4 · bloon States LaserShock4 · damage Multiplier 1 · damage Additive 20
 > - pierce +949 (50→999)
 > - damage +29 (1→30)
-> - ~~can't damage Purple~~
+> - now pops all types
 > - Applies to bloon: lifespan +25 (5→30)
 > - Damage over time: damage +19 (1→20)
+> - Damage over time: now pops all types
 > - DamageModifierForBloonState: damage Additive +19 (1→20)
 > - loses Projectile (ProjectileAtEnd)
 > - loses Damage
@@ -221,16 +239,16 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Weapon** cooldown 0.2s
 > >     - **LineProjectileEmission** dont Use Tower Position yes · use Length Speed yes · length Speed 360 · length Per Frame 6 · end Projectile Shares Pierce yes
 > >       - **Projectile (ProjectileInitialHit)** max pierce 1 · pierce 1
-> >         - **Damage** damage 140
+> >         - **Damage** damage 140 · pops all types
 > >         - **Lifetime** lasts 0.05s
 > >         - **Applies to bloon** layers ∞ · lasts 30s · cascade Mutators yes
-> >           - **Damage over time** damage 20 · every 0.95
+> >           - **Damage over time** damage 20 · pops all types · every 0.95
 > >         - **DamageModifierForBloonState** bloon State LaserShock4 · bloon States LaserShock4 · damage Multiplier 1 · damage Additive 20
 > >     - **Projectile** pierce 999
-> >       - **Damage** damage 30
+> >       - **Damage** damage 30 · pops all types
 > >       - **Lifetime** lasts 0.05s
 > >       - **Applies to bloon** layers ∞ · lasts 30s · cascade Mutators yes
-> >         - **Damage over time** damage 20 · every 0.95
+> >         - **Damage over time** damage 20 · pops all types · every 0.95
 > >       - **DamageModifierForBloonState** bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 20
 > >   - **TargetPointer** custom Name Normal
 
@@ -238,6 +256,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 2**
 
 > [!info]- 1 · Advanced Targeting · $250
+> ![[BTD6 Dartling Gunner 0-1-0.png|100]]
 > *Allows Dartling Gunner to hit Camo Bloons.*
 > E $215 · H $270 · I $300 · XP 130 · total $1,100
 >
@@ -255,6 +274,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **TargetPointer** custom Name Normal
 
 > [!info]- 2 · Faster Barrel Spin · $950
+> ![[BTD6 Dartling Gunner 0-2-0.png|100]]
 > *Makes gun fire much faster.*
 > E $810 · H $1,025 · I $1,140 · XP 700 · total $2,050
 >
@@ -272,6 +292,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **TargetPointer** custom Name Normal
 
 > [!info]- 3 · Hydra Rocket Pods · $4,500
+> ![[BTD6 Dartling Gunner 0-3-0.png|100]]
 > *Shoots depleted bloontonium missiles that can damage all Bloon types and trigger multiple explosions.*
 > E $3,825 · H $4,860 · I $5,400 · XP 2,700 · total $6,550
 >
@@ -288,7 +309,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new CollideExtraPierceReduction: extra Amount 1 · destroy Projectile If Pierce Not Enough yes
 > - new On pierce used up: pierce Interval 1 · count ∞ · minimum Time Difference In Frames 2
 > - new Projectile (Blast): pierce 6
-> - new Damage: damage 2
+> - new Damage: damage 2 · pops all types
 > - new Lifetime: use Round Time yes · lasts 0.05s
 > - loses Damage
 >
@@ -302,14 +323,15 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **CollideExtraPierceReduction** extra Amount 1 · destroy Projectile If Pierce Not Enough yes
 > >       - **On pierce used up** pierce Interval 1 · count ∞ · minimum Time Difference In Frames 2
 > >         - **Projectile (Blast)** pierce 6
-> >           - **Damage** damage 2
+> >           - **Damage** damage 2 · pops all types
 > >           - **Lifetime** use Round Time yes · lasts 0.05s
 > >         - **Projectile (Blast)** pierce 6
-> >           - **Damage** damage 2
+> >           - **Damage** damage 2 · pops all types
 > >           - **Lifetime** use Round Time yes · lasts 0.05s
 > >   - **TargetPointer** custom Name Normal
 
 > [!info]- 4 · Rocket Storm · $5,000
+> ![[BTD6 Dartling Gunner 0-4-0.png|100]]
 > *Rocket Storm ability: Launches a powerful storm of rockets in a wide cone.*
 > E $4,250 · H $5,400 · I $6,000 · XP 14,000 · total $11,550
 >
@@ -324,7 +346,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Projectile: max pierce 1 · pierce 1
 > - new TravelCurvy: speed 350 · lasts 1.143s · max Turn Angle 45 · turn Rate 720
 > - new Projectile (Blast): pierce 8
-> - new Damage: damage 5
+> - new Damage: damage 5 · pops all types
 > - new Lifetime: use Round Time yes · lasts 0.05s
 > - new Bonus damage (Ceramic): +1 damage vs Ceramic
 >
@@ -338,10 +360,10 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **CollideExtraPierceReduction** extra Amount 1 · destroy Projectile If Pierce Not Enough yes
 > >       - **On pierce used up** pierce Interval 1 · count ∞ · minimum Time Difference In Frames 2
 > >         - **Projectile (Blast)** pierce 8
-> >           - **Damage** damage 2
+> >           - **Damage** damage 2 · pops all types
 > >           - **Lifetime** use Round Time yes · lasts 0.05s
 > >         - **Projectile (Blast)** pierce 8
-> >           - **Damage** damage 2
+> >           - **Damage** damage 2 · pops all types
 > >           - **Lifetime** use Round Time yes · lasts 0.05s
 > >   - **TargetPointer** custom Name Normal
 > > - **Ability (RocketStorm)** cooldown 45s
@@ -352,15 +374,16 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **Projectile** max pierce 1 · pierce 1
 > >           - **TravelCurvy** speed 350 · lasts 1.143s · max Turn Angle 45 · turn Rate 720
 > >             - **Projectile (Blast)** pierce 8
-> >               - **Damage** damage 5
+> >               - **Damage** damage 5 · pops all types
 > >               - **Lifetime** use Round Time yes · lasts 0.05s
 > >               - **Bonus damage (Ceramic)** +1 damage vs Ceramic
 > >             - **Projectile (Blast)** pierce 8
-> >               - **Damage** damage 5
+> >               - **Damage** damage 5 · pops all types
 > >               - **Lifetime** use Round Time yes · lasts 0.05s
 > >               - **Bonus damage (Ceramic)** +1 damage vs Ceramic
 
 > [!info]- 5 · M.A.D · $65,000
+> ![[BTD6 Dartling Gunner 0-5-0.png|100]]
 > *MOAB Assured Destroyer. Slower firing mega missiles deal extreme damage to MOAB-class Bloons.*
 > E $55,250 · H $70,200 · I $78,000 · XP 60,000 · total $76,550
 >
@@ -369,6 +392,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - pierce +12 (8→20)
 > - damage +1 (2→3)
 > - new Bonus damage (Moabs): +450 damage vs Moabs
+> - new Damage: damage 0 · pops all types
 > - new Ability (RocketStormMAD): cooldown 45s
 > - new Activates attack: lasts 7.5s
 > - new Attack: camo ✓ · range ∞ · attack Through Walls yes
@@ -377,7 +401,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Projectile: max pierce 1 · pierce 1
 > - new TravelCurvy: speed 350 · lasts 1.143s · max Turn Angle 45 · turn Rate 720
 > - new Projectile (Blast): pierce 18
-> - new Damage: damage 5
+> - new Damage: damage 5 · pops all types
 > - new Lifetime: use Round Time yes · lasts 0.05s
 > - new Bonus damage (Moabs): +250 damage vs Moabs
 > - new Bonus damage (Ceramic): +5 damage vs Ceramic
@@ -403,12 +427,13 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **CollideExtraPierceReduction** extra Amount 1 · destroy Projectile If Pierce Not Enough yes
 > >       - **On pierce used up** pierce Interval 1 · count ∞ · minimum Time Difference In Frames 2
 > >         - **Projectile (Blast)** pierce 8
-> >           - **Damage** damage 3
+> >           - **Damage** damage 3 · pops all types
 > >           - **Lifetime** use Round Time yes · lasts 0.05s
 > >         - **Projectile (Blast)** pierce 8
-> >           - **Damage** damage 3
+> >           - **Damage** damage 3 · pops all types
 > >           - **Lifetime** use Round Time yes · lasts 0.05s
 > >       - **Bonus damage (Moabs)** +450 damage vs Moabs
+> >       - **Damage** damage 0 · pops all types
 > >   - **TargetPointer** custom Name Normal
 > > - **Ability (RocketStormMAD)** cooldown 45s
 > >   - **Activates attack** lasts 7.5s
@@ -418,12 +443,12 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **Projectile** max pierce 1 · pierce 1
 > >           - **TravelCurvy** speed 350 · lasts 1.143s · max Turn Angle 45 · turn Rate 720
 > >             - **Projectile (Blast)** pierce 18
-> >               - **Damage** damage 5
+> >               - **Damage** damage 5 · pops all types
 > >               - **Lifetime** use Round Time yes · lasts 0.05s
 > >               - **Bonus damage (Moabs)** +250 damage vs Moabs
 > >               - **Bonus damage (Ceramic)** +5 damage vs Ceramic
 > >             - **Projectile (Blast)** pierce 18
-> >               - **Damage** damage 5
+> >               - **Damage** damage 5 · pops all types
 > >               - **Lifetime** use Round Time yes · lasts 0.05s
 > >               - **Bonus damage (Moabs)** +250 damage vs Moabs
 > >               - **Bonus damage (Ceramic)** +5 damage vs Ceramic
@@ -432,6 +457,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 **Path 3**
 
 > [!info]- 1 · Faster Swivel · $150
+> ![[BTD6 Dartling Gunner 0-0-1.png|100]]
 > *Barrel can swivel much faster.*
 > E $130 · H $160 · I $180 · XP 110 · total $1,000
 >
@@ -449,6 +475,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **TargetPointer** custom Name Normal
 
 > [!info]- 2 · Powerful Darts · $1,200
+> ![[BTD6 Dartling Gunner 0-0-2.png|100]]
 > *Darts move faster, can pop frozen Bloons and can pop 3 Bloons each.*
 > E $1,020 · H $1,295 · I $1,440 · XP 650 · total $2,200
 >
@@ -469,6 +496,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **TargetPointer** custom Name Normal
 
 > [!info]- 3 · Buckshot · $3,000
+> ![[BTD6 Dartling Gunner 0-0-3.png|100]]
 > *Shoots blasts of deadly buckshot instead of darts.*
 > E $2,550 · H $3,240 · I $3,600 · XP 3,000 · total $5,200
 >
@@ -498,6 +526,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **TargetPointer** custom Name Normal
 
 > [!info]- 4 · Bloon Area Denial System · $12,000
+> ![[BTD6 Dartling Gunner 0-0-4.png|100]]
 > *4-barreled auto-cannon that can be set to attack automatically.*
 > E $10,200 · H $12,960 · I $14,400 · XP 15,000 · total $17,200
 >
@@ -558,6 +587,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **TargetPointer** custom Name Normal
 
 > [!info]- 5 · Bloon Exclusion Zone · $58,000
+> ![[BTD6 Dartling Gunner 0-0-5.png|100]]
 > *Upgraded to 6 barrels and massively increased damage. Bloons are excluded from existence.*
 > E $49,300 · H $62,640 · I $69,600 · XP 55,000 · total $75,200
 >
@@ -660,16 +690,16 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 |---|---|---|---|---|
 | **1** Advanced Targeting | Emission: spread −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6) | Emission: spread −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6)<br>new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes<br>new Damage over time: damage 1 · can't damage Lead, Frozen · every 0.95<br>new DamageModifierForBloonState: bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1 | — | pierce +2 (1→3)<br>can't damage Lead<br>speed +120 (350→470)<br>lifespan −0.2918 (1.143→0.8511) |
 | **2** Faster Barrel Spin | Emission: spread −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6) | Emission: spread −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6)<br>new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes<br>new Damage over time: damage 1 · can't damage Lead, Frozen · every 0.95<br>new DamageModifierForBloonState: bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1 | — | pierce +2 (1→3)<br>can't damage Lead<br>speed +120 (350→470)<br>lifespan −0.2918 (1.143→0.8511) |
-| **3** Hydra Rocket Pods | Emission: random Rotation Cone −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6) | Emission: random Rotation Cone −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6)<br>new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes<br>new Damage over time: damage 1 · every 0.95<br>new DamageModifierForBloonState: bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1 | — | pierce +2 (6→8)<br>speed +120 (350→470)<br>lifespan −0.2918 (1.143→0.8511)<br>Projectile (Blast): pierce +2 (6→8) |
-| **4** Rocket Storm | Emission: random Rotation Cone −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6)<br>Emission: spread −54 (90→36) | Emission: random Rotation Cone −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6)<br>new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes<br>new Damage over time: damage 1 · every 0.95<br>new DamageModifierForBloonState (LaserShockDamageUp): bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1<br>*… +2 more, see below* | — | pierce +2 (8→10)<br>speed +120 (350→470)<br>lifespan −0.2918 (1.143→0.8511)<br>Projectile (Blast): pierce +4 (8→12)<br>TravelCurvy: speed +120 (350→470)<br>*… +2 more, see below* |
-| **5** M.A.D | Emission: random Rotation Cone −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6)<br>Emission: spread −54 (90→36) | Emission: random Rotation Cone −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6)<br>new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes<br>new Damage over time: damage 1 · every 0.95<br>new DamageModifierForBloonState (LaserShockDamageUp): bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1<br>*… +2 more, see below* | — | speed +120 (350→470)<br>lifespan −0.2918 (1.143→0.8511)<br>Projectile (Blast): pierce +2 (8→10)<br>TravelCurvy: speed +120 (350→470)<br>TravelCurvy: lifespan −0.2918 (1.143→0.8511)<br>Projectile (Blast): pierce +2 (18→20) |
+| **3** Hydra Rocket Pods | Emission: random Rotation Cone −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6) | Emission: random Rotation Cone −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6)<br>new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes<br>new Damage over time: damage 1 · pops all types · every 0.95<br>new DamageModifierForBloonState: bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1 | — | pierce +2 (6→8)<br>speed +120 (350→470)<br>lifespan −0.2918 (1.143→0.8511)<br>Projectile (Blast): pierce +2 (6→8) |
+| **4** Rocket Storm | Emission: random Rotation Cone −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6)<br>Emission: spread −54 (90→36) | Emission: random Rotation Cone −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6)<br>new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes<br>new Damage over time: damage 1 · pops all types · every 0.95<br>new DamageModifierForBloonState (LaserShockDamageUp): bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1<br>*… +2 more, see below* | — | pierce +2 (8→10)<br>speed +120 (350→470)<br>lifespan −0.2918 (1.143→0.8511)<br>Projectile (Blast): pierce +4 (8→12)<br>TravelCurvy: speed +120 (350→470)<br>*… +2 more, see below* |
+| **5** M.A.D | Emission: random Rotation Cone −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6)<br>Emission: spread −54 (90→36) | Emission: random Rotation Cone −13.8 (23→9.2)<br>lifespan +0.4571 (1.143→1.6)<br>new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes<br>new Damage over time: damage 1 · pops all types · every 0.95<br>new DamageModifierForBloonState (LaserShockDamageUp): bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1<br>*… +2 more, see below* | — | speed +120 (350→470)<br>lifespan −0.2918 (1.143→0.8511)<br>Projectile (Blast): pierce +2 (8→10)<br>TravelCurvy: speed +120 (350→470)<br>TravelCurvy: lifespan −0.2918 (1.143→0.8511)<br>Projectile (Blast): pierce +2 (18→20) |
 
 > [!abstract]- All changes of the long crosspaths · path 2
 > **2-4-0** vs 0-4-0
 > - Emission: random Rotation Cone −13.8 (23→9.2)
 > - lifespan +0.4571 (1.143→1.6)
 > - new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes
-> - new Damage over time: damage 1 · every 0.95
+> - new Damage over time: damage 1 · pops all types · every 0.95
 > - new DamageModifierForBloonState (LaserShockDamageUp): bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1
 > - new DamageModifierForBloonState (LaserShockDamageUp) #2: bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1
 > - Emission: spread −54 (90→36)
@@ -687,7 +717,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - Emission: random Rotation Cone −13.8 (23→9.2)
 > - lifespan +0.4571 (1.143→1.6)
 > - new Applies to bloon: layers ∞ · lasts 1s · cascade Mutators yes
-> - new Damage over time: damage 1 · every 0.95
+> - new Damage over time: damage 1 · pops all types · every 0.95
 > - new DamageModifierForBloonState (LaserShockDamageUp): bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1
 > - new DamageModifierForBloonState (LaserShockDamageUp) #2: bloon State LaserShock1,LaserShock2,LaserShock3,LaserShock4 · bloon States LaserShock1, LaserShock2, LaserShock3, LaserShock4 · damage Multiplier 1 · damage Additive 1
 > - Emission: spread −54 (90→36)
