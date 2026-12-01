@@ -19,6 +19,29 @@ status: offen
 ## 🧩 Puzzles
 - [ ] 
 
+## 📎 Material
+Folien & Übungen in `Studium/DSV/Folien/`, GoodNotes-Mitschriften in `Studium/DSV/GoodNotes/`.
+```base
+filters:
+  and:
+    - file.inFolder("Studium/DSV")
+    - file.ext == "pdf"
+properties:
+  file.name:
+    displayName: Datei
+  file.folder:
+    displayName: Ordner
+  file.mtime:
+    displayName: Geändert
+views:
+  - type: table
+    name: Material
+    order:
+      - file.name
+      - file.folder
+      - file.mtime
+```
+
 ## Runs
 ```base
 filters:

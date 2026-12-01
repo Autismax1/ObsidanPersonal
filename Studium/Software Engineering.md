@@ -19,6 +19,29 @@ status: offen
 ## 🧩 Puzzles
 - [ ] 
 
+## 📎 Material
+Folien & Übungen in `Studium/SE/Folien/`, GoodNotes-Mitschriften in `Studium/SE/GoodNotes/`.
+```base
+filters:
+  and:
+    - file.inFolder("Studium/SE")
+    - file.ext == "pdf"
+properties:
+  file.name:
+    displayName: Datei
+  file.folder:
+    displayName: Ordner
+  file.mtime:
+    displayName: Geändert
+views:
+  - type: table
+    name: Material
+    order:
+      - file.name
+      - file.folder
+      - file.mtime
+```
+
 ## Runs
 ```base
 filters:
