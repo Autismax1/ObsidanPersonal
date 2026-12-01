@@ -25,7 +25,7 @@ leak_lives: 3164
 > **Health** 700 · **RBE** 3,164 (health of it and everything inside) · **Speed** 6.25 (0.25× red)
 > **Pops into** 4× [[MOAB]]
 > **Immune to** nothing ([[Damage and Immunities]]) · **Leak** 3,164 lives
-> **Cash per pop** $1 · **First seen** [[Rounds#Rounds 41–60|round 60]] · fortified 79
+> **Cash per pop** $1 · **First seen** [[Rounds#Rounds 41–60|round 60]] · fortified 79 · [[Alternate Bloons Rounds#Rounds 41–60|ABR 54]]
 %% col-break:22 %%
 ![[BTD6 BFB.png|180]]
 %% col-end %%

@@ -2,7 +2,7 @@
 tags:
   - btd6
 ---
-# About BTD6 Notes
+# About theseNotes
 
 [[Bloons TD 6]] › About
 
@@ -11,7 +11,7 @@ tags:
 - **Checked against:** Blooncyclopedia's own game dumps (version 55.1): 1,287 of 1,339 compared values (range, cooldown, pierce, damage of every pure-path tier) match. The rest are towers whose first projectile differs in the two dumps (e.g. a mortar shell vs its explosion) or changes since 55.1. MOAB-class RBE and hero XP curves match known values. **Checked in-game:** no.
 - **Not from the model file:** only the difficulty price rounding, a code constant taken from Blooncyclopedia ([[Costs and XP]] says so). Hero XP per level is in the model (each level is an upgrade with an XP cost).
 - **Left out:** Rogue Legends and Frontier content (Glass and other legends-only bloons, artifacts), and the **Sheriff** tower, which is in the data but has no in-game text yet (likely unreleased).
-- **Rounds:** the standard `DefaultRoundSet` ScriptableObject from `game_data_assets_all_*.bundle` (rounds 1–100 shown). RBE and needed popping power are computed from the bloon models.
+- **Rounds:** the `DefaultRoundSet` and `AlternateRoundSet` ScriptableObjects from `game_data_assets_all_*.bundle` (rounds 1–100 shown), with their linked income set (pop-cash multipliers by round). RBE, cash per bloon and needed popping power are computed from the bloon models. The end-of-round bonus ($100 + round) and lower cash for small bloons after round 80 are code-side, taken from Blooncyclopedia; the resulting cash matches their round list exactly (e.g. $178,994 total by round 100).
 - **What can pop what:** computed from the model. A tower pops a bloon when one of its damage sources (attacks, abilities, sub-towers like sentries, beasts and drones) has none of the bloon's properties in its "can't damage" flags, and, for camo, sits in an attack that can target camo. Every legal upgrade state (crosspaths included) is checked and the cheapest ones are listed. Help from other towers comes from their support models (village buffs, ability zones, bloon debuffs, camo/lead removal), with tower filters (e.g. water towers only). Two things are code-side and taken from the game's own text: Acidic Mixture Dip granting Lead popping, and Geraldo's See Invisibility Potion. Frozen is left out (it's a state, not a bloon type).
 - **Stat wording:** fields that only affect visuals or sound are dropped; the rest is shown with the game's names, lightly renamed (see [[Reading Stat Blocks]]). A few rarely used model types set fields through reflection in a way the decoder can't name exactly; those fall back to the field order and may be misnamed. Headline stats (cost, range, damage, pierce, cooldown, camo, bonus damage, health, speed) are all named directly.
 

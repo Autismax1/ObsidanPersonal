@@ -25,7 +25,7 @@ leak_lives: 16656
 > **Health** 4000 · **RBE** 16,656 (health of it and everything inside) · **Speed** 4.5 (0.18× red)
 > **Pops into** 4× [[BFB]]
 > **Immune to** nothing ([[Damage and Immunities]]) · **Leak** 16,656 lives
-> **Cash per pop** $1 · **First seen** [[Rounds#Rounds 61–80|round 80]] · fortified 97
+> **Cash per pop** $1 · **First seen** [[Rounds#Rounds 61–80|round 80]] · fortified 97 · [[Alternate Bloons Rounds#Rounds 61–80|ABR 79]]
 %% col-break:22 %%
 ![[BTD6 ZOMG.png|180]]
 %% col-end %%

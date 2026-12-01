@@ -37,7 +37,7 @@
 		{"id":"g_tips_3","type":"text","text":"**[[Reroll by reloading]]**\nexploit: what quit and resume rerolls","x":-170,"y":-506,"width":380,"height":70,"color":"5"},
 		{"id":"g_tips_2","type":"text","text":"**[[Lifesteal vs HP regen]]**\nwhich healing stat to pick","x":-170,"y":-590,"width":380,"height":70,"color":"5"},
 		{"id":"g_iw_3","type":"text","text":"**[[Structures and Pets]]**\nstats turrets and pets use","x":-170,"y":918,"width":380,"height":70},
-		{"id":"g_other_1","type":"text","text":"**[[About These Notes]]**\nhow these notes were made","x":720,"y":634,"width":380,"height":70},
+		{"id":"g_other_1","type":"text","text":"**[[Games/Brotato/About These Notes]]**\nhow these notes were made","x":720,"y":634,"width":380,"height":70},
 		{"id":"g_chars_4","type":"text","x":-1060,"y":-138,"width":380,"height":70,"color":"6","text":"**[[Character lookup]]**\npick a character: bans, favoured items, tips"},
 		{"id":"g_other_2","type":"text","x":720,"y":550,"width":380,"height":70,"color":"5","text":"**[[Endless]]**\nscaling after wave 20, what changes"}
 	],

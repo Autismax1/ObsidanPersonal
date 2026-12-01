@@ -24,7 +24,7 @@ leak_lives: 11
 > **Health** 1 · **RBE** 11 (health of it and everything inside) · **Speed** 45 (1.8× red)
 > **Pops into** 2× [[Pink Bloon]]
 > **Immune to** Black damage ([[Damage and Immunities]]) · **Leak** 11 lives
-> **Cash per pop** $1 · **First seen** [[Rounds#Rounds 1–20|round 20]] · regrow 69
+> **Cash per pop** $1 · **First seen** [[Rounds#Rounds 1–20|round 20]] · regrow 69 · [[Alternate Bloons Rounds#Rounds 1–20|ABR 7]]
 %% col-break:22 %%
 ![[BTD6 Black Bloon.png|180]]
 %% col-end %%

@@ -24,7 +24,7 @@ leak_lives: 23
 > **Health** 1 · **RBE** 23 (health of it and everything inside) · **Speed** 25 (1× red)
 > **Pops into** 2× [[Black Bloon]]
 > **Immune to** Lead damage ([[Damage and Immunities]]) · **Leak** 23 lives
-> **Cash per pop** $1 · **First seen** [[Rounds#Rounds 21–40|round 28]] · camo 59 · regrow 90 · fortified 45
+> **Cash per pop** $1 · **First seen** [[Rounds#Rounds 21–40|round 28]] · camo 59 · regrow 90 · fortified 45 · [[Alternate Bloons Rounds#Rounds 1–20|ABR 10]]
 %% col-break:22 %%
 ![[BTD6 Lead Bloon.png|180]]
 %% col-end %%

@@ -31,10 +31,15 @@ def text_asset(bundle_glob, name):
 open('out/sim_model.bin', 'wb').write(text_asset('game_model_assets_all_*.bundle', 'sim_model'))
 open('out/english.txt', 'wb').write(text_asset('localization_assets_all_*.bundle', 'English'))
 
-# round sets are ScriptableObjects with a type tree; keep the standard one
-for o in UnityPy.load(glob.glob(os.path.join(AA, 'game_data_assets_all_*.bundle'))[0]).objects:
-    if o.type.name == 'MonoBehaviour' and o.peek_name() == 'DefaultRoundSet':
-        json.dump(o.read_typetree()['rounds'], open('out/rounds.json', 'w'))
+# round sets are ScriptableObjects with a type tree; keep standard and Alternate Bloons Rounds with their income sets
+objs = {o.path_id: o for o in UnityPy.load(glob.glob(os.path.join(AA, 'game_data_assets_all_*.bundle'))[0]).objects}
+sets = {}
+for o in objs.values():
+    if o.type.name == 'MonoBehaviour' and o.peek_name() in ('DefaultRoundSet', 'AlternateRoundSet'):
+        t = o.read_typetree()
+        inc = objs[t['linkedIncomeSet']['m_PathID']].read_typetree()
+        sets[o.peek_name()] = {'rounds': t['rounds'], 'income': inc['thresholds']['items'], 'finalMultiplier': inc['finalMultiplier']}
+json.dump(sets, open('out/roundsets.json', 'w'))
 
 b = json.load(open('out/meta_bundle.json'))
 r = next(x for x in b['records'] if x['normalized_result'] and 'types' in x['normalized_result'])['normalized_result']

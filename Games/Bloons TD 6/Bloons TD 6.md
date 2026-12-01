@@ -14,6 +14,7 @@ Stats read from the game's own data file (version 57.4): every tower, upgrade, h
 > 1. Check what the rounds throw at you in [[Bloons]]: camo, lead, purple, fortified, MOAB-class.
 > 2. Open a tower in [[Towers]] and look for `camo ✓` and what it **can't damage** ([[Damage and Immunities]]).
 > 3. For a boss, open it under [[Bloons#Bosses|Bosses]]: health per tier, skull triggers and what it spawns.
+> 4. Visual overview: [[Bloons TD 6 Map.canvas|Bloons TD 6 Map]]
 
 %% col-start %%
 %% col-break:33,b:blue-soft,sb:1,bc:blue %%
@@ -36,9 +37,9 @@ Stats read from the game's own data file (version 57.4): every tower, upgrade, h
 %% col-break:50,b:yellow-soft,sb:1,bc:yellow %%
 ## Reference
 - [[Damage and Immunities]]: which bloons resist what, who pops what (towers × Lead/Black/White/Purple/Camo), and every effect that helps other towers pop them
-- [[Rounds]]: rounds 1–100 with bloons, RBE, length and the popping power each needs
+- [[Rounds]] · [[Alternate Bloons Rounds]]: rounds 1–100 with bloons, RBE, length, cash and the popping power each needs
 - [[Costs and XP]]: difficulty price formula, hero XP
 %% col-break:50,b:secondary,sb:1,bc:gray %%
 ## Other
-- [[About BTD6 Notes]]: source, how the data was read, what's not covered
+- [[Games/Bloons TD 6/About these Notes]]: source, how the data was read, what's not covered
 %% col-end %%

@@ -25,7 +25,7 @@ leak_lives: 23
 > **Health** 1 · **RBE** 23 (health of it and everything inside) · **Speed** 45 (1.8× red)
 > **Pops into** 1× [[Black Bloon]], 1× [[White Bloon]]
 > **Immune to** Black, White damage ([[Damage and Immunities]]) · **Leak** 23 lives
-> **Cash per pop** $1 · **First seen** [[Rounds#Rounds 21–40|round 26]] · regrow 31
+> **Cash per pop** $1 · **First seen** [[Rounds#Rounds 21–40|round 26]] · regrow 31 · [[Alternate Bloons Rounds#Rounds 21–40|ABR 26]]
 %% col-break:22 %%
 ![[BTD6 Zebra Bloon.png|180]]
 %% col-end %%

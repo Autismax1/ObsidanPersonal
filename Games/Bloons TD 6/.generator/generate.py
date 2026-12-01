@@ -602,6 +602,9 @@ def first_rounds_text(base):
         return ' · **Rounds** not in standard rounds 1–100'
     parts = [f'[[Rounds#Rounds {(fr["any"] - 1) // 20 * 20 + 1}–{(fr["any"] - 1) // 20 * 20 + 20}|round {fr["any"]}]]']
     parts += [f'{w.lower()} {fr[w]}' for w, _ in TRAITS if w in fr]
+    abr = first_rounds(base, ROUNDSETS['AlternateRoundSet']['rounds'][:100])
+    if abr:
+        parts.append(f'[[Alternate Bloons Rounds#Rounds {(abr["any"] - 1) // 20 * 20 + 1}–{(abr["any"] - 1) // 20 * 20 + 20}|ABR {abr["any"]}]]')
     return ' · **First seen** ' + ' · '.join(parts)
 
 
@@ -704,8 +707,38 @@ def boss_note(boss):
 
 
 # ---------------------------------------------------------------- rounds
-ROUNDS_FILE = os.path.join(os.path.dirname(FLAT), 'rounds.json')
-ROUNDS = json.load(open(ROUNDS_FILE))[:100] if os.path.exists(ROUNDS_FILE) else []
+ROUNDSETS = json.load(open(os.path.join(os.path.dirname(FLAT), 'roundsets.json')))
+ROUNDS = ROUNDSETS['DefaultRoundSet']['rounds'][:100]
+# Cash rules that live in the game code, as documented by Blooncyclopedia (Module:BTD6 rounds):
+END_BONUS = 100          # end of round pays $100 + round number
+SMALL_AFTER_80 = {'Red': 1, 'Blue': 2, 'Green': 3, 'Yellow': 4, 'Pink': 5, 'Black': 6, 'White': 6, 'Purple': 6,
+                  'Zebra': 7, 'Lead': 7, 'Rainbow': 8}  # from round 81 bloons below Ceramic pay less
+
+
+_cash = {}
+
+
+def bloon_cash(bid):
+    """Cash for destroying a bloon and everything in it: each bloon pays its DistributeCash value (game data)."""
+    if bid not in _cash:
+        b = BLOONS[bid]
+        own = next((x.get('cash', 0) for x in items(b.get('behaviors')) if x.get('$type') == 'DistributeCashModel'), 0)
+        _cash[bid] = own + sum(bloon_cash(c) for c in children(b) if c in BLOONS)
+    return _cash[bid]
+
+
+def income_mult(rs, rnd):
+    """Pop-cash multiplier for a round, from the round set's linked income set (game data)."""
+    for t in rs['income']:
+        if rnd <= t['threshold']:
+            return t['multiplier']
+    return rs['finalMultiplier']
+
+
+def round_cash(rs, rnd, groups):
+    pops = sum(n * (SMALL_AFTER_80[BLOONS[b]['baseId']] if rnd > 80 and BLOONS[b]['baseId'] in SMALL_AFTER_80 else bloon_cash(b))
+               for b, n in groups.items()) * income_mult(rs, rnd)
+    return pops, END_BONUS + rnd
 TRAITS = [('Camo', 'isCamo'), ('Regrow', 'isGrow'), ('Fortified', 'isFortified')]
 
 
@@ -721,34 +754,42 @@ def variant_words(b):
     return ', '.join(w.lower() for w, f in TRAITS if b.get(f))
 
 
-def round_info(i):
+def round_info(i, rounds=None):
+    rounds = rounds or ROUNDS
     groups = {}
-    for gr in ROUNDS[i - 1]['bloonGroups']:
+    for gr in rounds[i - 1]['bloonGroups']:
         groups[gr['bloon']] = groups.get(gr['bloon'], 0) + gr['count']
-    end = max(gr['start'] + gr['duration'] for gr in ROUNDS[i - 1]['bloonGroups'])
+    end = max(gr['start'] + gr['duration'] for gr in rounds[i - 1]['bloonGroups'])
     top = set().union(*(set(flags(BLOONS[b].get('bloonProperties', 0))) | ({'Camo'} if BLOONS[b].get('isCamo') else set())
                         for b in groups))
     allp = set().union(*(bloon_props(b) for b in groups))
     return groups, sum(rbe(b) * n for b, n in groups.items()), end, top, allp
 
 
-def rounds_note():
-    if not ROUNDS:
-        return
-    L = ['---', 'tags:', '  - btd6/reference', '---', '# Rounds', '',
-         '[[Bloons TD 6]] › Rounds · also: [[Bloons]], [[Damage and Immunities]]', '',
-         '> [!summary] Standard rounds 1–100',
-         '> From the game\'s `DefaultRoundSet` (normal games; Alternate Bloons Rounds and other modes differ).',
+def rounds_note(set_name, title, rel, intro):
+    rs = ROUNDSETS[set_name]
+    rounds = rs['rounds'][:100]
+    L = ['---', 'tags:', '  - btd6/reference', '---', f'# {title}', '',
+         f'[[Bloons TD 6]] › {title} · also: ' + ('[[Alternate Bloons Rounds]]' if set_name == 'DefaultRoundSet' else '[[Rounds]]')
+         + ', [[Bloons]], [[Damage and Immunities]]', '',
+         f'> [!summary] {title} 1–100', f'> {intro}',
          '> **RBE** = total damage needed to clear the round (every layer of every bloon). **Length** = seconds until the last bloon spawns, '
          'at normal speed. **RBE/s** = RBE ÷ length, how hard the round pushes.',
+         '> **Cash** = pops + end-of-round bonus, for popping everything; **Total** = all cash from round 1 up to here (starting cash, '
+         'farms and other income not included). Pop cash falls to ×0.5 after round 50, ×0.2 after 60 and ×0.1 after 85 (income set in the game data); '
+         'the end-of-round bonus ($100 + round) and lower cash for small bloons after round 80 are code-side rules '
+         'documented by Blooncyclopedia.',
          '> **Needs** = what your defence must handle: **bold** if bloons with it spawn directly, *italic* if it only shows up inside '
          'other bloons (e.g. Zebras inside Ceramics need Black and White popping). Who can pop what: [[Damage and Immunities#Who pops what]].',
-         '> From round 81 the game also speeds bloons up and gives MOAB-class bloons extra health (code-side rules documented by Blooncyclopedia, not in the data); RBE here is the unscaled value.', '',
+         '> From round 81 the game also speeds bloons up and gives MOAB-class bloons extra health (code-side, documented by Blooncyclopedia); RBE here is the unscaled value.', '',
          ' · '.join(f'[[#Rounds {a}–{a + 19}]]' for a in range(1, 101, 20)), '']
-    for i in range(1, len(ROUNDS) + 1):
+    total_cash = 0
+    for i in range(1, len(rounds) + 1):
         if i % 20 == 1:
-            L += [f'## Rounds {i}–{i + 19}', '', '| Round | Bloons | RBE | Length | RBE/s | Needs |', '|---|---|---|---|---|---|']
-        groups, total, end, top, allp = round_info(i)
+            L += [f'## Rounds {i}–{i + 19}', '', '| Round | Bloons | RBE | Length | RBE/s | Cash | Total | Needs |', '|---|---|---|---|---|---|---|---|']
+        groups, total, end, top, allp = round_info(i, rounds)
+        pops, bonus = round_cash(rs, i, groups)
+        total_cash += pops + bonus
         cells = []
         for b, n in groups.items():
             bl = BLOONS[b]
@@ -760,17 +801,19 @@ def rounds_note():
         moab = [LOC.get(BLOONS[b]['baseId'], b) for b in groups if BLOONS[b].get('isMoab')]
         if moab:
             needs.append('MOAB-class (' + ', '.join(dict.fromkeys(moab)) + ')')
-        L.append(f'| **{i}** | {" · ".join(cells)} | {total:,} | {end:.1f}s | {total / max(end, 1):,.0f} | {" · ".join(needs) or "—"} |')
+        L.append(f'| **{i}** | {" · ".join(cells)} | {total:,} | {end:.1f}s | {total / max(end, 1):,.0f} | '
+                 f'{money(round(pops + bonus))} ({money(round(pops))} + {money(bonus)}) | {money(round(total_cash))} | {" · ".join(needs) or "—"} |')
         if i % 20 == 0:
             L.append('')
-    write('Reference/Rounds.md', '\n'.join(L))
+    write(rel, '\n'.join(L))
 
 
-def first_rounds(base):
-    """First standard round with this bloon, and with each variant trait."""
+def first_rounds(base, rounds=None):
+    """First round with this bloon, and with each variant trait."""
+    rounds = rounds or ROUNDS
     out = {}
-    for i in range(1, len(ROUNDS) + 1):
-        for gr in ROUNDS[i - 1]['bloonGroups']:
+    for i in range(1, len(rounds) + 1):
+        for gr in rounds[i - 1]['bloonGroups']:
             b = BLOONS[gr['bloon']]
             if b.get('baseId') != base:
                 continue
@@ -914,7 +957,10 @@ if __name__ == '__main__':
     base_file('Bloons', {'health': 'Health', 'rbe': 'RBE', 'speed': 'Speed', 'immune_to': 'Immune to',
                          'leak_lives': 'Leak (lives)'}, 'rbe')
     index_notes(trows, hrows, brows, boss_rows)
-    rounds_note()
+    rounds_note('DefaultRoundSet', 'Rounds', 'Reference/Rounds.md',
+                'From the game\'s `DefaultRoundSet`: the rounds of normal games.')
+    rounds_note('AlternateRoundSet', 'Alternate Bloons Rounds', 'Reference/Alternate Bloons Rounds.md',
+                'From the game\'s `AlternateRoundSet`: the Alternate Bloons Rounds mode, with harder and differently mixed rounds.')
     # overwrite in place (deleting whole folders confuses Obsidian's file watcher); only drop notes no longer generated
     for folder in ('Towers', 'Heroes', 'Bloons', 'Bosses'):
         for f in os.listdir(os.path.join(OUT, folder)):

@@ -24,7 +24,7 @@ leak_lives: 11
 > **Health** 1 · **RBE** 11 (health of it and everything inside) · **Speed** 50 (2× red)
 > **Pops into** 2× [[Pink Bloon]]
 > **Immune to** White damage ([[Damage and Immunities]]) · **Leak** 11 lives
-> **Cash per pop** $1 · **First seen** [[Rounds#Rounds 21–40|round 22]] · camo 37 · regrow 70
+> **Cash per pop** $1 · **First seen** [[Rounds#Rounds 21–40|round 22]] · camo 37 · regrow 70 · [[Alternate Bloons Rounds#Rounds 1–20|ABR 14]]
 %% col-break:22 %%
 ![[BTD6 White Bloon.png|180]]
 %% col-end %%
