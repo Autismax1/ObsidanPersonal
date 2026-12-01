@@ -34,11 +34,16 @@ starting_weapons:
 
 [[Brotato]] › [[Characters]] · Primal Dread · during a run: [[Run Cheat Sheet]]
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > **Wanted tags** none, item rolls are fully random ([[Shop Item Rolls]])
 > **Never in the shop** nothing banned
 > **Evolution** **Dual evolution.** Fruit is always 50/50, you can mutate at any non-zero evolution, and enemies can evolve to both sides. ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** Mutation fruit chance +100
+%% col-break:22 %%
+![[Brotato Mad Scientist.png|150]]
+%% col-end %%
 
 %% col-start %%
 %% col-break:60 %%

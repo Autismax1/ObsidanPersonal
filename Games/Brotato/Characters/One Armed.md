@@ -47,11 +47,16 @@ starting_weapons:
 
 [[Brotato]] › [[Characters]] · Base game · during a run: [[Run Cheat Sheet]]
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > **Wanted tags** [[Wanted Tags#Percent damage|Percent damage]] ([[Shop Item Rolls#Wanted tags|5% of item rolls]])
 > **Never in the shop** 1 item ([[Shop Item Rolls#Character bans|until endless]])
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** none
+%% col-break:22 %%
+![[Brotato One Armed.png|150]]
+%% col-end %%
 
 %% col-start %%
 %% col-break:60 %%

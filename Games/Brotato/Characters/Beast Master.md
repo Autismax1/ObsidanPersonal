@@ -16,11 +16,16 @@ hidden_effect: true
 
 [[Brotato]] › [[Characters]] · Base game · during a run: [[Run Cheat Sheet]]
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > **Wanted tags** [[Wanted Tags#Pet|Pet]] ([[Shop Item Rolls#Wanted tags|10% of item rolls]], instead of the usual 5%)
 > **Never in the shop** 2 items ([[Shop Item Rolls#Character bans|until endless]])
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** Pet shop rolls doubled (5% → 10%)
+%% col-break:22 %%
+![[Brotato Beast Master.png|150]]
+%% col-end %%
 
 %% col-start %%
 %% col-break:60 %%

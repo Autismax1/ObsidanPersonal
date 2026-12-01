@@ -10,7 +10,7 @@ character: "[[Games/Brotato/Characters/Beast Master.md|Beast Master]]"
 **Character:** `INPUT[suggester(optionQuery("Games/Brotato/Characters"), useLinks(true)):character]`
 
 ```dataview
-TABLE WITHOUT ID file.link AS Character, dlc AS DLC, banned_item_groups AS "Banned groups", banned_level_ups AS "Banned level-ups", banned_meca_stats AS "Banned meca stats", join(starting_weapons, " · ") AS "Starting weapons"
+TABLE WITHOUT ID embed(link("Games/Brotato/Images/Brotato " + file.name + ".png", "120")) AS " ", file.link AS Character, dlc AS DLC, banned_item_groups AS "Banned groups", banned_level_ups AS "Banned level-ups", banned_meca_stats AS "Banned meca stats", join(starting_weapons, " · ") AS "Starting weapons"
 FROM "Games/Brotato/Characters"
 WHERE file.path = this.character.file.path
 ```

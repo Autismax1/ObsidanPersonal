@@ -30,11 +30,16 @@ starting_weapons:
 
 [[Brotato]] › [[Characters]] · Abyssal Terrors · during a run: [[Run Cheat Sheet]]
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > **Wanted tags** [[Wanted Tags#Max hp|Max hp]], [[Wanted Tags#Melee damage|Melee damage]], [[Wanted Tags#Explosive|Explosive]] ([[Shop Item Rolls#Wanted tags|5% of item rolls]])
 > **Never in the shop** 1 item ([[Shop Item Rolls#Character bans|until endless]])
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all except Ranged damage
 > **Hidden effects** none
+%% col-break:22 %%
+![[Brotato Ogre.png|150]]
+%% col-end %%
 
 %% col-start %%
 %% col-break:60 %%

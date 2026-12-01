@@ -29,11 +29,16 @@ starting_weapons:
 
 [[Brotato]] › [[Characters]] · Primal Dread · during a run: [[Run Cheat Sheet]]
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > **Wanted tags** none, item rolls are fully random ([[Shop Item Rolls]])
 > **Never in the shop** 44 items ([[Shop Item Rolls#Character bans|until endless]])
 > **Evolution** **Meca only.** Only meca fruit drops, mutation fruit does nothing. ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all except Max hp, Hp regeneration, Lifesteal
 > **Hidden effects** none
+%% col-break:22 %%
+![[Brotato Droid.png|150]]
+%% col-end %%
 
 %% col-start %%
 %% col-break:60 %%

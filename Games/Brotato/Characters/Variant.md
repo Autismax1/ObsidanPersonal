@@ -36,11 +36,16 @@ starting_weapons:
 
 [[Brotato]] › [[Characters]] · Primal Dread · during a run: [[Run Cheat Sheet]]
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > **Wanted tags** none, item rolls are fully random ([[Shop Item Rolls]])
 > **Never in the shop** nothing banned
 > **Evolution** **Mutant only.** Only mutant fruit drops. ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** none
+%% col-break:22 %%
+![[Brotato Variant.png|150]]
+%% col-end %%
 
 %% col-start %%
 %% col-break:60 %%

@@ -48,11 +48,16 @@ starting_weapons:
 
 [[Brotato]] › [[Characters]] · Base game · during a run: [[Run Cheat Sheet]]
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > **Wanted tags** [[Wanted Tags#Speed|Speed]], [[Wanted Tags#Exploration|Exploration]], [[Wanted Tags#Consumable|Consumable]] ([[Shop Item Rolls#Wanted tags|5% of item rolls]])
 > **Never in the shop** nothing banned
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all
 > **Hidden effects** Trees spawn at wave start
+%% col-break:22 %%
+![[Brotato Explorer.png|150]]
+%% col-end %%
 
 %% col-start %%
 %% col-break:60 %%

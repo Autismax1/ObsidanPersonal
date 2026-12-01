@@ -20,11 +20,16 @@ hidden_effect: false
 
 [[Brotato]] › [[Characters]] · Base game · during a run: [[Run Cheat Sheet]]
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > **Wanted tags** [[Wanted Tags#Armor|Armor]], [[Wanted Tags#Hp regeneration|Hp regeneration]], [[Wanted Tags#Explosive|Explosive]] ([[Shop Item Rolls#Wanted tags|5% of item rolls]])
 > **Never in the shop** [[Item Groups#Lifesteal|Lifesteal]], 8 items ([[Shop Item Rolls#Character bans|until endless]])
 > **Evolution** normal: your side follows your evolution stat ([[Evolution]]) · **[[Meca#The four stat groups|Meca stats]]** all except Lifesteal
 > **Hidden effects** none
+%% col-break:22 %%
+![[Brotato Bull.png|150]]
+%% col-end %%
 
 ## Starting effects
 - Max hp +20 🧬
