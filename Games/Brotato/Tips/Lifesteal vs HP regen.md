@@ -8,7 +8,7 @@ applies_to:
   - multi-projectile
   - bounce
   - piercing
-verified: code
+verified: tested
 impact: core
 added: 2026-11-25
 ---

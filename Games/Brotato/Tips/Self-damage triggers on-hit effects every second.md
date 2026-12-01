@@ -6,7 +6,7 @@ topic: stats
 applies_to:
   - self-damage
   - on-hit effects
-verified: code
+verified: tested
 impact: build
 added: 2026-11-30
 ---

@@ -6,7 +6,7 @@ topic: stats
 applies_to:
   - Cyberball
   - luck
-verified: code
+verified: tested
 impact: build
 added: 2026-11-30
 ---

@@ -6,7 +6,7 @@ topic: stats
 applies_to:
   - level-ups
   - endless
-verified: code
+verified: tested
 impact: niche
 added: 2026-11-30
 ---
