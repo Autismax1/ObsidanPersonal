@@ -1,8 +1,8 @@
 ---
 tags:
   - lifegame/bereich
-mutator:
-mutator_woche:
+mutator: "Ein-Fach-Fokus"
+mutator_woche: 2026-W49
 streak_minimum: 25 min
 ---
 # 📚 Studium
