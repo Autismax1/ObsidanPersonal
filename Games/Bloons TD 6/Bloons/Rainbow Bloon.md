@@ -17,11 +17,16 @@ leak_lives: 47
 
 [[Bloons TD 6]] › [[Bloons]] · Bloon · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > **Health** 1 · **RBE** 47 (health of it and everything inside) · **Speed** 55 (2.2× red)
 > **Pops into** 2× [[Zebra Bloon]]
 > **Immune to** nothing ([[Damage and Immunities]]) · **Leak** 47 lives
 > **Cash per pop** $1
+%% col-break:22 %%
+![[BTD6 Rainbow Bloon.png|180]]
+%% col-end %%
 
 ## Variants
 
@@ -32,10 +37,13 @@ leak_lives: 47
 | Regrow | 1 | 47 | 55 | 2× [[Zebra Bloon]] | 47 |
 | Camo + Regrow | 1 | 47 | 55 | 2× [[Zebra Bloon]] | 47 |
 
-## Properties
-- **Regrow** grows back one layer every 3s, up to the layer it started as.
-- **Camo** only towers with camo detection can target it.
-
+%% col-start %%
+%% col-break:50,b:red-soft,sb:1,bc:red %%
+> [!info]- Variant properties
+> - **Regrow** grows back one layer every 3s, up to the layer it started as.
+> - **Camo** only towers with camo detection can target it.
+%% col-break:50,b:blue-soft,sb:1,bc:blue %%
 > [!abstract]- Behaviours in the game data
 > - **Bloon** max Health 1 · leak Damage 1 · layer Number 8 · speed 55
 > - **SpawnChildren** children Zebra, Zebra
+%% col-end %%

@@ -72,10 +72,10 @@ def fmt(v):
             return '∞'
         r = round(v, 4)
         if r == int(r):
-            return str(int(r))
+            return f'{int(r):,}' if abs(r) >= 10000 else str(int(r))
         return f'{r:.4g}'
     if isinstance(v, int):
-        return '∞' if abs(v) >= BIG else str(v)
+        return '∞' if abs(v) >= BIG else (f'{v:,}' if abs(v) >= 10000 else str(v))
     if isinstance(v, list):
         return ', '.join(fmt(x) for x in v)
     return str(v)
@@ -313,6 +313,8 @@ def _delta_field(k, a, b, node):
             return f'{SHORT.get(k, words(k))} {fmt(b)}'
         d = b - a
         return f'{SHORT.get(k, words(k))} {"+" if d > 0 else "−"}{fmt(abs(d))} ({fmt(a)}→{fmt(b)})'
+    if isinstance(a, str) and isinstance(b, str):
+        return f'{words(k)} {a} → {b}'
     return field_text(k, b, node)
 
 

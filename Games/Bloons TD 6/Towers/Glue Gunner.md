@@ -34,10 +34,15 @@ paragon: ""
 
 [[Bloons TD 6]] › [[Towers]] · **Primary** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Shoots a blob of sticky glue that slows Bloons down by 50%.*
 > **Cost** **$225** · E $190 · H $245 · I $270 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 46 · **Damage** — · **Pierce** — · **Cooldown** 1s · **Camo** ✗
+%% col-break:22 %%
+![[BTD6 Glue Gunner.png|180]]
+%% col-end %%
 
 ## Stats by tier
 
@@ -557,7 +562,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new SlowModifierForTag (SlowModifierTag): tag Moabs · slow Id Glue · slow Multiplier 2.5 · lifespan Override 6.75
 > - new SlowModifierForTag (SlowModifierTagBad): tag Bad · slow Id Glue · slow Multiplier 1.6 · reset To Unmodified yes
 > - new AddBehaviorModifierForTag: tag Moabs · mutator Multiplier 0.375
-> - SlowModifierForTag: tag Miniboss
+> - SlowModifierForTag: tag Moabs → Miniboss
 > - loses FilterOutTag (Projectile)
 > - loses FilterOutTag (Projectile) #2
 > - loses FilterOutTag (Attack)

@@ -38,10 +38,15 @@ paragon: "Goliath Doomship"
 
 [[Bloons TD 6]] › [[Towers]] · **Military** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Flies above the ground shooting volleys of high-pierce darts.*
 > **Cost** **$800** · E $680 · H $865 · I $960 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 22 · **Damage** 1 · **Pierce** 5 · **Cooldown** 1.68s · **Camo** ✗ · **Can't damage** Lead, Frozen ([[Damage and Immunities|types]])
+%% col-break:22 %%
+![[BTD6 Monkey Ace.png|180]]
+%% col-end %%
 
 ## Stats by tier
 
@@ -401,7 +406,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - PathMovement: bank Rotation −10 (70→60)
 > - new Ability (Ground Zero): cooldown 35s
 > - new AttackAirUnit: camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 99999s
+> - new Weapon: cooldown 99,999s
 > - new Projectile: max pierce 1 · pierce 1
 > - new Lifetime: rounds ∞ · lasts 0.7s
 > - new Projectile (Explosion): pierce 2000
@@ -435,7 +440,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **PathMovement** speed 60 · rotation 360 · bank Rotation 60 · bank Rotation Mul 0.45 · catch Up Speed 1.2 · take Off Time 1 · take Off Exponent 2.5 · take Off Anim Time 1.75 · take Off Scale 0.7 · take Off Scale Exponent 2.5 · take Off Pitch 45 · take Off Pitch Exponent 1
 > > - **Ability (Ground Zero)** cooldown 35s
 > >     - **AttackAirUnit** camo ✓ · attack Through Walls yes
-> >       - **Weapon** cooldown 99999s
+> >       - **Weapon** cooldown 99,999s
 > >         - **Projectile** max pierce 1 · pierce 1
 > >           - **Lifetime** rounds ∞ · lasts 0.7s
 > >             - **Projectile (Explosion)** pierce 2000
@@ -453,7 +458,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Bonus damage (Ceramic): +10 damage vs Ceramic
 > - new Ability (Tsar Bomba): cooldown 35s
 > - new AttackAirUnit: camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 99999s
+> - new Weapon: cooldown 99,999s
 > - new Projectile: max pierce 1 · pierce 1
 > - new Lifetime: rounds ∞ · lasts 0.7s
 > - new Projectile (Explosion): pierce 5000
@@ -497,7 +502,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **PathMovement** speed 60 · rotation 360 · bank Rotation 60 · bank Rotation Mul 0.45 · catch Up Speed 1.2 · take Off Time 1 · take Off Exponent 2.5 · take Off Anim Time 1.75 · take Off Scale 0.7 · take Off Scale Exponent 2.5 · take Off Pitch 45 · take Off Pitch Exponent 1
 > > - **Ability (Tsar Bomba)** cooldown 35s
 > >     - **AttackAirUnit** camo ✓ · attack Through Walls yes
-> >       - **Weapon** cooldown 99999s
+> >       - **Weapon** cooldown 99,999s
 > >         - **Projectile** max pierce 1 · pierce 1
 > >           - **Lifetime** rounds ∞ · lasts 0.7s
 > >             - **Projectile (Explosion)** pierce 5000
@@ -1279,7 +1284,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >       - **Lifetime** lasts 1.5s
 >       - **Splits into** fraction 0.5
 >         - **Projectile (ProjectileDamage)** pierce 150
->           - **Damage** damage 30000 · override Distribute Blocker yes
+>           - **Damage** damage 30,000 · override Distribute Blocker yes
 >           - **Lifetime** lasts 0.05s
 >           - **Slow** layers ∞ · lasts 8s
 >   - **PathMovement** speed 40 · rotation 360 · bank Rotation 50 · bank Rotation Mul 0.45 · catch Up Speed 1.2 · take Off Time 1 · take Off Exponent 2.5 · take Off Anim Time 1.75 · take Off Scale 0.7 · take Off Scale Exponent 2.5 · take Off Pitch 45 · take Off Pitch Exponent 1

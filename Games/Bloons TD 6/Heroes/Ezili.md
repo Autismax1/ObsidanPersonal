@@ -16,260 +16,1054 @@ role: "Voodoo Monkey"
 
 [[Bloons TD 6]] › [[Heroes]] · **Voodoo Monkey** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Ezili is a wielder of dark arts and manipulator of Bloons. Beware.*
 > **Cost** **$550** · E $470 · H $595 · I $660 · **XP to level 20** 304,329 (×1.425 of Quincy, [[Costs and XP#Hero XP|hero XP]])
 > **Placed on** land · **Range** 40 · **Damage** 1 · **Pierce** 1 · **Cooldown** 1.2s · **Camo** ✓
-
-%% col-start %%
-%% col-break:50,b:blue-soft,sb:1,bc:blue %%
-**Level 1 stats**
-- **Tower** range 40
-- **Attack** camo ✓ · attack Through Walls yes
-  - **Weapon** cooldown 1.2s
-    - **Projectile (BaseProjectile)** max pierce 1 · pierce 1 · check Collision Interval -1
-      - **Damage** damage 1 · can't damage Purple
-      - **Applies to bloon** layers ∞ · lasts 2.6s · apply Only If Damaged yes
-        - **Damage over time** damage 2 · can't damage Purple · every 2.5
-      - **On hit** pass On Collided With yes
-        - **Projectile (Splat)** pierce 5
-          - **Lifetime** lasts 0.1s
-          - **Damage** damage 1 · can't damage Purple
-          - **Bonus damage (Moabs)** must Include All Tags yes
-      - **Bonus damage (Moabs)** must Include All Tags yes
-%% col-break:50,b:green-soft,sb:1,bc:green %%
-**Levels**
-
-| Lvl | XP | What it adds |
-|---|---|---|
-| 1 | 0 | Ezili curses Bloons with dark voodoo power. |
-| 2 | 257 | Increased attack range. |
-| 3 | 913 | Heartstopper: allows Purple popping and prevents any regrow from happening for 10 seconds. |
-| 4 | 2,338 | Ezili's main attack now curses multiple Bloons. |
-| 5 | 4,989 | Increased attack speed. |
-| 6 | 9,663 | Ezili's attack does far more damage to MOAB-Class Bloons. |
-| 7 | 17,045 | Sacrificial Totem: A totem that gives Camo detection, extra pierce, attack range, attack speed, and projectile speed to nearby Monkeys, especially Wizard Monkeys. Drains 10 lives. |
-| 8 | 28,901 | Damage over time lasts longer and damages faster. |
-| 9 | 42,268 | Ezili's attack strips off Camo, Regrow and Fortified properties from non-MOAB class Bloons. |
-| 10 | 61,677 | MOAB Hex: places a curse on a MOAB-Class Bloon, it takes damage every second until annihilated. |
-| 11 | 85,019 | Increased attack range. Sacrificial Totem increases pierce of reanimated Bloons by 50%. |
-| 12 | 105,539 | Heartstopper reduced cooldown and increased duration. Deals increased damage to MOABs. |
-| 13 | 129,265 | Base attack has larger splash radius and increased pierce. |
-| 14 | 150,555 | Heartstopper lasts much longer. |
-| 15 | 173,897 | Damage over time lasts longer and damages faster. |
-| 16 | 199,291 | Sacrificial Totem lasts longer and costs only 1 life to use. Main attack removes Camo from DDTs. |
-| 17 | 226,737 | Base attack has larger splash radius and increased pierce. |
-| 18 | 256,235 | Increased attack speed. |
-| 19 | 279,705 | Dark voodoo curse pops more layers with each damage tick. |
-| 20 | 304,329 | MOAB Hex works faster and can destroy BAD Bloons. |
+%% col-break:22 %%
+![[BTD6 Ezili.png|180]]
 %% col-end %%
 
-## Level by level
+## Stats by level
 
-Each level compared to the one before. XP in the table is the total from level 1, before Monkey Knowledge.
+Main attack only; open a level card below for everything. XP is the total from level 1, before Monkey Knowledge. Terms: [[Reading Stat Blocks]].
 
-### Level 2
-*Increased attack range.*
+| Lvl | XP | Damage | Pierce | Cooldown (s) | Range | Camo | What it adds |
+|---|---|---|---|---|---|---|---|
+| **1** | 0 | 1 | 1 | 1.2 | 40 | ✓ | Ezili curses Bloons with dark voodoo power. |
+| **2** | 257 | 1 | 1 | 1.2 | 43 | ✓ | Increased attack range. |
+| **3** | 913 | 1 | 1 | 1.2 | 43 | ✓ | Heartstopper: allows Purple popping and prevents any regrow from happening for 10 seconds. |
+| **4** | 2,338 | 1 | 1 | 1.2 | 43 | ✓ | Ezili's main attack now curses multiple Bloons. |
+| **5** | 4,989 | 1 | 1 | 1 | 43 | ✓ | Increased attack speed. |
+| **6** | 9,663 | 1 | 1 | 1 | 43 | ✓ | Ezili's attack does far more damage to MOAB-Class Bloons. |
+| **7** | 17,045 | 1 | 1 | 1 | 43 | ✓ | Sacrificial Totem: A totem that gives Camo detection, extra pierce, attack range, attack speed, and projectile speed to nearby Monkeys, especially Wizard Monkeys. Drains 10 lives. |
+| **8** | 28,901 | 1 | 1 | 1 | 43 | ✓ | Damage over time lasts longer and damages faster. |
+| **9** | 42,268 | 1 | 1 | 1 | 43 | ✓ | Ezili's attack strips off Camo, Regrow and Fortified properties from non-MOAB class Bloons. |
+| **10** | 61,677 | 1 | 1 | 1 | 43 | ✓ | MOAB Hex: places a curse on a MOAB-Class Bloon, it takes damage every second until annihilated. |
+| **11** | 85,019 | 1 | 1 | 1 | 47 | ✓ | Increased attack range. Sacrificial Totem increases pierce of reanimated Bloons by 50%. |
+| **12** | 105,539 | 1 | 1 | 1 | 47 | ✓ | Heartstopper reduced cooldown and increased duration. Deals increased damage to MOABs. |
+| **13** | 129,265 | 1 | 1 | 1 | 47 | ✓ | Base attack has larger splash radius and increased pierce. |
+| **14** | 150,555 | 1 | 1 | 1 | 47 | ✓ | Heartstopper lasts much longer. |
+| **15** | 173,897 | 1 | 1 | 1 | 47 | ✓ | Damage over time lasts longer and damages faster. |
+| **16** | 199,291 | 1 | 1 | 1 | 47 | ✓ | Sacrificial Totem lasts longer and costs only 1 life to use. Main attack removes Camo from DDTs. |
+| **17** | 226,737 | 1 | 1 | 1 | 47 | ✓ | Base attack has larger splash radius and increased pierce. |
+| **18** | 256,235 | 1 | 1 | 0.8 | 47 | ✓ | Increased attack speed. |
+| **19** | 279,705 | 1 | 1 | 0.8 | 47 | ✓ | Dark voodoo curse pops more layers with each damage tick. |
+| **20** | 304,329 | 1 | 1 | 0.8 | 47 | ✓ | MOAB Hex works faster and can destroy BAD Bloons. |
 
-- **Tower**: range 40 → range 43
+## Levels
 
-### Level 3
-*Heartstopper: allows Purple popping and prevents any regrow from happening for 10 seconds.*
+%% col-start %%
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+> [!info]- Level 1 · 0 XP
+> *Ezili curses Bloons with dark voodoo power.*
+> XP for this level 0 · total 0
+>
+> > [!abstract]- Full stats level 1
+> > - **Tower** range 40
+> > - **Attack** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 1.2s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1 · check Collision Interval -1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Applies to bloon** layers ∞ · lasts 2.6s · apply Only If Damaged yes
+> >         - **Damage over time** damage 2 · can't damage Purple · every 2.5
+> >       - **On hit** pass On Collided With yes
+> >         - **Projectile (Splat)** pierce 5
+> >           - **Lifetime** lasts 0.1s
+> >           - **Damage** damage 1 · can't damage Purple
+> >           - **Bonus damage (Moabs)** must Include All Tags yes
+> >       - **Bonus damage (Moabs)** must Include All Tags yes
 
-- new **Ability (Heartstopper)**: cooldown 45s
-- new **Ability (Heartstopper) › Activates attack**: lasts 10s
-- new **Ability (Heartstopper) › Activates attack › Attack (HeartstopperAttack)**: camo ✓ · range ∞ · attack Through Walls yes
-- new **Ability (Heartstopper) › Activates attack › Attack (HeartstopperAttack) › Weapon**: cooldown 0.1s
-- new **Ability (Heartstopper) › Activates attack › Attack (HeartstopperAttack) › Weapon › Projectile**: pierce ∞
-- new **Ability (Heartstopper) › Activates attack › Attack (HeartstopperAttack) › Weapon › Projectile › Applies to bloon**: layers ∞ · lasts 10s
-- new **Ability (Heartstopper) › Activates attack › Attack (HeartstopperAttack) › Weapon › Projectile › Lifetime**: lasts 0.1s
-- new **Ability (Heartstopper) › Activates attack › Attack (HeartstopperAttack) › Weapon › Projectile › Applies to bloon (HeartstopperBreakPurple)**: layers ∞ · lasts 10s
-- new **Ability (Heartstopper) › Activates attack › Attack (HeartstopperAttack) › Weapon › Projectile › Applies to bloon (HeartstopperBreakPurple) › IgnoreDmgImmunity**: remove Bloon Properties 72 · chance 1
+> [!info]- Level 2 · 257 XP
+> *Increased attack range.*
+> XP for this level 257 · total 257
+>
+> **Changes**
+> - range +3 (40→43)
+>
+> > [!abstract]- Full stats level 2
+> > - **Tower** range 43
+> > - **Attack** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 1.2s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1 · check Collision Interval -1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Applies to bloon** layers ∞ · lasts 2.6s · apply Only If Damaged yes
+> >         - **Damage over time** damage 2 · can't damage Purple · every 2.5
+> >       - **On hit** pass On Collided With yes
+> >         - **Projectile (Splat)** pierce 5
+> >           - **Lifetime** lasts 0.1s
+> >           - **Damage** damage 1 · can't damage Purple
+> >           - **Bonus damage (Moabs)** must Include All Tags yes
+> >       - **Bonus damage (Moabs)** must Include All Tags yes
 
-### Level 4
-*Ezili's main attack now curses multiple Bloons.*
+> [!info]- Level 3 · 913 XP
+> *Heartstopper: allows Purple popping and prevents any regrow from happening for 10 seconds.*
+> XP for this level 656 · total 913
+>
+> **Changes**
+> - new Ability (Heartstopper): cooldown 45s
+> - new Activates attack: lasts 10s
+> - new Attack (HeartstopperAttack): camo ✓ · range ∞ · attack Through Walls yes
+> - new Weapon: cooldown 0.1s
+> - new Projectile: pierce ∞
+> - new Applies to bloon: layers ∞ · lasts 10s
+> - new Lifetime: lasts 0.1s
+> - new Applies to bloon (HeartstopperBreakPurple): layers ∞ · lasts 10s
+> - new IgnoreDmgImmunity: remove Bloon Properties 72 · chance 1
+>
+> > [!abstract]- Full stats level 3
+> > - **Tower** range 43
+> > - **Attack** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 1.2s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1 · check Collision Interval -1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Applies to bloon** layers ∞ · lasts 2.6s · apply Only If Damaged yes
+> >         - **Damage over time** damage 2 · can't damage Purple · every 2.5
+> >       - **On hit** pass On Collided With yes
+> >         - **Projectile (Splat)** pierce 5
+> >           - **Lifetime** lasts 0.1s
+> >           - **Damage** damage 1 · can't damage Purple
+> >           - **Bonus damage (Moabs)** must Include All Tags yes
+> >       - **Bonus damage (Moabs)** must Include All Tags yes
+> > - **Ability (Heartstopper)** cooldown 45s
+> >   - **Activates attack** lasts 10s
+> >     - **Attack (HeartstopperAttack)** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 0.1s
+> >         - **Projectile** pierce ∞
+> >           - **Applies to bloon** layers ∞ · lasts 10s
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon (HeartstopperBreakPurple)** layers ∞ · lasts 10s
+> >             - **IgnoreDmgImmunity** remove Bloon Properties 72 · chance 1
 
-- new **Attack › Weapon › Projectile (BaseProjectile) › On hit › Projectile (Splat) › Applies to bloon**: layers ∞ · lasts 2.6s · apply Only If Damaged yes
-- new **Attack › Weapon › Projectile (BaseProjectile) › On hit › Projectile (Splat) › Applies to bloon › Damage over time**: damage 2 · can't damage Purple · every 2.5
+> [!info]- Level 4 · 2,338 XP
+> *Ezili's main attack now curses multiple Bloons.*
+> XP for this level 1,425 · total 2,338
+>
+> **Changes**
+> - new Applies to bloon: layers ∞ · lasts 2.6s · apply Only If Damaged yes
+> - new Damage over time: damage 2 · can't damage Purple · every 2.5
+>
+> > [!abstract]- Full stats level 4
+> > - **Tower** range 43
+> > - **Attack** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 1.2s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1 · check Collision Interval -1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Applies to bloon** layers ∞ · lasts 2.6s · apply Only If Damaged yes
+> >         - **Damage over time** damage 2 · can't damage Purple · every 2.5
+> >       - **On hit** pass On Collided With yes
+> >         - **Projectile (Splat)** pierce 5
+> >           - **Lifetime** lasts 0.1s
+> >           - **Damage** damage 1 · can't damage Purple
+> >           - **Applies to bloon** layers ∞ · lasts 2.6s · apply Only If Damaged yes
+> >             - **Damage over time** damage 2 · can't damage Purple · every 2.5
+> >           - **Bonus damage (Moabs)** must Include All Tags yes
+> >       - **Bonus damage (Moabs)** must Include All Tags yes
+> > - **Ability (Heartstopper)** cooldown 45s
+> >   - **Activates attack** lasts 10s
+> >     - **Attack (HeartstopperAttack)** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 0.1s
+> >         - **Projectile** pierce ∞
+> >           - **Applies to bloon** layers ∞ · lasts 10s
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon (HeartstopperBreakPurple)** layers ∞ · lasts 10s
+> >             - **IgnoreDmgImmunity** remove Bloon Properties 72 · chance 1
 
-### Level 5
-*Increased attack speed.*
+> [!info]- Level 5 · 4,989 XP
+> *Increased attack speed.*
+> XP for this level 2,651 · total 4,989
+>
+> **Changes**
+> - cooldown -17% (1.2→1s)
+>
+> > [!abstract]- Full stats level 5
+> > - **Tower** range 43
+> > - **Attack** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 1s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1 · check Collision Interval -1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Applies to bloon** layers ∞ · lasts 2.6s · apply Only If Damaged yes
+> >         - **Damage over time** damage 2 · can't damage Purple · every 2.5
+> >       - **On hit** pass On Collided With yes
+> >         - **Projectile (Splat)** pierce 5
+> >           - **Lifetime** lasts 0.1s
+> >           - **Damage** damage 1 · can't damage Purple
+> >           - **Applies to bloon** layers ∞ · lasts 2.6s · apply Only If Damaged yes
+> >             - **Damage over time** damage 2 · can't damage Purple · every 2.5
+> >           - **Bonus damage (Moabs)** must Include All Tags yes
+> >       - **Bonus damage (Moabs)** must Include All Tags yes
+> > - **Ability (Heartstopper)** cooldown 45s
+> >   - **Activates attack** lasts 10s
+> >     - **Attack (HeartstopperAttack)** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 0.1s
+> >         - **Projectile** pierce ∞
+> >           - **Applies to bloon** layers ∞ · lasts 10s
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon (HeartstopperBreakPurple)** layers ∞ · lasts 10s
+> >             - **IgnoreDmgImmunity** remove Bloon Properties 72 · chance 1
 
-- **Attack › Weapon**: cooldown 1.2s → cooldown 1s
+> [!info]- Level 6 · 9,663 XP
+> *Ezili's attack does far more damage to MOAB-Class Bloons.*
+> XP for this level 4,674 · total 9,663
+>
+> **Changes**
+> - Bonus damage (Moabs): +19 damage vs Moabs
+> - ~~must Include All Tags yes~~
+> - new Bonus damage (Moabs): +28 damage vs Moabs
+> - new Bonus damage (Moabs) #2: must Include All Tags yes
+>
+> > [!abstract]- Full stats level 6
+> > - **Tower** range 43
+> > - **Attack** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 1s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1 · check Collision Interval -1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Bonus damage (Moabs)** +19 damage vs Moabs
+> >       - **Applies to bloon** layers ∞ · lasts 2.6s · apply Only If Damaged yes
+> >         - **Damage over time** damage 2 · can't damage Purple · every 2.5
+> >           - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >       - **On hit** pass On Collided With yes
+> >         - **Projectile (Splat)** pierce 5
+> >           - **Lifetime** lasts 0.1s
+> >           - **Damage** damage 1 · can't damage Purple
+> >           - **Bonus damage (Moabs)** +19 damage vs Moabs
+> >           - **Applies to bloon** layers ∞ · lasts 2.6s · apply Only If Damaged yes
+> >             - **Damage over time** damage 2 · can't damage Purple · every 2.5
+> >               - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >           - **Bonus damage (Moabs) #2** must Include All Tags yes
+> >       - **Bonus damage (Moabs) #2** must Include All Tags yes
+> > - **Ability (Heartstopper)** cooldown 45s
+> >   - **Activates attack** lasts 10s
+> >     - **Attack (HeartstopperAttack)** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 0.1s
+> >         - **Projectile** pierce ∞
+> >           - **Applies to bloon** layers ∞ · lasts 10s
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon (HeartstopperBreakPurple)** layers ∞ · lasts 10s
+> >             - **IgnoreDmgImmunity** remove Bloon Properties 72 · chance 1
 
-### Level 6
-*Ezili's attack does far more damage to MOAB-Class Bloons.*
+> [!info]- Level 7 · 17,045 XP
+> *Sacrificial Totem: A totem that gives Camo detection, extra pierce, attack range, attack speed, and projectile speed to nearby Monkeys, especially Wizard Monkeys. Drains 10 lives.*
+> XP for this level 7,382 · total 17,045
+>
+> **Changes**
+> - new Ability (Sacrificial Totem): cooldown 90s
+> - new Attack (TotemSpawner): camo ✓ · range 43 · attack Through Walls yes
+> - new Weapon: cooldown 99,999s
+> - new Projectile: pierce 1
+> - new Tower (SacrificialTotem): tower SacrificialTotem
+> - new Lifetime: lasts 0.05s
+> - new TargetTrack: max Offset 5
+>
+> > [!abstract]- Full stats level 7
+> > - **Tower** range 43
+> > - **Attack** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 1s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1 · check Collision Interval -1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Bonus damage (Moabs)** +19 damage vs Moabs
+> >       - **Applies to bloon** layers ∞ · lasts 2.6s · apply Only If Damaged yes
+> >         - **Damage over time** damage 2 · can't damage Purple · every 2.5
+> >           - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >       - **On hit** pass On Collided With yes
+> >         - **Projectile (Splat)** pierce 5
+> >           - **Lifetime** lasts 0.1s
+> >           - **Damage** damage 1 · can't damage Purple
+> >           - **Bonus damage (Moabs)** +19 damage vs Moabs
+> >           - **Applies to bloon** layers ∞ · lasts 2.6s · apply Only If Damaged yes
+> >             - **Damage over time** damage 2 · can't damage Purple · every 2.5
+> >               - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >           - **Bonus damage (Moabs) #2** must Include All Tags yes
+> >       - **Bonus damage (Moabs) #2** must Include All Tags yes
+> > - **Ability (Heartstopper)** cooldown 45s
+> >   - **Activates attack** lasts 10s
+> >     - **Attack (HeartstopperAttack)** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 0.1s
+> >         - **Projectile** pierce ∞
+> >           - **Applies to bloon** layers ∞ · lasts 10s
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon (HeartstopperBreakPurple)** layers ∞ · lasts 10s
+> >             - **IgnoreDmgImmunity** remove Bloon Properties 72 · chance 1
+> > - **Ability (Sacrificial Totem)** cooldown 90s
+> >     - **Attack (TotemSpawner)** camo ✓ · range 43 · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >             - **Tower (SacrificialTotem)** tower SacrificialTotem
+> >           - **Lifetime** lasts 0.05s
+> >       - **TargetTrack** max Offset 5
 
-- **Attack › Weapon › Projectile (BaseProjectile) › Bonus damage (Moabs)**: +19 damage vs Moabs · ~~must Include All Tags yes~~
-- new **Attack › Weapon › Projectile (BaseProjectile) › Applies to bloon › Damage over time › Bonus damage (Moabs)**: +28 damage vs Moabs
-- **Attack › Weapon › Projectile (BaseProjectile) › On hit › Projectile (Splat) › Bonus damage (Moabs)**: +19 damage vs Moabs · ~~must Include All Tags yes~~
-- new **Attack › Weapon › Projectile (BaseProjectile) › On hit › Projectile (Splat) › Applies to bloon › Damage over time › Bonus damage (Moabs)**: +28 damage vs Moabs
-- new **Attack › Weapon › Projectile (BaseProjectile) › On hit › Projectile (Splat) › Bonus damage (Moabs) #2**: must Include All Tags yes
-- new **Attack › Weapon › Projectile (BaseProjectile) › Bonus damage (Moabs) #2**: must Include All Tags yes
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+> [!info]- Level 8 · 28,901 XP
+> *Damage over time lasts longer and damages faster.*
+> XP for this level 11,856 · total 28,901
+>
+> **Changes**
+> - Applies to bloon: lifespan +2.9 (2.6→5.5)
+> - Damage over time: interval -28% (2.5→1.8s)
+> - ~~must Include All Tags yes~~
+>
+> > [!abstract]- Full stats level 8
+> > - **Tower** range 43
+> > - **Attack** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 1s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1 · check Collision Interval -1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Bonus damage (Moabs)** +19 damage vs Moabs
+> >       - **Applies to bloon** layers ∞ · lasts 5.5s · apply Only If Damaged yes
+> >         - **Damage over time** damage 2 · can't damage Purple · every 1.8
+> >           - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >       - **On hit** pass On Collided With yes
+> >         - **Projectile (Splat)** pierce 5
+> >           - **Lifetime** lasts 0.1s
+> >           - **Damage** damage 1 · can't damage Purple
+> >           - **Bonus damage (Moabs)** +19 damage vs Moabs
+> >           - **Applies to bloon** layers ∞ · lasts 5.5s · apply Only If Damaged yes
+> >             - **Damage over time** damage 2 · can't damage Purple · every 1.8
+> >               - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >       - **Bonus damage (Moabs) #2** must Include All Tags yes
+> > - **Ability (Heartstopper)** cooldown 45s
+> >   - **Activates attack** lasts 10s
+> >     - **Attack (HeartstopperAttack)** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 0.1s
+> >         - **Projectile** pierce ∞
+> >           - **Applies to bloon** layers ∞ · lasts 10s
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon (HeartstopperBreakPurple)** layers ∞ · lasts 10s
+> >             - **IgnoreDmgImmunity** remove Bloon Properties 72 · chance 1
+> > - **Ability (Sacrificial Totem)** cooldown 90s
+> >     - **Attack (TotemSpawner)** camo ✓ · range 43 · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >             - **Tower (SacrificialTotem)** tower SacrificialTotem
+> >           - **Lifetime** lasts 0.05s
+> >       - **TargetTrack** max Offset 5
 
-### Level 7
-*Sacrificial Totem: A totem that gives Camo detection, extra pierce, attack range, attack speed, and projectile speed to nearby Monkeys, especially Wizard Monkeys. Drains 10 lives.*
+> [!info]- Level 9 · 42,268 XP
+> *Ezili's attack strips off Camo, Regrow and Fortified properties from non-MOAB class Bloons.*
+> XP for this level 13,367 · total 42,268
+>
+> **Changes**
+> - new RemoveBloonModifiers: cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+>
+> > [!abstract]- Full stats level 9
+> > - **Tower** range 43
+> > - **Attack** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 1s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1 · check Collision Interval -1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Bonus damage (Moabs)** +19 damage vs Moabs
+> >       - **Applies to bloon** layers ∞ · lasts 5.5s · apply Only If Damaged yes
+> >         - **Damage over time** damage 2 · can't damage Purple · every 1.8
+> >           - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >       - **On hit** pass On Collided With yes
+> >         - **Projectile (Splat)** pierce 5
+> >           - **Lifetime** lasts 0.1s
+> >           - **Damage** damage 1 · can't damage Purple
+> >           - **Bonus damage (Moabs)** +19 damage vs Moabs
+> >           - **Applies to bloon** layers ∞ · lasts 5.5s · apply Only If Damaged yes
+> >             - **Damage over time** damage 2 · can't damage Purple · every 1.8
+> >               - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >           - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> >       - **Bonus damage (Moabs) #2** must Include All Tags yes
+> >       - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> > - **Ability (Heartstopper)** cooldown 45s
+> >   - **Activates attack** lasts 10s
+> >     - **Attack (HeartstopperAttack)** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 0.1s
+> >         - **Projectile** pierce ∞
+> >           - **Applies to bloon** layers ∞ · lasts 10s
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon (HeartstopperBreakPurple)** layers ∞ · lasts 10s
+> >             - **IgnoreDmgImmunity** remove Bloon Properties 72 · chance 1
+> > - **Ability (Sacrificial Totem)** cooldown 90s
+> >     - **Attack (TotemSpawner)** camo ✓ · range 43 · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >             - **Tower (SacrificialTotem)** tower SacrificialTotem
+> >           - **Lifetime** lasts 0.05s
+> >       - **TargetTrack** max Offset 5
 
-- new **Ability (Sacrificial Totem)**: cooldown 90s
-- new **Ability (Sacrificial Totem) › Activates attack › Attack (TotemSpawner)**: camo ✓ · range 43 · attack Through Walls yes
-- new **Ability (Sacrificial Totem) › Activates attack › Attack (TotemSpawner) › Weapon**: cooldown 99999s
-- new **Ability (Sacrificial Totem) › Activates attack › Attack (TotemSpawner) › Weapon › Projectile**: pierce 1
-- new **Ability (Sacrificial Totem) › Activates attack › Attack (TotemSpawner) › Weapon › Projectile › CreateTower › Tower (SacrificialTotem)**: tower SacrificialTotem
-- new **Ability (Sacrificial Totem) › Activates attack › Attack (TotemSpawner) › Weapon › Projectile › Lifetime**: lasts 0.05s
-- new **Ability (Sacrificial Totem) › Activates attack › Attack (TotemSpawner) › TargetTrack**: max Offset 5
+> [!info]- Level 10 · 61,677 XP
+> *MOAB Hex: places a curse on a MOAB-Class Bloon, it takes damage every second until annihilated.*
+> XP for this level 19,409 · total 61,677
+>
+> **Changes**
+> - new Hex: damage Percent Of Max 0.04 · every 0.95 · total Duration 25
+> - new Ability (MOAB Hex): cooldown 60s
+> - new Attack: camo ✓ · range ∞ · attack Through Walls yes
+> - new Weapon: cooldown 99,999s
+> - new Projectile: pierce 1
+> - new FilterOutTag: tag Bad
+> - new Lifetime: lasts 0.1s
+> - new Applies to bloon: layers 1 · lasts 25s
+> - new FilterMutatedTarget: mutation Ids EziliHex
+> - new FilterWithTags: inclusive yes
+> - new FilterWithTag: moab Tag yes · tag Moabs · has Moab Tag yes
+>
+> > [!abstract]- Full stats level 10
+> > - **Tower** range 43
+> >   - **Hex** damage Percent Of Max 0.04 · every 0.95 · total Duration 25
+> > - **Attack** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 1s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1 · check Collision Interval -1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Bonus damage (Moabs)** +19 damage vs Moabs
+> >       - **Applies to bloon** layers ∞ · lasts 5.5s · apply Only If Damaged yes
+> >         - **Damage over time** damage 2 · can't damage Purple · every 1.8
+> >           - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >       - **On hit** pass On Collided With yes
+> >         - **Projectile (Splat)** pierce 5
+> >           - **Lifetime** lasts 0.1s
+> >           - **Damage** damage 1 · can't damage Purple
+> >           - **Bonus damage (Moabs)** +19 damage vs Moabs
+> >           - **Applies to bloon** layers ∞ · lasts 5.5s · apply Only If Damaged yes
+> >             - **Damage over time** damage 2 · can't damage Purple · every 1.8
+> >               - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >           - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> >       - **Bonus damage (Moabs) #2** must Include All Tags yes
+> >       - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> > - **Ability (Heartstopper)** cooldown 45s
+> >   - **Activates attack** lasts 10s
+> >     - **Attack (HeartstopperAttack)** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 0.1s
+> >         - **Projectile** pierce ∞
+> >           - **Applies to bloon** layers ∞ · lasts 10s
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon (HeartstopperBreakPurple)** layers ∞ · lasts 10s
+> >             - **IgnoreDmgImmunity** remove Bloon Properties 72 · chance 1
+> > - **Ability (Sacrificial Totem)** cooldown 90s
+> >     - **Attack (TotemSpawner)** camo ✓ · range 43 · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >             - **Tower (SacrificialTotem)** tower SacrificialTotem
+> >           - **Lifetime** lasts 0.05s
+> >       - **TargetTrack** max Offset 5
+> > - **Ability (MOAB Hex)** cooldown 60s
+> >     - **Attack** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >           - **FilterOutTag** tag Bad
+> >             - **FilterOutTag** tag Bad
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon** layers 1 · lasts 25s
+> >             - **Hex** damage Percent Of Max 0.04 · every 0.95 · total Duration 25
+> >         - **FilterMutatedTarget** mutation Ids EziliHex
+> >         - **FilterWithTags** inclusive yes
+> >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 
-### Level 8
-*Damage over time lasts longer and damages faster.*
+> [!info]- Level 11 · 85,019 XP
+> *Increased attack range. Sacrificial Totem increases pierce of reanimated Bloons by 50%.*
+> XP for this level 23,342 · total 85,019
+>
+> **Changes**
+> - range +4 (43→47)
+> - new EziliSupport: necro Pierce Multiplier 1.5
+> - Attack (TotemSpawner): range +4 (43→47)
+>
+> > [!abstract]- Full stats level 11
+> > - **Tower** range 47
+> >   - **Hex** damage Percent Of Max 0.04 · every 0.95 · total Duration 25
+> > - **EziliSupport** necro Pierce Multiplier 1.5
+> > - **Attack** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 1s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1 · check Collision Interval -1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Bonus damage (Moabs)** +19 damage vs Moabs
+> >       - **Applies to bloon** layers ∞ · lasts 5.5s · apply Only If Damaged yes
+> >         - **Damage over time** damage 2 · can't damage Purple · every 1.8
+> >           - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >       - **On hit** pass On Collided With yes
+> >         - **Projectile (Splat)** pierce 5
+> >           - **Lifetime** lasts 0.1s
+> >           - **Damage** damage 1 · can't damage Purple
+> >           - **Bonus damage (Moabs)** +19 damage vs Moabs
+> >           - **Applies to bloon** layers ∞ · lasts 5.5s · apply Only If Damaged yes
+> >             - **Damage over time** damage 2 · can't damage Purple · every 1.8
+> >               - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >           - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> >       - **Bonus damage (Moabs) #2** must Include All Tags yes
+> >       - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> > - **Ability (Heartstopper)** cooldown 45s
+> >   - **Activates attack** lasts 10s
+> >     - **Attack (HeartstopperAttack)** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 0.1s
+> >         - **Projectile** pierce ∞
+> >           - **Applies to bloon** layers ∞ · lasts 10s
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon (HeartstopperBreakPurple)** layers ∞ · lasts 10s
+> >             - **IgnoreDmgImmunity** remove Bloon Properties 72 · chance 1
+> > - **Ability (Sacrificial Totem)** cooldown 90s
+> >     - **Attack (TotemSpawner)** camo ✓ · range 47 · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >             - **Tower (SacrificialTotem)** tower SacrificialTotem
+> >           - **Lifetime** lasts 0.05s
+> >       - **TargetTrack** max Offset 5
+> > - **Ability (MOAB Hex)** cooldown 60s
+> >     - **Attack** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >           - **FilterOutTag** tag Bad
+> >             - **FilterOutTag** tag Bad
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon** layers 1 · lasts 25s
+> >             - **Hex** damage Percent Of Max 0.04 · every 0.95 · total Duration 25
+> >         - **FilterMutatedTarget** mutation Ids EziliHex
+> >         - **FilterWithTags** inclusive yes
+> >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 
-- **Attack › Weapon › Projectile (BaseProjectile) › Applies to bloon**: lasts 2.6s → lasts 5.5s
-- **Attack › Weapon › Projectile (BaseProjectile) › Applies to bloon › Damage over time**: every 2.5 → every 1.8
-- **Attack › Weapon › Projectile (BaseProjectile) › On hit › Projectile (Splat) › Applies to bloon**: lasts 2.6s → lasts 5.5s
-- **Attack › Weapon › Projectile (BaseProjectile) › On hit › Projectile (Splat) › Applies to bloon › Damage over time**: every 2.5 → every 1.8
-- **Attack › Weapon › Projectile (BaseProjectile) › On hit › Projectile (Splat) › Bonus damage (Moabs) #2**: ~~must Include All Tags yes~~
+> [!info]- Level 12 · 105,539 XP
+> *Heartstopper reduced cooldown and increased duration. Deals increased damage to MOABs.*
+> XP for this level 20,520 · total 105,539
+>
+> **Changes**
+> - Bonus damage (Moabs): +29 damage vs Moabs (was +19)
+> - Ability (Heartstopper): cooldown -11% (45→40s)
+> - Activates attack: lifespan +5 (10→15)
+> - Applies to bloon: lifespan +5 (10→15)
+> - Applies to bloon (HeartstopperBreakPurple): lifespan +5 (10→15)
+>
+> > [!abstract]- Full stats level 12
+> > - **Tower** range 47
+> >   - **Hex** damage Percent Of Max 0.04 · every 0.95 · total Duration 25
+> > - **EziliSupport** necro Pierce Multiplier 1.5
+> > - **Attack** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 1s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1 · check Collision Interval -1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Bonus damage (Moabs)** +29 damage vs Moabs
+> >       - **Applies to bloon** layers ∞ · lasts 5.5s · apply Only If Damaged yes
+> >         - **Damage over time** damage 2 · can't damage Purple · every 1.8
+> >           - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >       - **On hit** pass On Collided With yes
+> >         - **Projectile (Splat)** pierce 5
+> >           - **Lifetime** lasts 0.1s
+> >           - **Damage** damage 1 · can't damage Purple
+> >           - **Bonus damage (Moabs)** +29 damage vs Moabs
+> >           - **Applies to bloon** layers ∞ · lasts 5.5s · apply Only If Damaged yes
+> >             - **Damage over time** damage 2 · can't damage Purple · every 1.8
+> >               - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >           - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> >       - **Bonus damage (Moabs) #2** must Include All Tags yes
+> >       - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> > - **Ability (Heartstopper)** cooldown 40s
+> >   - **Activates attack** lasts 15s
+> >     - **Attack (HeartstopperAttack)** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 0.1s
+> >         - **Projectile** pierce ∞
+> >           - **Applies to bloon** layers ∞ · lasts 15s
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon (HeartstopperBreakPurple)** layers ∞ · lasts 15s
+> >             - **IgnoreDmgImmunity** remove Bloon Properties 72 · chance 1
+> > - **Ability (Sacrificial Totem)** cooldown 90s
+> >     - **Attack (TotemSpawner)** camo ✓ · range 47 · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >             - **Tower (SacrificialTotem)** tower SacrificialTotem
+> >           - **Lifetime** lasts 0.05s
+> >       - **TargetTrack** max Offset 5
+> > - **Ability (MOAB Hex)** cooldown 60s
+> >     - **Attack** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >           - **FilterOutTag** tag Bad
+> >             - **FilterOutTag** tag Bad
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon** layers 1 · lasts 25s
+> >             - **Hex** damage Percent Of Max 0.04 · every 0.95 · total Duration 25
+> >         - **FilterMutatedTarget** mutation Ids EziliHex
+> >         - **FilterWithTags** inclusive yes
+> >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 
-### Level 9
-*Ezili's attack strips off Camo, Regrow and Fortified properties from non-MOAB class Bloons.*
+> [!info]- Level 13 · 129,265 XP
+> *Base attack has larger splash radius and increased pierce.*
+> XP for this level 23,726 · total 129,265
+>
+> **Changes**
+> - Projectile (Splat): pierce +10 (5→15)
+>
+> > [!abstract]- Full stats level 13
+> > - **Tower** range 47
+> >   - **Hex** damage Percent Of Max 0.04 · every 0.95 · total Duration 25
+> > - **EziliSupport** necro Pierce Multiplier 1.5
+> > - **Attack** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 1s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1 · check Collision Interval -1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Bonus damage (Moabs)** +29 damage vs Moabs
+> >       - **Applies to bloon** layers ∞ · lasts 5.5s · apply Only If Damaged yes
+> >         - **Damage over time** damage 2 · can't damage Purple · every 1.8
+> >           - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >       - **On hit** pass On Collided With yes
+> >         - **Projectile (Splat)** pierce 15
+> >           - **Lifetime** lasts 0.1s
+> >           - **Damage** damage 1 · can't damage Purple
+> >           - **Bonus damage (Moabs)** +29 damage vs Moabs
+> >           - **Applies to bloon** layers ∞ · lasts 5.5s · apply Only If Damaged yes
+> >             - **Damage over time** damage 2 · can't damage Purple · every 1.8
+> >               - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >           - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> >       - **Bonus damage (Moabs) #2** must Include All Tags yes
+> >       - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> > - **Ability (Heartstopper)** cooldown 40s
+> >   - **Activates attack** lasts 15s
+> >     - **Attack (HeartstopperAttack)** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 0.1s
+> >         - **Projectile** pierce ∞
+> >           - **Applies to bloon** layers ∞ · lasts 15s
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon (HeartstopperBreakPurple)** layers ∞ · lasts 15s
+> >             - **IgnoreDmgImmunity** remove Bloon Properties 72 · chance 1
+> > - **Ability (Sacrificial Totem)** cooldown 90s
+> >     - **Attack (TotemSpawner)** camo ✓ · range 47 · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >             - **Tower (SacrificialTotem)** tower SacrificialTotem
+> >           - **Lifetime** lasts 0.05s
+> >       - **TargetTrack** max Offset 5
+> > - **Ability (MOAB Hex)** cooldown 60s
+> >     - **Attack** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >           - **FilterOutTag** tag Bad
+> >             - **FilterOutTag** tag Bad
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon** layers 1 · lasts 25s
+> >             - **Hex** damage Percent Of Max 0.04 · every 0.95 · total Duration 25
+> >         - **FilterMutatedTarget** mutation Ids EziliHex
+> >         - **FilterWithTags** inclusive yes
+> >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 
-- new **Attack › Weapon › Projectile (BaseProjectile) › On hit › Projectile (Splat) › RemoveBloonModifiers**: cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
-- new **Attack › Weapon › Projectile (BaseProjectile) › RemoveBloonModifiers**: cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> [!info]- Level 14 · 150,555 XP
+> *Heartstopper lasts much longer.*
+> XP for this level 21,290 · total 150,555
+>
+> **Changes**
+> - Activates attack: lifespan +15 (15→30)
+> - Applies to bloon: lifespan +15 (15→30)
+> - Applies to bloon (HeartstopperBreakPurple): lifespan +15 (15→30)
+>
+> > [!abstract]- Full stats level 14
+> > - **Tower** range 47
+> >   - **Hex** damage Percent Of Max 0.04 · every 0.95 · total Duration 25
+> > - **EziliSupport** necro Pierce Multiplier 1.5
+> > - **Attack** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 1s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1 · check Collision Interval -1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Bonus damage (Moabs)** +29 damage vs Moabs
+> >       - **Applies to bloon** layers ∞ · lasts 5.5s · apply Only If Damaged yes
+> >         - **Damage over time** damage 2 · can't damage Purple · every 1.8
+> >           - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >       - **On hit** pass On Collided With yes
+> >         - **Projectile (Splat)** pierce 15
+> >           - **Lifetime** lasts 0.1s
+> >           - **Damage** damage 1 · can't damage Purple
+> >           - **Bonus damage (Moabs)** +29 damage vs Moabs
+> >           - **Applies to bloon** layers ∞ · lasts 5.5s · apply Only If Damaged yes
+> >             - **Damage over time** damage 2 · can't damage Purple · every 1.8
+> >               - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >           - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> >       - **Bonus damage (Moabs) #2** must Include All Tags yes
+> >       - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> > - **Ability (Heartstopper)** cooldown 40s
+> >   - **Activates attack** lasts 30s
+> >     - **Attack (HeartstopperAttack)** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 0.1s
+> >         - **Projectile** pierce ∞
+> >           - **Applies to bloon** layers ∞ · lasts 30s
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon (HeartstopperBreakPurple)** layers ∞ · lasts 30s
+> >             - **IgnoreDmgImmunity** remove Bloon Properties 72 · chance 1
+> > - **Ability (Sacrificial Totem)** cooldown 90s
+> >     - **Attack (TotemSpawner)** camo ✓ · range 47 · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >             - **Tower (SacrificialTotem)** tower SacrificialTotem
+> >           - **Lifetime** lasts 0.05s
+> >       - **TargetTrack** max Offset 5
+> > - **Ability (MOAB Hex)** cooldown 60s
+> >     - **Attack** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >           - **FilterOutTag** tag Bad
+> >             - **FilterOutTag** tag Bad
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon** layers 1 · lasts 25s
+> >             - **Hex** damage Percent Of Max 0.04 · every 0.95 · total Duration 25
+> >         - **FilterMutatedTarget** mutation Ids EziliHex
+> >         - **FilterWithTags** inclusive yes
+> >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 
-### Level 10
-*MOAB Hex: places a curse on a MOAB-Class Bloon, it takes damage every second until annihilated.*
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+> [!info]- Level 15 · 173,897 XP
+> *Damage over time lasts longer and damages faster.*
+> XP for this level 23,342 · total 173,897
+>
+> **Changes**
+> - Applies to bloon: lifespan +0.55 (5.5→6.05)
+> - Damage over time: interval -44% (1.8→1s)
+>
+> > [!abstract]- Full stats level 15
+> > - **Tower** range 47
+> >   - **Hex** damage Percent Of Max 0.04 · every 0.95 · total Duration 25
+> > - **EziliSupport** necro Pierce Multiplier 1.5
+> > - **Attack** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 1s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1 · check Collision Interval -1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Bonus damage (Moabs)** +29 damage vs Moabs
+> >       - **Applies to bloon** layers ∞ · lasts 6.05s · apply Only If Damaged yes
+> >         - **Damage over time** damage 2 · can't damage Purple · every 1
+> >           - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >       - **On hit** pass On Collided With yes
+> >         - **Projectile (Splat)** pierce 15
+> >           - **Lifetime** lasts 0.1s
+> >           - **Damage** damage 1 · can't damage Purple
+> >           - **Bonus damage (Moabs)** +29 damage vs Moabs
+> >           - **Applies to bloon** layers ∞ · lasts 6.05s · apply Only If Damaged yes
+> >             - **Damage over time** damage 2 · can't damage Purple · every 1
+> >               - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >           - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> >       - **Bonus damage (Moabs) #2** must Include All Tags yes
+> >       - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> > - **Ability (Heartstopper)** cooldown 40s
+> >   - **Activates attack** lasts 30s
+> >     - **Attack (HeartstopperAttack)** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 0.1s
+> >         - **Projectile** pierce ∞
+> >           - **Applies to bloon** layers ∞ · lasts 30s
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon (HeartstopperBreakPurple)** layers ∞ · lasts 30s
+> >             - **IgnoreDmgImmunity** remove Bloon Properties 72 · chance 1
+> > - **Ability (Sacrificial Totem)** cooldown 90s
+> >     - **Attack (TotemSpawner)** camo ✓ · range 47 · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >             - **Tower (SacrificialTotem)** tower SacrificialTotem
+> >           - **Lifetime** lasts 0.05s
+> >       - **TargetTrack** max Offset 5
+> > - **Ability (MOAB Hex)** cooldown 60s
+> >     - **Attack** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >           - **FilterOutTag** tag Bad
+> >             - **FilterOutTag** tag Bad
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon** layers 1 · lasts 25s
+> >             - **Hex** damage Percent Of Max 0.04 · every 0.95 · total Duration 25
+> >         - **FilterMutatedTarget** mutation Ids EziliHex
+> >         - **FilterWithTags** inclusive yes
+> >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 
-- new **HexManager › Hex**: damage Percent Of Max 0.04 · every 0.95 · total Duration 25
-- new **Ability (MOAB Hex)**: cooldown 60s
-- new **Ability (MOAB Hex) › Activates attack › Attack**: camo ✓ · range ∞ · attack Through Walls yes
-- new **Ability (MOAB Hex) › Activates attack › Attack › Weapon**: cooldown 99999s
-- new **Ability (MOAB Hex) › Activates attack › Attack › Weapon › Projectile**: pierce 1
-- new **Ability (MOAB Hex) › Activates attack › Attack › Weapon › Projectile › FilterOutTag**: tag Bad
-- new **Ability (MOAB Hex) › Activates attack › Attack › Weapon › Projectile › Filter › FilterOutTag**: tag Bad
-- new **Ability (MOAB Hex) › Activates attack › Attack › Weapon › Projectile › Lifetime**: lasts 0.1s
-- new **Ability (MOAB Hex) › Activates attack › Attack › Weapon › Projectile › Applies to bloon**: layers 1 · lasts 25s
-- new **Ability (MOAB Hex) › Activates attack › Attack › Weapon › Projectile › Applies to bloon › Hex**: damage Percent Of Max 0.04 · every 0.95 · total Duration 25
-- new **Ability (MOAB Hex) › Activates attack › Attack › Filter › FilterMutatedTarget**: mutation Ids EziliHex
-- new **Ability (MOAB Hex) › Activates attack › Attack › Filter › FilterWithTags**: inclusive yes
-- new **Ability (MOAB Hex) › Activates attack › Attack › Filter › FilterWithTag**: moab Tag yes · tag Moabs · has Moab Tag yes
+> [!info]- Level 16 · 199,291 XP
+> *Sacrificial Totem lasts longer and costs only 1 life to use. Main attack removes Camo from DDTs.*
+> XP for this level 25,394 · total 199,291
+>
+> **Changes**
+> - new RemoveBloonModifiers (SplatRemoveDdtCamo): cleanse Camo yes · cleanse Only If Damaged yes · bloon Tag Explicit List Ddt
+> - new RemoveBloonModifiers (RemoveDdtCamo): cleanse Camo yes · cleanse Only If Damaged yes · bloon Tag Explicit List Ddt
+>
+> > [!abstract]- Full stats level 16
+> > - **Tower** range 47
+> >   - **Hex** damage Percent Of Max 0.04 · every 0.95 · total Duration 25
+> > - **EziliSupport** necro Pierce Multiplier 1.5
+> > - **Attack** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 1s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1 · check Collision Interval -1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Bonus damage (Moabs)** +29 damage vs Moabs
+> >       - **Applies to bloon** layers ∞ · lasts 6.05s · apply Only If Damaged yes
+> >         - **Damage over time** damage 2 · can't damage Purple · every 1
+> >           - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >       - **On hit** pass On Collided With yes
+> >         - **Projectile (Splat)** pierce 15
+> >           - **Lifetime** lasts 0.1s
+> >           - **Damage** damage 1 · can't damage Purple
+> >           - **Bonus damage (Moabs)** +29 damage vs Moabs
+> >           - **Applies to bloon** layers ∞ · lasts 6.05s · apply Only If Damaged yes
+> >             - **Damage over time** damage 2 · can't damage Purple · every 1
+> >               - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >           - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> >           - **RemoveBloonModifiers (SplatRemoveDdtCamo)** cleanse Camo yes · cleanse Only If Damaged yes · bloon Tag Explicit List Ddt
+> >       - **Bonus damage (Moabs) #2** must Include All Tags yes
+> >       - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> >       - **RemoveBloonModifiers (RemoveDdtCamo)** cleanse Camo yes · cleanse Only If Damaged yes · bloon Tag Explicit List Ddt
+> > - **Ability (Heartstopper)** cooldown 40s
+> >   - **Activates attack** lasts 30s
+> >     - **Attack (HeartstopperAttack)** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 0.1s
+> >         - **Projectile** pierce ∞
+> >           - **Applies to bloon** layers ∞ · lasts 30s
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon (HeartstopperBreakPurple)** layers ∞ · lasts 30s
+> >             - **IgnoreDmgImmunity** remove Bloon Properties 72 · chance 1
+> > - **Ability (Sacrificial Totem)** cooldown 90s
+> >     - **Attack (TotemSpawner)** camo ✓ · range 47 · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >             - **Tower (SacrificialTotem)** tower SacrificialTotem
+> >           - **Lifetime** lasts 0.05s
+> >       - **TargetTrack** max Offset 5
+> > - **Ability (MOAB Hex)** cooldown 60s
+> >     - **Attack** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >           - **FilterOutTag** tag Bad
+> >             - **FilterOutTag** tag Bad
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon** layers 1 · lasts 25s
+> >             - **Hex** damage Percent Of Max 0.04 · every 0.95 · total Duration 25
+> >         - **FilterMutatedTarget** mutation Ids EziliHex
+> >         - **FilterWithTags** inclusive yes
+> >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 
-### Level 11
-*Increased attack range. Sacrificial Totem increases pierce of reanimated Bloons by 50%.*
+> [!info]- Level 17 · 226,737 XP
+> *Base attack has larger splash radius and increased pierce.*
+> XP for this level 27,446 · total 226,737
+>
+> **Changes**
+> - Projectile (Splat): pierce +10 (15→25)
+>
+> > [!abstract]- Full stats level 17
+> > - **Tower** range 47
+> >   - **Hex** damage Percent Of Max 0.04 · every 0.95 · total Duration 25
+> > - **EziliSupport** necro Pierce Multiplier 1.5
+> > - **Attack** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 1s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1 · check Collision Interval -1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Bonus damage (Moabs)** +29 damage vs Moabs
+> >       - **Applies to bloon** layers ∞ · lasts 6.05s · apply Only If Damaged yes
+> >         - **Damage over time** damage 2 · can't damage Purple · every 1
+> >           - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >       - **On hit** pass On Collided With yes
+> >         - **Projectile (Splat)** pierce 25
+> >           - **Lifetime** lasts 0.1s
+> >           - **Damage** damage 1 · can't damage Purple
+> >           - **Bonus damage (Moabs)** +29 damage vs Moabs
+> >           - **Applies to bloon** layers ∞ · lasts 6.05s · apply Only If Damaged yes
+> >             - **Damage over time** damage 2 · can't damage Purple · every 1
+> >               - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >           - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> >           - **RemoveBloonModifiers (SplatRemoveDdtCamo)** cleanse Camo yes · cleanse Only If Damaged yes · bloon Tag Explicit List Ddt
+> >       - **Bonus damage (Moabs) #2** must Include All Tags yes
+> >       - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> >       - **RemoveBloonModifiers (RemoveDdtCamo)** cleanse Camo yes · cleanse Only If Damaged yes · bloon Tag Explicit List Ddt
+> > - **Ability (Heartstopper)** cooldown 40s
+> >   - **Activates attack** lasts 30s
+> >     - **Attack (HeartstopperAttack)** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 0.1s
+> >         - **Projectile** pierce ∞
+> >           - **Applies to bloon** layers ∞ · lasts 30s
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon (HeartstopperBreakPurple)** layers ∞ · lasts 30s
+> >             - **IgnoreDmgImmunity** remove Bloon Properties 72 · chance 1
+> > - **Ability (Sacrificial Totem)** cooldown 90s
+> >     - **Attack (TotemSpawner)** camo ✓ · range 47 · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >             - **Tower (SacrificialTotem)** tower SacrificialTotem
+> >           - **Lifetime** lasts 0.05s
+> >       - **TargetTrack** max Offset 5
+> > - **Ability (MOAB Hex)** cooldown 60s
+> >     - **Attack** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >           - **FilterOutTag** tag Bad
+> >             - **FilterOutTag** tag Bad
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon** layers 1 · lasts 25s
+> >             - **Hex** damage Percent Of Max 0.04 · every 0.95 · total Duration 25
+> >         - **FilterMutatedTarget** mutation Ids EziliHex
+> >         - **FilterWithTags** inclusive yes
+> >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 
-- **Tower**: range 43 → range 47
-- new **EziliSupport**: necro Pierce Multiplier 1.5
-- **Ability (Sacrificial Totem) › Activates attack › Attack (TotemSpawner)**: range 43 → range 47
+> [!info]- Level 18 · 256,235 XP
+> *Increased attack speed.*
+> XP for this level 29,498 · total 256,235
+>
+> **Changes**
+> - cooldown -20% (1→0.8s)
+>
+> > [!abstract]- Full stats level 18
+> > - **Tower** range 47
+> >   - **Hex** damage Percent Of Max 0.04 · every 0.95 · total Duration 25
+> > - **EziliSupport** necro Pierce Multiplier 1.5
+> > - **Attack** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 0.8s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1 · check Collision Interval -1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Bonus damage (Moabs)** +29 damage vs Moabs
+> >       - **Applies to bloon** layers ∞ · lasts 6.05s · apply Only If Damaged yes
+> >         - **Damage over time** damage 2 · can't damage Purple · every 1
+> >           - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >       - **On hit** pass On Collided With yes
+> >         - **Projectile (Splat)** pierce 25
+> >           - **Lifetime** lasts 0.1s
+> >           - **Damage** damage 1 · can't damage Purple
+> >           - **Bonus damage (Moabs)** +29 damage vs Moabs
+> >           - **Applies to bloon** layers ∞ · lasts 6.05s · apply Only If Damaged yes
+> >             - **Damage over time** damage 2 · can't damage Purple · every 1
+> >               - **Bonus damage (Moabs)** +28 damage vs Moabs
+> >           - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> >           - **RemoveBloonModifiers (SplatRemoveDdtCamo)** cleanse Camo yes · cleanse Only If Damaged yes · bloon Tag Explicit List Ddt
+> >       - **Bonus damage (Moabs) #2** must Include All Tags yes
+> >       - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> >       - **RemoveBloonModifiers (RemoveDdtCamo)** cleanse Camo yes · cleanse Only If Damaged yes · bloon Tag Explicit List Ddt
+> > - **Ability (Heartstopper)** cooldown 40s
+> >   - **Activates attack** lasts 30s
+> >     - **Attack (HeartstopperAttack)** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 0.1s
+> >         - **Projectile** pierce ∞
+> >           - **Applies to bloon** layers ∞ · lasts 30s
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon (HeartstopperBreakPurple)** layers ∞ · lasts 30s
+> >             - **IgnoreDmgImmunity** remove Bloon Properties 72 · chance 1
+> > - **Ability (Sacrificial Totem)** cooldown 90s
+> >     - **Attack (TotemSpawner)** camo ✓ · range 47 · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >             - **Tower (SacrificialTotem)** tower SacrificialTotem
+> >           - **Lifetime** lasts 0.05s
+> >       - **TargetTrack** max Offset 5
+> > - **Ability (MOAB Hex)** cooldown 60s
+> >     - **Attack** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >           - **FilterOutTag** tag Bad
+> >             - **FilterOutTag** tag Bad
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon** layers 1 · lasts 25s
+> >             - **Hex** damage Percent Of Max 0.04 · every 0.95 · total Duration 25
+> >         - **FilterMutatedTarget** mutation Ids EziliHex
+> >         - **FilterWithTags** inclusive yes
+> >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 
-### Level 12
-*Heartstopper reduced cooldown and increased duration. Deals increased damage to MOABs.*
+> [!info]- Level 19 · 279,705 XP
+> *Dark voodoo curse pops more layers with each damage tick.*
+> XP for this level 23,470 · total 279,705
+>
+> **Changes**
+> - Damage over time: damage +4 (2→6)
+> - Bonus damage (Moabs): +25 damage vs Moabs (was +28)
+>
+> > [!abstract]- Full stats level 19
+> > - **Tower** range 47
+> >   - **Hex** damage Percent Of Max 0.04 · every 0.95 · total Duration 25
+> > - **EziliSupport** necro Pierce Multiplier 1.5
+> > - **Attack** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 0.8s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1 · check Collision Interval -1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Bonus damage (Moabs)** +29 damage vs Moabs
+> >       - **Applies to bloon** layers ∞ · lasts 6.05s · apply Only If Damaged yes
+> >         - **Damage over time** damage 6 · can't damage Purple · every 1
+> >           - **Bonus damage (Moabs)** +25 damage vs Moabs
+> >       - **On hit** pass On Collided With yes
+> >         - **Projectile (Splat)** pierce 25
+> >           - **Lifetime** lasts 0.1s
+> >           - **Damage** damage 1 · can't damage Purple
+> >           - **Bonus damage (Moabs)** +29 damage vs Moabs
+> >           - **Applies to bloon** layers ∞ · lasts 6.05s · apply Only If Damaged yes
+> >             - **Damage over time** damage 6 · can't damage Purple · every 1
+> >               - **Bonus damage (Moabs)** +25 damage vs Moabs
+> >           - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> >           - **RemoveBloonModifiers (SplatRemoveDdtCamo)** cleanse Camo yes · cleanse Only If Damaged yes · bloon Tag Explicit List Ddt
+> >       - **Bonus damage (Moabs) #2** must Include All Tags yes
+> >       - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> >       - **RemoveBloonModifiers (RemoveDdtCamo)** cleanse Camo yes · cleanse Only If Damaged yes · bloon Tag Explicit List Ddt
+> > - **Ability (Heartstopper)** cooldown 40s
+> >   - **Activates attack** lasts 30s
+> >     - **Attack (HeartstopperAttack)** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 0.1s
+> >         - **Projectile** pierce ∞
+> >           - **Applies to bloon** layers ∞ · lasts 30s
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon (HeartstopperBreakPurple)** layers ∞ · lasts 30s
+> >             - **IgnoreDmgImmunity** remove Bloon Properties 72 · chance 1
+> > - **Ability (Sacrificial Totem)** cooldown 90s
+> >     - **Attack (TotemSpawner)** camo ✓ · range 47 · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >             - **Tower (SacrificialTotem)** tower SacrificialTotem
+> >           - **Lifetime** lasts 0.05s
+> >       - **TargetTrack** max Offset 5
+> > - **Ability (MOAB Hex)** cooldown 60s
+> >     - **Attack** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >           - **FilterOutTag** tag Bad
+> >             - **FilterOutTag** tag Bad
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon** layers 1 · lasts 25s
+> >             - **Hex** damage Percent Of Max 0.04 · every 0.95 · total Duration 25
+> >         - **FilterMutatedTarget** mutation Ids EziliHex
+> >         - **FilterWithTags** inclusive yes
+> >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 
-- **Attack › Weapon › Projectile (BaseProjectile) › Bonus damage (Moabs)**: +19 damage vs Moabs → +29 damage vs Moabs
-- **Attack › Weapon › Projectile (BaseProjectile) › On hit › Projectile (Splat) › Bonus damage (Moabs)**: +19 damage vs Moabs → +29 damage vs Moabs
-- **Ability (Heartstopper)**: cooldown 45s → cooldown 40s
-- **Ability (Heartstopper) › Activates attack**: lasts 10s → lasts 15s
-- **Ability (Heartstopper) › Activates attack › Attack (HeartstopperAttack) › Weapon › Projectile › Applies to bloon**: lasts 10s → lasts 15s
-- **Ability (Heartstopper) › Activates attack › Attack (HeartstopperAttack) › Weapon › Projectile › Applies to bloon (HeartstopperBreakPurple)**: lasts 10s → lasts 15s
+> [!info]- Level 20 · 304,329 XP
+> *MOAB Hex works faster and can destroy BAD Bloons.*
+> XP for this level 24,624 · total 304,329
+>
+> **Changes**
+> - Hex: damage Percent Of Max +0.01 (0.04→0.05)
+> - Bonus damage (Moabs): +49 damage vs Moabs (was +29)
+> - Ability (MOAB Hex): cooldown -33% (60→40s)
+> - loses FilterOutTag
+>
+> > [!abstract]- Full stats level 20
+> > - **Tower** range 47
+> >   - **Hex** damage Percent Of Max 0.05 · every 0.95 · total Duration 25
+> > - **EziliSupport** necro Pierce Multiplier 1.5
+> > - **Attack** camo ✓ · attack Through Walls yes
+> >   - **Weapon** cooldown 0.8s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1 · check Collision Interval -1
+> >       - **Damage** damage 1 · can't damage Purple
+> >       - **Bonus damage (Moabs)** +49 damage vs Moabs
+> >       - **Applies to bloon** layers ∞ · lasts 6.05s · apply Only If Damaged yes
+> >         - **Damage over time** damage 6 · can't damage Purple · every 1
+> >           - **Bonus damage (Moabs)** +25 damage vs Moabs
+> >       - **On hit** pass On Collided With yes
+> >         - **Projectile (Splat)** pierce 25
+> >           - **Lifetime** lasts 0.1s
+> >           - **Damage** damage 1 · can't damage Purple
+> >           - **Bonus damage (Moabs)** +49 damage vs Moabs
+> >           - **Applies to bloon** layers ∞ · lasts 6.05s · apply Only If Damaged yes
+> >             - **Damage over time** damage 6 · can't damage Purple · every 1
+> >               - **Bonus damage (Moabs)** +25 damage vs Moabs
+> >           - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> >           - **RemoveBloonModifiers (SplatRemoveDdtCamo)** cleanse Camo yes · cleanse Only If Damaged yes · bloon Tag Explicit List Ddt
+> >       - **Bonus damage (Moabs) #2** must Include All Tags yes
+> >       - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
+> >       - **RemoveBloonModifiers (RemoveDdtCamo)** cleanse Camo yes · cleanse Only If Damaged yes · bloon Tag Explicit List Ddt
+> > - **Ability (Heartstopper)** cooldown 40s
+> >   - **Activates attack** lasts 30s
+> >     - **Attack (HeartstopperAttack)** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 0.1s
+> >         - **Projectile** pierce ∞
+> >           - **Applies to bloon** layers ∞ · lasts 30s
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon (HeartstopperBreakPurple)** layers ∞ · lasts 30s
+> >             - **IgnoreDmgImmunity** remove Bloon Properties 72 · chance 1
+> > - **Ability (Sacrificial Totem)** cooldown 90s
+> >     - **Attack (TotemSpawner)** camo ✓ · range 47 · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >             - **Tower (SacrificialTotem)** tower SacrificialTotem
+> >           - **Lifetime** lasts 0.05s
+> >       - **TargetTrack** max Offset 5
+> > - **Ability (MOAB Hex)** cooldown 40s
+> >     - **Attack** camo ✓ · range ∞ · attack Through Walls yes
+> >       - **Weapon** cooldown 99,999s
+> >         - **Projectile** pierce 1
+> >           - **Lifetime** lasts 0.1s
+> >           - **Applies to bloon** layers 1 · lasts 25s
+> >             - **Hex** damage Percent Of Max 0.05 · every 0.95 · total Duration 25
+> >         - **FilterMutatedTarget** mutation Ids EziliHex
+> >         - **FilterWithTags** inclusive yes
+> >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 
-### Level 13
-*Base attack has larger splash radius and increased pierce.*
-
-- **Attack › Weapon › Projectile (BaseProjectile) › On hit › Projectile (Splat)**: pierce 5 → pierce 15
-
-### Level 14
-*Heartstopper lasts much longer.*
-
-- **Ability (Heartstopper) › Activates attack**: lasts 15s → lasts 30s
-- **Ability (Heartstopper) › Activates attack › Attack (HeartstopperAttack) › Weapon › Projectile › Applies to bloon**: lasts 15s → lasts 30s
-- **Ability (Heartstopper) › Activates attack › Attack (HeartstopperAttack) › Weapon › Projectile › Applies to bloon (HeartstopperBreakPurple)**: lasts 15s → lasts 30s
-
-### Level 15
-*Damage over time lasts longer and damages faster.*
-
-- **Attack › Weapon › Projectile (BaseProjectile) › Applies to bloon**: lasts 5.5s → lasts 6.05s
-- **Attack › Weapon › Projectile (BaseProjectile) › Applies to bloon › Damage over time**: every 1.8 → every 1
-- **Attack › Weapon › Projectile (BaseProjectile) › On hit › Projectile (Splat) › Applies to bloon**: lasts 5.5s → lasts 6.05s
-- **Attack › Weapon › Projectile (BaseProjectile) › On hit › Projectile (Splat) › Applies to bloon › Damage over time**: every 1.8 → every 1
-
-### Level 16
-*Sacrificial Totem lasts longer and costs only 1 life to use. Main attack removes Camo from DDTs.*
-
-- new **Attack › Weapon › Projectile (BaseProjectile) › On hit › Projectile (Splat) › RemoveBloonModifiers (SplatRemoveDdtCamo)**: cleanse Camo yes · cleanse Only If Damaged yes · bloon Tag Explicit List Ddt
-- new **Attack › Weapon › Projectile (BaseProjectile) › RemoveBloonModifiers (RemoveDdtCamo)**: cleanse Camo yes · cleanse Only If Damaged yes · bloon Tag Explicit List Ddt
-
-### Level 17
-*Base attack has larger splash radius and increased pierce.*
-
-- **Attack › Weapon › Projectile (BaseProjectile) › On hit › Projectile (Splat)**: pierce 15 → pierce 25
-
-### Level 18
-*Increased attack speed.*
-
-- **Attack › Weapon**: cooldown 1s → cooldown 0.8s
-
-### Level 19
-*Dark voodoo curse pops more layers with each damage tick.*
-
-- **Attack › Weapon › Projectile (BaseProjectile) › Applies to bloon › Damage over time**: damage 2 → damage 6
-- **Attack › Weapon › Projectile (BaseProjectile) › Applies to bloon › Damage over time › Bonus damage (Moabs)**: +28 damage vs Moabs → +25 damage vs Moabs
-- **Attack › Weapon › Projectile (BaseProjectile) › On hit › Projectile (Splat) › Applies to bloon › Damage over time**: damage 2 → damage 6
-- **Attack › Weapon › Projectile (BaseProjectile) › On hit › Projectile (Splat) › Applies to bloon › Damage over time › Bonus damage (Moabs)**: +28 damage vs Moabs → +25 damage vs Moabs
-
-### Level 20
-*MOAB Hex works faster and can destroy BAD Bloons.*
-
-- **HexManager › Hex**: damage Percent Of Max 0.04 → damage Percent Of Max 0.05
-- **Attack › Weapon › Projectile (BaseProjectile) › Bonus damage (Moabs)**: +29 damage vs Moabs → +49 damage vs Moabs
-- **Attack › Weapon › Projectile (BaseProjectile) › On hit › Projectile (Splat) › Bonus damage (Moabs)**: +29 damage vs Moabs → +49 damage vs Moabs
-- **Ability (MOAB Hex)**: cooldown 60s → cooldown 40s
-- **Ability (MOAB Hex) › Activates attack › Attack › Weapon › Projectile › Applies to bloon › Hex**: damage Percent Of Max 0.04 → damage Percent Of Max 0.05
-- removed **Ability (MOAB Hex) › Activates attack › Attack › Weapon › Projectile › FilterOutTag**
-- removed **Ability (MOAB Hex) › Activates attack › Attack › Weapon › Projectile › Filter › FilterOutTag**
-
-> [!abstract]- Full stats at level 20
-> - **Tower** range 47
->   - **Hex** damage Percent Of Max 0.05 · every 0.95 · total Duration 25
-> - **EziliSupport** necro Pierce Multiplier 1.5
-> - **Attack** camo ✓ · attack Through Walls yes
->   - **Weapon** cooldown 0.8s
->     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1 · check Collision Interval -1
->       - **Damage** damage 1 · can't damage Purple
->       - **Bonus damage (Moabs)** +49 damage vs Moabs
->       - **Applies to bloon** layers ∞ · lasts 6.05s · apply Only If Damaged yes
->         - **Damage over time** damage 6 · can't damage Purple · every 1
->           - **Bonus damage (Moabs)** +25 damage vs Moabs
->       - **On hit** pass On Collided With yes
->         - **Projectile (Splat)** pierce 25
->           - **Lifetime** lasts 0.1s
->           - **Damage** damage 1 · can't damage Purple
->           - **Bonus damage (Moabs)** +49 damage vs Moabs
->           - **Applies to bloon** layers ∞ · lasts 6.05s · apply Only If Damaged yes
->             - **Damage over time** damage 6 · can't damage Purple · every 1
->               - **Bonus damage (Moabs)** +25 damage vs Moabs
->           - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
->           - **RemoveBloonModifiers (SplatRemoveDdtCamo)** cleanse Camo yes · cleanse Only If Damaged yes · bloon Tag Explicit List Ddt
->       - **Bonus damage (Moabs) #2** must Include All Tags yes
->       - **RemoveBloonModifiers** cleanse Regen yes · cleanse Camo yes · cleanse Fortified yes · cleanse Only If Damaged yes · bloon Tag Exclude List Moabs
->       - **RemoveBloonModifiers (RemoveDdtCamo)** cleanse Camo yes · cleanse Only If Damaged yes · bloon Tag Explicit List Ddt
-> - **Ability (Heartstopper)** cooldown 40s
->   - **Activates attack** lasts 30s
->     - **Attack (HeartstopperAttack)** camo ✓ · range ∞ · attack Through Walls yes
->       - **Weapon** cooldown 0.1s
->         - **Projectile** pierce ∞
->           - **Applies to bloon** layers ∞ · lasts 30s
->           - **Lifetime** lasts 0.1s
->           - **Applies to bloon (HeartstopperBreakPurple)** layers ∞ · lasts 30s
->             - **IgnoreDmgImmunity** remove Bloon Properties 72 · chance 1
-> - **Ability (Sacrificial Totem)** cooldown 90s
->     - **Attack (TotemSpawner)** camo ✓ · range 47 · attack Through Walls yes
->       - **Weapon** cooldown 99999s
->         - **Projectile** pierce 1
->             - **Tower (SacrificialTotem)** tower SacrificialTotem
->           - **Lifetime** lasts 0.05s
->       - **TargetTrack** max Offset 5
-> - **Ability (MOAB Hex)** cooldown 40s
->     - **Attack** camo ✓ · range ∞ · attack Through Walls yes
->       - **Weapon** cooldown 99999s
->         - **Projectile** pierce 1
->           - **Lifetime** lasts 0.1s
->           - **Applies to bloon** layers 1 · lasts 25s
->             - **Hex** damage Percent Of Max 0.05 · every 0.95 · total Duration 25
->         - **FilterMutatedTarget** mutation Ids EziliHex
->         - **FilterWithTags** inclusive yes
->         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+%% col-end %%

@@ -38,10 +38,15 @@ paragon: "S.P.I.D.E.R. Monkey"
 
 [[Bloons TD 6]] › [[Towers]] · **Military** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Can shoot Bloons it can see anywhere on the screen with a long-range rifle, and pops 2 layers off Bloons hit by it.*
 > **Cost** **$350** · E $300 · H $380 · I $420 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** global · **Damage** 2 · **Pierce** 1 · **Cooldown** 1.59s · **Camo** ✗ · **Can't damage** Lead, Frozen ([[Damage and Immunities|types]])
+%% col-break:22 %%
+![[BTD6 Sniper Monkey.png|180]]
+%% col-end %%
 
 ## Stats by tier
 
@@ -248,7 +253,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - Projectile (Shrapnel): pierce +3 (2→5)
 > - new Ability (Supply Drop): cooldown 90s
 > - new Attack: camo ✓ · range 32 · attack Through Walls yes
-> - new Weapon: fire Between Rounds yes · cooldown 99999s
+> - new Weapon: fire Between Rounds yes · cooldown 99,999s
 > - new Projectile (Plane): pierce ∞
 > - new Lifetime: rounds ∞ · lasts 3s
 > - new Splits into: fraction 0.5
@@ -282,7 +287,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Bonus damage (Camo)** +2 damage vs Camo
 > > - **Ability (Supply Drop)** cooldown 90s
 > >     - **Attack** camo ✓ · range 32 · attack Through Walls yes
-> >       - **Weapon** fire Between Rounds yes · cooldown 99999s
+> >       - **Weapon** fire Between Rounds yes · cooldown 99,999s
 > >         - **Projectile (Plane)** pierce ∞
 > >           - **Lifetime** rounds ∞ · lasts 3s
 > >           - **Splits into** fraction 0.5
@@ -298,7 +303,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **Ability (AmmoSwap)** cooldown 90s
 > >   - **SniperAmmoSwapBehavior** pierce Increase 3 · life Span Multiplier 2 · damage Multiplier 2 · override Damage Type yes · amt Of Attacks Before Expire 6 · ability Duration -1 · applies To Self yes · effect Range -1 · max Amount Of Towers Effected 1 · tower Base Id To Target SniperMonkey · filter Specific Tower Paths yes · tower Tiers 0, 2, 0 · include Higher Paths yes · initial Delay 3.6
 > >     - **Attack** camo ✓ · range 32 · attack Through Walls yes
-> >       - **Weapon** fire Between Rounds yes · cooldown 99999s
+> >       - **Weapon** fire Between Rounds yes · cooldown 99,999s
 > >         - **Projectile (Plane)** pierce ∞
 > >           - **Lifetime** rounds ∞ · lasts 3s
 > >           - **Splits into** fraction 0.5
@@ -319,7 +324,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Ability (Tier5AmmoSwap): cooldown 90s
 > - new SniperAmmoSwapBehavior: pierce Increase 3 · life Span Multiplier 2 · damage Multiplier 2 · override Damage Type yes · amt Of Attacks Before Expire 6 · ability Duration -1 · applies To Self yes · effect Range -1 · max Amount Of Towers Effected 3 · tower Base Id To Target SniperMonkey · filter Specific Tower Paths yes · tower Tiers 0, 2, 0 · include Higher Paths yes · initial Delay 3.6
 > - new Attack: camo ✓ · range 32 · attack Through Walls yes
-> - new Weapon: fire Between Rounds yes · cooldown 99999s
+> - new Weapon: fire Between Rounds yes · cooldown 99,999s
 > - new Projectile (Plane): pierce ∞
 > - new Lifetime: rounds ∞ · lasts 3s
 > - new Splits into: fraction 0.5
@@ -374,7 +379,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **Ability (Tier5AmmoSwap)** cooldown 90s
 > >   - **SniperAmmoSwapBehavior** pierce Increase 3 · life Span Multiplier 2 · damage Multiplier 2 · override Damage Type yes · amt Of Attacks Before Expire 6 · ability Duration -1 · applies To Self yes · effect Range -1 · max Amount Of Towers Effected 3 · tower Base Id To Target SniperMonkey · filter Specific Tower Paths yes · tower Tiers 0, 2, 0 · include Higher Paths yes · initial Delay 3.6
 > >     - **Attack** camo ✓ · range 32 · attack Through Walls yes
-> >       - **Weapon** fire Between Rounds yes · cooldown 99999s
+> >       - **Weapon** fire Between Rounds yes · cooldown 99,999s
 > >         - **Projectile (Plane)** pierce ∞
 > >           - **Lifetime** rounds ∞ · lasts 3s
 > >           - **Splits into** fraction 0.5
@@ -385,7 +390,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **ToggleableAbilityBehavior** toggleable Ability Id ammoSwap · sync Ability Cooldowns yes
 > > - **Ability (Supply Drop 5)** cooldown 90s
 > >     - **Attack** camo ✓ · range 32 · attack Through Walls yes
-> >       - **Weapon** fire Between Rounds yes · cooldown 99999s
+> >       - **Weapon** fire Between Rounds yes · cooldown 99,999s
 > >         - **Projectile (Plane)** pierce ∞
 > >           - **Lifetime** rounds ∞ · lasts 3s
 > >           - **Splits into** fraction 0.5
@@ -534,7 +539,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 | **1** Night Vision Goggles | damage +2 (2→4)<br>~~can't damage Lead, Frozen~~ | damage +5 (2→7)<br>~~can't damage Lead, Frozen~~ | cooldown -30% (1.59→1.113s) | cooldown -51% (1.59→0.7791s) |
 | **2** Shrapnel Shot | damage +1 (1→2)<br>~~can't damage Lead, Frozen~~<br>damage +2 (2→4) | damage +2 (1→3)<br>~~can't damage Lead, Frozen~~<br>damage +5 (2→7) | cooldown -30% (1.59→1.113s) | cooldown -51% (1.59→0.7791s) |
 | **3** Bouncing Bullet | damage +1 (1→2)<br>~~can't damage Lead, Frozen~~<br>damage +2 (2→4) | damage +2 (1→3)<br>~~can't damage Lead, Frozen~~<br>damage +5 (2→7)<br>Bounces to new target: distance +40 (40→80) | cooldown -30% (1.59→1.113s) | cooldown -51% (1.59→0.7791s) |
-| **4** Supply Drop | damage +1 (1→2)<br>~~can't damage Lead, Frozen~~<br>damage +2 (2→4)<br>Bounces to new target: max Bounces ∞<br>ActivateAbilitiesOnAbility (Ability) #2: ability To Find Supply Drop | damage +2 (1→3)<br>~~can't damage Lead, Frozen~~<br>damage +5 (2→7)<br>Bounces to new target: distance +40 (40→80)<br>Bounces to new target: max Bounces ∞<br>ActivateAbilitiesOnAbility (Ability) #2: ability To Find Supply Drop | cooldown -30% (1.59→1.113s)<br>Bounces to new target: max Bounces ∞<br>ActivateAbilitiesOnAbility (Ability) #2: ability To Find Supply Drop | cooldown -51% (1.59→0.7791s)<br>Bounces to new target: max Bounces ∞<br>ActivateAbilitiesOnAbility (Ability) #2: ability To Find Supply Drop |
+| **4** Supply Drop | damage +1 (1→2)<br>~~can't damage Lead, Frozen~~<br>damage +2 (2→4)<br>Bounces to new target: max Bounces ∞<br>ActivateAbilitiesOnAbility (Ability) #2: ability To Find Supply Drop 5 → Supply Drop | damage +2 (1→3)<br>~~can't damage Lead, Frozen~~<br>damage +5 (2→7)<br>Bounces to new target: distance +40 (40→80)<br>Bounces to new target: max Bounces ∞<br>ActivateAbilitiesOnAbility (Ability) #2: ability To Find Supply Drop 5 → Supply Drop | cooldown -30% (1.59→1.113s)<br>Bounces to new target: max Bounces ∞<br>ActivateAbilitiesOnAbility (Ability) #2: ability To Find Supply Drop 5 → Supply Drop | cooldown -51% (1.59→0.7791s)<br>Bounces to new target: max Bounces ∞<br>ActivateAbilitiesOnAbility (Ability) #2: ability To Find Supply Drop 5 → Supply Drop |
 | **5** Elite Sniper | damage +1 (1→2)<br>~~can't damage Lead, Frozen~~<br>damage +2 (2→4) | damage +2 (1→3)<br>~~can't damage Lead, Frozen~~<br>damage +5 (2→7)<br>Bounces to new target: distance +40 (40→80) | cooldown -30% (0.636→0.4452s) | cooldown -51% (0.636→0.3116s) |
 
 ### Path 3 · Fast Firing → Even Faster Firing → Semi-Automatic → Full Auto Rifle → Elite Defender
@@ -592,12 +597,12 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >           - **TrackTargetAfterDelay** delay 0.2 · rotation 9 · minimum Speed 30 · maximum Speed 360 · acceleration 20 · accelerate In Angle 5 · start Decelerating If Angle Greater Than 30 · lasts 1.5s
 >         - **Emission** spread 45° · use Projectile Rotation yes · count 6
 >       - **Damage** damage 500 · max damage -1
->       - **Bonus damage (Moabs)** +24000 damage vs Moabs · apply Over Max Damage yes
+>       - **Bonus damage (Moabs)** +24,000 damage vs Moabs · apply Over Max Damage yes
 >       - **Bonus damage (Boss)** +500 damage vs Boss · apply Over Max Damage yes
 >       - **Bounces to new target** distance 100 · max Bounces 1 · delay 0.1 · expire If No Target Found yes
 >       - **DamageModifierOnRetarget (Retarget:Damage)** damage Multiplier 1 · +500 damage vs  · apply Over Max Damage yes · ignore Tag yes
 >         - **Bounces to new target** distance 100 · max Bounces 1 · delay 0.1 · expire If No Target Found yes
->       - **DamageModifierOnRetarget (Retarget:Moab)** +24000 damage vs Moabs · apply Over Max Damage yes
+>       - **DamageModifierOnRetarget (Retarget:Moab)** +24,000 damage vs Moabs · apply Over Max Damage yes
 >         - **Bounces to new target** distance 100 · max Bounces 1 · delay 0.1 · expire If No Target Found yes
 >       - **AddBehaviorToSingleBloon** layers 1 · lasts ∞s · apply Only If Damaged yes · stack Count 1 · dont Copy yes · chance 100 · tower Based yes · first Hit Only yes
 >         - **IncreaseDamageFromAllTypes** amount 5
@@ -625,7 +630,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >   - **SniperAmmoSwapBehavior** pierce Increase 3 · life Span Multiplier 2 · damage Multiplier 2 · override Damage Type yes · ability Duration 12 · applies To Self yes · effect Range -1 · max Amount Of Towers Effected 6 · tower Base Id To Target SniperMonkey · filter Specific Tower Paths yes · tower Tiers 0, 2, 0 · include Higher Paths yes · initial Delay 2.1
 >     - **SlowMaimMoab** bad Duration 1 · override Bad Slow Immunity yes
 >     - **Attack** camo ✓ · range 32 · attack Through Walls yes
->       - **Weapon** fire Between Rounds yes · cooldown 99999s
+>       - **Weapon** fire Between Rounds yes · cooldown 99,999s
 >         - **Projectile (Plane)** pierce ∞
 >           - **Lifetime** rounds ∞ · lasts 3s
 >           - **Splits into** fraction 0.5
@@ -641,7 +646,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >         - **Projectile (SingleOutProjectile)** pierce ∞
 >           - **SniperParagonAbilityProjectileBehavior** ignore Immunity Destroy yes
 >           - **Lifetime** lasts 0.5s
->         - **SniperParagonAbilityWeaponBehavior** minimum Shooting Delay 3 · maximum Shoting Delay 15 · base Shooting Damage 150000 · damage Increase Per Second Percentage 0.5 · maximum Percentage Through Map Before Firing 0.9 · animation State While Charging 3
+>         - **SniperParagonAbilityWeaponBehavior** minimum Shooting Delay 3 · maximum Shoting Delay 15 · base Shooting Damage 150,000 · damage Increase Per Second Percentage 0.5 · maximum Percentage Through Map Before Firing 0.9 · animation State While Charging 3
 >           - **SniperParagonAbilityProjectileBehavior** ignore Immunity Destroy yes
 >   - **AbilityReduceCooldownOnLivesLost** reduction Seconds 30 · delay Seconds 1
 > - **TargetSupplierSupport** is Global yes

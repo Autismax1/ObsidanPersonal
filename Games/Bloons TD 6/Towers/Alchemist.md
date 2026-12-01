@@ -36,10 +36,15 @@ paragon: ""
 
 [[Bloons TD 6]] › [[Towers]] · **Magic** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Harnessing powers of science and magic, splashes Bloons with acid, also brews various potions with different effects.*
 > **Cost** **$550** · E $470 · H $595 · I $660 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 45 · **Damage** 1 · **Pierce** 15 · **Cooldown** 2s · **Camo** ✗
+%% col-break:22 %%
+![[BTD6 Alchemist.png|180]]
+%% col-end %%
 
 ## Stats by tier
 
@@ -233,7 +238,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - AcidicMixtureCheck: max Count ∞
 > - AddBerserkerBrewToProjectile: cap ∞
 > - AddBerserkerBrewToProjectile: lifespan −13 (12→-1)
-> - AddBerserkerBrewToProjectile: mutators To Remove BeserkerBrew,BerserkerBrewBetter
+> - AddBerserkerBrewToProjectile: mutators To Remove BeserkerBrew → BeserkerBrew,BerserkerBrewBetter
 > - AddBerserkerBrewToProjectile: mutators To Remove List BeserkerBrew, BerserkerBrewBetter
 > - BerserkerBrewCheck: max Count ∞
 >

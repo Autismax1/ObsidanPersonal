@@ -38,10 +38,15 @@ paragon: ""
 
 [[Bloons TD 6]] › [[Towers]] · **Support** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Trains land, water or air beasts. Multiple Beast Handlers can have their own beasts, or combine efforts to train a single beast with greater beast power.*
 > **Cost** **$250** · E $215 · H $270 · I $300 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 20 · **Damage** 1 · **Pierce** 4 · **Cooldown** 1.4s · **Camo** ✗ · **Can't damage** Lead, Purple ([[Damage and Immunities|types]])
+%% col-break:22 %%
+![[BTD6 Beast Handler.png|180]]
+%% col-end %%
 
 ## Stats by tier
 

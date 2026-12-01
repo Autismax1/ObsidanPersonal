@@ -16,278 +16,1224 @@ role: "Naval Commander"
 
 [[Bloons TD 6]] › [[Heroes]] · **Naval Commander** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Command all your water-based Monkeys to decisive victory. Requires water to place.*
 > **Cost** **$900** · E $765 · H $970 · I $1,080 · **XP to level 20** 304,329 (×1.425 of Quincy, [[Costs and XP#Hero XP|hero XP]])
 > **Placed on** water · **Range** 50 · **Damage** 2 · **Pierce** 3 · **Cooldown** 0.8s · **Camo** ✗
-
-%% col-start %%
-%% col-break:50,b:blue-soft,sb:1,bc:blue %%
-**Level 1 stats**
-- **Tower** range 50
-- **ChurchillBaseRotation** rotation Speed 0.5
-- **Attack** camo ✗
-  - **Weapon** cooldown 0.8s
-    - **Projectile (BaseProjectile)** max pierce 1 · pierce 1
-      - **Splits into** fraction 1
-        - **Projectile (BaseProjectileAOE)** pierce 3 · can Collision Be Blocked By Map Los yes
-          - **Damage** damage 2 · can't damage Lead, Frozen
-          - **Lifetime** rounds 1 · lasts 0.1s
-- **Attack (AttackSeaMine)** camo ✗ · attack Through Walls yes
-  - **Weapon** cooldown 3s
-    - **EmissionClosestOffset** animation Origin State 1
-      - **ThrowMarkerOffset (Left)** rotation 270
-      - **ThrowMarkerOffset (Right)** rotation 90
-    - **Projectile (SeaMineThrowing)** max pierce 1 · pierce 1
-        - **Projectile (SeaMineSet)** max pierce 1 · pierce 1
-          - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
-          - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
-            - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
-              - **Damage** damage 1
-              - **Splits into** fraction 1
-                - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
-                  - **Damage** damage 1 · can't damage Black
-                  - **Lifetime** rounds 1 · lasts 0.1s
-              - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
-              - **Travel** speed 200 · lasts 0.3s
-          - **BrickellFreezeOtherMines** freeze Duration 0.4
-      - **Lifetime** lasts ∞s
-    - **ThrowMarkerOffset (Left)** rotation 270
-    - **ThrowMarkerOffset (Right)** rotation 90
-  - **RandomPosition** min Distance 7 · max Distance 50 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type water · ideal Distance Within Track 39
-%% col-break:50,b:green-soft,sb:1,bc:green %%
-**Levels**
-
-| Lvl | XP | What it adds |
-|---|---|---|
-| 1 | 0 | Drops powerful sea mines that seek out and destroy Bloons. |
-| 2 | 257 | Increased attack speed. |
-| 3 | 913 | Naval Tactics: greatly increases attack speed of Brickell and nearby Monkey Subs and Monkey Buccaneers for a short time. |
-| 4 | 2,338 | Water towers in radius gain extra pierce. |
-| 5 | 4,989 | Naval Tactics increases popping power and allows affected Monkeys to hit all Bloon types except Camo. |
-| 6 | 9,663 | Increases the damage of Sea Mines and Pistol attacks. |
-| 7 | 17,045 | Blast Chain: Sea mines fire off quicker for a short time. Brickell gains increased attack range and Camo Bloon detection. |
-| 8 | 28,901 | Naval Tactics can apply to all water towers, and allows affected Monkeys to hit Camo Bloons. |
-| 9 | 42,268 | Sea Mines do extra damage. |
-| 10 | 61,677 | Mega Mine: deploys to any water area a devastating Mine that triggers on MOABs and stuns nearby Bloons. Mega Mines last 3 rounds. |
-| 11 | 85,019 | Faster deploy speed and deploy rate for Sea Mines. |
-| 12 | 105,539 | Pistol attack increased speed and damage, Sea Mines increased damage. |
-| 13 | 129,265 | Mega Mine ability cooldown reduced, and placed Mega Mines last longer. |
-| 14 | 150,555 | Naval Tactics duration increased and gives affected Monkeys bonus damage. |
-| 15 | 173,897 | Enhanced Sea Mines have larger explosion, can damage Black Bloons and remove Camo property. Pistol does more damage. |
-| 16 | 199,291 | Naval Tactics gives affected Monkeys even more attack speed. |
-| 17 | 226,737 | Sea Mines do greatly increased damage. Pistol does more damage. |
-| 18 | 256,235 | Mega Mine cooldown reduced even further. |
-| 19 | 279,705 | Naval Tactics range extends globally. |
-| 20 | 304,329 | Mega Mine does massively increased damage and longer stun. |
+%% col-break:22 %%
+![[BTD6 Admiral Brickell.png|180]]
 %% col-end %%
 
-## Level by level
+## Stats by level
 
-Each level compared to the one before. XP in the table is the total from level 1, before Monkey Knowledge.
+Main attack only; open a level card below for everything. XP is the total from level 1, before Monkey Knowledge. Terms: [[Reading Stat Blocks]].
 
-### Level 2
-*Increased attack speed.*
+| Lvl | XP | Damage | Pierce | Cooldown (s) | Range | Camo | What it adds |
+|---|---|---|---|---|---|---|---|
+| **1** | 0 | 2 | 3 | 0.8 | 50 | ✗ | Drops powerful sea mines that seek out and destroy Bloons. |
+| **2** | 257 | 2 | 3 | 0.65 | 50 | ✗ | Increased attack speed. |
+| **3** | 913 | 2 | 3 | 0.65 | 50 | ✗ | Naval Tactics: greatly increases attack speed of Brickell and nearby Monkey Subs and Monkey Buccaneers for a short time. |
+| **4** | 2,338 | 2 | 3 | 0.65 | 50 | ✗ | Water towers in radius gain extra pierce. |
+| **5** | 4,989 | 2 | 3 | 0.65 | 50 | ✗ | Naval Tactics increases popping power and allows affected Monkeys to hit all Bloon types except Camo. |
+| **6** | 9,663 | 6 | 3 | 0.65 | 50 | ✗ | Increases the damage of Sea Mines and Pistol attacks. |
+| **7** | 17,045 | 6 | 3 | 0.65 | 58 | ✓ | Blast Chain: Sea mines fire off quicker for a short time. Brickell gains increased attack range and Camo Bloon detection. |
+| **8** | 28,901 | 6 | 3 | 0.65 | 58 | ✓ | Naval Tactics can apply to all water towers, and allows affected Monkeys to hit Camo Bloons. |
+| **9** | 42,268 | 6 | 3 | 0.65 | 58 | ✓ | Sea Mines do extra damage. |
+| **10** | 61,677 | 6 | 3 | 0.65 | 58 | ✓ | Mega Mine: deploys to any water area a devastating Mine that triggers on MOABs and stuns nearby Bloons. Mega Mines last 3 rounds. |
+| **11** | 85,019 | 6 | 3 | 0.65 | 58 | ✓ | Faster deploy speed and deploy rate for Sea Mines. |
+| **12** | 105,539 | 12 | 3 | 0.35 | 58 | ✓ | Pistol attack increased speed and damage, Sea Mines increased damage. |
+| **13** | 129,265 | 12 | 3 | 0.35 | 58 | ✓ | Mega Mine ability cooldown reduced, and placed Mega Mines last longer. |
+| **14** | 150,555 | 12 | 3 | 0.35 | 58 | ✓ | Naval Tactics duration increased and gives affected Monkeys bonus damage. |
+| **15** | 173,897 | 18 | 3 | 0.35 | 58 | ✓ | Enhanced Sea Mines have larger explosion, can damage Black Bloons and remove Camo property. Pistol does more damage. |
+| **16** | 199,291 | 18 | 3 | 0.35 | 58 | ✓ | Naval Tactics gives affected Monkeys even more attack speed. |
+| **17** | 226,737 | 40 | 3 | 0.35 | 58 | ✓ | Sea Mines do greatly increased damage. Pistol does more damage. |
+| **18** | 256,235 | 40 | 3 | 0.35 | 58 | ✓ | Mega Mine cooldown reduced even further. |
+| **19** | 279,705 | 40 | 3 | 0.35 | 58 | ✓ | Naval Tactics range extends globally. |
+| **20** | 304,329 | 40 | 3 | 0.35 | 58 | ✓ | Mega Mine does massively increased damage and longer stun. |
 
-- **Attack › Weapon**: cooldown 0.8s → cooldown 0.65s
-- **Attack (AttackSeaMine) › Weapon**: cooldown 3s → cooldown 2.8s
+## Levels
 
-### Level 3
-*Naval Tactics: greatly increases attack speed of Brickell and nearby Monkey Subs and Monkey Buccaneers for a short time.*
+%% col-start %%
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+> [!info]- Level 1 · 0 XP
+> *Drops powerful sea mines that seek out and destroy Bloons.*
+> XP for this level 0 · total 0
+>
+> > [!abstract]- Full stats level 1
+> > - **Tower** range 50
+> > - **ChurchillBaseRotation** rotation Speed 0.5
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 0.8s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1
+> >       - **Splits into** fraction 1
+> >         - **Projectile (BaseProjectileAOE)** pierce 3 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 2 · can't damage Lead, Frozen
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> > - **Attack (AttackSeaMine)** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 3s
+> >     - **EmissionClosestOffset** animation Origin State 1
+> >       - **ThrowMarkerOffset (Left)** rotation 270
+> >       - **ThrowMarkerOffset (Right)** rotation 90
+> >     - **Projectile (SeaMineThrowing)** max pierce 1 · pierce 1
+> >         - **Projectile (SeaMineSet)** max pierce 1 · pierce 1
+> >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
+> >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
+> >               - **Damage** damage 1
+> >               - **Splits into** fraction 1
+> >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
+> >                   - **Damage** damage 1 · can't damage Black
+> >                   - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >               - **Travel** speed 200 · lasts 0.3s
+> >           - **BrickellFreezeOtherMines** freeze Duration 0.4
+> >       - **Lifetime** lasts ∞s
+> >     - **ThrowMarkerOffset (Left)** rotation 270
+> >     - **ThrowMarkerOffset (Right)** rotation 90
+> >   - **RandomPosition** min Distance 7 · max Distance 50 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type water · ideal Distance Within Track 39
 
-- new **Ability (Naval Tactics)**: cooldown 50s
-- new **Ability (Naval Tactics) › ActivateRateSupportZone**: rate Modifier 0.66 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
-- new **Ability (Naval Tactics) › ActivateRateSupportZone › FilterTowerByPlaceableArea**: exclusive yes
+> [!info]- Level 2 · 257 XP
+> *Increased attack speed.*
+> XP for this level 257 · total 257
+>
+> **Changes**
+> - cooldown -19% (0.8→0.65s)
+> - cooldown -7% (3→2.8s)
+>
+> > [!abstract]- Full stats level 2
+> > - **Tower** range 50
+> > - **ChurchillBaseRotation** rotation Speed 0.5
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 0.65s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1
+> >       - **Splits into** fraction 1
+> >         - **Projectile (BaseProjectileAOE)** pierce 3 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 2 · can't damage Lead, Frozen
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> > - **Attack (AttackSeaMine)** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 2.8s
+> >     - **EmissionClosestOffset** animation Origin State 1
+> >       - **ThrowMarkerOffset (Left)** rotation 270
+> >       - **ThrowMarkerOffset (Right)** rotation 90
+> >     - **Projectile (SeaMineThrowing)** max pierce 1 · pierce 1
+> >         - **Projectile (SeaMineSet)** max pierce 1 · pierce 1
+> >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
+> >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
+> >               - **Damage** damage 1
+> >               - **Splits into** fraction 1
+> >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
+> >                   - **Damage** damage 1 · can't damage Black
+> >                   - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >               - **Travel** speed 200 · lasts 0.3s
+> >           - **BrickellFreezeOtherMines** freeze Duration 0.4
+> >       - **Lifetime** lasts ∞s
+> >     - **ThrowMarkerOffset (Left)** rotation 270
+> >     - **ThrowMarkerOffset (Right)** rotation 90
+> >   - **RandomPosition** min Distance 7 · max Distance 50 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type water · ideal Distance Within Track 39
 
-### Level 4
-*Water towers in radius gain extra pierce.*
+> [!info]- Level 3 · 913 XP
+> *Naval Tactics: greatly increases attack speed of Brickell and nearby Monkey Subs and Monkey Buccaneers for a short time.*
+> XP for this level 656 · total 913
+>
+> **Changes**
+> - new Ability (Naval Tactics): cooldown 50s
+> - new ActivateRateSupportZone: rate Modifier 0.66 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> - new FilterTowerByPlaceableArea: exclusive yes
+>
+> > [!abstract]- Full stats level 3
+> > - **Tower** range 50
+> > - **ChurchillBaseRotation** rotation Speed 0.5
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 0.65s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1
+> >       - **Splits into** fraction 1
+> >         - **Projectile (BaseProjectileAOE)** pierce 3 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 2 · can't damage Lead, Frozen
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> > - **Attack (AttackSeaMine)** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 2.8s
+> >     - **EmissionClosestOffset** animation Origin State 1
+> >       - **ThrowMarkerOffset (Left)** rotation 270
+> >       - **ThrowMarkerOffset (Right)** rotation 90
+> >     - **Projectile (SeaMineThrowing)** max pierce 1 · pierce 1
+> >         - **Projectile (SeaMineSet)** max pierce 1 · pierce 1
+> >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
+> >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
+> >               - **Damage** damage 1
+> >               - **Splits into** fraction 1
+> >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
+> >                   - **Damage** damage 1 · can't damage Black
+> >                   - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >               - **Travel** speed 200 · lasts 0.3s
+> >           - **BrickellFreezeOtherMines** freeze Duration 0.4
+> >       - **Lifetime** lasts ∞s
+> >     - **ThrowMarkerOffset (Left)** rotation 270
+> >     - **ThrowMarkerOffset (Right)** rotation 90
+> >   - **RandomPosition** min Distance 7 · max Distance 50 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type water · ideal Distance Within Track 39
+> > - **Ability (Naval Tactics)** cooldown 50s
+> >   - **ActivateRateSupportZone** rate Modifier 0.66 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >     - **FilterTowerByPlaceableArea** exclusive yes
 
-- new **Pierce buff**: pierce 1
+> [!info]- Level 4 · 2,338 XP
+> *Water towers in radius gain extra pierce.*
+> XP for this level 1,425 · total 2,338
+>
+> **Changes**
+> - new Pierce buff: pierce 1
+>
+> > [!abstract]- Full stats level 4
+> > - **Tower** range 50
+> > - **ChurchillBaseRotation** rotation Speed 0.5
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 0.65s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1
+> >       - **Splits into** fraction 1
+> >         - **Projectile (BaseProjectileAOE)** pierce 3 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 2 · can't damage Lead, Frozen
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> > - **Attack (AttackSeaMine)** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 2.8s
+> >     - **EmissionClosestOffset** animation Origin State 1
+> >       - **ThrowMarkerOffset (Left)** rotation 270
+> >       - **ThrowMarkerOffset (Right)** rotation 90
+> >     - **Projectile (SeaMineThrowing)** max pierce 1 · pierce 1
+> >         - **Projectile (SeaMineSet)** max pierce 1 · pierce 1
+> >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
+> >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
+> >               - **Damage** damage 1
+> >               - **Splits into** fraction 1
+> >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
+> >                   - **Damage** damage 1 · can't damage Black
+> >                   - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >               - **Travel** speed 200 · lasts 0.3s
+> >           - **BrickellFreezeOtherMines** freeze Duration 0.4
+> >       - **Lifetime** lasts ∞s
+> >     - **ThrowMarkerOffset (Left)** rotation 270
+> >     - **ThrowMarkerOffset (Right)** rotation 90
+> >   - **RandomPosition** min Distance 7 · max Distance 50 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type water · ideal Distance Within Track 39
+> > - **Pierce buff** pierce 1
+> > - **Ability (Naval Tactics)** cooldown 50s
+> >   - **ActivateRateSupportZone** rate Modifier 0.66 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >     - **FilterTowerByPlaceableArea** exclusive yes
 
-### Level 5
-*Naval Tactics increases popping power and allows affected Monkeys to hit all Bloon types except Camo.*
+> [!info]- Level 5 · 4,989 XP
+> *Naval Tactics increases popping power and allows affected Monkeys to hit all Bloon types except Camo.*
+> XP for this level 2,651 · total 4,989
+>
+> **Changes**
+> - new ActivatePierceSupportZone: pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> - new FilterTowerByPlaceableArea: exclusive yes
+> - new ActivateTowerDamageSupportZone: max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · replace Immune Bloon Properties yes · use Tower Range yes
+>
+> > [!abstract]- Full stats level 5
+> > - **Tower** range 50
+> > - **ChurchillBaseRotation** rotation Speed 0.5
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 0.65s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1
+> >       - **Splits into** fraction 1
+> >         - **Projectile (BaseProjectileAOE)** pierce 3 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 2 · can't damage Lead, Frozen
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> > - **Attack (AttackSeaMine)** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 2.8s
+> >     - **EmissionClosestOffset** animation Origin State 1
+> >       - **ThrowMarkerOffset (Left)** rotation 270
+> >       - **ThrowMarkerOffset (Right)** rotation 90
+> >     - **Projectile (SeaMineThrowing)** max pierce 1 · pierce 1
+> >         - **Projectile (SeaMineSet)** max pierce 1 · pierce 1
+> >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
+> >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
+> >               - **Damage** damage 1
+> >               - **Splits into** fraction 1
+> >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
+> >                   - **Damage** damage 1 · can't damage Black
+> >                   - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >               - **Travel** speed 200 · lasts 0.3s
+> >           - **BrickellFreezeOtherMines** freeze Duration 0.4
+> >       - **Lifetime** lasts ∞s
+> >     - **ThrowMarkerOffset (Left)** rotation 270
+> >     - **ThrowMarkerOffset (Right)** rotation 90
+> >   - **RandomPosition** min Distance 7 · max Distance 50 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type water · ideal Distance Within Track 39
+> > - **Pierce buff** pierce 1
+> > - **Ability (Naval Tactics)** cooldown 50s
+> >   - **ActivateRateSupportZone** rate Modifier 0.66 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >     - **FilterTowerByPlaceableArea** exclusive yes
+> >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >     - **FilterTowerByPlaceableArea** exclusive yes
+> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · replace Immune Bloon Properties yes · use Tower Range yes
+> >     - **FilterTowerByPlaceableArea** exclusive yes
 
-- new **Ability (Naval Tactics) › ActivatePierceSupportZone**: pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
-- new **Ability (Naval Tactics) › ActivatePierceSupportZone › FilterTowerByPlaceableArea**: exclusive yes
-- new **Ability (Naval Tactics) › ActivateTowerDamageSupportZone**: max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · replace Immune Bloon Properties yes · use Tower Range yes
-- new **Ability (Naval Tactics) › ActivateTowerDamageSupportZone › FilterTowerByPlaceableArea**: exclusive yes
+> [!info]- Level 6 · 9,663 XP
+> *Increases the damage of Sea Mines and Pistol attacks.*
+> XP for this level 4,674 · total 9,663
+>
+> **Changes**
+> - damage +4 (2→6)
+> - damage +1 (1→2)
+>
+> > [!abstract]- Full stats level 6
+> > - **Tower** range 50
+> > - **ChurchillBaseRotation** rotation Speed 0.5
+> > - **Attack** camo ✗
+> >   - **Weapon** cooldown 0.65s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1
+> >       - **Splits into** fraction 1
+> >         - **Projectile (BaseProjectileAOE)** pierce 3 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 6 · can't damage Lead, Frozen
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> > - **Attack (AttackSeaMine)** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 2.8s
+> >     - **EmissionClosestOffset** animation Origin State 1
+> >       - **ThrowMarkerOffset (Left)** rotation 270
+> >       - **ThrowMarkerOffset (Right)** rotation 90
+> >     - **Projectile (SeaMineThrowing)** max pierce 1 · pierce 1
+> >         - **Projectile (SeaMineSet)** max pierce 1 · pierce 1
+> >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
+> >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
+> >               - **Damage** damage 2
+> >               - **Splits into** fraction 1
+> >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
+> >                   - **Damage** damage 2 · can't damage Black
+> >                   - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >               - **Travel** speed 200 · lasts 0.3s
+> >           - **BrickellFreezeOtherMines** freeze Duration 0.4
+> >       - **Lifetime** lasts ∞s
+> >     - **ThrowMarkerOffset (Left)** rotation 270
+> >     - **ThrowMarkerOffset (Right)** rotation 90
+> >   - **RandomPosition** min Distance 7 · max Distance 50 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type water · ideal Distance Within Track 39
+> > - **Pierce buff** pierce 1
+> > - **Ability (Naval Tactics)** cooldown 50s
+> >   - **ActivateRateSupportZone** rate Modifier 0.66 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >     - **FilterTowerByPlaceableArea** exclusive yes
+> >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >     - **FilterTowerByPlaceableArea** exclusive yes
+> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · replace Immune Bloon Properties yes · use Tower Range yes
+> >     - **FilterTowerByPlaceableArea** exclusive yes
 
-### Level 6
-*Increases the damage of Sea Mines and Pistol attacks.*
+> [!info]- Level 7 · 17,045 XP
+> *Blast Chain: Sea mines fire off quicker for a short time. Brickell gains increased attack range and Camo Bloon detection.*
+> XP for this level 7,382 · total 17,045
+>
+> **Changes**
+> - range +8 (50→58)
+> - camo ✓
+> - RandomPosition: max Distance +8 (50→58)
+> - new Ability (Blast Chain Ability): cooldown 45s
+> - new BrickellFreezeMinesAbilityBuff: multiplier 0.2 · projectile Speed Multiplier 2 · lasts 15s
+>
+> > [!abstract]- Full stats level 7
+> > - **Tower** range 58
+> > - **ChurchillBaseRotation** rotation Speed 0.5
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.65s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1
+> >       - **Splits into** fraction 1
+> >         - **Projectile (BaseProjectileAOE)** pierce 3 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 6 · can't damage Lead, Frozen
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> > - **Attack (AttackSeaMine)** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 2.8s
+> >     - **EmissionClosestOffset** animation Origin State 1
+> >       - **ThrowMarkerOffset (Left)** rotation 270
+> >       - **ThrowMarkerOffset (Right)** rotation 90
+> >     - **Projectile (SeaMineThrowing)** max pierce 1 · pierce 1
+> >         - **Projectile (SeaMineSet)** max pierce 1 · pierce 1
+> >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
+> >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
+> >               - **Damage** damage 2
+> >               - **Splits into** fraction 1
+> >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
+> >                   - **Damage** damage 2 · can't damage Black
+> >                   - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >               - **Travel** speed 200 · lasts 0.3s
+> >           - **BrickellFreezeOtherMines** freeze Duration 0.4
+> >       - **Lifetime** lasts ∞s
+> >     - **ThrowMarkerOffset (Left)** rotation 270
+> >     - **ThrowMarkerOffset (Right)** rotation 90
+> >   - **RandomPosition** min Distance 7 · max Distance 58 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type water · ideal Distance Within Track 39
+> > - **Pierce buff** pierce 1
+> > - **Ability (Naval Tactics)** cooldown 50s
+> >   - **ActivateRateSupportZone** rate Modifier 0.66 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >     - **FilterTowerByPlaceableArea** exclusive yes
+> >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >     - **FilterTowerByPlaceableArea** exclusive yes
+> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · replace Immune Bloon Properties yes · use Tower Range yes
+> >     - **FilterTowerByPlaceableArea** exclusive yes
+> > - **Ability (Blast Chain Ability)** cooldown 45s
+> >   - **BrickellFreezeMinesAbilityBuff** multiplier 0.2 · projectile Speed Multiplier 2 · lasts 15s
 
-- **Attack › Weapon › Projectile (BaseProjectile) › Splits into › Projectile (BaseProjectileAOE) › Damage**: damage 2 → damage 6
-- **Attack (AttackSeaMine) › Weapon › Projectile (SeaMineThrowing) › On expire › Projectile (SeaMineSet) › On hit › Projectile (SeaMineSeeking) › Damage**: damage 1 → damage 2
-- **Attack (AttackSeaMine) › Weapon › Projectile (SeaMineThrowing) › On expire › Projectile (SeaMineSet) › On hit › Projectile (SeaMineSeeking) › Splits into › Projectile (Explosion) › Damage**: damage 1 → damage 2
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+> [!info]- Level 8 · 28,901 XP
+> *Naval Tactics can apply to all water towers, and allows affected Monkeys to hit Camo Bloons.*
+> XP for this level 11,856 · total 28,901
+>
+> **Changes**
+> - new ActivateVisibilitySupportZone: max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> - loses FilterTowerByPlaceableArea
+>
+> > [!abstract]- Full stats level 8
+> > - **Tower** range 58
+> > - **ChurchillBaseRotation** rotation Speed 0.5
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.65s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1
+> >       - **Splits into** fraction 1
+> >         - **Projectile (BaseProjectileAOE)** pierce 3 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 6 · can't damage Lead, Frozen
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> > - **Attack (AttackSeaMine)** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 2.8s
+> >     - **EmissionClosestOffset** animation Origin State 1
+> >       - **ThrowMarkerOffset (Left)** rotation 270
+> >       - **ThrowMarkerOffset (Right)** rotation 90
+> >     - **Projectile (SeaMineThrowing)** max pierce 1 · pierce 1
+> >         - **Projectile (SeaMineSet)** max pierce 1 · pierce 1
+> >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
+> >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
+> >               - **Damage** damage 2
+> >               - **Splits into** fraction 1
+> >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
+> >                   - **Damage** damage 2 · can't damage Black
+> >                   - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >               - **Travel** speed 200 · lasts 0.3s
+> >           - **BrickellFreezeOtherMines** freeze Duration 0.4
+> >       - **Lifetime** lasts ∞s
+> >     - **ThrowMarkerOffset (Left)** rotation 270
+> >     - **ThrowMarkerOffset (Right)** rotation 90
+> >   - **RandomPosition** min Distance 7 · max Distance 58 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type water · ideal Distance Within Track 39
+> > - **Ability (Naval Tactics)** cooldown 50s
+> >   - **ActivateRateSupportZone** rate Modifier 0.66 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateVisibilitySupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> > - **Pierce buff** pierce 1
+> > - **Ability (Blast Chain Ability)** cooldown 45s
+> >   - **BrickellFreezeMinesAbilityBuff** multiplier 0.2 · projectile Speed Multiplier 2 · lasts 15s
 
-### Level 7
-*Blast Chain: Sea mines fire off quicker for a short time. Brickell gains increased attack range and Camo Bloon detection.*
+> [!info]- Level 9 · 42,268 XP
+> *Sea Mines do extra damage.*
+> XP for this level 13,367 · total 42,268
+>
+> **Changes**
+> - damage +5 (2→7)
+>
+> > [!abstract]- Full stats level 9
+> > - **Tower** range 58
+> > - **ChurchillBaseRotation** rotation Speed 0.5
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.65s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1
+> >       - **Splits into** fraction 1
+> >         - **Projectile (BaseProjectileAOE)** pierce 3 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 6 · can't damage Lead, Frozen
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> > - **Attack (AttackSeaMine)** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 2.8s
+> >     - **EmissionClosestOffset** animation Origin State 1
+> >       - **ThrowMarkerOffset (Left)** rotation 270
+> >       - **ThrowMarkerOffset (Right)** rotation 90
+> >     - **Projectile (SeaMineThrowing)** max pierce 1 · pierce 1
+> >         - **Projectile (SeaMineSet)** max pierce 1 · pierce 1
+> >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
+> >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
+> >               - **Damage** damage 7
+> >               - **Splits into** fraction 1
+> >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
+> >                   - **Damage** damage 7 · can't damage Black
+> >                   - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >               - **Travel** speed 200 · lasts 0.3s
+> >           - **BrickellFreezeOtherMines** freeze Duration 0.4
+> >       - **Lifetime** lasts ∞s
+> >     - **ThrowMarkerOffset (Left)** rotation 270
+> >     - **ThrowMarkerOffset (Right)** rotation 90
+> >   - **RandomPosition** min Distance 7 · max Distance 58 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type water · ideal Distance Within Track 39
+> > - **Ability (Naval Tactics)** cooldown 50s
+> >   - **ActivateRateSupportZone** rate Modifier 0.66 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateVisibilitySupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> > - **Pierce buff** pierce 1
+> > - **Ability (Blast Chain Ability)** cooldown 45s
+> >   - **BrickellFreezeMinesAbilityBuff** multiplier 0.2 · projectile Speed Multiplier 2 · lasts 15s
 
-- **Tower**: range 50 → range 58
-- **Attack**: camo ✗ → camo ✓
-- **Attack (AttackSeaMine) › RandomPosition**: max Distance 50 → max Distance 58
-- new **Ability (Blast Chain Ability)**: cooldown 45s
-- new **Ability (Blast Chain Ability) › BrickellFreezeMinesAbilityBuff**: multiplier 0.2 · projectile Speed Multiplier 2 · lasts 15s
+> [!info]- Level 10 · 61,677 XP
+> *Mega Mine: deploys to any water area a devastating Mine that triggers on MOABs and stuns nearby Bloons. Mega Mines last 3 rounds.*
+> XP for this level 19,409 · total 61,677
+>
+> **Changes**
+> - new Ability (Mega Mine): cooldown 60s
+> - new PlaceProjectileAt: placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
+> - new Projectile (MegaMineSet): max pierce 1 · pierce 1
+> - new FilterWithTag: moab Tag yes · tag Moabs · has Moab Tag yes
+> - new Lifetime: rounds 3 · use Round Time yes · lasts 120s
+> - new On hit: dont Create At Bloon yes · pass On Direction To Contact yes
+> - new Projectile (MegaMineSeeking): max pierce 1 · pierce 1
+> - new Splits into: fraction 1
+> - new Projectile (MegaMineExplosion): pierce 100
+> - new Damage: damage 4000
+> - new Lifetime: rounds 1 · lasts 0.1s
+> - new Slow: layers ∞ · lasts 5s
+> - new CollideExtraPierceReduction: bloon Tag Moabs · extra Amount 1
+> - new Seeking: distance 40 · ignore Seek Angle yes · turn Rate ∞
+> - new Travel: speed 200 · lasts 0.3s
+> - new Tower: tower 
+>
+> > [!abstract]- Full stats level 10
+> > - **Tower** range 58
+> > - **ChurchillBaseRotation** rotation Speed 0.5
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.65s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1
+> >       - **Splits into** fraction 1
+> >         - **Projectile (BaseProjectileAOE)** pierce 3 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 6 · can't damage Lead, Frozen
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> > - **Attack (AttackSeaMine)** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 2.8s
+> >     - **EmissionClosestOffset** animation Origin State 1
+> >       - **ThrowMarkerOffset (Left)** rotation 270
+> >       - **ThrowMarkerOffset (Right)** rotation 90
+> >     - **Projectile (SeaMineThrowing)** max pierce 1 · pierce 1
+> >         - **Projectile (SeaMineSet)** max pierce 1 · pierce 1
+> >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
+> >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
+> >               - **Damage** damage 7
+> >               - **Splits into** fraction 1
+> >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
+> >                   - **Damage** damage 7 · can't damage Black
+> >                   - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >               - **Travel** speed 200 · lasts 0.3s
+> >           - **BrickellFreezeOtherMines** freeze Duration 0.4
+> >       - **Lifetime** lasts ∞s
+> >     - **ThrowMarkerOffset (Left)** rotation 270
+> >     - **ThrowMarkerOffset (Right)** rotation 90
+> >   - **RandomPosition** min Distance 7 · max Distance 58 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type water · ideal Distance Within Track 39
+> > - **Ability (Naval Tactics)** cooldown 50s
+> >   - **ActivateRateSupportZone** rate Modifier 0.66 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateVisibilitySupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> > - **Ability (Mega Mine)** cooldown 60s
+> >   - **PlaceProjectileAt** placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
+> >     - **Projectile (MegaMineSet)** max pierce 1 · pierce 1
+> >       - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >       - **Lifetime** rounds 3 · use Round Time yes · lasts 120s
+> >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >       - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >         - **Projectile (MegaMineSeeking)** max pierce 1 · pierce 1
+> >           - **Splits into** fraction 1
+> >             - **Projectile (MegaMineExplosion)** pierce 100
+> >               - **Damage** damage 4000
+> >               - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Slow** layers ∞ · lasts 5s
+> >               - **CollideExtraPierceReduction** bloon Tag Moabs · extra Amount 1
+> >           - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >           - **Travel** speed 200 · lasts 0.3s
+> >     - **Tower** tower 
+> > - **Pierce buff** pierce 1
+> > - **Ability (Blast Chain Ability)** cooldown 45s
+> >   - **BrickellFreezeMinesAbilityBuff** multiplier 0.2 · projectile Speed Multiplier 2 · lasts 15s
 
-### Level 8
-*Naval Tactics can apply to all water towers, and allows affected Monkeys to hit Camo Bloons.*
+> [!info]- Level 11 · 85,019 XP
+> *Faster deploy speed and deploy rate for Sea Mines.*
+> XP for this level 23,342 · total 85,019
+>
+> **Changes**
+> - cooldown -11% (2.8→2.5s)
+> - speed +100 (200→300)
+> - lifespan −0.1 (0.3→0.2)
+>
+> > [!abstract]- Full stats level 11
+> > - **Tower** range 58
+> > - **ChurchillBaseRotation** rotation Speed 0.5
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.65s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1
+> >       - **Splits into** fraction 1
+> >         - **Projectile (BaseProjectileAOE)** pierce 3 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 6 · can't damage Lead, Frozen
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> > - **Attack (AttackSeaMine)** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 2.5s
+> >     - **EmissionClosestOffset** animation Origin State 1
+> >       - **ThrowMarkerOffset (Left)** rotation 270
+> >       - **ThrowMarkerOffset (Right)** rotation 90
+> >     - **Projectile (SeaMineThrowing)** max pierce 1 · pierce 1
+> >         - **Projectile (SeaMineSet)** max pierce 1 · pierce 1
+> >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
+> >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
+> >               - **Damage** damage 7
+> >               - **Splits into** fraction 1
+> >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
+> >                   - **Damage** damage 7 · can't damage Black
+> >                   - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >               - **Travel** speed 300 · lasts 0.2s
+> >           - **BrickellFreezeOtherMines** freeze Duration 0.4
+> >       - **Lifetime** lasts ∞s
+> >     - **ThrowMarkerOffset (Left)** rotation 270
+> >     - **ThrowMarkerOffset (Right)** rotation 90
+> >   - **RandomPosition** min Distance 7 · max Distance 58 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type water · ideal Distance Within Track 39
+> > - **Ability (Naval Tactics)** cooldown 50s
+> >   - **ActivateRateSupportZone** rate Modifier 0.66 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateVisibilitySupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> > - **Ability (Mega Mine)** cooldown 60s
+> >   - **PlaceProjectileAt** placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
+> >     - **Projectile (MegaMineSet)** max pierce 1 · pierce 1
+> >       - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >       - **Lifetime** rounds 3 · use Round Time yes · lasts 120s
+> >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >       - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >         - **Projectile (MegaMineSeeking)** max pierce 1 · pierce 1
+> >           - **Splits into** fraction 1
+> >             - **Projectile (MegaMineExplosion)** pierce 100
+> >               - **Damage** damage 4000
+> >               - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Slow** layers ∞ · lasts 5s
+> >               - **CollideExtraPierceReduction** bloon Tag Moabs · extra Amount 1
+> >           - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >           - **Travel** speed 300 · lasts 0.2s
+> >     - **Tower** tower 
+> > - **Pierce buff** pierce 1
+> > - **Ability (Blast Chain Ability)** cooldown 45s
+> >   - **BrickellFreezeMinesAbilityBuff** multiplier 0.2 · projectile Speed Multiplier 2 · lasts 15s
 
-- new **Ability (Naval Tactics) › ActivateVisibilitySupportZone**: max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
-- removed **Ability (Naval Tactics) › ActivateRateSupportZone › FilterTowerByPlaceableArea**
-- removed **Ability (Naval Tactics) › ActivatePierceSupportZone › FilterTowerByPlaceableArea**
-- removed **Ability (Naval Tactics) › ActivateTowerDamageSupportZone › FilterTowerByPlaceableArea**
+> [!info]- Level 12 · 105,539 XP
+> *Pistol attack increased speed and damage, Sea Mines increased damage.*
+> XP for this level 20,520 · total 105,539
+>
+> **Changes**
+> - cooldown -46% (0.65→0.35s)
+> - damage +6 (6→12)
+> - damage +5 (7→12)
+>
+> > [!abstract]- Full stats level 12
+> > - **Tower** range 58
+> > - **ChurchillBaseRotation** rotation Speed 0.5
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.35s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1
+> >       - **Splits into** fraction 1
+> >         - **Projectile (BaseProjectileAOE)** pierce 3 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 12 · can't damage Lead, Frozen
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> > - **Attack (AttackSeaMine)** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 2.5s
+> >     - **EmissionClosestOffset** animation Origin State 1
+> >       - **ThrowMarkerOffset (Left)** rotation 270
+> >       - **ThrowMarkerOffset (Right)** rotation 90
+> >     - **Projectile (SeaMineThrowing)** max pierce 1 · pierce 1
+> >         - **Projectile (SeaMineSet)** max pierce 1 · pierce 1
+> >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
+> >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
+> >               - **Damage** damage 12
+> >               - **Splits into** fraction 1
+> >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
+> >                   - **Damage** damage 12 · can't damage Black
+> >                   - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >               - **Travel** speed 300 · lasts 0.2s
+> >           - **BrickellFreezeOtherMines** freeze Duration 0.4
+> >       - **Lifetime** lasts ∞s
+> >     - **ThrowMarkerOffset (Left)** rotation 270
+> >     - **ThrowMarkerOffset (Right)** rotation 90
+> >   - **RandomPosition** min Distance 7 · max Distance 58 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type water · ideal Distance Within Track 39
+> > - **Ability (Naval Tactics)** cooldown 50s
+> >   - **ActivateRateSupportZone** rate Modifier 0.66 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateVisibilitySupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> > - **Ability (Mega Mine)** cooldown 60s
+> >   - **PlaceProjectileAt** placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
+> >     - **Projectile (MegaMineSet)** max pierce 1 · pierce 1
+> >       - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >       - **Lifetime** rounds 3 · use Round Time yes · lasts 120s
+> >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >       - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >         - **Projectile (MegaMineSeeking)** max pierce 1 · pierce 1
+> >           - **Splits into** fraction 1
+> >             - **Projectile (MegaMineExplosion)** pierce 100
+> >               - **Damage** damage 4000
+> >               - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Slow** layers ∞ · lasts 5s
+> >               - **CollideExtraPierceReduction** bloon Tag Moabs · extra Amount 1
+> >           - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >           - **Travel** speed 300 · lasts 0.2s
+> >     - **Tower** tower 
+> > - **Pierce buff** pierce 1
+> > - **Ability (Blast Chain Ability)** cooldown 45s
+> >   - **BrickellFreezeMinesAbilityBuff** multiplier 0.2 · projectile Speed Multiplier 2 · lasts 15s
 
-### Level 9
-*Sea Mines do extra damage.*
+> [!info]- Level 13 · 129,265 XP
+> *Mega Mine ability cooldown reduced, and placed Mega Mines last longer.*
+> XP for this level 23,726 · total 129,265
+>
+> **Changes**
+> - Ability (Mega Mine): cooldown -17% (60→50s)
+>
+> > [!abstract]- Full stats level 13
+> > - **Tower** range 58
+> > - **ChurchillBaseRotation** rotation Speed 0.5
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.35s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1
+> >       - **Splits into** fraction 1
+> >         - **Projectile (BaseProjectileAOE)** pierce 3 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 12 · can't damage Lead, Frozen
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> > - **Attack (AttackSeaMine)** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 2.5s
+> >     - **EmissionClosestOffset** animation Origin State 1
+> >       - **ThrowMarkerOffset (Left)** rotation 270
+> >       - **ThrowMarkerOffset (Right)** rotation 90
+> >     - **Projectile (SeaMineThrowing)** max pierce 1 · pierce 1
+> >         - **Projectile (SeaMineSet)** max pierce 1 · pierce 1
+> >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
+> >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
+> >               - **Damage** damage 12
+> >               - **Splits into** fraction 1
+> >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
+> >                   - **Damage** damage 12 · can't damage Black
+> >                   - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >               - **Travel** speed 300 · lasts 0.2s
+> >           - **BrickellFreezeOtherMines** freeze Duration 0.4
+> >       - **Lifetime** lasts ∞s
+> >     - **ThrowMarkerOffset (Left)** rotation 270
+> >     - **ThrowMarkerOffset (Right)** rotation 90
+> >   - **RandomPosition** min Distance 7 · max Distance 58 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type water · ideal Distance Within Track 39
+> > - **Ability (Naval Tactics)** cooldown 50s
+> >   - **ActivateRateSupportZone** rate Modifier 0.66 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateVisibilitySupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 8s · use Tower Range yes
+> > - **Ability (Mega Mine)** cooldown 50s
+> >   - **PlaceProjectileAt** placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
+> >     - **Projectile (MegaMineSet)** max pierce 1 · pierce 1
+> >       - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >       - **Lifetime** rounds 3 · use Round Time yes · lasts 120s
+> >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >       - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >         - **Projectile (MegaMineSeeking)** max pierce 1 · pierce 1
+> >           - **Splits into** fraction 1
+> >             - **Projectile (MegaMineExplosion)** pierce 100
+> >               - **Damage** damage 4000
+> >               - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Slow** layers ∞ · lasts 5s
+> >               - **CollideExtraPierceReduction** bloon Tag Moabs · extra Amount 1
+> >           - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >           - **Travel** speed 300 · lasts 0.2s
+> >     - **Tower** tower 
+> > - **Pierce buff** pierce 1
+> > - **Ability (Blast Chain Ability)** cooldown 45s
+> >   - **BrickellFreezeMinesAbilityBuff** multiplier 0.2 · projectile Speed Multiplier 2 · lasts 15s
 
-- **Attack (AttackSeaMine) › Weapon › Projectile (SeaMineThrowing) › On expire › Projectile (SeaMineSet) › On hit › Projectile (SeaMineSeeking) › Damage**: damage 2 → damage 7
-- **Attack (AttackSeaMine) › Weapon › Projectile (SeaMineThrowing) › On expire › Projectile (SeaMineSet) › On hit › Projectile (SeaMineSeeking) › Splits into › Projectile (Explosion) › Damage**: damage 2 → damage 7
+> [!info]- Level 14 · 150,555 XP
+> *Naval Tactics duration increased and gives affected Monkeys bonus damage.*
+> XP for this level 21,290 · total 150,555
+>
+> **Changes**
+> - ActivateRateSupportZone: lifespan +2 (8→10)
+> - ActivatePierceSupportZone: lifespan +2 (8→10)
+> - ActivateTowerDamageSupportZone: damage Increase 1
+> - ActivateTowerDamageSupportZone: lifespan +2 (8→10)
+> - ActivateVisibilitySupportZone: lifespan +2 (8→10)
+>
+> > [!abstract]- Full stats level 14
+> > - **Tower** range 58
+> > - **ChurchillBaseRotation** rotation Speed 0.5
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.35s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1
+> >       - **Splits into** fraction 1
+> >         - **Projectile (BaseProjectileAOE)** pierce 3 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 12 · can't damage Lead, Frozen
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> > - **Attack (AttackSeaMine)** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 2.5s
+> >     - **EmissionClosestOffset** animation Origin State 1
+> >       - **ThrowMarkerOffset (Left)** rotation 270
+> >       - **ThrowMarkerOffset (Right)** rotation 90
+> >     - **Projectile (SeaMineThrowing)** max pierce 1 · pierce 1
+> >         - **Projectile (SeaMineSet)** max pierce 1 · pierce 1
+> >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
+> >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
+> >               - **Damage** damage 12
+> >               - **Splits into** fraction 1
+> >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
+> >                   - **Damage** damage 12 · can't damage Black
+> >                   - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >               - **Travel** speed 300 · lasts 0.2s
+> >           - **BrickellFreezeOtherMines** freeze Duration 0.4
+> >       - **Lifetime** lasts ∞s
+> >     - **ThrowMarkerOffset (Left)** rotation 270
+> >     - **ThrowMarkerOffset (Right)** rotation 90
+> >   - **RandomPosition** min Distance 7 · max Distance 58 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type water · ideal Distance Within Track 39
+> > - **Ability (Naval Tactics)** cooldown 50s
+> >   - **ActivateRateSupportZone** rate Modifier 0.66 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
+> >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateVisibilitySupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
+> > - **Ability (Mega Mine)** cooldown 50s
+> >   - **PlaceProjectileAt** placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
+> >     - **Projectile (MegaMineSet)** max pierce 1 · pierce 1
+> >       - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >       - **Lifetime** rounds 3 · use Round Time yes · lasts 120s
+> >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >       - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >         - **Projectile (MegaMineSeeking)** max pierce 1 · pierce 1
+> >           - **Splits into** fraction 1
+> >             - **Projectile (MegaMineExplosion)** pierce 100
+> >               - **Damage** damage 4000
+> >               - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Slow** layers ∞ · lasts 5s
+> >               - **CollideExtraPierceReduction** bloon Tag Moabs · extra Amount 1
+> >           - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >           - **Travel** speed 300 · lasts 0.2s
+> >     - **Tower** tower 
+> > - **Pierce buff** pierce 1
+> > - **Ability (Blast Chain Ability)** cooldown 45s
+> >   - **BrickellFreezeMinesAbilityBuff** multiplier 0.2 · projectile Speed Multiplier 2 · lasts 15s
 
-### Level 10
-*Mega Mine: deploys to any water area a devastating Mine that triggers on MOABs and stuns nearby Bloons. Mega Mines last 3 rounds.*
+%% col-break:33,b:blue-soft,sb:1,bc:blue %%
+> [!info]- Level 15 · 173,897 XP
+> *Enhanced Sea Mines have larger explosion, can damage Black Bloons and remove Camo property. Pistol does more damage.*
+> XP for this level 23,342 · total 173,897
+>
+> **Changes**
+> - damage +6 (12→18)
+> - ~~can't damage Black~~
+> - new RemoveBloonModifiers: cleanse Camo yes · bloon Tag Exclude List false
+>
+> > [!abstract]- Full stats level 15
+> > - **Tower** range 58
+> > - **ChurchillBaseRotation** rotation Speed 0.5
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.35s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1
+> >       - **Splits into** fraction 1
+> >         - **Projectile (BaseProjectileAOE)** pierce 3 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 18 · can't damage Lead, Frozen
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> > - **Attack (AttackSeaMine)** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 2.5s
+> >     - **EmissionClosestOffset** animation Origin State 1
+> >       - **ThrowMarkerOffset (Left)** rotation 270
+> >       - **ThrowMarkerOffset (Right)** rotation 90
+> >     - **Projectile (SeaMineThrowing)** max pierce 1 · pierce 1
+> >         - **Projectile (SeaMineSet)** max pierce 1 · pierce 1
+> >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
+> >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
+> >               - **Damage** damage 12
+> >               - **Splits into** fraction 1
+> >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
+> >                   - **Damage** damage 12
+> >                   - **Lifetime** rounds 1 · lasts 0.1s
+> >                   - **RemoveBloonModifiers** cleanse Camo yes · bloon Tag Exclude List false
+> >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >               - **Travel** speed 300 · lasts 0.2s
+> >               - **RemoveBloonModifiers** cleanse Camo yes · bloon Tag Exclude List false
+> >           - **BrickellFreezeOtherMines** freeze Duration 0.4
+> >       - **Lifetime** lasts ∞s
+> >     - **ThrowMarkerOffset (Left)** rotation 270
+> >     - **ThrowMarkerOffset (Right)** rotation 90
+> >   - **RandomPosition** min Distance 7 · max Distance 58 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type water · ideal Distance Within Track 39
+> > - **Ability (Naval Tactics)** cooldown 50s
+> >   - **ActivateRateSupportZone** rate Modifier 0.66 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
+> >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateVisibilitySupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
+> > - **Ability (Mega Mine)** cooldown 50s
+> >   - **PlaceProjectileAt** placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
+> >     - **Projectile (MegaMineSet)** max pierce 1 · pierce 1
+> >       - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >       - **Lifetime** rounds 3 · use Round Time yes · lasts 120s
+> >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >       - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >         - **Projectile (MegaMineSeeking)** max pierce 1 · pierce 1
+> >           - **Splits into** fraction 1
+> >             - **Projectile (MegaMineExplosion)** pierce 100
+> >               - **Damage** damage 4000
+> >               - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Slow** layers ∞ · lasts 5s
+> >               - **CollideExtraPierceReduction** bloon Tag Moabs · extra Amount 1
+> >           - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >           - **Travel** speed 300 · lasts 0.2s
+> >     - **Tower** tower 
+> > - **Pierce buff** pierce 1
+> > - **Ability (Blast Chain Ability)** cooldown 45s
+> >   - **BrickellFreezeMinesAbilityBuff** multiplier 0.2 · projectile Speed Multiplier 2 · lasts 15s
 
-- new **Ability (Mega Mine)**: cooldown 60s
-- new **Ability (Mega Mine) › PlaceProjectileAt**: placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
-- new **Ability (Mega Mine) › PlaceProjectileAt › Projectile (MegaMineSet)**: max pierce 1 · pierce 1
-- new **Ability (Mega Mine) › PlaceProjectileAt › Projectile (MegaMineSet) › FilterWithTag**: moab Tag yes · tag Moabs · has Moab Tag yes
-- new **Ability (Mega Mine) › PlaceProjectileAt › Projectile (MegaMineSet) › Lifetime**: rounds 3 · use Round Time yes · lasts 120s
-- new **Ability (Mega Mine) › PlaceProjectileAt › Projectile (MegaMineSet) › Filter › FilterWithTag**: moab Tag yes · tag Moabs · has Moab Tag yes
-- new **Ability (Mega Mine) › PlaceProjectileAt › Projectile (MegaMineSet) › On hit**: dont Create At Bloon yes · pass On Direction To Contact yes
-- new **Ability (Mega Mine) › PlaceProjectileAt › Projectile (MegaMineSet) › On hit › Projectile (MegaMineSeeking)**: max pierce 1 · pierce 1
-- new **Ability (Mega Mine) › PlaceProjectileAt › Projectile (MegaMineSet) › On hit › Projectile (MegaMineSeeking) › Splits into**: fraction 1
-- new **Ability (Mega Mine) › PlaceProjectileAt › Projectile (MegaMineSet) › On hit › Projectile (MegaMineSeeking) › Splits into › Projectile (MegaMineExplosion)**: pierce 100
-- new **Ability (Mega Mine) › PlaceProjectileAt › Projectile (MegaMineSet) › On hit › Projectile (MegaMineSeeking) › Splits into › Projectile (MegaMineExplosion) › Damage**: damage 4000
-- new **Ability (Mega Mine) › PlaceProjectileAt › Projectile (MegaMineSet) › On hit › Projectile (MegaMineSeeking) › Splits into › Projectile (MegaMineExplosion) › Lifetime**: rounds 1 · lasts 0.1s
-- new **Ability (Mega Mine) › PlaceProjectileAt › Projectile (MegaMineSet) › On hit › Projectile (MegaMineSeeking) › Splits into › Projectile (MegaMineExplosion) › Slow**: layers ∞ · lasts 5s
-- new **Ability (Mega Mine) › PlaceProjectileAt › Projectile (MegaMineSet) › On hit › Projectile (MegaMineSeeking) › Splits into › Projectile (MegaMineExplosion) › CollideExtraPierceReduction**: bloon Tag Moabs · extra Amount 1
-- new **Ability (Mega Mine) › PlaceProjectileAt › Projectile (MegaMineSet) › On hit › Projectile (MegaMineSeeking) › Seeking**: distance 40 · ignore Seek Angle yes · turn Rate ∞
-- new **Ability (Mega Mine) › PlaceProjectileAt › Projectile (MegaMineSet) › On hit › Projectile (MegaMineSeeking) › Travel**: speed 200 · lasts 0.3s
-- new **Ability (Mega Mine) › PlaceProjectileAt › Tower**: tower 
+> [!info]- Level 16 · 199,291 XP
+> *Naval Tactics gives affected Monkeys even more attack speed.*
+> XP for this level 25,394 · total 199,291
+>
+> **Changes**
+> - ActivateRateSupportZone: rate Modifier −0.16 (0.66→0.5)
+>
+> > [!abstract]- Full stats level 16
+> > - **Tower** range 58
+> > - **ChurchillBaseRotation** rotation Speed 0.5
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.35s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1
+> >       - **Splits into** fraction 1
+> >         - **Projectile (BaseProjectileAOE)** pierce 3 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 18 · can't damage Lead, Frozen
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> > - **Attack (AttackSeaMine)** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 2.5s
+> >     - **EmissionClosestOffset** animation Origin State 1
+> >       - **ThrowMarkerOffset (Left)** rotation 270
+> >       - **ThrowMarkerOffset (Right)** rotation 90
+> >     - **Projectile (SeaMineThrowing)** max pierce 1 · pierce 1
+> >         - **Projectile (SeaMineSet)** max pierce 1 · pierce 1
+> >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
+> >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
+> >               - **Damage** damage 12
+> >               - **Splits into** fraction 1
+> >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
+> >                   - **Damage** damage 12
+> >                   - **Lifetime** rounds 1 · lasts 0.1s
+> >                   - **RemoveBloonModifiers** cleanse Camo yes · bloon Tag Exclude List false
+> >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >               - **Travel** speed 300 · lasts 0.2s
+> >               - **RemoveBloonModifiers** cleanse Camo yes · bloon Tag Exclude List false
+> >           - **BrickellFreezeOtherMines** freeze Duration 0.4
+> >       - **Lifetime** lasts ∞s
+> >     - **ThrowMarkerOffset (Left)** rotation 270
+> >     - **ThrowMarkerOffset (Right)** rotation 90
+> >   - **RandomPosition** min Distance 7 · max Distance 58 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type water · ideal Distance Within Track 39
+> > - **Ability (Naval Tactics)** cooldown 50s
+> >   - **ActivateRateSupportZone** rate Modifier 0.5 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
+> >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateVisibilitySupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
+> > - **Ability (Mega Mine)** cooldown 50s
+> >   - **PlaceProjectileAt** placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
+> >     - **Projectile (MegaMineSet)** max pierce 1 · pierce 1
+> >       - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >       - **Lifetime** rounds 3 · use Round Time yes · lasts 120s
+> >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >       - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >         - **Projectile (MegaMineSeeking)** max pierce 1 · pierce 1
+> >           - **Splits into** fraction 1
+> >             - **Projectile (MegaMineExplosion)** pierce 100
+> >               - **Damage** damage 4000
+> >               - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Slow** layers ∞ · lasts 5s
+> >               - **CollideExtraPierceReduction** bloon Tag Moabs · extra Amount 1
+> >           - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >           - **Travel** speed 300 · lasts 0.2s
+> >     - **Tower** tower 
+> > - **Pierce buff** pierce 1
+> > - **Ability (Blast Chain Ability)** cooldown 45s
+> >   - **BrickellFreezeMinesAbilityBuff** multiplier 0.2 · projectile Speed Multiplier 2 · lasts 15s
 
-### Level 11
-*Faster deploy speed and deploy rate for Sea Mines.*
+> [!info]- Level 17 · 226,737 XP
+> *Sea Mines do greatly increased damage. Pistol does more damage.*
+> XP for this level 27,446 · total 226,737
+>
+> **Changes**
+> - damage +22 (18→40)
+> - damage +10 (12→22)
+>
+> > [!abstract]- Full stats level 17
+> > - **Tower** range 58
+> > - **ChurchillBaseRotation** rotation Speed 0.5
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.35s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1
+> >       - **Splits into** fraction 1
+> >         - **Projectile (BaseProjectileAOE)** pierce 3 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 40 · can't damage Lead, Frozen
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> > - **Attack (AttackSeaMine)** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 2.5s
+> >     - **EmissionClosestOffset** animation Origin State 1
+> >       - **ThrowMarkerOffset (Left)** rotation 270
+> >       - **ThrowMarkerOffset (Right)** rotation 90
+> >     - **Projectile (SeaMineThrowing)** max pierce 1 · pierce 1
+> >         - **Projectile (SeaMineSet)** max pierce 1 · pierce 1
+> >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
+> >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
+> >               - **Damage** damage 22
+> >               - **Splits into** fraction 1
+> >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
+> >                   - **Damage** damage 22
+> >                   - **Lifetime** rounds 1 · lasts 0.1s
+> >                   - **RemoveBloonModifiers** cleanse Camo yes · bloon Tag Exclude List false
+> >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >               - **Travel** speed 300 · lasts 0.2s
+> >               - **RemoveBloonModifiers** cleanse Camo yes · bloon Tag Exclude List false
+> >           - **BrickellFreezeOtherMines** freeze Duration 0.4
+> >       - **Lifetime** lasts ∞s
+> >     - **ThrowMarkerOffset (Left)** rotation 270
+> >     - **ThrowMarkerOffset (Right)** rotation 90
+> >   - **RandomPosition** min Distance 7 · max Distance 58 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type water · ideal Distance Within Track 39
+> > - **Ability (Naval Tactics)** cooldown 50s
+> >   - **ActivateRateSupportZone** rate Modifier 0.5 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
+> >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateVisibilitySupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
+> > - **Ability (Mega Mine)** cooldown 50s
+> >   - **PlaceProjectileAt** placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
+> >     - **Projectile (MegaMineSet)** max pierce 1 · pierce 1
+> >       - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >       - **Lifetime** rounds 3 · use Round Time yes · lasts 120s
+> >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >       - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >         - **Projectile (MegaMineSeeking)** max pierce 1 · pierce 1
+> >           - **Splits into** fraction 1
+> >             - **Projectile (MegaMineExplosion)** pierce 100
+> >               - **Damage** damage 4000
+> >               - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Slow** layers ∞ · lasts 5s
+> >               - **CollideExtraPierceReduction** bloon Tag Moabs · extra Amount 1
+> >           - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >           - **Travel** speed 300 · lasts 0.2s
+> >     - **Tower** tower 
+> > - **Pierce buff** pierce 1
+> > - **Ability (Blast Chain Ability)** cooldown 45s
+> >   - **BrickellFreezeMinesAbilityBuff** multiplier 0.2 · projectile Speed Multiplier 2 · lasts 15s
 
-- **Attack (AttackSeaMine) › Weapon**: cooldown 2.8s → cooldown 2.5s
-- **Attack (AttackSeaMine) › Weapon › Projectile (SeaMineThrowing) › On expire › Projectile (SeaMineSet) › On hit › Projectile (SeaMineSeeking) › Travel**: speed 200 → speed 300 · lasts 0.3s → lasts 0.2s
-- **Ability (Mega Mine) › PlaceProjectileAt › Projectile (MegaMineSet) › On hit › Projectile (MegaMineSeeking) › Travel**: speed 200 → speed 300 · lasts 0.3s → lasts 0.2s
+> [!info]- Level 18 · 256,235 XP
+> *Mega Mine cooldown reduced even further.*
+> XP for this level 29,498 · total 256,235
+>
+> **Changes**
+> - Ability (Mega Mine): cooldown -20% (50→40s)
+> - Lifetime: lifespan +30 (120→150)
+>
+> > [!abstract]- Full stats level 18
+> > - **Tower** range 58
+> > - **ChurchillBaseRotation** rotation Speed 0.5
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.35s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1
+> >       - **Splits into** fraction 1
+> >         - **Projectile (BaseProjectileAOE)** pierce 3 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 40 · can't damage Lead, Frozen
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> > - **Attack (AttackSeaMine)** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 2.5s
+> >     - **EmissionClosestOffset** animation Origin State 1
+> >       - **ThrowMarkerOffset (Left)** rotation 270
+> >       - **ThrowMarkerOffset (Right)** rotation 90
+> >     - **Projectile (SeaMineThrowing)** max pierce 1 · pierce 1
+> >         - **Projectile (SeaMineSet)** max pierce 1 · pierce 1
+> >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
+> >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
+> >               - **Damage** damage 22
+> >               - **Splits into** fraction 1
+> >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
+> >                   - **Damage** damage 22
+> >                   - **Lifetime** rounds 1 · lasts 0.1s
+> >                   - **RemoveBloonModifiers** cleanse Camo yes · bloon Tag Exclude List false
+> >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >               - **Travel** speed 300 · lasts 0.2s
+> >               - **RemoveBloonModifiers** cleanse Camo yes · bloon Tag Exclude List false
+> >           - **BrickellFreezeOtherMines** freeze Duration 0.4
+> >       - **Lifetime** lasts ∞s
+> >     - **ThrowMarkerOffset (Left)** rotation 270
+> >     - **ThrowMarkerOffset (Right)** rotation 90
+> >   - **RandomPosition** min Distance 7 · max Distance 58 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type water · ideal Distance Within Track 39
+> > - **Ability (Naval Tactics)** cooldown 50s
+> >   - **ActivateRateSupportZone** rate Modifier 0.5 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
+> >   - **ActivatePierceSupportZone** pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
+> >   - **ActivateTowerDamageSupportZone** damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · replace Immune Bloon Properties yes · use Tower Range yes
+> >   - **ActivateVisibilitySupportZone** max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · use Tower Range yes
+> > - **Ability (Mega Mine)** cooldown 40s
+> >   - **PlaceProjectileAt** placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
+> >     - **Projectile (MegaMineSet)** max pierce 1 · pierce 1
+> >       - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >       - **Lifetime** rounds 3 · use Round Time yes · lasts 150s
+> >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >       - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >         - **Projectile (MegaMineSeeking)** max pierce 1 · pierce 1
+> >           - **Splits into** fraction 1
+> >             - **Projectile (MegaMineExplosion)** pierce 100
+> >               - **Damage** damage 4000
+> >               - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Slow** layers ∞ · lasts 5s
+> >               - **CollideExtraPierceReduction** bloon Tag Moabs · extra Amount 1
+> >           - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >           - **Travel** speed 300 · lasts 0.2s
+> >     - **Tower** tower 
+> > - **Pierce buff** pierce 1
+> > - **Ability (Blast Chain Ability)** cooldown 45s
+> >   - **BrickellFreezeMinesAbilityBuff** multiplier 0.2 · projectile Speed Multiplier 2 · lasts 15s
 
-### Level 12
-*Pistol attack increased speed and damage, Sea Mines increased damage.*
+> [!info]- Level 19 · 279,705 XP
+> *Naval Tactics range extends globally.*
+> XP for this level 23,470 · total 279,705
+>
+> **Changes**
+> - ActivateRateSupportZone: range 2000
+> - ~~use Tower Range yes~~
+> - ActivatePierceSupportZone: range 2000
+> - ActivateTowerDamageSupportZone: range 2000
+> - ActivateVisibilitySupportZone: range 2000
+>
+> > [!abstract]- Full stats level 19
+> > - **Tower** range 58
+> > - **ChurchillBaseRotation** rotation Speed 0.5
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.35s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1
+> >       - **Splits into** fraction 1
+> >         - **Projectile (BaseProjectileAOE)** pierce 3 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 40 · can't damage Lead, Frozen
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> > - **Attack (AttackSeaMine)** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 2.5s
+> >     - **EmissionClosestOffset** animation Origin State 1
+> >       - **ThrowMarkerOffset (Left)** rotation 270
+> >       - **ThrowMarkerOffset (Right)** rotation 90
+> >     - **Projectile (SeaMineThrowing)** max pierce 1 · pierce 1
+> >         - **Projectile (SeaMineSet)** max pierce 1 · pierce 1
+> >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
+> >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
+> >               - **Damage** damage 22
+> >               - **Splits into** fraction 1
+> >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
+> >                   - **Damage** damage 22
+> >                   - **Lifetime** rounds 1 · lasts 0.1s
+> >                   - **RemoveBloonModifiers** cleanse Camo yes · bloon Tag Exclude List false
+> >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >               - **Travel** speed 300 · lasts 0.2s
+> >               - **RemoveBloonModifiers** cleanse Camo yes · bloon Tag Exclude List false
+> >           - **BrickellFreezeOtherMines** freeze Duration 0.4
+> >       - **Lifetime** lasts ∞s
+> >     - **ThrowMarkerOffset (Left)** rotation 270
+> >     - **ThrowMarkerOffset (Right)** rotation 90
+> >   - **RandomPosition** min Distance 7 · max Distance 58 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type water · ideal Distance Within Track 39
+> > - **Ability (Naval Tactics)** cooldown 50s
+> >   - **ActivateRateSupportZone** range 2000 · rate Modifier 0.5 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s
+> >   - **ActivatePierceSupportZone** range 2000 · pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s
+> >   - **ActivateTowerDamageSupportZone** range 2000 · damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · replace Immune Bloon Properties yes
+> >   - **ActivateVisibilitySupportZone** range 2000 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s
+> > - **Ability (Mega Mine)** cooldown 40s
+> >   - **PlaceProjectileAt** placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
+> >     - **Projectile (MegaMineSet)** max pierce 1 · pierce 1
+> >       - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >       - **Lifetime** rounds 3 · use Round Time yes · lasts 150s
+> >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >       - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >         - **Projectile (MegaMineSeeking)** max pierce 1 · pierce 1
+> >           - **Splits into** fraction 1
+> >             - **Projectile (MegaMineExplosion)** pierce 100
+> >               - **Damage** damage 4000
+> >               - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Slow** layers ∞ · lasts 5s
+> >               - **CollideExtraPierceReduction** bloon Tag Moabs · extra Amount 1
+> >           - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >           - **Travel** speed 300 · lasts 0.2s
+> >     - **Tower** tower 
+> > - **Pierce buff** pierce 1
+> > - **Ability (Blast Chain Ability)** cooldown 45s
+> >   - **BrickellFreezeMinesAbilityBuff** multiplier 0.2 · projectile Speed Multiplier 2 · lasts 15s
 
-- **Attack › Weapon**: cooldown 0.65s → cooldown 0.35s
-- **Attack › Weapon › Projectile (BaseProjectile) › Splits into › Projectile (BaseProjectileAOE) › Damage**: damage 6 → damage 12
-- **Attack (AttackSeaMine) › Weapon › Projectile (SeaMineThrowing) › On expire › Projectile (SeaMineSet) › On hit › Projectile (SeaMineSeeking) › Damage**: damage 7 → damage 12
-- **Attack (AttackSeaMine) › Weapon › Projectile (SeaMineThrowing) › On expire › Projectile (SeaMineSet) › On hit › Projectile (SeaMineSeeking) › Splits into › Projectile (Explosion) › Damage**: damage 7 → damage 12
+> [!info]- Level 20 · 304,329 XP
+> *Mega Mine does massively increased damage and longer stun.*
+> XP for this level 24,624 · total 304,329
+>
+> **Changes**
+> - Projectile (MegaMineExplosion): pierce +50 (100→150)
+> - damage +7000 (4000→11,000)
+> - Slow: lifespan +5 (5→10)
+>
+> > [!abstract]- Full stats level 20
+> > - **Tower** range 58
+> > - **ChurchillBaseRotation** rotation Speed 0.5
+> > - **Attack** camo ✓
+> >   - **Weapon** cooldown 0.35s
+> >     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1
+> >       - **Splits into** fraction 1
+> >         - **Projectile (BaseProjectileAOE)** pierce 3 · can Collision Be Blocked By Map Los yes
+> >           - **Damage** damage 40 · can't damage Lead, Frozen
+> >           - **Lifetime** rounds 1 · lasts 0.1s
+> > - **Attack (AttackSeaMine)** camo ✗ · attack Through Walls yes
+> >   - **Weapon** cooldown 2.5s
+> >     - **EmissionClosestOffset** animation Origin State 1
+> >       - **ThrowMarkerOffset (Left)** rotation 270
+> >       - **ThrowMarkerOffset (Right)** rotation 90
+> >     - **Projectile (SeaMineThrowing)** max pierce 1 · pierce 1
+> >         - **Projectile (SeaMineSet)** max pierce 1 · pierce 1
+> >           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
+> >           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
+> >               - **Damage** damage 22
+> >               - **Splits into** fraction 1
+> >                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
+> >                   - **Damage** damage 22
+> >                   - **Lifetime** rounds 1 · lasts 0.1s
+> >                   - **RemoveBloonModifiers** cleanse Camo yes · bloon Tag Exclude List false
+> >               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >               - **Travel** speed 300 · lasts 0.2s
+> >               - **RemoveBloonModifiers** cleanse Camo yes · bloon Tag Exclude List false
+> >           - **BrickellFreezeOtherMines** freeze Duration 0.4
+> >       - **Lifetime** lasts ∞s
+> >     - **ThrowMarkerOffset (Left)** rotation 270
+> >     - **ThrowMarkerOffset (Right)** rotation 90
+> >   - **RandomPosition** min Distance 7 · max Distance 58 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type water · ideal Distance Within Track 39
+> > - **Ability (Naval Tactics)** cooldown 50s
+> >   - **ActivateRateSupportZone** range 2000 · rate Modifier 0.5 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s
+> >   - **ActivatePierceSupportZone** range 2000 · pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s
+> >   - **ActivateTowerDamageSupportZone** range 2000 · damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · replace Immune Bloon Properties yes
+> >   - **ActivateVisibilitySupportZone** range 2000 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s
+> > - **Ability (Mega Mine)** cooldown 40s
+> >   - **PlaceProjectileAt** placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
+> >     - **Projectile (MegaMineSet)** max pierce 1 · pierce 1
+> >       - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >       - **Lifetime** rounds 3 · use Round Time yes · lasts 150s
+> >         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
+> >       - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
+> >         - **Projectile (MegaMineSeeking)** max pierce 1 · pierce 1
+> >           - **Splits into** fraction 1
+> >             - **Projectile (MegaMineExplosion)** pierce 150
+> >               - **Damage** damage 11,000
+> >               - **Lifetime** rounds 1 · lasts 0.1s
+> >               - **Slow** layers ∞ · lasts 10s
+> >               - **CollideExtraPierceReduction** bloon Tag Moabs · extra Amount 1
+> >           - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
+> >           - **Travel** speed 300 · lasts 0.2s
+> >     - **Tower** tower 
+> > - **Pierce buff** pierce 1
+> > - **Ability (Blast Chain Ability)** cooldown 45s
+> >   - **BrickellFreezeMinesAbilityBuff** multiplier 0.2 · projectile Speed Multiplier 2 · lasts 15s
 
-### Level 13
-*Mega Mine ability cooldown reduced, and placed Mega Mines last longer.*
-
-- **Ability (Mega Mine)**: cooldown 60s → cooldown 50s
-
-### Level 14
-*Naval Tactics duration increased and gives affected Monkeys bonus damage.*
-
-- **Ability (Naval Tactics) › ActivateRateSupportZone**: lasts 8s → lasts 10s
-- **Ability (Naval Tactics) › ActivatePierceSupportZone**: lasts 8s → lasts 10s
-- **Ability (Naval Tactics) › ActivateTowerDamageSupportZone**: damage Increase 1 · lasts 8s → lasts 10s
-- **Ability (Naval Tactics) › ActivateVisibilitySupportZone**: lasts 8s → lasts 10s
-
-### Level 15
-*Enhanced Sea Mines have larger explosion, can damage Black Bloons and remove Camo property. Pistol does more damage.*
-
-- **Attack › Weapon › Projectile (BaseProjectile) › Splits into › Projectile (BaseProjectileAOE) › Damage**: damage 12 → damage 18
-- **Attack (AttackSeaMine) › Weapon › Projectile (SeaMineThrowing) › On expire › Projectile (SeaMineSet) › On hit › Projectile (SeaMineSeeking) › Splits into › Projectile (Explosion) › Damage**: ~~can't damage Black~~
-- new **Attack (AttackSeaMine) › Weapon › Projectile (SeaMineThrowing) › On expire › Projectile (SeaMineSet) › On hit › Projectile (SeaMineSeeking) › Splits into › Projectile (Explosion) › RemoveBloonModifiers**: cleanse Camo yes · bloon Tag Exclude List false
-- new **Attack (AttackSeaMine) › Weapon › Projectile (SeaMineThrowing) › On expire › Projectile (SeaMineSet) › On hit › Projectile (SeaMineSeeking) › RemoveBloonModifiers**: cleanse Camo yes · bloon Tag Exclude List false
-
-### Level 16
-*Naval Tactics gives affected Monkeys even more attack speed.*
-
-- **Ability (Naval Tactics) › ActivateRateSupportZone**: rate Modifier 0.66 → rate Modifier 0.5
-
-### Level 17
-*Sea Mines do greatly increased damage. Pistol does more damage.*
-
-- **Attack › Weapon › Projectile (BaseProjectile) › Splits into › Projectile (BaseProjectileAOE) › Damage**: damage 18 → damage 40
-- **Attack (AttackSeaMine) › Weapon › Projectile (SeaMineThrowing) › On expire › Projectile (SeaMineSet) › On hit › Projectile (SeaMineSeeking) › Damage**: damage 12 → damage 22
-- **Attack (AttackSeaMine) › Weapon › Projectile (SeaMineThrowing) › On expire › Projectile (SeaMineSet) › On hit › Projectile (SeaMineSeeking) › Splits into › Projectile (Explosion) › Damage**: damage 12 → damage 22
-
-### Level 18
-*Mega Mine cooldown reduced even further.*
-
-- **Ability (Mega Mine)**: cooldown 50s → cooldown 40s
-- **Ability (Mega Mine) › PlaceProjectileAt › Projectile (MegaMineSet) › Lifetime**: lasts 120s → lasts 150s
-
-### Level 19
-*Naval Tactics range extends globally.*
-
-- **Ability (Naval Tactics) › ActivateRateSupportZone**: range 2000 · ~~use Tower Range yes~~
-- **Ability (Naval Tactics) › ActivatePierceSupportZone**: range 2000 · ~~use Tower Range yes~~
-- **Ability (Naval Tactics) › ActivateTowerDamageSupportZone**: range 2000 · ~~use Tower Range yes~~
-- **Ability (Naval Tactics) › ActivateVisibilitySupportZone**: range 2000 · ~~use Tower Range yes~~
-
-### Level 20
-*Mega Mine does massively increased damage and longer stun.*
-
-- **Ability (Mega Mine) › PlaceProjectileAt › Projectile (MegaMineSet) › On hit › Projectile (MegaMineSeeking) › Splits into › Projectile (MegaMineExplosion)**: pierce 100 → pierce 150
-- **Ability (Mega Mine) › PlaceProjectileAt › Projectile (MegaMineSet) › On hit › Projectile (MegaMineSeeking) › Splits into › Projectile (MegaMineExplosion) › Damage**: damage 4000 → damage 11000
-- **Ability (Mega Mine) › PlaceProjectileAt › Projectile (MegaMineSet) › On hit › Projectile (MegaMineSeeking) › Splits into › Projectile (MegaMineExplosion) › Slow**: lasts 5s → lasts 10s
-
-> [!abstract]- Full stats at level 20
-> - **Tower** range 58
-> - **ChurchillBaseRotation** rotation Speed 0.5
-> - **Attack** camo ✓
->   - **Weapon** cooldown 0.35s
->     - **Projectile (BaseProjectile)** max pierce 1 · pierce 1
->       - **Splits into** fraction 1
->         - **Projectile (BaseProjectileAOE)** pierce 3 · can Collision Be Blocked By Map Los yes
->           - **Damage** damage 40 · can't damage Lead, Frozen
->           - **Lifetime** rounds 1 · lasts 0.1s
-> - **Attack (AttackSeaMine)** camo ✗ · attack Through Walls yes
->   - **Weapon** cooldown 2.5s
->     - **EmissionClosestOffset** animation Origin State 1
->       - **ThrowMarkerOffset (Left)** rotation 270
->       - **ThrowMarkerOffset (Right)** rotation 90
->     - **Projectile (SeaMineThrowing)** max pierce 1 · pierce 1
->         - **Projectile (SeaMineSet)** max pierce 1 · pierce 1
->           - **Lifetime** rounds 1 · use Round Time yes · lasts 120s
->           - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
->             - **Projectile (SeaMineSeeking)** max pierce 1 · pierce 1
->               - **Damage** damage 22
->               - **Splits into** fraction 1
->                 - **Projectile (Explosion)** pierce 20 · can Collision Be Blocked By Map Los yes
->                   - **Damage** damage 22
->                   - **Lifetime** rounds 1 · lasts 0.1s
->                   - **RemoveBloonModifiers** cleanse Camo yes · bloon Tag Exclude List false
->               - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
->               - **Travel** speed 300 · lasts 0.2s
->               - **RemoveBloonModifiers** cleanse Camo yes · bloon Tag Exclude List false
->           - **BrickellFreezeOtherMines** freeze Duration 0.4
->       - **Lifetime** lasts ∞s
->     - **ThrowMarkerOffset (Left)** rotation 270
->     - **ThrowMarkerOffset (Right)** rotation 90
->   - **RandomPosition** min Distance 7 · max Distance 58 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type water · ideal Distance Within Track 39
-> - **Ability (Naval Tactics)** cooldown 50s
->   - **ActivateRateSupportZone** range 2000 · rate Modifier 0.5 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s
->   - **ActivatePierceSupportZone** range 2000 · pierce Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s
->   - **ActivateTowerDamageSupportZone** range 2000 · damage Increase 1 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s · replace Immune Bloon Properties yes
->   - **ActivateVisibilitySupportZone** range 2000 · max Num Towers Modified ∞ · can Effect This Tower yes · lasts 10s
-> - **Ability (Mega Mine)** cooldown 40s
->   - **PlaceProjectileAt** placement Radius 2 · range Circle Radius 40 · delay 1 · effect At Tower Pos X -0.9 · effect At Tower Pos Y -18.23 · effect At Tower Pos Z 15.8
->     - **Projectile (MegaMineSet)** max pierce 1 · pierce 1
->       - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
->       - **Lifetime** rounds 3 · use Round Time yes · lasts 150s
->         - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
->       - **On hit** dont Create At Bloon yes · pass On Direction To Contact yes
->         - **Projectile (MegaMineSeeking)** max pierce 1 · pierce 1
->           - **Splits into** fraction 1
->             - **Projectile (MegaMineExplosion)** pierce 150
->               - **Damage** damage 11000
->               - **Lifetime** rounds 1 · lasts 0.1s
->               - **Slow** layers ∞ · lasts 10s
->               - **CollideExtraPierceReduction** bloon Tag Moabs · extra Amount 1
->           - **Seeking** distance 40 · ignore Seek Angle yes · turn Rate ∞
->           - **Travel** speed 300 · lasts 0.2s
->     - **Tower** tower 
-> - **Pierce buff** pierce 1
-> - **Ability (Blast Chain Ability)** cooldown 45s
->   - **BrickellFreezeMinesAbilityBuff** multiplier 0.2 · projectile Speed Multiplier 2 · lasts 15s
+%% col-end %%

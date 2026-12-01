@@ -7,7 +7,7 @@ tags:
 [[Bloons TD 6]] › Heroes · also: [[Towers]], [[Costs and XP#Hero XP]]
 
 > [!summary] 18 heroes, one note each
-> Level 1 stats, a level table with the total XP each level needs from the game data, and the stat changes of every level.
+> A stats-by-level table (XP, damage, pierce, cooldown, range, camo, what each level adds), then all 20 levels as collapsed cards with the stat changes and full stats.
 
 ![[Heroes.base]]
 

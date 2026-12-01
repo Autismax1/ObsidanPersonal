@@ -37,10 +37,15 @@ paragon: ""
 
 [[Bloons TD 6]] › [[Towers]] · **Magic** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *A magical trident throwing Monkey of the sea that calls upon the power of the depths for damage, support, or Bloon clean up. Amphibious, but thrives in water.*
 > **Cost** **$300** · E $255 · H $325 · I $360 ([[Costs and XP|difficulty prices]])
 > **Placed on** land, water · **Range** 28 · **Damage** 2 · **Pierce** 3 · **Cooldown** 1.2s · **Camo** ✗ · **Can't damage** Lead ([[Damage and Immunities|types]])
+%% col-break:22 %%
+![[BTD6 Mermonkey.png|180]]
+%% col-end %%
 
 ## Stats by tier
 

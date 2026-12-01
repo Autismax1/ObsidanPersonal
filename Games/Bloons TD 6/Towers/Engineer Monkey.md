@@ -38,10 +38,15 @@ paragon: "Master Builder"
 
 [[Bloons TD 6]] › [[Towers]] · **Support** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Holds a trusty nail-gun to pop the Bloons. Can upgrade to create its own nail-shooting sentry turrets.*
 > **Cost** **$350** · E $300 · H $380 · I $420 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 40 · **Damage** 1 · **Pierce** 3 · **Cooldown** 0.7s · **Camo** ✗ · **Can't damage** Lead, Frozen ([[Damage and Immunities|types]])
+%% col-break:22 %%
+![[BTD6 Engineer Monkey.png|180]]
+%% col-end %%
 
 ## Stats by tier
 
@@ -465,14 +470,14 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new FilterOutTag (CollidableXXXL): tag Bad · disable When Support Mutator IDs false
 > - new FilterOutTag (CollidableXXXL) #2: tag Miniboss
 > - new Lifetime: rounds ∞ · use Round Time yes · lasts ∞s
-> - new EatBloon: rbe Capacity 10000 · rbe Cash Multiplier 3 · animation State Open 1 · animation State Closed 2 · time Until Close 0.75
-> - new Projectile (Full): pierce 10000
+> - new EatBloon: rbe Capacity 10,000 · rbe Cash Multiplier 3 · animation State Open 1 · animation State Closed 2 · time Until Close 0.75
+> - new Projectile (Full): pierce 10,000
 > - new Pickup: collect Radius 100
-> - new Cash: min $20000 · max $20000 · salvage 1 · force Create Projectile yes · is Doubleable yes · distribute Bonus Income yes · emitted By Cash Earned Multiplier 1
+> - new Cash: min $20,000 · max $20,000 · salvage 1 · force Create Projectile yes · is Doubleable yes · distribute Bonus Income yes · emitted By Cash Earned Multiplier 1
 > - new Lifetime: rounds ∞ · lasts 5s
 > - new ArriveAtTarget: time To Take 0.9
 > - new RemoveBloonModifiers: cleanse Only If Damaged yes · bloon Tag Exclude List Bad
-> - LimitProjectile: projectile Id CollidableXXXL
+> - LimitProjectile: projectile Id Collidable → CollidableXXXL
 > - LimitProjectile: delay In Frames −42 (167→125)
 > - LimitProjectile: global For Player yes
 > - loses Projectile (Collidable)
@@ -508,10 +513,10 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >         - **FilterOutTag (CollidableXXXL)** tag Bad · disable When Support Mutator IDs false
 > >         - **FilterOutTag (CollidableXXXL) #2** tag Miniboss
 > >       - **Lifetime** rounds ∞ · use Round Time yes · lasts ∞s
-> >       - **EatBloon** rbe Capacity 10000 · rbe Cash Multiplier 3 · animation State Open 1 · animation State Closed 2 · time Until Close 0.75
-> >         - **Projectile (Full)** pierce 10000
+> >       - **EatBloon** rbe Capacity 10,000 · rbe Cash Multiplier 3 · animation State Open 1 · animation State Closed 2 · time Until Close 0.75
+> >         - **Projectile (Full)** pierce 10,000
 > >           - **Pickup** collect Radius 100
-> >           - **Cash** min $20000 · max $20000 · salvage 1 · force Create Projectile yes · is Doubleable yes · distribute Bonus Income yes · emitted By Cash Earned Multiplier 1
+> >           - **Cash** min $20,000 · max $20,000 · salvage 1 · force Create Projectile yes · is Doubleable yes · distribute Bonus Income yes · emitted By Cash Earned Multiplier 1
 > >           - **Lifetime** rounds ∞ · lasts 5s
 > >       - **ArriveAtTarget** time To Take 0.9
 > >       - **RemoveBloonModifiers** cleanse Only If Damaged yes · bloon Tag Exclude List Bad
@@ -786,7 +791,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >       - **Bonus damage (Boss)** +100 damage vs Boss
 > - **Ability (SentryParagonSpawner)** cooldown 20s
 >     - **Attack (Spawner)** camo ✓ · range 60 · attack Through Walls yes
->       - **Weapon** cooldown 99999s
+>       - **Weapon** cooldown 99,999s
 >         - **Projectile** pierce 1
 >           - **Lifetime** lasts 5s
 >         - **CreateSequencedTypedTowerCurrentIndex** only Allow One Tower Per Type yes · projectile Displays daf41a57527bcf44a8f5f6d738863dc2, b6f0d0b1d7e374d49b79fe819ab03ec6, f08daa81ee5aa8d4c98327a9260f99ca

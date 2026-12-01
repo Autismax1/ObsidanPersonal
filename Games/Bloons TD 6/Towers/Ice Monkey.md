@@ -37,10 +37,15 @@ paragon: "Herald of Everfrost"
 
 [[Bloons TD 6]] › [[Towers]] · **Primary** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Pops and freezes nearby Bloons for a short time. Frozen Bloons are immune to sharp damage. Can't freeze White, Zebra or Lead Bloons. Can be placed on land and water.*
 > **Cost** **$400** · E $340 · H $430 · I $480 ([[Costs and XP|difficulty prices]])
 > **Placed on** land, water · **Range** 20 · **Damage** 1 · **Pierce** — · **Cooldown** 2.4s · **Camo** ✗ · **Can't damage** Lead, White ([[Damage and Immunities|types]])
+%% col-break:22 %%
+![[BTD6 Ice Monkey.png|180]]
+%% col-end %%
 
 ## Stats by tier
 
@@ -487,7 +492,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Ability (Snowstorm): cooldown 30s
 > - new Activates attack: lasts 0.5s
 > - new Attack (Snowstorm): camo ✓ · range ∞ · attack Through Walls yes
-> - new Weapon: cooldown 99999s
+> - new Weapon: cooldown 99,999s
 > - new Projectile (SnowstormProjectile): pierce ∞
 > - new FilterBloonIfDamageType: if Cant Hit Bloon Properties 1
 > - new Lifetime: lasts 0.05s
@@ -533,7 +538,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **Ability (Snowstorm)** cooldown 30s
 > >   - **Activates attack** lasts 0.5s
 > >     - **Attack (Snowstorm)** camo ✓ · range ∞ · attack Through Walls yes
-> >       - **Weapon** cooldown 99999s
+> >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (SnowstormProjectile)** pierce ∞
 > >           - **FilterBloonIfDamageType** if Cant Hit Bloon Properties 1
 > >           - **Lifetime** lasts 0.05s
@@ -569,7 +574,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Ability (Absolute Zero): cooldown 25s
 > - new Activates attack: lasts 0.5s
 > - new Attack (Snowstorm): camo ✓ · range ∞ · attack Through Walls yes
-> - new Weapon: cooldown 99999s
+> - new Weapon: cooldown 99,999s
 > - new Projectile (SnowstormProjectile): pierce ∞
 > - new Freeze: layers 8 · can Freeze Moabs yes · cascade Mutators yes · apply After Damage yes · lasts 10s
 > - new Damage: damage 1 · ignore Immunity Destroy yes
@@ -635,7 +640,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **Ability (Absolute Zero)** cooldown 25s
 > >   - **Activates attack** lasts 0.5s
 > >     - **Attack (Snowstorm)** camo ✓ · range ∞ · attack Through Walls yes
-> >       - **Weapon** cooldown 99999s
+> >       - **Weapon** cooldown 99,999s
 > >         - **Projectile (SnowstormProjectile)** pierce ∞
 > >           - **Lifetime** lasts 0.05s
 > >           - **Freeze** layers 8 · can Freeze Moabs yes · cascade Mutators yes · apply After Damage yes · lasts 10s

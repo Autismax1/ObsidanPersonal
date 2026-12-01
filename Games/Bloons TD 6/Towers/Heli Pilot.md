@@ -38,10 +38,15 @@ paragon: ""
 
 [[Bloons TD 6]] › [[Towers]] · **Military** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Hovers wherever you direct it. Shoots from twin heavy dart guns.*
 > **Cost** **$1,500** · E $1,275 · H $1,620 · I $1,800 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 22 · **Damage** 1 · **Pierce** 3 · **Cooldown** 0.57s · **Camo** ✗ · **Can't damage** Lead, Frozen ([[Damage and Immunities|types]])
+%% col-break:22 %%
+![[BTD6 Heli Pilot.png|180]]
+%% col-end %%
 
 ## Stats by tier
 
@@ -428,7 +433,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Redeploy: helper Message Invalid Locs Key Heli Pilot Redeploy Message Banned
 > - new Ability (Support Drop): cooldown 90s
 > - new Attack (AttackCash): camo ✓ · range 42 · attack Through Walls yes
-> - new Weapon: fire Between Rounds yes · cooldown 99999s
+> - new Weapon: fire Between Rounds yes · cooldown 99,999s
 > - new Projectile: pierce ∞
 > - new Lifetime: rounds ∞ · lasts 0.3889s
 > - new Travel: speed 90 · lasts 0.3889s
@@ -471,7 +476,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Redeploy** helper Message Invalid Locs Key Heli Pilot Redeploy Message Banned
 > > - **Ability (Support Drop)** cooldown 90s
 > >     - **Attack (AttackCash)** camo ✓ · range 42 · attack Through Walls yes
-> >       - **Weapon** fire Between Rounds yes · cooldown 99999s
+> >       - **Weapon** fire Between Rounds yes · cooldown 99,999s
 > >         - **Projectile** pierce ∞
 > >           - **Lifetime** rounds ∞ · lasts 0.3889s
 > >           - **Travel** speed 90 · lasts 0.3889s
@@ -481,7 +486,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >               - **Lifetime** rounds ∞ · lasts 15s
 > >         - **AngleToMapCenter** offset 22.5
 > >     - **Attack (AttackLives)** camo ✓ · range 42 · attack Through Walls yes
-> >       - **Weapon** fire Between Rounds yes · cooldown 99999s
+> >       - **Weapon** fire Between Rounds yes · cooldown 99,999s
 > >         - **Projectile** pierce ∞
 > >           - **Lifetime** rounds ∞ · lasts 0.3889s
 > >           - **Travel** speed 90 · lasts 0.3889s
@@ -513,7 +518,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new FindDeploymentLocation: search Radius 50 · point Distance 5
 > - new Tower (Marine): tower Marine
 > - new Attack (Spawner): camo ✓ · range ∞ · attack Through Walls yes
-> - new Weapon: fire Between Rounds yes · cooldown 99999s
+> - new Weapon: fire Between Rounds yes · cooldown 99,999s
 > - new Projectile: max pierce ∞ · pierce 1
 > - new CreateTower: position At Target yes
 > - new Lifetime: rounds 1 · lasts 0.05s
@@ -547,7 +552,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **Redeploy** helper Message Invalid Locs Key Heli Pilot Redeploy Message Banned
 > > - **Ability (Support Drop)** cooldown 90s
 > >     - **Attack (AttackCash)** camo ✓ · range 42 · attack Through Walls yes
-> >       - **Weapon** fire Between Rounds yes · cooldown 99999s
+> >       - **Weapon** fire Between Rounds yes · cooldown 99,999s
 > >         - **Projectile** pierce ∞
 > >           - **Lifetime** rounds ∞ · lasts 0.3889s
 > >           - **Travel** speed 90 · lasts 0.3889s
@@ -557,7 +562,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >               - **Lifetime** rounds ∞ · lasts 15s
 > >         - **AngleToMapCenter** offset 22.5
 > >     - **Attack (AttackLives)** camo ✓ · range 42 · attack Through Walls yes
-> >       - **Weapon** fire Between Rounds yes · cooldown 99999s
+> >       - **Weapon** fire Between Rounds yes · cooldown 99,999s
 > >         - **Projectile** pierce ∞
 > >           - **Lifetime** rounds ∞ · lasts 0.3889s
 > >           - **Travel** speed 90 · lasts 0.3889s
@@ -571,7 +576,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **FindDeploymentLocation** search Radius 50 · point Distance 5
 > >     - **Tower (Marine)** tower Marine
 > >     - **Attack (Spawner)** camo ✓ · range ∞ · attack Through Walls yes
-> >       - **Weapon** fire Between Rounds yes · cooldown 99999s
+> >       - **Weapon** fire Between Rounds yes · cooldown 99,999s
 > >         - **Projectile** max pierce ∞ · pierce 1
 > >           - **CreateTower** position At Target yes
 > >             - **Tower (Marine)** tower Marine

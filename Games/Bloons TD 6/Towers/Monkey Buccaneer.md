@@ -38,10 +38,15 @@ paragon: "Navarch of the Seas"
 
 [[Bloons TD 6]] › [[Towers]] · **Military** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Shoots a single, heavy dart from both sides of the ship. Must be placed in water.*
 > **Cost** **$400** · E $340 · H $430 · I $480 ([[Costs and XP|difficulty prices]])
 > **Placed on** water · **Range** 60 · **Damage** 1 · **Pierce** 4 · **Cooldown** 1s · **Camo** ✗ · **Can't damage** Lead, Frozen ([[Damage and Immunities|types]])
+%% col-break:22 %%
+![[BTD6 Monkey Buccaneer.png|180]]
+%% col-end %%
 
 ## Stats by tier
 
@@ -441,7 +446,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Ability (MOAB Takedown): cooldown 45s
 > - new Activates attack: lasts -1s
 > - new Attack (Grapple): camo ✗ · range ∞ · attack Through Walls yes
-> - new Weapon: cooldown 99999s
+> - new Weapon: cooldown 99,999s
 > - new EmissionRotationOffTowerDirection: offset Rotation 90
 > - new Projectile: pierce ∞
 > - new MoabTakedown: speed 150 · multiplier 2 · destroy Bloon Radius 6
@@ -523,7 +528,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **Ability (MOAB Takedown)** cooldown 45s
 > >   - **Activates attack** lasts -1s
 > >     - **Attack (Grapple)** camo ✗ · range ∞ · attack Through Walls yes
-> >       - **Weapon** cooldown 99999s
+> >       - **Weapon** cooldown 99,999s
 > >           - **EmissionRotationOffTowerDirection** offset Rotation 90
 > >         - **Projectile** pierce ∞
 > >           - **MoabTakedown** speed 150 · multiplier 2 · destroy Bloon Radius 6
@@ -550,7 +555,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - new Ability (ZOMG Takedown): cooldown 30s
 > - new Activates attack: lasts -1s
 > - new Attack (Grapple): camo ✗ · range ∞ · attack Through Walls yes
-> - new Weapon: cooldown 99999s
+> - new Weapon: cooldown 99,999s
 > - new EmissionRotationOffTowerDirection: offset Rotation 90
 > - new Projectile: pierce ∞
 > - new MoabTakedown: speed 150 · increase Moab Bloon Worth yes · multiplier 2 · destroy Bloon Radius 6
@@ -630,7 +635,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > > - **Ability (ZOMG Takedown)** cooldown 30s
 > >   - **Activates attack** lasts -1s
 > >     - **Attack (Grapple)** camo ✗ · range ∞ · attack Through Walls yes
-> >       - **Weapon** cooldown 99999s
+> >       - **Weapon** cooldown 99,999s
 > >           - **EmissionRotationOffTowerDirection** offset Rotation 90
 > >         - **Projectile** pierce ∞
 > >           - **MoabTakedown** speed 150 · increase Moab Bloon Worth yes · multiplier 2 · destroy Bloon Radius 6
@@ -698,7 +703,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > E $2,040 · H $2,590 · I $2,880 · XP 3,100 · total $3,350
 >
 > **Changes**
-> - new DamageModifierForCashAmount: damage Multiplier 2 · cash Threshold 10000 · stack Id merchant_cash_scale
+> - new DamageModifierForCashAmount: damage Multiplier 2 · cash Threshold 10,000 · stack Id merchant_cash_scale
 > - new PerRoundCashBonusTower: cash Per Round 200 · lasts 1s
 >
 > > [!abstract]- Full stats 0-0-3
@@ -709,14 +714,14 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **Projectile** pierce 6
 > >       - **Damage** damage 1 · can't damage Lead, Frozen
 > >       - **Travel** speed 250 · lasts 0.6s
-> >       - **DamageModifierForCashAmount** damage Multiplier 2 · cash Threshold 10000 · stack Id merchant_cash_scale
+> >       - **DamageModifierForCashAmount** damage Multiplier 2 · cash Threshold 10,000 · stack Id merchant_cash_scale
 > >     - **FireAlternateWeapon** weapon Id 1
 > >   - **Weapon (Weapon Secondary)** cooldown 0.05s
 > >       - **EmissionRotationOffTowerDirection** offset Rotation -90
 > >     - **Projectile** pierce 6
 > >       - **Damage** damage 1 · can't damage Lead, Frozen
 > >       - **Travel** speed 250 · lasts 0.6s
-> >       - **DamageModifierForCashAmount** damage Multiplier 2 · cash Threshold 10000 · stack Id merchant_cash_scale
+> >       - **DamageModifierForCashAmount** damage Multiplier 2 · cash Threshold 10,000 · stack Id merchant_cash_scale
 > >     - **FireWhenAlternateWeaponIsReady** weapon Id 1
 > >     - **FilterTargetAngleFilter** field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 56
 > > - **PerRoundCashBonusTower** cash Per Round 200 · lasts 1s
@@ -727,8 +732,8 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 >
 > **Changes**
 > - cooldown -50% (1→0.5s)
-> - new DamageModifierForCashAmount (Projectile): damage Multiplier 2 · cash Threshold 10000 · stack Id merchant_cash_scale
-> - new DamageModifierForCashAmount (Projectile) #2: damage Multiplier 3 · cash Threshold 50000 · stack Id merchant_cash_scale
+> - new DamageModifierForCashAmount (Projectile): damage Multiplier 2 · cash Threshold 10,000 · stack Id merchant_cash_scale
+> - new DamageModifierForCashAmount (Projectile) #2: damage Multiplier 3 · cash Threshold 50,000 · stack Id merchant_cash_scale
 > - FilterTargetAngleFilter: min Time Between Filter Targets Frames −30 (56→26)
 > - PerRoundCashBonusTower: cash Per Round +300 (200→500)
 > - new CashbackZone: max Stack Size 3 · cashback Zone Multiplier 0.04 · cashback Max Percent 0.95 · group Name Buccaneer · max Stacks 3
@@ -742,16 +747,16 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **Projectile** pierce 6
 > >       - **Damage** damage 1 · can't damage Lead, Frozen
 > >       - **Travel** speed 250 · lasts 0.6s
-> >       - **DamageModifierForCashAmount (Projectile)** damage Multiplier 2 · cash Threshold 10000 · stack Id merchant_cash_scale
-> >       - **DamageModifierForCashAmount (Projectile) #2** damage Multiplier 3 · cash Threshold 50000 · stack Id merchant_cash_scale
+> >       - **DamageModifierForCashAmount (Projectile)** damage Multiplier 2 · cash Threshold 10,000 · stack Id merchant_cash_scale
+> >       - **DamageModifierForCashAmount (Projectile) #2** damage Multiplier 3 · cash Threshold 50,000 · stack Id merchant_cash_scale
 > >     - **FireAlternateWeapon** weapon Id 1
 > >   - **Weapon (Weapon Secondary)** cooldown 0.05s
 > >       - **EmissionRotationOffTowerDirection** offset Rotation -90
 > >     - **Projectile** pierce 6
 > >       - **Damage** damage 1 · can't damage Lead, Frozen
 > >       - **Travel** speed 250 · lasts 0.6s
-> >       - **DamageModifierForCashAmount (Projectile)** damage Multiplier 2 · cash Threshold 10000 · stack Id merchant_cash_scale
-> >       - **DamageModifierForCashAmount (Projectile) #2** damage Multiplier 3 · cash Threshold 50000 · stack Id merchant_cash_scale
+> >       - **DamageModifierForCashAmount (Projectile)** damage Multiplier 2 · cash Threshold 10,000 · stack Id merchant_cash_scale
+> >       - **DamageModifierForCashAmount (Projectile) #2** damage Multiplier 3 · cash Threshold 50,000 · stack Id merchant_cash_scale
 > >     - **FireWhenAlternateWeaponIsReady** weapon Id 1
 > >     - **FilterTargetAngleFilter** field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 26
 > > - **PerRoundCashBonusTower** cash Per Round 500 · lasts 1s
@@ -778,8 +783,8 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 250 · lasts 0.6s
 > >       - **Bonus damage (Ceramic)** +1 damage vs Ceramic
 > >       - **Bonus damage (Moabs)** +1 damage vs Moabs
-> >       - **DamageModifierForCashAmount (Projectile)** damage Multiplier 2 · cash Threshold 10000 · stack Id merchant_cash_scale
-> >       - **DamageModifierForCashAmount (Projectile) #2** damage Multiplier 3 · cash Threshold 50000 · stack Id merchant_cash_scale
+> >       - **DamageModifierForCashAmount (Projectile)** damage Multiplier 2 · cash Threshold 10,000 · stack Id merchant_cash_scale
+> >       - **DamageModifierForCashAmount (Projectile) #2** damage Multiplier 3 · cash Threshold 50,000 · stack Id merchant_cash_scale
 > >     - **FireAlternateWeapon** weapon Id 1
 > >   - **Weapon (Weapon Secondary)** cooldown 0.05s
 > >     - **Projectile** pierce 6
@@ -787,8 +792,8 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Travel** speed 250 · lasts 0.6s
 > >       - **Bonus damage (Ceramic)** +1 damage vs Ceramic
 > >       - **Bonus damage (Moabs)** +1 damage vs Moabs
-> >       - **DamageModifierForCashAmount (Projectile)** damage Multiplier 2 · cash Threshold 10000 · stack Id merchant_cash_scale
-> >       - **DamageModifierForCashAmount (Projectile) #2** damage Multiplier 3 · cash Threshold 50000 · stack Id merchant_cash_scale
+> >       - **DamageModifierForCashAmount (Projectile)** damage Multiplier 2 · cash Threshold 10,000 · stack Id merchant_cash_scale
+> >       - **DamageModifierForCashAmount (Projectile) #2** damage Multiplier 3 · cash Threshold 50,000 · stack Id merchant_cash_scale
 > >     - **FireWhenAlternateWeaponIsReady** weapon Id 1
 > >     - **FilterTargetAngleFilter** field Of View 90 · base Tower Rotation Offset -90 · share Filter Targets yes · min Time Between Filter Targets Frames 26
 > > - **PerRoundCashBonusTower** cash Per Round 800 · lasts 1s
@@ -1133,7 +1138,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Projectile: pierce 2
 > - new Damage: damage 1 · can't damage Lead, Frozen
 > - new Travel: speed 250 · lasts 0.5s
-> - new DamageModifierForCashAmount: damage Multiplier 2 · cash Threshold 10000 · stack Id merchant_cash_scale
+> - new DamageModifierForCashAmount: damage Multiplier 2 · cash Threshold 10,000 · stack Id merchant_cash_scale
 > - new FireAlternateWeapon: weapon Id 2
 > - new Weapon (Weapon Grape Shot Secondary): cooldown 0.05s
 > - new EmissionArcRotationOffTowerDirection: offset Rotation -90
@@ -1149,7 +1154,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Travel: speed 250 · lasts 0.5s
 > - new Applies to bloon: layers ∞ · lasts 3.1s
 > - new Damage over time: damage 2 · can't damage Purple · every 1.5 · is Fire Based yes
-> - new DamageModifierForCashAmount: damage Multiplier 2 · cash Threshold 10000 · stack Id merchant_cash_scale
+> - new DamageModifierForCashAmount: damage Multiplier 2 · cash Threshold 10,000 · stack Id merchant_cash_scale
 > - new FireAlternateWeapon: weapon Id 2
 > - new Weapon (Weapon Grape Shot Secondary): cooldown 0.05s
 > - new EmissionArcRotationOffTowerDirection: offset Rotation -90
@@ -1163,8 +1168,8 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Projectile: pierce 2
 > - new Damage: damage 1 · can't damage Lead, Frozen
 > - new Travel: speed 250 · lasts 0.5s
-> - new DamageModifierForCashAmount (Projectile): damage Multiplier 2 · cash Threshold 10000 · stack Id merchant_cash_scale
-> - new DamageModifierForCashAmount (Projectile) #2: damage Multiplier 3 · cash Threshold 50000 · stack Id merchant_cash_scale
+> - new DamageModifierForCashAmount (Projectile): damage Multiplier 2 · cash Threshold 10,000 · stack Id merchant_cash_scale
+> - new DamageModifierForCashAmount (Projectile) #2: damage Multiplier 3 · cash Threshold 50,000 · stack Id merchant_cash_scale
 > - new FireAlternateWeapon: weapon Id 2
 > - new Weapon (Weapon Grape Shot Secondary): cooldown 0.05s
 > - new EmissionArcRotationOffTowerDirection: offset Rotation -90
@@ -1180,8 +1185,8 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Travel: speed 250 · lasts 0.5s
 > - new Applies to bloon: layers ∞ · lasts 3.1s
 > - new Damage over time: damage 4 · can't damage Purple · every 1.5 · is Fire Based yes
-> - new DamageModifierForCashAmount (Projectile): damage Multiplier 2 · cash Threshold 10000 · stack Id merchant_cash_scale
-> - new DamageModifierForCashAmount (Projectile) #2: damage Multiplier 3 · cash Threshold 50000 · stack Id merchant_cash_scale
+> - new DamageModifierForCashAmount (Projectile): damage Multiplier 2 · cash Threshold 10,000 · stack Id merchant_cash_scale
+> - new DamageModifierForCashAmount (Projectile) #2: damage Multiplier 3 · cash Threshold 50,000 · stack Id merchant_cash_scale
 > - new FireAlternateWeapon: weapon Id 2
 > - new Weapon (Weapon Grape Shot Secondary): cooldown 0.05s
 > - new EmissionArcRotationOffTowerDirection: offset Rotation -90
@@ -1196,8 +1201,8 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Travel: speed 250 · lasts 0.5s
 > - new Bonus damage (Ceramic): +1 damage vs Ceramic
 > - new Bonus damage (Moabs): +1 damage vs Moabs
-> - new DamageModifierForCashAmount (Projectile): damage Multiplier 2 · cash Threshold 10000 · stack Id merchant_cash_scale
-> - new DamageModifierForCashAmount (Projectile) #2: damage Multiplier 3 · cash Threshold 50000 · stack Id merchant_cash_scale
+> - new DamageModifierForCashAmount (Projectile): damage Multiplier 2 · cash Threshold 10,000 · stack Id merchant_cash_scale
+> - new DamageModifierForCashAmount (Projectile) #2: damage Multiplier 3 · cash Threshold 50,000 · stack Id merchant_cash_scale
 > - new FireAlternateWeapon: weapon Id 2
 > - new Weapon (Weapon Grape Shot Secondary): cooldown 0.05s
 > - new FireWhenAlternateWeaponIsReady: weapon Id 2
@@ -1213,8 +1218,8 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - new Damage over time: damage 9 · can't damage Purple · every 1.5 · is Fire Based yes
 > - new Bonus damage (Ceramic): +1 damage vs Ceramic
 > - new Bonus damage (Moabs): +1 damage vs Moabs
-> - new DamageModifierForCashAmount (Projectile): damage Multiplier 2 · cash Threshold 10000 · stack Id merchant_cash_scale
-> - new DamageModifierForCashAmount (Projectile) #2: damage Multiplier 3 · cash Threshold 50000 · stack Id merchant_cash_scale
+> - new DamageModifierForCashAmount (Projectile): damage Multiplier 2 · cash Threshold 10,000 · stack Id merchant_cash_scale
+> - new DamageModifierForCashAmount (Projectile) #2: damage Multiplier 3 · cash Threshold 50,000 · stack Id merchant_cash_scale
 > - new FireAlternateWeapon: weapon Id 2
 > - new Weapon (Weapon Grape Shot Secondary): cooldown 0.05s
 > - new FireWhenAlternateWeaponIsReady: weapon Id 2
@@ -1433,7 +1438,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 > - **Ability (Large BAD Harpoon)** cooldown 30s
 >   - **Activates attack** lasts -1s
 >     - **Attack (Grapple)** camo ✓ · range ∞ · attack Through Walls yes
->       - **Weapon** cooldown 99999s
+>       - **Weapon** cooldown 99,999s
 >         - **Projectile** pierce ∞
 >           - **MoabTakedown** speed 150 · multiplier 2 · destroy Bloon Radius 6
 >           - **TravelTowardsEmitTower** lock Rotation yes · lasts 6.667s · range 1000 · speed 150 · delayed Activation yes

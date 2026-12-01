@@ -24,7 +24,7 @@ Stats read from the game's own data file (version 57.4): every tower, upgrade, h
 %% col-break:33,b:green-soft,sb:1,bc:green %%
 ## Heroes
 - [[Heroes]]: all 18, sortable table plus one note each
-- Each note: level 1 stats, XP per level, what every level changes, full stats at level 20
+- Each note: a stats-by-level table with XP and what each level adds, then all 20 levels as collapsed cards (changes, full stats)
 - [[Costs and XP#Hero XP|Hero XP table]]
 %% col-break:33,b:red-soft,sb:1,bc:red %%
 ## Bloons

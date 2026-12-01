@@ -17,11 +17,16 @@ leak_lives: 104
 
 [[Bloons TD 6]] › [[Bloons]] · Bloon · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > **Health** 10 · **RBE** 104 (health of it and everything inside) · **Speed** 62.5 (2.5× red)
 > **Pops into** 2× [[Rainbow Bloon]]
 > **Immune to** nothing ([[Damage and Immunities]]) · **Leak** 104 lives
 > **Cash per pop** $1
+%% col-break:22 %%
+![[BTD6 Ceramic Bloon.png|180]]
+%% col-end %%
 
 ## Variants
 
@@ -36,11 +41,14 @@ leak_lives: 104
 | Regrow + Fortified | 20 | 114 | 62.5 | 2× [[Rainbow Bloon]] | 114 |
 | Camo + Regrow + Fortified | 20 | 114 | 62.5 | 2× [[Rainbow Bloon]] | 114 |
 
-## Properties
-- **Regrow** grows back one layer every 3s, up to the layer it started as.
-- **Fortified** health 10 → 20.
-- **Camo** only towers with camo detection can target it.
-
+%% col-start %%
+%% col-break:50,b:red-soft,sb:1,bc:red %%
+> [!info]- Variant properties
+> - **Regrow** grows back one layer every 3s, up to the layer it started as.
+> - **Fortified** health 10 → 20.
+> - **Camo** only towers with camo detection can target it.
+%% col-break:50,b:blue-soft,sb:1,bc:blue %%
 > [!abstract]- Behaviours in the game data
 > - **Bloon** max Health 10 · leak Damage 10 · layer Number 9 · speed 62.5
 > - **SpawnChildren** children Rainbow, Rainbow
+%% col-end %%

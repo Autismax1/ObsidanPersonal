@@ -38,10 +38,15 @@ paragon: "Crucible of Steel and Flame"
 
 [[Bloons TD 6]] › [[Towers]] · **Primary** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Shoots a short-range volley of sharp tacks in 8 directions.*
 > **Cost** **$260** · E $220 · H $280 · I $310 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 23 · **Damage** 1 · **Pierce** 1 · **Cooldown** 1.12s · **Camo** ✗ · **Can't damage** Lead, Frozen ([[Damage and Immunities|types]])
+%% col-break:22 %%
+![[BTD6 Tack Shooter.png|180]]
+%% col-end %%
 
 ## Stats by tier
 
@@ -528,11 +533,11 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >   - **Eruption** projectile Lifespan Mult 2.5
 > - **Ability (Meteor Impact)** cooldown 60s
 >     - **Attack** camo ✗ · range ∞ · attack Through Walls yes
->       - **Weapon** cooldown 99999s
+>       - **Weapon** cooldown 99,999s
 >         - **Projectile** max pierce 1 · pierce 1
 >           - **Lifetime** lasts 0.6s
 >             - **Projectile (Explosion)** pierce 500
->               - **Damage** damage 60000
+>               - **Damage** damage 60,000
 >               - **Lifetime** rounds 1 · lasts 0.05s
 >               - **Splits into** fraction 1 · pass On Collided With yes
 >                 - **Projectile (HomingProjectile)** pierce 2

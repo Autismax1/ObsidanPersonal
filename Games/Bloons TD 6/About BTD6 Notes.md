@@ -6,7 +6,7 @@ tags:
 
 [[Bloons TD 6]] › About
 
-- **Source:** the game's own model file `sim_model` (in `game_model_assets_all_*.bundle`), from the Steam install, **version 57.4** (build 26122510), read on 1 Dec 2026. Names and descriptions come from the game's English text table.
+- **Source:** the game's own model file `sim_model` (in `game_model_assets_all_*.bundle`), from the Steam install, **version 57.4** (build 26122510), read on 1 Dec 2026. Names and descriptions come from the game's English text table; the pictures in `Images/` are the game's own portraits and bloon sprites (`asset_references` and `sprite_atlases` bundles), scaled to 256 px.
 - **How it was read:** `sim_model` is a binary written by the game's generated `GameModelLoader`. Its reader functions were disassembled from `GameAssembly.dll` with REA (reverse engineering tool) and the IL2CPP metadata, turning each `Set_v_<Type>_Fields` function into a field-read recipe. The decoder reads the whole file in sync (all 354,277 objects, ending on the `GameModel` root), so every number is the game's value, not a wiki's.
 - **Checked against:** Blooncyclopedia's own game dumps (version 55.1): 1,287 of 1,339 compared values (range, cooldown, pierce, damage of every pure-path tier) match. The rest are towers whose first projectile differs in the two dumps (e.g. a mortar shell vs its explosion) or changes since 55.1. MOAB-class RBE and hero XP curves match known values. **Checked in-game:** no.
 - **Not from the model file:** only the difficulty price rounding, a code constant taken from Blooncyclopedia ([[Costs and XP]] says so). Hero XP per level is in the model (each level is an upgrade with an XP cost).

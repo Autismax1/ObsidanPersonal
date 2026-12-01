@@ -38,10 +38,15 @@ paragon: "Mega Massive Munitions Factory"
 
 [[Bloons TD 6]] › [[Towers]] · **Support** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Automatically generates piles of Road Spikes on the nearby track. Excellent last line of defense.*
 > **Cost** **$1,000** · E $850 · H $1,080 · I $1,200 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 34 · **Damage** 1 · **Pierce** 5 · **Cooldown** 1.75s · **Camo** ✗ · **Can't damage** Lead, Frozen ([[Damage and Immunities|types]])
+%% col-break:22 %%
+![[BTD6 Spike Factory.png|180]]
+%% col-end %%
 
 ## Stats by tier
 
@@ -878,10 +883,10 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >           - **ArriveAtTarget** time To Take 1
 >           - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
 >             - **Projectile (SmallExplosion)** pierce 120
->               - **Damage** damage 10000
+>               - **Damage** damage 10,000
 >               - **Lifetime** lasts 0.1s
 >               - **Bonus damage (Fortified)** +5000 damage vs Fortified
->               - **Bonus damage (Moabs)** +25000 damage vs Moabs
+>               - **Bonus damage (Moabs)** +25,000 damage vs Moabs
 >           - **Lifetime** rounds 4 · use Round Time yes · lasts 400s
 >             - **EndOfRoundClearBypass** game Modes Apopalypse · game Modes List Apopalypse
 >           - **CreateProjectilesOnTrackOnExhaustFraction** fraction 1 · range 10 · amt Of Emissions 3
@@ -895,7 +900,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >               - **Bonus damage (Fortified)** +50 damage vs Fortified
 >           - **On pierce used up** pierce Interval 1 · count ∞
 >             - **Projectile (SmallExplosion)** pierce 120
->               - **Damage** damage 10000
+>               - **Damage** damage 10,000
 >               - **Lifetime** lasts 0.1s
 >               - **Bonus damage (Fortified)** +5000 damage vs Fortified
->               - **Bonus damage (Moabs)** +25000 damage vs Moabs
+>               - **Bonus damage (Moabs)** +25,000 damage vs Moabs

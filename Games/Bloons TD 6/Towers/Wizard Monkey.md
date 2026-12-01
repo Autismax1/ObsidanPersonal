@@ -38,10 +38,15 @@ paragon: "Magus Perfectus"
 
 [[Bloons TD 6]] › [[Towers]] · **Magic** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Hurls magical bolts of energy at the Bloons. Can upgrade to a variety of powerful spells.*
 > **Cost** **$250** · E $215 · H $270 · I $300 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 40 · **Damage** 1 · **Pierce** 3 · **Cooldown** 1.1s · **Camo** ✗ · **Can't damage** Lead, Purple ([[Damage and Immunities|types]])
+%% col-break:22 %%
+![[BTD6 Wizard Monkey.png|180]]
+%% col-end %%
 
 ## Stats by tier
 
@@ -1095,7 +1100,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 
 > [!abstract]- Full stats (degree 1)
 > - **Tower** range 80
-> - **MagusPerfectusGraveyardStateManager** max Mana Stored In Graveyard 99999 · rate Bonus Threshold 0.5 · rate Multplier Amount 0.5 · phoenix Disabled Prefabs 730952037e5a55b41971ccc9e14ce84d, 14a20478746b12c4191472e87d0cf3d8, d4c3c42fa671b7644a39ff585354e77b, 81968825ab5936e4bbe5c19461beb32d, 56c6360849f5a804299778b4447238f5
+> - **MagusPerfectusGraveyardStateManager** max Mana Stored In Graveyard 99,999 · rate Bonus Threshold 0.5 · rate Multplier Amount 0.5 · phoenix Disabled Prefabs 730952037e5a55b41971ccc9e14ce84d, 14a20478746b12c4191472e87d0cf3d8, d4c3c42fa671b7644a39ff585354e77b, 81968825ab5936e4bbe5c19461beb32d, 56c6360849f5a804299778b4447238f5
 > - **Attack (Attack Arcane Spike)** camo ✓ · attack Through Walls yes
 >   - **Weapon** cooldown 0.275s
 >     - **Projectile** pierce 25

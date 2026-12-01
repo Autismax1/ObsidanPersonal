@@ -38,10 +38,15 @@ paragon: "Root of all Nature"
 
 [[Bloons TD 6]] › [[Towers]] · **Magic** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Creates a blast of thorns for each attack. Upgrades can call forth powers of the Jungle, Storm or Wrath.*
 > **Cost** **$400** · E $340 · H $430 · I $480 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 35 · **Damage** 1 · **Pierce** 1 · **Cooldown** 1.1s · **Camo** ✗ · **Can't damage** Lead, Frozen ([[Damage and Immunities|types]])
+%% col-break:22 %%
+![[BTD6 Druid (BTD6).png|180]]
+%% col-end %%
 
 ## Stats by tier
 
@@ -474,11 +479,11 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - RefreshPierce: interval -33% (0.3→0.2s)
 > - ClearHitBloons: interval -33% (0.3→0.2s)
 > - new Ability (Jungle's Bounty): activate On Round End yes
-> - new CashPerTowerInRange: tower Ids BananaFarm, DruidParagonTree · base Cash 120 · extra Cash Per Tier 10, 20, 40, 60, 120, 120 · max Cash Generation 10000 · text Lifespan 1
+> - new CashPerTowerInRange: tower Ids BananaFarm, DruidParagonTree · base Cash 120 · extra Cash Per Tier 10, 20, 40, 60, 120, 120 · max Cash Generation 10,000 · text Lifespan 1
 > - new BonusLivesOnAbility: amount 1
 > - new Ability (Vine Crush): cooldown 30s
 > - new Attack (JungleVine): camo ✗ · range ∞ · attack Through Walls yes
-> - new Weapon: cooldown 99999s
+> - new Weapon: cooldown 99,999s
 > - new MultiInstantEmission: amount 10
 > - new Projectile: pierce ∞
 > - new FilterOutTag: tag Moabs
@@ -522,11 +527,11 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Damage** damage ∞ · can't damage Lead, Frozen
 > >     - **FilterWithTags** inclusive yes
 > > - **Ability (Jungle's Bounty)** activate On Round End yes
-> >   - **CashPerTowerInRange** tower Ids BananaFarm, DruidParagonTree · base Cash 120 · extra Cash Per Tier 10, 20, 40, 60, 120, 120 · max Cash Generation 10000 · text Lifespan 1
+> >   - **CashPerTowerInRange** tower Ids BananaFarm, DruidParagonTree · base Cash 120 · extra Cash Per Tier 10, 20, 40, 60, 120, 120 · max Cash Generation 10,000 · text Lifespan 1
 > >   - **BonusLivesOnAbility** amount 1
 > > - **Ability (Vine Crush)** cooldown 30s
 > >     - **Attack (JungleVine)** camo ✗ · range ∞ · attack Through Walls yes
-> >       - **Weapon** cooldown 99999s
+> >       - **Weapon** cooldown 99,999s
 > >         - **MultiInstantEmission** amount 10
 > >         - **Projectile** pierce ∞
 > >           - **FilterOutTag** tag Moabs
@@ -601,11 +606,11 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >       - **Damage** damage ∞ · can't damage Lead, Frozen
 > >     - **FilterWithTags** inclusive yes
 > > - **Ability (Jungle's Bounty)** activate On Round End yes
-> >   - **CashPerTowerInRange** tower Ids BananaFarm, DruidParagonTree · base Cash 120 · extra Cash Per Tier 10, 20, 40, 60, 120, 120 · max Cash Generation 10000 · text Lifespan 1
+> >   - **CashPerTowerInRange** tower Ids BananaFarm, DruidParagonTree · base Cash 120 · extra Cash Per Tier 10, 20, 40, 60, 120, 120 · max Cash Generation 10,000 · text Lifespan 1
 > >   - **BonusLivesOnAbility** amount 25
 > > - **Ability (Vine Crush)** cooldown 30s
 > >     - **Attack (JungleVine)** camo ✗ · range ∞ · attack Through Walls yes
-> >       - **Weapon** cooldown 99999s
+> >       - **Weapon** cooldown 99,999s
 > >         - **MultiInstantEmission** amount 20
 > >         - **Projectile** pierce ∞
 > >           - **FilterOutTag** tag Moabs
@@ -886,15 +891,15 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 > - **SpiritOfTheForest** objects To Place Far f5bc4ccc4e2dd904781bf69c7d7b95f2, 915b1a14c924b6b4085f50961ab4dc23, 6ca47313faba44a4dbee41cfb8d9b383, f5bc4ccc4e2dd904781bf69c7d7b95f2 · objects To Place Middle abd2a5f14ed8e5f419151c5626b9a0b9, 18f9c6e698956334b8c4aabee856e8da, 1812610ab02ce0f46820ef6f6dc7d78c, abd2a5f14ed8e5f419151c5626b9a0b9 · objects To Place Close 6a121796e7ae4c14dbbb302545b20337, 61778009e11d59344a268aa4f1842689, dc1b5994a9383c84d8ce6e1af17c31bd, 6a121796e7ae4c14dbbb302545b20337 · middle Range 100 · close Range 50 · spacing Min 12 · spacing Max 15 · scale Min 0.8 · scale Max 1.2 · rotation Min 145 · rotation Max 210 · offset Max 1 · circle Radius 360 · generate Radius 6 · time 120 · amount Per Frame 0.05 · max Scale 1 · scale Time 0.5 · max Scale Vector3 1 · spirit Of The Forest Model 38 1 · spirit Of The Forest Model 39 1
 >   - **DamageOverTimeZone** only Affect Onscreen yes
 >     - **DamageOverTimeCustom** damage 30 · every 0.5 · trigger Immediate yes · bloon Tags List Ceramic, Moabs · multiplier 1 · additive 300
->       - **DamageModifierForCashAmount (TrackForestZoneFar)** damage Multiplier 1.25 · cash Threshold 1000000 · stack Id druid_paragon
->       - **DamageModifierForCashAmount (TrackForestZoneFar) #2** damage Multiplier 1.5 · cash Threshold 2500000 · stack Id druid_paragon
->       - **DamageModifierForCashAmount (TrackForestZoneFar) #3** damage Multiplier 2 · cash Threshold 5000000 · stack Id druid_paragon
->       - **DamageModifierForCashAmount (TrackForestZoneMiddle)** damage Multiplier 1.25 · cash Threshold 1000000 · stack Id druid_paragon
->       - **DamageModifierForCashAmount (TrackForestZoneMiddle) #2** damage Multiplier 1.5 · cash Threshold 2500000 · stack Id druid_paragon
->       - **DamageModifierForCashAmount (TrackForestZoneMiddle) #3** damage Multiplier 2 · cash Threshold 5000000 · stack Id druid_paragon
->       - **DamageModifierForCashAmount (TrackForestZoneClose)** damage Multiplier 1.25 · cash Threshold 1000000 · stack Id druid_paragon
->       - **DamageModifierForCashAmount (TrackForestZoneClose) #2** damage Multiplier 1.5 · cash Threshold 2500000 · stack Id druid_paragon
->       - **DamageModifierForCashAmount (TrackForestZoneClose) #3** damage Multiplier 2 · cash Threshold 5000000 · stack Id druid_paragon
+>       - **DamageModifierForCashAmount (TrackForestZoneFar)** damage Multiplier 1.25 · cash Threshold 1,000,000 · stack Id druid_paragon
+>       - **DamageModifierForCashAmount (TrackForestZoneFar) #2** damage Multiplier 1.5 · cash Threshold 2,500,000 · stack Id druid_paragon
+>       - **DamageModifierForCashAmount (TrackForestZoneFar) #3** damage Multiplier 2 · cash Threshold 5,000,000 · stack Id druid_paragon
+>       - **DamageModifierForCashAmount (TrackForestZoneMiddle)** damage Multiplier 1.25 · cash Threshold 1,000,000 · stack Id druid_paragon
+>       - **DamageModifierForCashAmount (TrackForestZoneMiddle) #2** damage Multiplier 1.5 · cash Threshold 2,500,000 · stack Id druid_paragon
+>       - **DamageModifierForCashAmount (TrackForestZoneMiddle) #3** damage Multiplier 2 · cash Threshold 5,000,000 · stack Id druid_paragon
+>       - **DamageModifierForCashAmount (TrackForestZoneClose)** damage Multiplier 1.25 · cash Threshold 1,000,000 · stack Id druid_paragon
+>       - **DamageModifierForCashAmount (TrackForestZoneClose) #2** damage Multiplier 1.5 · cash Threshold 2,500,000 · stack Id druid_paragon
+>       - **DamageModifierForCashAmount (TrackForestZoneClose) #3** damage Multiplier 2 · cash Threshold 5,000,000 · stack Id druid_paragon
 > - **ParagonAssetSwapPerDegree (Druid-Paragon)** display Degrees f66b5b2f239ef054e977dc3dc9db637f, f66b5b2f239ef054e977dc3dc9db637f, 6d4c5de4d0da3a34b91fc972a021bd57, 09bf14de47c13894fa840e4f7ba036d1, 45f803e83f597cd4ab60ce395ed5c616
 > - **ParagonAssetSwapPerDegree (Druid-Paragon) #2** display Degrees e616bec83d2fbcc48bb7dcd59ef6cabd, e616bec83d2fbcc48bb7dcd59ef6cabd, e616bec83d2fbcc48bb7dcd59ef6cabd, 2b22007102f3aba42adae70a6bf46666, 2b22007102f3aba42adae70a6bf46666
 > - **Attack** camo ✓
@@ -905,16 +910,16 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >       - **Travel** speed 300 · lasts 0.6667s
 >       - **Bonus damage (Boss)** +130 damage vs Boss · must Include All Tags yes · apply Over Max Damage yes
 >       - **Bounces to new target** distance 60 · max Bounces ∞ · delay 0.05
->       - **DamageModifierForCashAmount (BaseProjectile)** damage Multiplier 1.25 · cash Threshold 1000000 · stack Id druid_paragon
->       - **DamageModifierForCashAmount (BaseProjectile) #2** damage Multiplier 1.5 · cash Threshold 2500000 · stack Id druid_paragon
->       - **DamageModifierForCashAmount (BaseProjectile) #3** damage Multiplier 2 · cash Threshold 5000000 · stack Id druid_paragon
->       - **DamageModifierPrimordialWrath** rbe Threshold 30000 · damage Multiplier 0.5 · max Damage Multiplier 5 · extra Rbe Per Boss Skull 50000
+>       - **DamageModifierForCashAmount (BaseProjectile)** damage Multiplier 1.25 · cash Threshold 1,000,000 · stack Id druid_paragon
+>       - **DamageModifierForCashAmount (BaseProjectile) #2** damage Multiplier 1.5 · cash Threshold 2,500,000 · stack Id druid_paragon
+>       - **DamageModifierForCashAmount (BaseProjectile) #3** damage Multiplier 2 · cash Threshold 5,000,000 · stack Id druid_paragon
+>       - **DamageModifierPrimordialWrath** rbe Threshold 30,000 · damage Multiplier 0.5 · max Damage Multiplier 5 · extra Rbe Per Boss Skull 50,000
 >       - **Bonus damage (Grow)** +70 damage vs Grow · apply Over Max Damage yes
 >     - **Offset** range 25
 > - **ObynBuff** wall Of Trees Capacity Mult 3 · wall Of Trees Cooldown Mult 0.35 · totem Spawn Radius Mult 2 · totem Spawn Cooldown Mult 0.35 · main Attack Damage Mult 11 · bramble Damage Mult 11
 >   - **Bonus damage** damage Multiplier 11
 > - **Ability (Jungle's Bounty)** activate On Round End yes
->   - **CashPerTowerInRange** tower Ids BananaFarm, DruidParagonTree · base Cash 240 · extra Cash Per Tier 20, 40, 60, 80, 240, 480 · range Increase ∞ · max Cash Generation 10000 · text Lifespan 1 · bad Pop Multiplier 0.5 · boss Skull Multiplier 2.5
+>   - **CashPerTowerInRange** tower Ids BananaFarm, DruidParagonTree · base Cash 240 · extra Cash Per Tier 20, 40, 60, 80, 240, 480 · range Increase ∞ · max Cash Generation 10,000 · text Lifespan 1 · bad Pop Multiplier 0.5 · boss Skull Multiplier 2.5
 >   - **BonusLivesOnAbility** amount 1
 > - **Attack (Spawner)** camo ✓ · range 150 · attack Through Walls yes
 >   - **Weapon** cooldown 10s
@@ -924,16 +929,16 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >       - **Lifetime** lasts 5s
 >   - **RandomPosition** min Distance 8 · max Distance 150 · target Radius 6 · point Distance 6 · dont Use Tower Position yes · area Type Land · use Inverted yes · ideal Distance Within Track 36
 > - **Ability (Primordial Wrath)** cooldown 9s
->   - **PrimordialWrath** end Animation State 3 · cash Per Second Min 1000 · cash Per Second Max 10000 · depletion Percent 1 · range Multiplier 1.35 · attack Spread Multiplier 0.2 · buff Rbe Threshold 30000 · extra Rbe Per Boss Skull 50000 · damage Multiplier Per Threshold 0.5 · max Multiplier 5 · tree Subtower Id DruidParagonTree · cash Gen Buff Icon Name BuffIconRootOfAllNatureBananaFarm · cash Gen Buff Locs Name BuffIconRootOfAllNatureBananaFarm · depletion As Multiplier 0.01
+>   - **PrimordialWrath** end Animation State 3 · cash Per Second Min 1000 · cash Per Second Max 10,000 · depletion Percent 1 · range Multiplier 1.35 · attack Spread Multiplier 0.2 · buff Rbe Threshold 30,000 · extra Rbe Per Boss Skull 50,000 · damage Multiplier Per Threshold 0.5 · max Multiplier 5 · tree Subtower Id DruidParagonTree · cash Gen Buff Icon Name BuffIconRootOfAllNatureBananaFarm · cash Gen Buff Locs Name BuffIconRootOfAllNatureBananaFarm · depletion As Multiplier 0.01
 >     - **Projectile (BaseProjectile)** pierce 3
 >       - **Damage** damage 70
 >       - **Travel** speed 300 · lasts 0.6667s
 >       - **Bonus damage (Boss)** +130 damage vs Boss · must Include All Tags yes · apply Over Max Damage yes
 >       - **Bounces to new target** distance 60 · max Bounces ∞ · delay 0.05
->       - **DamageModifierForCashAmount (BaseProjectile)** damage Multiplier 1.25 · cash Threshold 1000000 · stack Id druid_paragon
->       - **DamageModifierForCashAmount (BaseProjectile) #2** damage Multiplier 1.5 · cash Threshold 2500000 · stack Id druid_paragon
->       - **DamageModifierForCashAmount (BaseProjectile) #3** damage Multiplier 2 · cash Threshold 5000000 · stack Id druid_paragon
->       - **DamageModifierPrimordialWrath** rbe Threshold 30000 · damage Multiplier 0.5 · max Damage Multiplier 5 · extra Rbe Per Boss Skull 50000
+>       - **DamageModifierForCashAmount (BaseProjectile)** damage Multiplier 1.25 · cash Threshold 1,000,000 · stack Id druid_paragon
+>       - **DamageModifierForCashAmount (BaseProjectile) #2** damage Multiplier 1.5 · cash Threshold 2,500,000 · stack Id druid_paragon
+>       - **DamageModifierForCashAmount (BaseProjectile) #3** damage Multiplier 2 · cash Threshold 5,000,000 · stack Id druid_paragon
+>       - **DamageModifierPrimordialWrath** rbe Threshold 30,000 · damage Multiplier 0.5 · max Damage Multiplier 5 · extra Rbe Per Boss Skull 50,000
 >       - **Bonus damage (Grow)** +70 damage vs Grow · apply Over Max Damage yes
 >     - **Projectile** pierce 20
 >       - **Damage** damage 20
@@ -944,8 +949,8 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >       - **CollideExtraPierceReduction #3** bloon Tag Ddt · extra Amount 5
 >       - **CollideExtraPierceReduction #4** bloon Tag Zomg · extra Amount 19
 >       - **Wind** distance Min 50 · distance Max 150 · chance 1 · affect Moab yes · speed Multiplier 2
->       - **DamageModifierForCashAmount (Projectile)** damage Multiplier 1.25 · cash Threshold 1000000 · stack Id druid_paragon
->       - **DamageModifierForCashAmount (Projectile) #2** damage Multiplier 1.5 · cash Threshold 2500000 · stack Id druid_paragon
->       - **DamageModifierForCashAmount (Projectile) #3** damage Multiplier 2 · cash Threshold 5000000 · stack Id druid_paragon
+>       - **DamageModifierForCashAmount (Projectile)** damage Multiplier 1.25 · cash Threshold 1,000,000 · stack Id druid_paragon
+>       - **DamageModifierForCashAmount (Projectile) #2** damage Multiplier 1.5 · cash Threshold 2,500,000 · stack Id druid_paragon
+>       - **DamageModifierForCashAmount (Projectile) #3** damage Multiplier 2 · cash Threshold 5,000,000 · stack Id druid_paragon
 > - **AddBehaviorToBloonInZone** zone Radius ∞
 >   - **FilterWithTag** tag Grow

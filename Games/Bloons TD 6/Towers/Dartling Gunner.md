@@ -38,10 +38,15 @@ paragon: ""
 
 [[Bloons TD 6]] › [[Towers]] · **Military** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Uses a dart-shooting machine-gun. Aims wherever you point on the screen.*
 > **Cost** **$850** · E $725 · H $920 · I $1,020 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** global · **Damage** 1 · **Pierce** 1 · **Cooldown** 0.2s · **Camo** ✗ · **Can't damage** Lead, Frozen ([[Damage and Immunities|types]])
+%% col-break:22 %%
+![[BTD6 Dartling Gunner.png|180]]
+%% col-end %%
 
 ## Stats by tier
 

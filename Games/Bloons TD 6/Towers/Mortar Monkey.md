@@ -37,10 +37,15 @@ paragon: ""
 
 [[Bloons TD 6]] › [[Towers]] · **Military** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Launches an exploding mortar shell to a fixed location anywhere on the screen.*
 > **Cost** **$600** · E $510 · H $650 · I $720 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 30 · **Damage** 2 · **Pierce** 25 · **Cooldown** 2s · **Camo** ✗ · **Can't damage** Black ([[Damage and Immunities|types]])
+%% col-break:22 %%
+![[BTD6 Mortar Monkey.png|180]]
+%% col-end %%
 
 ## Stats by tier
 
@@ -366,7 +371,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - DamageModifierForBloonState: damage Additive +6 (2→8)
 > - new Ability (Pop And Awe): cooldown 60s
 > - new Attack: camo ✗ · range ∞ · attack Through Walls yes
-> - new Weapon: cooldown 99999s
+> - new Weapon: cooldown 99,999s
 > - new Projectile: pierce ∞
 > - new Slow: layers ∞ · lasts 1s
 > - new Damage: damage 20
@@ -400,7 +405,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Bonus damage (Fortified)** +1 damage vs Fortified
 > > - **Ability (Pop And Awe)** cooldown 60s
 > >     - **Attack** camo ✗ · range ∞ · attack Through Walls yes
-> >       - **Weapon** cooldown 99999s
+> >       - **Weapon** cooldown 99,999s
 > >         - **Projectile** pierce ∞
 > >           - **Slow** layers ∞ · lasts 1s
 > >           - **Damage** damage 20

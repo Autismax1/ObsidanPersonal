@@ -16,11 +16,16 @@ leak_lives: 4
 
 [[Bloons TD 6]] › [[Bloons]] · Bloon · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > **Health** 1 · **RBE** 4 (health of it and everything inside) · **Speed** 80 (3.2× red)
 > **Pops into** 1× [[Green Bloon]]
 > **Immune to** nothing ([[Damage and Immunities]]) · **Leak** 4 lives
 > **Cash per pop** $1
+%% col-break:22 %%
+![[BTD6 Yellow Bloon.png|180]]
+%% col-end %%
 
 ## Variants
 
@@ -31,10 +36,13 @@ leak_lives: 4
 | Regrow | 1 | 4 | 80 | 1× [[Green Bloon]] | 4 |
 | Camo + Regrow | 1 | 4 | 80 | 1× [[Green Bloon]] | 4 |
 
-## Properties
-- **Regrow** grows back one layer every 3s, up to the layer it started as.
-- **Camo** only towers with camo detection can target it.
-
+%% col-start %%
+%% col-break:50,b:red-soft,sb:1,bc:red %%
+> [!info]- Variant properties
+> - **Regrow** grows back one layer every 3s, up to the layer it started as.
+> - **Camo** only towers with camo detection can target it.
+%% col-break:50,b:blue-soft,sb:1,bc:blue %%
 > [!abstract]- Behaviours in the game data
 > - **Bloon** max Health 1 · leak Damage 1 · layer Number 4 · speed 80
 > - **SpawnChildren** children Green
+%% col-end %%

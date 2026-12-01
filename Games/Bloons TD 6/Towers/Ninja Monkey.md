@@ -38,10 +38,15 @@ paragon: "Ascended Shadow"
 
 [[Bloons TD 6]] › [[Towers]] · **Magic** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Stealthy and fast Monkey that throws bladed shurikens to pop the Bloons. Can target Camo Bloons.*
 > **Cost** **$400** · E $340 · H $430 · I $480 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 40 · **Damage** 1 · **Pierce** 2 · **Cooldown** 0.62s · **Camo** ✓ · **Can't damage** Lead, Frozen ([[Damage and Immunities|types]])
+%% col-break:22 %%
+![[BTD6 Ninja Monkey.png|180]]
+%% col-end %%
 
 ## Stats by tier
 
@@ -232,7 +237,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > **Changes**
 > - new Ability (Sabotage): cooldown 60s
 > - new Attack: camo ✓ · range 999 · attack Through Walls yes
-> - new Weapon: fire Between Rounds yes · cooldown 99999s
+> - new Weapon: fire Between Rounds yes · cooldown 99,999s
 > - new Projectile: pierce ∞
 > - new Lifetime: rounds ∞ · use Round Time yes · lasts 15s
 > - new SlowMinusAbilityDuration: layers ∞ · lasts 15s · multiplier 0.5 · ability Id Sabotage
@@ -254,7 +259,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **FilterInBaseTowerId** base Ids NinjaMonkey
 > > - **Ability (Sabotage)** cooldown 60s
 > >     - **Attack** camo ✓ · range 999 · attack Through Walls yes
-> >       - **Weapon** fire Between Rounds yes · cooldown 99999s
+> >       - **Weapon** fire Between Rounds yes · cooldown 99,999s
 > >         - **Projectile** pierce ∞
 > >           - **Lifetime** rounds ∞ · use Round Time yes · lasts 15s
 > >           - **SlowMinusAbilityDuration** layers ∞ · lasts 15s · multiplier 0.5 · ability Id Sabotage
@@ -268,7 +273,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > **Changes**
 > - new Ability (Grand Sabotage): cooldown 60s
 > - new Attack: camo ✓ · range 999 · attack Through Walls yes
-> - new Weapon: fire Between Rounds yes · cooldown 99999s
+> - new Weapon: fire Between Rounds yes · cooldown 99,999s
 > - new Projectile: pierce ∞ · ignore Non Targetable yes
 > - new FilterMutatedTarget: mutation Ids Sabotage
 > - new FilterWithTags: inclusive yes
@@ -306,7 +311,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >   - **FilterInBaseTowerId** base Ids NinjaMonkey
 > > - **Ability (Grand Sabotage)** cooldown 60s
 > >     - **Attack** camo ✓ · range 999 · attack Through Walls yes
-> >       - **Weapon** fire Between Rounds yes · cooldown 99999s
+> >       - **Weapon** fire Between Rounds yes · cooldown 99,999s
 > >         - **Projectile** pierce ∞ · ignore Non Targetable yes
 > >           - **FilterMutatedTarget** mutation Ids Sabotage
 > >           - **FilterWithTags** inclusive yes
@@ -800,9 +805,9 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >     - **Projectile (StickyBombProjectile)** max pierce 1 · pierce 1
 >       - **Travel** speed 600 · lasts 0.5s
 >       - **Applies to bloon** layers 1 · lasts 3s
->         - **Damage over time** damage 50000 · every 2.95 · rotate Effect With Bloon yes · override Distribution Blocker yes
->           - **Bonus damage (Boss)** +25000 damage vs Boss
->           - **Bonus damage (Camo)** +18750 damage vs Camo
+>         - **Damage over time** damage 50,000 · every 2.95 · rotate Effect With Bloon yes · override Distribution Blocker yes
+>           - **Bonus damage (Boss)** +25,000 damage vs Boss
+>           - **Bonus damage (Camo)** +18,750 damage vs Camo
 >       - **Applies to bloon (StickyBombSplash)** layers 1 · lasts 3s
 >         - **ProjectileOverTime** every 2.95 · emit On Destroy yes
 >           - **Projectile (StickyBombExplosion)** pierce 10

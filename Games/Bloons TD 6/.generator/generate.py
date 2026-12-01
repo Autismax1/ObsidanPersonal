@@ -88,8 +88,12 @@ def quote(lines):
     return ['> ' + l if l else '>' for l in lines]
 
 
+WRITTEN = set()
+
+
 def write(rel, text):
     path = os.path.join(OUT, rel)
+    WRITTEN.add(os.path.normpath(path))
     os.makedirs(os.path.dirname(path), exist_ok=True)
     with open(path, 'w', encoding='utf-8') as f:
         f.write(text.rstrip() + '\n')
@@ -141,6 +145,18 @@ def placement(t):
     # AreaType enum order in the game code
     names = {0: 'track', 1: 'water', 2: 'land', 4: 'ice', 6: 'water', 7: 'shallow water'}
     return sorted({names.get(x, str(x)) for x in a})
+
+
+def add_picture(L, file):
+    """Put the summary callout and the note's picture side by side."""
+    i = next(k for k, l in enumerate(L) if l.startswith('> [!summary]'))
+    j = next((k for k in range(i, len(L)) if not L[k].startswith('>')), len(L))
+    L[i:j] = ['%% col-start %%', '%% col-break:78 %%'] + L[i:j] + ['%% col-break:22 %%', f'![[{image_name(file)}|180]]', '%% col-end %%']
+    return L
+
+
+def image_name(file):
+    return f'BTD6 {file}.png'
 
 
 def stat_block(t):
@@ -294,8 +310,9 @@ def tower_note(tid):
             L += [f'*{pd}*']
         L += ['Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise the paragon degree.', '',
               '> [!abstract]- Full stats (degree 1)'] + quote(stat_block(para))
-    write(f'Towers/{safe(FILE_NAME.get(disp, disp))}.md', '\n'.join(L))
-    row = dict(front, file=FILE_NAME.get(disp, disp))
+    fname = FILE_NAME.get(disp, disp)
+    write(f'Towers/{safe(fname)}.md', '\n'.join(add_picture(L, fname)))
+    row = dict(front, file=fname, id=tid, image=image_name(fname))
     return row
 
 
@@ -320,24 +337,34 @@ def hero_note(hid):
     L += [f'> **Cost** {cost_line(t0["cost"])} · **XP to level 20** {total_xp:,} (×{fmt(scale)} of Quincy, [[Costs and XP#Hero XP|hero XP]])',
           f'> **Placed on** {", ".join(placement(t0))} · **Range** {fmt(ms.get("range"))} · **Damage** {fmt(ms.get("damage", "—"))} · '
           f'**Pierce** {fmt(ms.get("pierce", "—"))} · **Cooldown** {fmt(ms.get("cooldown", "—"))}s · **Camo** {"✓" if ms.get("camo") else "✗"}', '',
-          '%% col-start %%', '%% col-break:50,b:blue-soft,sb:1,bc:blue %%', '**Level 1 stats**'] + stat_block(t0)
-    L += ['%% col-break:50,b:green-soft,sb:1,bc:green %%', '**Levels**', '',
-          '| Lvl | XP | What it adds |', '|---|---|---|']
-    total = 0
-    for i, (_, xp) in enumerate(levels, 1):
+          '## Stats by level', '',
+          'Main attack only; open a level card below for everything. XP is the total from level 1, before Monkey Knowledge. '
+          'Terms: [[Reading Stat Blocks]].', '',
+          '| Lvl | XP | Damage | Pierce | Cooldown (s) | Range | Camo | What it adds |', '|---|---|---|---|---|---|---|---|']
+    total, totals = 0, []
+    for i, (t, xp) in enumerate(levels, 1):
         total += xp
-        L.append(f'| {i} | {total:,} | {LOC.get(f"{hid} Level {i} Description", "")} |')
-    L += ['%% col-end %%', '', '## Level by level', '',
-          'Each level compared to the one before. XP in the table is the total from level 1, before Monkey Knowledge.', '']
-    prev = F.flatten(t0)
-    for i, t in enumerate(lv[1:], 2):
-        fl = F.flatten(t)
-        L += [f'### Level {i}', f'*{LOC.get(f"{hid} Level {i} Description", "")}*', ''] + (diff_lines(prev, fl) or ['- no stat change in the model']) + ['']
-        prev = fl
-    L += ['> [!abstract]- Full stats at level 20'] + quote(full_lines(prev))
-    write(f'Heroes/{safe(disp)}.md', '\n'.join(L))
+        totals.append(total)
+        m = main_stats(t)
+        L.append(f'| **{i}** | {total:,} | {fmt(m.get("damage", "—"))} | {fmt(m.get("pierce", "—"))} | {fmt(m.get("cooldown", "—"))} | '
+                 f'{fmt(m.get("range", "—"))} | {"✓" if m.get("camo") else "✗"} | {LOC.get(f"{hid} Level {i} Description", "")} |')
+    L += ['', '## Levels', '', '%% col-start %%']
+    groups = [range(1, 8), range(8, 15), range(15, len(lv) + 1)]
+    prev = None
+    flats = [F.flatten(t) for t in lv]
+    for g in groups:
+        L += ['%% col-break:33,b:blue-soft,sb:1,bc:blue %%']
+        for i in g:
+            fl = flats[i - 1]
+            body = [f'*{LOC.get(f"{hid} Level {i} Description", "")}*', f'XP for this level {levels[i - 1][1]:,} · total {totals[i - 1]:,}', '']
+            if i > 1:
+                body += ['**Changes**'] + ([f'- {b}' for b in delta_bits(flats[i - 2], fl)] or ['- none in the model']) + ['']
+            body += [f'> [!abstract]- Full stats level {i}'] + quote(full_lines(fl))
+            L += [f'> [!info]- Level {i} · {totals[i - 1]:,} XP'] + quote(body) + ['']
+    L += ['%% col-end %%']
+    write(f'Heroes/{safe(disp)}.md', '\n'.join(add_picture(L, disp)))
     xs = [x for _, x in levels]
-    return dict(front, file=disp, xp_lv2=xs[1], xp_lv10=sum(xs[:10]), xp_lv20=sum(xs))
+    return dict(front, file=disp, id=hid, image=image_name(disp), xp_lv2=xs[1], xp_lv10=sum(xs[:10]), xp_lv20=sum(xs))
 
 
 # ---------------------------------------------------------------- bloons
@@ -432,13 +459,14 @@ def bloon_note(base):
         notes.append(f'- **Fortified** health {b0.get("maxHealth")} → {f.get("maxHealth")}.')
     if any(b.get('isCamo') for b in vs):
         notes.append('- **Camo** only towers with camo detection can target it.')
-    if notes:
-        L += ['', '## Properties'] + notes
     ROOT_LABEL[0] = 'Bloon'
-    L += ['', '> [!abstract]- Behaviours in the game data'] + quote(full_lines(F.flatten(b0)))
+    L += ['', '%% col-start %%', '%% col-break:50,b:red-soft,sb:1,bc:red %%',
+          '> [!info]- Variant properties'] + quote(notes or ['- no variants'])
+    L += ['%% col-break:50,b:blue-soft,sb:1,bc:blue %%', '> [!abstract]- Behaviours in the game data'] + quote(full_lines(F.flatten(b0)))
+    L += ['%% col-end %%']
     ROOT_LABEL[0] = 'Tower'
-    write(f'Bloons/{safe(disp)}.md', '\n'.join(L))
-    return dict(front, file=disp, kind='MOAB' if moab else 'Bloon')
+    write(f'Bloons/{safe(disp)}.md', '\n'.join(add_picture(L, disp)))
+    return dict(front, file=disp, kind='MOAB' if moab else 'Bloon', id=base, image=image_name(disp))
 
 
 def boss_note(boss):
@@ -456,31 +484,42 @@ def boss_note(boss):
     front = {k: v for k, v in front.items() if v is not None}
     L = [fm(front), '', f'# {disp}', '', f'[[Bloons TD 6]] › [[Bloons#Bosses|Bosses]] · game data v{VERSION}', '']
     info = LOC.get(f'{boss}InfoPanelDescription')
-    if info:
-        L += ['> [!summary] In-game description'] + [f'> {x.strip()}' for x in info.split('•') if x.strip()] + ['']
-    L += ['| Tier | Health | Speed | Elite health | Elite speed |', '|---|---|---|---|---|']
+    L += ['> [!summary] At a glance'] + [f'> {x.strip()}' for x in (info or '').split('•') if x.strip()]
+    L += [f'> **Tier 1** {tiers[0].get("maxHealth"):,} HP · **Tier 5** {tiers[4].get("maxHealth"):,} HP · **Speed** {speed_text(tiers[0].get("speed", 0))}'
+          if tiers[4] else f'> **Tier 1** {tiers[0].get("maxHealth"):,} HP', '']
+    L += ['## Stats by tier', '', '| Tier | Health | Speed | Elite health | Elite speed |', '|---|---|---|---|---|']
     for i, (n, e) in enumerate(zip(tiers, elite), 1):
         if n:
-            L.append(f'| {i} | {n.get("maxHealth"):,} | {fmt(n.get("speed"))} | {e.get("maxHealth", 0):,} | {fmt(e.get("speed"))} |' if e
-                     else f'| {i} | {n.get("maxHealth"):,} | {fmt(n.get("speed"))} | — | — |')
+            L.append(f'| **{i}** | {n.get("maxHealth"):,} | {fmt(n.get("speed"))} | {e.get("maxHealth", 0):,} | {fmt(e.get("speed"))} |' if e
+                     else f'| **{i}** | {n.get("maxHealth"):,} | {fmt(n.get("speed"))} | — | — |')
     parts = sorted({b['baseId'] for b in BLOONS.values() if b.get('baseId', '').startswith(boss) and b.get('baseId') != boss}
                    | {b['_name'].rstrip('12345').replace('Elite', '') for b in BLOONS.values()
                       if b['_name'].startswith(boss) and not re.fullmatch(boss + r'(Elite)?\d', b['_name'])})
     extra = [p for p in parts if p not in (boss,)]
     if extra:
         L += ['', '**Other parts in the data**: ' + ', '.join(extra)]
-    L += ['', '## Tier 1 behaviour', ''] + full_lines(F.flatten(tiers[0]))
-    prev = F.flatten(tiers[0])
-    for i, n in enumerate(tiers[1:], 2):
-        if n:
+
+    def cards(models, prefix, first_vs=None):
+        out, prev = [], first_vs
+        for i, n in enumerate(models, 1):
+            if not n:
+                continue
             fl = F.flatten(n)
-            L += ['', f'### Tier {i} vs {i - 1}'] + (diff_lines(prev, fl) or ['- only health/speed change'])
+            body = []
+            if prev is not None:
+                body += ['**Changes**'] + ([f'- {b}' for b in delta_bits(prev, fl)] or ['- only health/speed']) + ['']
+            body += [f'> [!abstract]- Full behaviour {prefix.lower()} {i}'] + quote(full_lines(fl))
+            out += [f'> [!info]- {prefix} {i} · {n.get("maxHealth"):,} HP'] + quote(body) + ['']
             prev = fl
+        return out
+    L += ['', '## Tiers', '', 'Each card compares with the tier before; Elite 1 compares with normal tier 1.', '',
+          '%% col-start %%', '%% col-break:50,b:red-soft,sb:1,bc:red %%', '**Normal**', ''] + cards(tiers, 'Tier')
     if elite[0]:
-        L += ['', '## Elite vs normal (tier 1)'] + (diff_lines(F.flatten(tiers[0]), F.flatten(elite[0])) or ['- only health/speed change'])
+        L += ['%% col-break:50,b:purple-soft,sb:1,bc:purple %%', '**Elite**', ''] + cards(elite, 'Elite', F.flatten(tiers[0]))
+    L += ['%% col-end %%']
     ROOT_LABEL[0] = 'Tower'
-    write(f'Bosses/{safe(disp)}.md', '\n'.join(L))
-    return dict(front, file=disp)
+    write(f'Bosses/{safe(disp)}.md', '\n'.join(add_picture(L, disp)))
+    return dict(front, file=disp, id=boss, image=image_name(disp))
 
 
 def base_file(folder, props, order):
@@ -516,7 +555,7 @@ def index_notes(trows, hrows, brows, boss_rows):
     L = ['---', 'tags:', '  - btd6/index', '---', '# Heroes', '',
          '[[Bloons TD 6]] › Heroes · also: [[Towers]], [[Costs and XP#Hero XP]]', '',
          f'> [!summary] {len(hrows)} heroes, one note each',
-         '> Level 1 stats, a level table with the total XP each level needs from the game data, and the stat changes of every level.', '',
+         '> A stats-by-level table (XP, damage, pierce, cooldown, range, camo, what each level adds), then all 20 levels as collapsed cards with the stat changes and full stats.', '',
          '![[Heroes.base]]', '']
     L += [f'- {link(r)} · {r.get("role", "")} · {money(r["cost"])} · XP ×{fmt(r["xp_scale"])}' for r in hrows]
     write('Heroes.md', '\n'.join(L))
@@ -593,4 +632,11 @@ if __name__ == '__main__':
     base_file('Bloons', {'health': 'Health', 'rbe': 'RBE', 'speed': 'Speed', 'immune_to': 'Immune to',
                          'leak_lives': 'Leak (lives)'}, 'rbe')
     index_notes(trows, hrows, brows, boss_rows)
+    # overwrite in place (deleting whole folders confuses Obsidian's file watcher); only drop notes no longer generated
+    for folder in ('Towers', 'Heroes', 'Bloons', 'Bosses'):
+        for f in os.listdir(os.path.join(OUT, folder)):
+            p = os.path.normpath(os.path.join(OUT, folder, f))
+            if f.endswith('.md') and p not in WRITTEN:
+                os.remove(p)
+                print('removed stale', p)
     print('towers', len(trows), 'heroes', len(hrows), 'bloons', len(brows), 'bosses', len(boss_rows), 'skipped', skipped)

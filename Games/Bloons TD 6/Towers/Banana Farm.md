@@ -34,10 +34,15 @@ paragon: ""
 
 [[Bloons TD 6]] › [[Towers]] · **Support** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Generates Bananas each round that convert into game money to spend on more stuff.*
 > **Cost** **$1,250** · E $1,065 · H $1,350 · I $1,500 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 40 · **Damage** — · **Pierce** — · **Cooldown** 0.05s · **Camo** ✗
+%% col-break:22 %%
+![[BTD6 Banana Farm.png|180]]
+%% col-end %%
 
 ## Stats by tier
 
@@ -236,14 +241,14 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > E $6,120 · H $7,775 · I $8,640 · XP 20,000 · total $13,200
 >
 > **Changes**
-> - Bank: capacity +3000 (7000→10000)
+> - Bank: capacity +3000 (7000→10,000)
 > - new Ability (IMF loan): cooldown 85s
 > - new ImfLoan: amount 9000 · income Recovery Rate 0.5 · lasts 1s
 > - new ImfLoanCollection: collection Rate 0.5 · amount 9000
 >
 > > [!abstract]- Full stats 0-4-0
 > > - **Tower** range 40
-> > - **Bank** capacity 10000 · interest 0.15 · lasts 1s · collect Animation 1
+> > - **Bank** capacity 10,000 · interest 0.15 · lasts 1s · collect Animation 1
 > > - **Ability (IMF loan)** cooldown 85s
 > >   - **ImfLoan** amount 9000 · income Recovery Rate 0.5 · lasts 1s
 > >     - **ImfLoanCollection** collection Rate 0.5 · amount 9000
@@ -269,7 +274,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 >
 > > [!abstract]- Full stats 0-5-0
 > > - **Tower** range 40
-> > - **Bank** capacity 10000 · interest 0.15 · lasts 1s · collect Animation 1
+> > - **Bank** capacity 10,000 · interest 0.15 · lasts 1s · collect Animation 1
 > > - **Ability (Monkey-Nomics)** cooldown 60s
 > >   - **ImfLoan** amount 9000 · lasts 1s
 > >     - **ImfLoanCollection** amount 9000

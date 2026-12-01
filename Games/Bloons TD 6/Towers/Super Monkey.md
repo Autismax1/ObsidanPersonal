@@ -38,10 +38,15 @@ paragon: ""
 
 [[Bloons TD 6]] › [[Towers]] · **Magic** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Throws hundreds of darts at hypersonic speed with a huge attack range.*
 > **Cost** **$2,500** · E $2,125 · H $2,700 · I $3,000 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 50 · **Damage** 1 · **Pierce** 1 · **Cooldown** 0.045s · **Camo** ✗ · **Can't damage** Lead, Frozen ([[Damage and Immunities|types]])
+%% col-break:22 %%
+![[BTD6 Super Monkey.png|180]]
+%% col-end %%
 
 ## Stats by tier
 
@@ -582,7 +587,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - MonkeyTemple: tower Group Count +1 (3→4)
 > - MonkeyTemple: upgrade Animation +1 (2→3)
 > - MonkeyTemple: weapon Delay +1 (4→5)
-> - MonkeyTemple: temple Id TrueTemple
+> - MonkeyTemple: temple Id Temple → TrueTemple
 > - MonkeyTemple: transformation Animation 2
 > - MonkeyTemple: transformation Weapon Delay 5
 > - new AddAttackTowerMutator: lasts -1s
@@ -1174,7 +1179,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - can't damage Purple
 > - new Ability (Tech Terror): cooldown 45s
 > - new Attack (TechTerror): camo ✗ · attack Through Walls yes
-> - new Weapon: cooldown 99999s
+> - new Weapon: cooldown 99,999s
 > - new Projectile: pierce 2000
 > - new Damage: damage 2600
 > - new Lifetime: lasts 0.05s
@@ -1199,7 +1204,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **CritMultiplier** damage 10 · lower 15 · upper 20
 > > - **Ability (Tech Terror)** cooldown 45s
 > >     - **Attack (TechTerror)** camo ✗ · attack Through Walls yes
-> >       - **Weapon** cooldown 99999s
+> >       - **Weapon** cooldown 99,999s
 > >         - **Projectile** pierce 2000
 > >           - **Damage** damage 2600
 > >           - **Lifetime** lasts 0.05s
@@ -1220,12 +1225,12 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - CritMultiplier: upper −3 (20→17)
 > - new Ability (The Anti-Bloon): cooldown 30s
 > - new Attack (TechTerror): camo ✗ · attack Through Walls yes
-> - new Weapon: cooldown 99999s
+> - new Weapon: cooldown 99,999s
 > - new Projectile: pierce 2000
-> - new Damage: damage 10400
+> - new Damage: damage 10,400
 > - new Lifetime: lasts 0.05s
 > - new DistributeToChildrenBloonModifier: bloon Tag Moabs · bloon Tags Moabs
-> - new CritMultiplier: damage 15600 · lower 3 · upper 3
+> - new CritMultiplier: damage 15,600 · lower 3 · upper 3
 > - loses Ability (Tech Terror)
 > - loses Attack (TechTerror)
 > - loses Weapon
@@ -1253,12 +1258,12 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **CritMultiplier** damage 50 · lower 13 · upper 17
 > > - **Ability (The Anti-Bloon)** cooldown 30s
 > >     - **Attack (TechTerror)** camo ✗ · attack Through Walls yes
-> >       - **Weapon** cooldown 99999s
+> >       - **Weapon** cooldown 99,999s
 > >         - **Projectile** pierce 2000
-> >           - **Damage** damage 10400
+> >           - **Damage** damage 10,400
 > >           - **Lifetime** lasts 0.05s
 > >           - **DistributeToChildrenBloonModifier** bloon Tag Moabs · bloon Tags Moabs
-> >         - **CritMultiplier** damage 15600 · lower 3 · upper 3
+> >         - **CritMultiplier** damage 15,600 · lower 3 · upper 3
 
 %% col-break:33,b:blue-soft,sb:1,bc:blue %%
 **Path 3**
@@ -1422,7 +1427,7 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 | **2** Epic Range | pierce +1 (4→5)<br>can't damage Lead, Purple | cooldown -33% (0.045→0.03s)<br>pierce +1 (4→5)<br>can't damage Purple | new Knockback: moab Multiplier 0.3 · lasts 0.5s | range +3 (72→75)<br>new OverrideCamoDetection: detect Camo yes<br>camo ✓<br>new Knockback: moab Multiplier 0.3 · lasts 0.5s<br>Bonus damage (Camo): +1 damage vs Camo |
 | **3** Robo Monkey | pierce +1 (5→6)<br>can't damage Lead, Purple | cooldown -33% (0.045→0.03s)<br>pierce +1 (5→6)<br>can't damage Purple | new Knockback: moab Multiplier 0.3 · lasts 0.5s | range +3 (72→75)<br>new OverrideCamoDetection: detect Camo yes<br>camo ✓<br>new Knockback: moab Multiplier 0.3 · lasts 0.5s<br>Bonus damage (Camo): +1 damage vs Camo<br>Attack (OffHandAttack): camo ✓ |
 | **4** Tech Terror | pierce +1 (7→8) | cooldown -33% (0.045→0.03s)<br>pierce +1 (7→8) | new Knockback: moab Multiplier 0.3 · lasts 0.5s<br>new Knockback: moab Multiplier 25 · lasts 0.2s | range +3 (72→75)<br>new OverrideCamoDetection: detect Camo yes<br>camo ✓<br>new Knockback: moab Multiplier 0.3 · lasts 0.5s<br>Bonus damage (Camo): +1 damage vs Camo<br>*… +3 more, see below* |
-| **5** The Anti-Bloon | pierce +1 (12→13) | cooldown -33% (0.045→0.03s)<br>pierce +1 (12→13)<br>new Ability: cooldown 30s<br>new Attack (TechTerror): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 99999s<br>*… +13 more, see below* | new Knockback: moab Multiplier 0.3 · lasts 0.5s<br>new Knockback: moab Multiplier 25 · lasts 0.2s | range +3 (82→85)<br>new OverrideCamoDetection: detect Camo yes<br>camo ✓<br>new Knockback: moab Multiplier 0.3 · lasts 0.5s<br>Bonus damage (Camo): +1 damage vs Camo<br>*… +18 more, see below* |
+| **5** The Anti-Bloon | pierce +1 (12→13) | cooldown -33% (0.045→0.03s)<br>pierce +1 (12→13)<br>new Ability: cooldown 30s<br>new Attack (TechTerror): camo ✗ · attack Through Walls yes<br>new Weapon: cooldown 99,999s<br>*… +13 more, see below* | new Knockback: moab Multiplier 0.3 · lasts 0.5s<br>new Knockback: moab Multiplier 25 · lasts 0.2s | range +3 (82→85)<br>new OverrideCamoDetection: detect Camo yes<br>camo ✓<br>new Knockback: moab Multiplier 0.3 · lasts 0.5s<br>Bonus damage (Camo): +1 damage vs Camo<br>*… +18 more, see below* |
 
 > [!abstract]- All changes of the long crosspaths · path 2
 > **0-4-2** vs 0-4-0
@@ -1440,12 +1445,12 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - pierce +1 (12→13)
 > - new Ability: cooldown 30s
 > - new Attack (TechTerror): camo ✗ · attack Through Walls yes
-> - new Weapon: cooldown 99999s
+> - new Weapon: cooldown 99,999s
 > - new Projectile: pierce 2000
-> - new Damage: damage 10400
+> - new Damage: damage 10,400
 > - new Lifetime: lasts 0.05s
 > - new DistributeToChildrenBloonModifier: bloon Tag Moabs · bloon Tags Moabs
-> - new CritMultiplier: damage 15600 · lower 3 · upper 3
+> - new CritMultiplier: damage 15,600 · lower 3 · upper 3
 > - loses Ability (The Anti-Bloon)
 > - loses Attack (TechTerror)
 > - loses Weapon
@@ -1464,13 +1469,13 @@ What a crosspath adds compared with the same tier without it. The x-2 column inc
 > - Attack (OffHandAttack): camo ✓
 > - new Ability: cooldown 30s
 > - new Attack (TechTerror): camo ✓ · attack Through Walls yes
-> - new Weapon: cooldown 99999s
+> - new Weapon: cooldown 99,999s
 > - new Projectile: pierce 2000
-> - new Damage: damage 10400
+> - new Damage: damage 10,400
 > - new Lifetime: lasts 0.05s
 > - new DistributeToChildrenBloonModifier: bloon Tag Moabs · bloon Tags Moabs
 > - new Knockback: moab Multiplier 25 · lasts 0.2s
-> - new CritMultiplier: damage 15600 · lower 3 · upper 3
+> - new CritMultiplier: damage 15,600 · lower 3 · upper 3
 > - loses Ability (The Anti-Bloon)
 > - loses Attack (TechTerror)
 > - loses Weapon

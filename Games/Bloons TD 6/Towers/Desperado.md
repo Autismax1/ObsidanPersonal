@@ -38,10 +38,15 @@ paragon: ""
 
 [[Bloons TD 6]] › [[Towers]] · **Primary** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *No Monkey claims to know the Desperado well, and no rumor matches the accuracy of the iron on that swaggering hip. Attacks in 2 shot bursts.*
 > **Cost** **$300** · E $255 · H $325 · I $360 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 60 · **Damage** 1 · **Pierce** 1 · **Cooldown** 1.2s · **Camo** ✗ · **Can't damage** Lead, Frozen ([[Damage and Immunities|types]])
+%% col-break:22 %%
+![[BTD6 Desperado.png|180]]
+%% col-end %%
 
 ## Stats by tier
 

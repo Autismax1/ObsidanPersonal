@@ -38,10 +38,15 @@ paragon: "Apex Plasma Master"
 
 [[Bloons TD 6]] › [[Towers]] · **Primary** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Throws a single dart at nearby Bloons. Short range and low pierce but cheap.*
 > **Cost** **$200** · E $170 · H $215 · I $240 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 32 · **Damage** 1 · **Pierce** 2 · **Cooldown** 0.95s · **Camo** ✗ · **Can't damage** Lead, Frozen ([[Damage and Immunities|types]])
+%% col-break:22 %%
+![[BTD6 Dart Monkey.png|180]]
+%% col-end %%
 
 ## Stats by tier
 

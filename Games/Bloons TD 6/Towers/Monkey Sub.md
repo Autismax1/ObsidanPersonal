@@ -38,10 +38,15 @@ paragon: "Nautic Siege Core"
 
 [[Bloons TD 6]] › [[Towers]] · **Military** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Shoots homing torp-e-darts at nearby Bloons. Must be placed in water.*
 > **Cost** **$325** · E $275 · H $350 · I $390 ([[Costs and XP|difficulty prices]])
 > **Placed on** water · **Range** 42 · **Damage** 1 · **Pierce** 2 · **Cooldown** 0.75s · **Camo** ✓ · **Can't damage** Lead, Frozen ([[Damage and Immunities|types]])
+%% col-break:22 %%
+![[BTD6 Monkey Sub.png|180]]
+%% col-end %%
 
 ## Stats by tier
 
@@ -415,12 +420,12 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > **Changes**
 > - new Ability (First Strike Capability): cooldown 60s
 > - new Attack: camo ✓ · range 2000 · attack Through Walls yes
-> - new Weapon: cooldown 99999s
+> - new Weapon: cooldown 99,999s
 > - new Projectile: max pierce 1 · pierce 1 · ignore Non Targetable yes
 > - new Lifetime: lasts 0.6s
 > - new Projectile (SingleTarget): max pierce 1 · pierce 1 · ignore Non Targetable yes
 > - new Lifetime: lasts 0.1s
-> - new Damage: damage 10000 · override Distribute Blocker yes
+> - new Damage: damage 10,000 · override Distribute Blocker yes
 > - new Projectile (Explosion): pierce 80 · ignore Non Targetable yes
 > - new Damage: damage 350 · override Distribute Blocker yes
 >
@@ -447,12 +452,12 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
 > > - **Ability (First Strike Capability)** cooldown 60s
 > >     - **Attack** camo ✓ · range 2000 · attack Through Walls yes
-> >       - **Weapon** cooldown 99999s
+> >       - **Weapon** cooldown 99,999s
 > >         - **Projectile** max pierce 1 · pierce 1 · ignore Non Targetable yes
 > >           - **Lifetime** lasts 0.6s
 > >             - **Projectile (SingleTarget)** max pierce 1 · pierce 1 · ignore Non Targetable yes
 > >               - **Lifetime** lasts 0.1s
-> >               - **Damage** damage 10000 · override Distribute Blocker yes
+> >               - **Damage** damage 10,000 · override Distribute Blocker yes
 > >             - **Projectile (Explosion)** pierce 80 · ignore Non Targetable yes
 > >               - **Lifetime** lasts 0.1s
 > >               - **Damage** damage 350 · override Distribute Blocker yes
@@ -476,7 +481,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - Bonus damage (Moabs): +15 damage vs Moabs (was +3)
 > - DamageModifierForBloonType: damage Additive +17 (3→20)
 > - Ability (First Strike Capability): cooldown -25% (60→45s)
-> - damage +10000 (10000→20000)
+> - damage +10,000 (10,000→20,000)
 > - damage +650 (350→1000)
 >
 > > [!abstract]- Full stats 0-5-0
@@ -513,12 +518,12 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >     - **FilterInvisibleSubIntel** filter Invisible Sub Intel Model 0 yes · filter Invisible Sub Intel Model 1 yes
 > > - **Ability (First Strike Capability)** cooldown 45s
 > >     - **Attack** camo ✓ · range 2000 · attack Through Walls yes
-> >       - **Weapon** cooldown 99999s
+> >       - **Weapon** cooldown 99,999s
 > >         - **Projectile** max pierce 1 · pierce 1 · ignore Non Targetable yes
 > >           - **Lifetime** lasts 0.6s
 > >             - **Projectile (SingleTarget)** max pierce 1 · pierce 1 · ignore Non Targetable yes
 > >               - **Lifetime** lasts 0.1s
-> >               - **Damage** damage 20000 · override Distribute Blocker yes
+> >               - **Damage** damage 20,000 · override Distribute Blocker yes
 > >             - **Projectile (Explosion)** pierce 80 · ignore Non Targetable yes
 > >               - **Lifetime** lasts 0.1s
 > >               - **Damage** damage 1000 · override Distribute Blocker yes
@@ -1084,7 +1089,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >             - **Damage** damage 350
 >             - **Lifetime** rounds 1 · lasts 0.1s
 >         - **Bonus damage (Ceramic)** +1000 damage vs Ceramic
->         - **Bonus damage (Boss)** +20000 damage vs Boss
+>         - **Bonus damage (Boss)** +20,000 damage vs Boss
 > - **Attack** camo ✓
 >   - **Weapon** cooldown 0.15s
 >     - **Emission** projectile Count 1 · rotate Projectile With Tower yes · spread Projectiles Across Markers yes
@@ -1132,7 +1137,7 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >             - **Projectile (Aftershock)** pierce 120 · ignore Non Targetable yes
 >               - **Lifetime** rounds 1 · lasts 0.05s
 >               - **Slow** layers ∞ · lasts 15s
->               - **Damage** damage 15000
+>               - **Damage** damage 15,000
 >               - **CreateProjectilesOnTrackOnExpire** count 5 · range 60
 >                 - **Projectile (Fallout)** pierce 60 · ignore Non Targetable yes
 >                   - **Lifetime** rounds ∞ · use Round Time yes · lasts 36s
@@ -1140,4 +1145,4 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >                   - **Bonus damage (Moabs)** +90 damage vs Moabs
 >                   - **RefreshPierce** every 0.1
 >                   - **ClearHitBloons** every 0.1
->           - **Damage** damage 60000
+>           - **Damage** damage 60,000

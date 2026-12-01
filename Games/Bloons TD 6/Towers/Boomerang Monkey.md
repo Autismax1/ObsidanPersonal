@@ -38,10 +38,15 @@ paragon: "Glaive Dominus"
 
 [[Bloons TD 6]] › [[Towers]] · **Primary** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Hurls a boomerang that follows a curved path. Good range and pierce.*
 > **Cost** **$315** · E $270 · H $340 · I $375 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 43 · **Damage** 1 · **Pierce** 4 · **Cooldown** 1.2s · **Camo** ✗ · **Can't damage** Lead, Frozen ([[Damage and Immunities|types]])
+%% col-break:22 %%
+![[BTD6 Boomerang Monkey.png|180]]
+%% col-end %%
 
 ## Stats by tier
 

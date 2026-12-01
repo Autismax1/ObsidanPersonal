@@ -39,7 +39,9 @@
     "Crossbow Master"
    ],
    "paragon": "Apex Plasma Master",
-   "file": "Dart Monkey"
+   "file": "Dart Monkey",
+   "id": "DartMonkey",
+   "image": "BTD6 Dart Monkey.png"
   },
   {
    "tags": [
@@ -80,7 +82,9 @@
     "MOAB Domination"
    ],
    "paragon": "Glaive Dominus",
-   "file": "Boomerang Monkey"
+   "file": "Boomerang Monkey",
+   "id": "BoomerangMonkey",
+   "image": "BTD6 Boomerang Monkey.png"
   },
   {
    "tags": [
@@ -120,7 +124,9 @@
     "Bomb Blitz"
    ],
    "paragon": "Ballistic Obliteration Missile Bunker",
-   "file": "Bomb Shooter"
+   "file": "Bomb Shooter",
+   "id": "BombShooter",
+   "image": "BTD6 Bomb Shooter.png"
   },
   {
    "tags": [
@@ -161,7 +167,9 @@
     "The Tack Zone"
    ],
    "paragon": "Crucible of Steel and Flame",
-   "file": "Tack Shooter"
+   "file": "Tack Shooter",
+   "id": "TackShooter",
+   "image": "BTD6 Tack Shooter.png"
   },
   {
    "tags": [
@@ -201,7 +209,9 @@
     "Icicle Impale"
    ],
    "paragon": "Herald of Everfrost",
-   "file": "Ice Monkey"
+   "file": "Ice Monkey",
+   "id": "IceMonkey",
+   "image": "BTD6 Ice Monkey.png"
   },
   {
    "tags": [
@@ -237,7 +247,9 @@
     "Super Glue"
    ],
    "paragon": "",
-   "file": "Glue Gunner"
+   "file": "Glue Gunner",
+   "id": "GlueGunner",
+   "image": "BTD6 Glue Gunner.png"
   },
   {
    "tags": [
@@ -278,7 +290,9 @@
     "The Desert Phantom"
    ],
    "paragon": "",
-   "file": "Desperado"
+   "file": "Desperado",
+   "id": "Desperado",
+   "image": "BTD6 Desperado.png"
   },
   {
    "tags": [
@@ -319,7 +333,9 @@
     "Elite Defender"
    ],
    "paragon": "S.P.I.D.E.R. Monkey",
-   "file": "Sniper Monkey"
+   "file": "Sniper Monkey",
+   "id": "SniperMonkey",
+   "image": "BTD6 Sniper Monkey.png"
   },
   {
    "tags": [
@@ -360,7 +376,9 @@
     "Sub Commander"
    ],
    "paragon": "Nautic Siege Core",
-   "file": "Monkey Sub"
+   "file": "Monkey Sub",
+   "id": "MonkeySub",
+   "image": "BTD6 Monkey Sub.png"
   },
   {
    "tags": [
@@ -401,7 +419,9 @@
     "Trade Empire"
    ],
    "paragon": "Navarch of the Seas",
-   "file": "Monkey Buccaneer"
+   "file": "Monkey Buccaneer",
+   "id": "MonkeyBuccaneer",
+   "image": "BTD6 Monkey Buccaneer.png"
   },
   {
    "tags": [
@@ -442,7 +462,9 @@
     "Flying Fortress"
    ],
    "paragon": "Goliath Doomship",
-   "file": "Monkey Ace"
+   "file": "Monkey Ace",
+   "id": "MonkeyAce",
+   "image": "BTD6 Monkey Ace.png"
   },
   {
    "tags": [
@@ -483,7 +505,9 @@
     "Comanche Commander"
    ],
    "paragon": "",
-   "file": "Heli Pilot"
+   "file": "Heli Pilot",
+   "id": "HeliPilot",
+   "image": "BTD6 Heli Pilot.png"
   },
   {
    "tags": [
@@ -523,7 +547,9 @@
     "Blooncineration"
    ],
    "paragon": "",
-   "file": "Mortar Monkey"
+   "file": "Mortar Monkey",
+   "id": "MortarMonkey",
+   "image": "BTD6 Mortar Monkey.png"
   },
   {
    "tags": [
@@ -564,7 +590,9 @@
     "Bloon Exclusion Zone"
    ],
    "paragon": "",
-   "file": "Dartling Gunner"
+   "file": "Dartling Gunner",
+   "id": "DartlingGunner",
+   "image": "BTD6 Dartling Gunner.png"
   },
   {
    "tags": [
@@ -605,7 +633,9 @@
     "Prince of Darkness"
    ],
    "paragon": "Magus Perfectus",
-   "file": "Wizard Monkey"
+   "file": "Wizard Monkey",
+   "id": "WizardMonkey",
+   "image": "BTD6 Wizard Monkey.png"
   },
   {
    "tags": [
@@ -646,7 +676,9 @@
     "Legend of the Night"
    ],
    "paragon": "",
-   "file": "Super Monkey"
+   "file": "Super Monkey",
+   "id": "SuperMonkey",
+   "image": "BTD6 Super Monkey.png"
   },
   {
    "tags": [
@@ -687,7 +719,9 @@
     "Master Bomber"
    ],
    "paragon": "Ascended Shadow",
-   "file": "Ninja Monkey"
+   "file": "Ninja Monkey",
+   "id": "NinjaMonkey",
+   "image": "BTD6 Ninja Monkey.png"
   },
   {
    "tags": [
@@ -725,7 +759,9 @@
     "Bloon Master Alchemist"
    ],
    "paragon": "",
-   "file": "Alchemist"
+   "file": "Alchemist",
+   "id": "Alchemist",
+   "image": "BTD6 Alchemist.png"
   },
   {
    "tags": [
@@ -766,7 +802,9 @@
     "Avatar of Wrath"
    ],
    "paragon": "Root of all Nature",
-   "file": "Druid (BTD6)"
+   "file": "Druid (BTD6)",
+   "id": "Druid",
+   "image": "BTD6 Druid (BTD6).png"
   },
   {
    "tags": [
@@ -806,7 +844,9 @@
     "The Final Harmonic"
    ],
    "paragon": "",
-   "file": "Mermonkey"
+   "file": "Mermonkey",
+   "id": "Mermonkey",
+   "image": "BTD6 Mermonkey.png"
   },
   {
    "tags": [
@@ -847,7 +887,9 @@
     "Winter's Mercy"
    ],
    "paragon": "",
-   "file": "Skywarden"
+   "file": "Skywarden",
+   "id": "Skywarden",
+   "image": "BTD6 Skywarden.png"
   },
   {
    "tags": [
@@ -883,7 +925,9 @@
     "Monkey Wall Street"
    ],
    "paragon": "",
-   "file": "Banana Farm"
+   "file": "Banana Farm",
+   "id": "BananaFarm",
+   "image": "BTD6 Banana Farm.png"
   },
   {
    "tags": [
@@ -924,7 +968,9 @@
     "Perma-Spike"
    ],
    "paragon": "Mega Massive Munitions Factory",
-   "file": "Spike Factory"
+   "file": "Spike Factory",
+   "id": "SpikeFactory",
+   "image": "BTD6 Spike Factory.png"
   },
   {
    "tags": [
@@ -959,7 +1005,9 @@
     "Monkeyopolis"
    ],
    "paragon": "",
-   "file": "Monkey Village"
+   "file": "Monkey Village",
+   "id": "MonkeyVillage",
+   "image": "BTD6 Monkey Village.png"
   },
   {
    "tags": [
@@ -1000,7 +1048,9 @@
     "XXXL Trap"
    ],
    "paragon": "Master Builder",
-   "file": "Engineer Monkey"
+   "file": "Engineer Monkey",
+   "id": "EngineerMonkey",
+   "image": "BTD6 Engineer Monkey.png"
   },
   {
    "tags": [
@@ -1041,7 +1091,9 @@
     "Pou\u0101kai"
    ],
    "paragon": "",
-   "file": "Beast Handler"
+   "file": "Beast Handler",
+   "id": "BeastHandler",
+   "image": "BTD6 Beast Handler.png"
   }
  ],
  "heroes": [
@@ -1059,6 +1111,8 @@
    "camo": false,
    "role": "Archer",
    "file": "Quincy",
+   "id": "Quincy",
+   "image": "BTD6 Quincy.png",
    "xp_lv2": 180,
    "xp_lv10": 43280,
    "xp_lv20": 213560
@@ -1077,6 +1131,8 @@
    "camo": false,
    "role": "Pyromaniac",
    "file": "Gwendolin",
+   "id": "Gwendolin",
+   "image": "BTD6 Gwendolin.png",
    "xp_lv2": 180,
    "xp_lv10": 43280,
    "xp_lv20": 213560
@@ -1095,6 +1151,8 @@
    "camo": false,
    "role": "Artillery Commander",
    "file": "Striker Jones",
+   "id": "StrikerJones",
+   "image": "BTD6 Striker Jones.png",
    "xp_lv2": 180,
    "xp_lv10": 43280,
    "xp_lv20": 213560
@@ -1113,6 +1171,8 @@
    "camo": false,
    "role": "Forest Guardian",
    "file": "Obyn Greenfoot",
+   "id": "ObynGreenfoot",
+   "image": "BTD6 Obyn Greenfoot.png",
    "xp_lv2": 180,
    "xp_lv10": 43280,
    "xp_lv20": 213560
@@ -1131,6 +1191,8 @@
    "camo": false,
    "role": "Tank",
    "file": "Captain Churchill",
+   "id": "CaptainChurchill",
+   "image": "BTD6 Captain Churchill.png",
    "xp_lv2": 308,
    "xp_lv10": 74010,
    "xp_lv20": 365190
@@ -1146,6 +1208,8 @@
    "camo": false,
    "role": "Code Monkey",
    "file": "Benjamin",
+   "id": "Benjamin",
+   "image": "BTD6 Benjamin.png",
    "xp_lv2": 270,
    "xp_lv10": 64920,
    "xp_lv20": 320340
@@ -1164,6 +1228,8 @@
    "camo": true,
    "role": "Voodoo Monkey",
    "file": "Ezili",
+   "id": "Ezili",
+   "image": "BTD6 Ezili.png",
    "xp_lv2": 257,
    "xp_lv10": 61677,
    "xp_lv20": 304329
@@ -1182,6 +1248,8 @@
    "camo": false,
    "role": "Giant Monkey",
    "file": "Pat Fusty",
+   "id": "PatFusty",
+   "image": "BTD6 Pat Fusty.png",
    "xp_lv2": 257,
    "xp_lv10": 61677,
    "xp_lv20": 304329
@@ -1200,6 +1268,8 @@
    "camo": false,
    "role": "High Priestess",
    "file": "Adora",
+   "id": "Adora",
+   "image": "BTD6 Adora.png",
    "xp_lv2": 308,
    "xp_lv10": 74010,
    "xp_lv20": 365190
@@ -1218,6 +1288,8 @@
    "camo": false,
    "role": "Naval Commander",
    "file": "Admiral Brickell",
+   "id": "AdmiralBrickell",
+   "image": "BTD6 Admiral Brickell.png",
    "xp_lv2": 257,
    "xp_lv10": 61677,
    "xp_lv20": 304329
@@ -1233,6 +1305,8 @@
    "camo": false,
    "role": "Drone Operator",
    "file": "Etienne",
+   "id": "Etienne",
+   "image": "BTD6 Etienne.png",
    "xp_lv2": 180,
    "xp_lv10": 43280,
    "xp_lv20": 213560
@@ -1251,6 +1325,8 @@
    "camo": true,
    "role": "Swordmaster",
    "file": "Sauda",
+   "id": "Sauda",
+   "image": "BTD6 Sauda.png",
    "xp_lv2": 257,
    "xp_lv10": 61677,
    "xp_lv20": 304329
@@ -1268,6 +1344,8 @@
    "camo": true,
    "role": "Psionic Monkey",
    "file": "Psi",
+   "id": "Psi",
+   "image": "BTD6 Psi.png",
    "xp_lv2": 270,
    "xp_lv10": 64920,
    "xp_lv20": 320340
@@ -1286,6 +1364,8 @@
    "camo": false,
    "role": "Mystic Shopkeeper",
    "file": "Geraldo",
+   "id": "Geraldo",
+   "image": "BTD6 Geraldo.png",
    "xp_lv2": 180,
    "xp_lv10": 43280,
    "xp_lv20": 213560
@@ -1301,6 +1381,8 @@
    "camo": false,
    "role": "Spirit Walker",
    "file": "Corvus",
+   "id": "Corvus",
+   "image": "BTD6 Corvus.png",
    "xp_lv2": 257,
    "xp_lv10": 61677,
    "xp_lv20": 304329
@@ -1319,6 +1401,8 @@
    "camo": false,
    "role": "Tinkerer",
    "file": "Rosalia",
+   "id": "Rosalia",
+   "image": "BTD6 Rosalia.png",
    "xp_lv2": 257,
    "xp_lv10": 61677,
    "xp_lv20": 304329
@@ -1336,6 +1420,8 @@
    "camo": true,
    "role": "Ice Shaper",
    "file": "Silas",
+   "id": "Silas",
+   "image": "BTD6 Silas.png",
    "xp_lv2": 270,
    "xp_lv10": 64920,
    "xp_lv20": 320340
@@ -1354,6 +1440,8 @@
    "camo": false,
    "role": "Courtly Monkey",
    "file": "Dan D'Monke",
+   "id": "DanDMonke",
+   "image": "BTD6 Dan D'Monke.png",
    "xp_lv2": 257,
    "xp_lv10": 61677,
    "xp_lv20": 304329
@@ -1373,7 +1461,9 @@
    "children": [],
    "leak_lives": 1,
    "file": "Red Bloon",
-   "kind": "Bloon"
+   "kind": "Bloon",
+   "id": "Red",
+   "image": "BTD6 Red Bloon.png"
   },
   {
    "tags": [
@@ -1390,7 +1480,9 @@
    ],
    "leak_lives": 2,
    "file": "Blue Bloon",
-   "kind": "Bloon"
+   "kind": "Bloon",
+   "id": "Blue",
+   "image": "BTD6 Blue Bloon.png"
   },
   {
    "tags": [
@@ -1407,7 +1499,9 @@
    ],
    "leak_lives": 3,
    "file": "Green Bloon",
-   "kind": "Bloon"
+   "kind": "Bloon",
+   "id": "Green",
+   "image": "BTD6 Green Bloon.png"
   },
   {
    "tags": [
@@ -1424,7 +1518,9 @@
    ],
    "leak_lives": 4,
    "file": "Yellow Bloon",
-   "kind": "Bloon"
+   "kind": "Bloon",
+   "id": "Yellow",
+   "image": "BTD6 Yellow Bloon.png"
   },
   {
    "tags": [
@@ -1441,7 +1537,9 @@
    ],
    "leak_lives": 5,
    "file": "Pink Bloon",
-   "kind": "Bloon"
+   "kind": "Bloon",
+   "id": "Pink",
+   "image": "BTD6 Pink Bloon.png"
   },
   {
    "tags": [
@@ -1461,7 +1559,9 @@
    ],
    "leak_lives": 11,
    "file": "Black Bloon",
-   "kind": "Bloon"
+   "kind": "Bloon",
+   "id": "Black",
+   "image": "BTD6 Black Bloon.png"
   },
   {
    "tags": [
@@ -1481,7 +1581,9 @@
    ],
    "leak_lives": 11,
    "file": "White Bloon",
-   "kind": "Bloon"
+   "kind": "Bloon",
+   "id": "White",
+   "image": "BTD6 White Bloon.png"
   },
   {
    "tags": [
@@ -1501,7 +1603,9 @@
    ],
    "leak_lives": 11,
    "file": "Purple Bloon",
-   "kind": "Bloon"
+   "kind": "Bloon",
+   "id": "Purple",
+   "image": "BTD6 Purple Bloon.png"
   },
   {
    "tags": [
@@ -1521,7 +1625,9 @@
    ],
    "leak_lives": 23,
    "file": "Lead Bloon",
-   "kind": "Bloon"
+   "kind": "Bloon",
+   "id": "Lead",
+   "image": "BTD6 Lead Bloon.png"
   },
   {
    "tags": [
@@ -1542,7 +1648,9 @@
    ],
    "leak_lives": 23,
    "file": "Zebra Bloon",
-   "kind": "Bloon"
+   "kind": "Bloon",
+   "id": "Zebra",
+   "image": "BTD6 Zebra Bloon.png"
   },
   {
    "tags": [
@@ -1560,7 +1668,9 @@
    ],
    "leak_lives": 47,
    "file": "Rainbow Bloon",
-   "kind": "Bloon"
+   "kind": "Bloon",
+   "id": "Rainbow",
+   "image": "BTD6 Rainbow Bloon.png"
   },
   {
    "tags": [
@@ -1578,7 +1688,9 @@
    ],
    "leak_lives": 104,
    "file": "Ceramic Bloon",
-   "kind": "Bloon"
+   "kind": "Bloon",
+   "id": "Ceramic",
+   "image": "BTD6 Ceramic Bloon.png"
   },
   {
    "tags": [
@@ -1598,7 +1710,9 @@
    ],
    "leak_lives": 616,
    "file": "MOAB",
-   "kind": "MOAB"
+   "kind": "MOAB",
+   "id": "Moab",
+   "image": "BTD6 MOAB.png"
   },
   {
    "tags": [
@@ -1618,7 +1732,9 @@
    ],
    "leak_lives": 3164,
    "file": "BFB",
-   "kind": "MOAB"
+   "kind": "MOAB",
+   "id": "Bfb",
+   "image": "BTD6 BFB.png"
   },
   {
    "tags": [
@@ -1638,7 +1754,9 @@
    ],
    "leak_lives": 16656,
    "file": "ZOMG",
-   "kind": "MOAB"
+   "kind": "MOAB",
+   "id": "Zomg",
+   "image": "BTD6 ZOMG.png"
   },
   {
    "tags": [
@@ -1661,7 +1779,9 @@
    ],
    "leak_lives": 816,
    "file": "DDT",
-   "kind": "MOAB"
+   "kind": "MOAB",
+   "id": "Ddt",
+   "image": "BTD6 DDT.png"
   },
   {
    "tags": [
@@ -1682,7 +1802,9 @@
    ],
    "leak_lives": 55760,
    "file": "BAD",
-   "kind": "MOAB"
+   "kind": "MOAB",
+   "id": "Bad",
+   "image": "BTD6 BAD.png"
   },
   {
    "tags": [
@@ -1697,7 +1819,9 @@
    "children": [],
    "leak_lives": 0,
    "file": "Golden Bloon",
-   "kind": "Bloon"
+   "kind": "Bloon",
+   "id": "Golden",
+   "image": "BTD6 Golden Bloon.png"
   }
  ],
  "bosses": [
@@ -1711,7 +1835,9 @@
    "elite_health_t1": 50000,
    "elite_health_t5": 40000000,
    "speed": 1.25,
-   "file": "Bloonarius"
+   "file": "Bloonarius",
+   "id": "Bloonarius",
+   "image": "BTD6 Bloonarius.png"
   },
   {
    "tags": [
@@ -1723,7 +1849,9 @@
    "elite_health_t1": 30000,
    "elite_health_t5": 24000000,
    "speed": 2.0,
-   "file": "Lych"
+   "file": "Lych",
+   "id": "Lych",
+   "image": "BTD6 Lych.png"
   },
   {
    "tags": [
@@ -1735,7 +1863,9 @@
    "elite_health_t1": 41800,
    "elite_health_t5": 33500000,
    "speed": 3.5999999046325684,
-   "file": "Vortex"
+   "file": "Vortex",
+   "id": "Vortex",
+   "image": "BTD6 Vortex.png"
   },
   {
    "tags": [
@@ -1747,7 +1877,9 @@
    "elite_health_t1": 15000,
    "elite_health_t5": 12500000,
    "speed": 1.25,
-   "file": "Dreadbloon"
+   "file": "Dreadbloon",
+   "id": "Dreadbloon",
+   "image": "BTD6 Dreadbloon.png"
   },
   {
    "tags": [
@@ -1759,7 +1891,9 @@
    "elite_health_t1": 19000,
    "elite_health_t5": 15500000,
    "speed": 0.800000011920929,
-   "file": "Phayze"
+   "file": "Phayze",
+   "id": "Phayze",
+   "image": "BTD6 Phayze.png"
   },
   {
    "tags": [
@@ -1771,7 +1905,9 @@
    "elite_health_t1": 43000,
    "elite_health_t5": 35000000,
    "speed": 1.0,
-   "file": "Blastapopoulos"
+   "file": "Blastapopoulos",
+   "id": "Blastapopoulos",
+   "image": "BTD6 Blastapopoulos.png"
   },
   {
    "tags": [
@@ -1783,7 +1919,9 @@
    "elite_health_t1": 95000,
    "elite_health_t5": 65000000,
    "speed": 2.0,
-   "file": "Diamondback"
+   "file": "Diamondback",
+   "id": "Diamondback",
+   "image": "BTD6 Diamondback.png"
   }
  ],
  "skipped": [

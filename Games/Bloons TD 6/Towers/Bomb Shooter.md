@@ -37,10 +37,15 @@ paragon: "Ballistic Obliteration Missile Bunker"
 
 [[Bloons TD 6]] › [[Towers]] · **Primary** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Launches a powerful bomb at the Bloons. Slow rate of fire but affects a radius around the explosion.*
 > **Cost** **$375** · E $320 · H $405 · I $450 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 40 · **Damage** 1 · **Pierce** 22 · **Cooldown** 1.5s · **Camo** ✗ · **Can't damage** Black ([[Damage and Immunities|types]])
+%% col-break:22 %%
+![[BTD6 Bomb Shooter.png|180]]
+%% col-end %%
 
 ## Stats by tier
 
@@ -246,7 +251,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - Bonus damage (Moabs): +30 damage vs Moabs (was +15)
 > - new Ability (Assassinate MOAB): cooldown 30s
 > - new Attack (Boom): camo ✗ · range 400 · attack Through Walls yes
-> - new Weapon: cooldown 99999s
+> - new Weapon: cooldown 99,999s
 > - new Projectile: max pierce 1 · pierce 1
 > - new FilterWithTag: moab Tag yes · tag Moabs · has Moab Tag yes
 > - new Travel: speed 500 · lasts 1.8s
@@ -271,7 +276,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Bonus damage (Moabs)** +30 damage vs Moabs
 > > - **Ability (Assassinate MOAB)** cooldown 30s
 > >     - **Attack (Boom)** camo ✗ · range 400 · attack Through Walls yes
-> >       - **Weapon** cooldown 99999s
+> >       - **Weapon** cooldown 99,999s
 > >         - **Projectile** max pierce 1 · pierce 1
 > >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >           - **Travel** speed 500 · lasts 1.8s
@@ -294,7 +299,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > - Bonus damage (Moabs): +99 damage vs Moabs (was +30)
 > - new Ability (Moab Eliminator): cooldown 10s
 > - new Attack (Boom): camo ✗ · range 400 · attack Through Walls yes
-> - new Weapon: cooldown 99999s
+> - new Weapon: cooldown 99,999s
 > - new Projectile: max pierce 1 · pierce 1
 > - new FilterWithTag: moab Tag yes · tag Moabs · has Moab Tag yes
 > - new Travel: speed 500 · lasts 1.8s
@@ -332,7 +337,7 @@ Main attack only; open a tier card below for everything. Cost is Medium, total i
 > >           - **Bonus damage (Moabs)** +99 damage vs Moabs
 > > - **Ability (Moab Eliminator)** cooldown 10s
 > >     - **Attack (Boom)** camo ✗ · range 400 · attack Through Walls yes
-> >       - **Weapon** cooldown 99999s
+> >       - **Weapon** cooldown 99,999s
 > >         - **Projectile** max pierce 1 · pierce 1
 > >           - **FilterWithTag** moab Tag yes · tag Moabs · has Moab Tag yes
 > >           - **Travel** speed 500 · lasts 1.8s
@@ -775,16 +780,16 @@ Needs a 5xx, x5x and xx5 of this tower on the map; their worth and pops raise th
 >             - **Emission** spread 360° · count 8
 >         - **Emission** spread 360° · count 8
 > - **Ability (Bomb Blitz)** activate On Pre Leak yes · activate On Lives Lost yes · cooldown 120s
->   - **AbilityDamageAll** damage 20000 · inclusive yes
+>   - **AbilityDamageAll** damage 20,000 · inclusive yes
 >   - **AbilityDamageAll #2** damage ∞
 > - **Ability (Indomitable Surface-to-Air Ballistic Missile)** cooldown 30s
 >     - **Attack** camo ✗ · range ∞ · attack Through Walls yes
->       - **Weapon** cooldown 99999s
+>       - **Weapon** cooldown 99,999s
 >         - **Projectile** pierce ∞
 >           - **Travel** speed 100 · lasts 9s
 >           - **On expire** use Target Position yes
 >             - **Projectile (ExplosionFinal)** pierce 40
->               - **Damage** damage 150000
+>               - **Damage** damage 150,000
 >               - **Lifetime** lasts 0.1s
 >               - **Slow** layers ∞ · lasts 5s
 >           - **Seeking** distance 2000 · track New Targets yes · max Seek Angle 360 · ignore Seek Angle yes · expire On Contact Target yes · turn Rate 360

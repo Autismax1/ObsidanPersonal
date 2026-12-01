@@ -33,10 +33,15 @@ paragon: ""
 
 [[Bloons TD 6]] › [[Towers]] · **Support** · game data v57.4
 
+%% col-start %%
+%% col-break:78 %%
 > [!summary] At a glance
 > *Hub of Monkey industry, has a number of different benefits to aid all of your Monkeys. Increases range of all monkeys in its radius by 10%.*
 > **Cost** **$1,200** · E $1,020 · H $1,295 · I $1,440 ([[Costs and XP|difficulty prices]])
 > **Placed on** land · **Range** 40 · **Damage** — · **Pierce** — · **Cooldown** —s · **Camo** ✗
+%% col-break:22 %%
+![[BTD6 Monkey Village.png|180]]
+%% col-end %%
 
 ## Stats by tier
 
