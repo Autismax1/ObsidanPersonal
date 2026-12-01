@@ -9,7 +9,7 @@
 ## Weisheiten/ Erfahrungen Ordner + Notes
 #### Weisheiten oder Erfahrungen aus dem Leben dokumentieren, kann z.b. sein:
 1. Berühmte Sätze und Zitate von Dichtern und Denkern
-2. Zitate aus Serien/ Filmen/ Spielen/ Büchern/../ die im Kopf hängen bleiben
+2. Zitate aus Serien/ Filmen/ Spielen/ Büchern/Kunst/… die im Kopf hängen bleiben
 3. Erfahrungen anderer Personen 
 
 ##  Ich Ordner + Notes
