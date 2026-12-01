@@ -10,5 +10,9 @@
 	"edges":[
 		{"id":"03ccbcd19bde8c89","fromNode":"d478a6d8aff06232","fromSide":"left","toNode":"5a1a8703070e900e","toSide":"right","fromEnd":"arrow","color":"2","label":"First connection"},
 		{"id":"61746a171d7c97e3","fromNode":"d478a6d8aff06232","fromSide":"bottom","toNode":"f0d301e5cf92eb65","toSide":"right"}
-	]
+	],
+	"metadata":{
+		"version":"1.0-1.0",
+		"frontmatter":{}
+	}
 }
