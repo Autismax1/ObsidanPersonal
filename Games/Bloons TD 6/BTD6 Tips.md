@@ -19,6 +19,7 @@ Strategy tips, one note each in `Tips/`. New tip: create a note in `Tips/` and i
 - Paragons: [[Aim paragons at a multiple of 20 degrees]] · [[Geraldo's totems are the cheapest paragon power]]
 - Support: [[One village covers every bloon type and camo]] · [[Embrittlement lets sharp towers pop camo leads]]
 - Bloons: [[Cheap towers that pop camo DDTs]]
+- CHIMPS: [[Pick a CHIMPS start that fits the map]]
 - Economy: [[Buy Geraldo's action figure as early as possible]] · [[Discounts and free upgrades don't raise sell value]]
 
 ![[BTD6 Tips.base]]

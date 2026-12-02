@@ -1,6 +1,6 @@
 {
 	"nodes":[
-		{"id": "g_tips", "type": "group", "x": -1180, "y": -1378, "width": 520, "height": 728, "color": "5", "label": "Tips"},
+		{"id": "g_tips", "type": "group", "x": -1180, "y": -1462, "width": 520, "height": 812, "color": "5", "label": "Tips"},
 		{"id": "g_towers", "type": "group", "x": -1180, "y": -620, "width": 520, "height": 900, "color": "4", "label": "Towers"},
 		{"id": "g_ref", "type": "group", "x": -190, "y": -856, "width": 520, "height": 656, "color": "3", "label": "Reference"},
 		{"id": "g_bloons", "type": "group", "x": -190, "y": 260, "width": 520, "height": 520, "color": "1", "label": "Bloons"},
@@ -27,14 +27,14 @@
 		{"id": "g_ref_par", "type": "text", "text": "**[[Paragons]]**\nhow the degree works, stats at 20/40/60/80/100", "x": -170, "y": -426, "width": 480, "height": 80, "color": "3"},
 		{"id": "g_ref_about", "type": "text", "text": "**[[About Bloons TD6]]**\nsource, how the data was read, what is left out", "x": -170, "y": -330, "width": 480, "height": 80, "color": "5"},
 		{"id": "hub", "type": "text", "text": "# [[Bloons TD 6]]\nStart page. Stats from the game data (v57.4).\nPicking towers: [[Rounds]] → what the round needs → [[Damage and Immunities#Who pops what|who pops it]].", "x": -120, "y": -73, "width": 380, "height": 170},
-		{"id": "g_tips_0", "type": "text", "text": "**[[BTD6 Tips|Tips]]**\nall tips, sortable table", "x": -1160, "y": -1332, "width": 480, "height": 70, "color": "5"},
-		{"id": "g_tips_1", "type": "text", "text": "**[[Aim paragons at a multiple of 20 degrees]]**\nboss damage steps every 20 degrees", "x": -1160, "y": -1248, "width": 480, "height": 70, "color": "5"},
-		{"id": "g_tips_2", "type": "text", "text": "**[[Geraldo's totems are the cheapest paragon power]]**\n$13 per power, no cap", "x": -1160, "y": -1164, "width": 480, "height": 70, "color": "5"},
-		{"id": "g_tips_3", "type": "text", "text": "**[[One village covers every bloon type and camo]]**\n0-2-0 camo, 0-3-0 MIB", "x": -1160, "y": -1080, "width": 480, "height": 70, "color": "5"},
-		{"id": "g_tips_4", "type": "text", "text": "**[[Embrittlement lets sharp towers pop camo leads]]**\nIce 4-0-0 strips Lead and camo", "x": -1160, "y": -996, "width": 480, "height": 70, "color": "5"},
-		{"id": "g_tips_5", "type": "text", "text": "**[[Cheap towers that pop camo DDTs]]**\nLead + Black + camo in one attack", "x": -1160, "y": -912, "width": 480, "height": 70, "color": "5"},
-		{"id": "g_tips_6", "type": "text", "text": "**[[Buy Geraldo's action figure as early as possible]]**\n$650 → ~$84k by round 80", "x": -1160, "y": -828, "width": 480, "height": 70, "color": "5"},
-		{"id": "g_tips_7", "type": "text", "text": "**[[Discounts and free upgrades don't raise sell value]]**\nyou sell what you paid", "x": -1160, "y": -744, "width": 480, "height": 70, "color": "5"},
+		{"id": "g_tips_0", "type": "text", "text": "**[[BTD6 Tips|Tips]]**\nall tips, sortable table", "x": -1160, "y": -1416, "width": 480, "height": 70, "color": "5"},
+		{"id": "g_tips_1", "type": "text", "text": "**[[Aim paragons at a multiple of 20 degrees]]**\nboss damage steps every 20 degrees", "x": -1160, "y": -1332, "width": 480, "height": 70, "color": "5"},
+		{"id": "g_tips_2", "type": "text", "text": "**[[Geraldo's totems are the cheapest paragon power]]**\n$13 per power, no cap", "x": -1160, "y": -1248, "width": 480, "height": 70, "color": "5"},
+		{"id": "g_tips_3", "type": "text", "text": "**[[One village covers every bloon type and camo]]**\n0-2-0 camo, 0-3-0 MIB", "x": -1160, "y": -1164, "width": 480, "height": 70, "color": "5"},
+		{"id": "g_tips_4", "type": "text", "text": "**[[Embrittlement lets sharp towers pop camo leads]]**\nIce 4-0-0 strips Lead and camo", "x": -1160, "y": -1080, "width": 480, "height": 70, "color": "5"},
+		{"id": "g_tips_5", "type": "text", "text": "**[[Cheap towers that pop camo DDTs]]**\nLead + Black + camo in one attack", "x": -1160, "y": -996, "width": 480, "height": 70, "color": "5"},
+		{"id": "g_tips_6", "type": "text", "text": "**[[Buy Geraldo's action figure as early as possible]]**\n$650 → ~$84k by round 80", "x": -1160, "y": -912, "width": 480, "height": 70, "color": "5"},
+		{"id": "g_tips_7", "type": "text", "text": "**[[Discounts and free upgrades don't raise sell value]]**\nyou sell what you paid", "x": -1160, "y": -828, "width": 480, "height": 70, "color": "5"},
 		{"id": "g_strat", "type": "group", "x": 700, "y": 200, "width": 520, "height": 330, "color": "6", "label": "Strategy"},
 		{"id": "g_strat_0", "type": "text", "text": "**[[CHIMPS]]**\ncash by round, hero levels, hardest rounds", "x": 720, "y": 246, "width": 480, "height": 70, "color": "6"},
 		{"id": "g_strat_1", "type": "text", "text": "**[[Tower Roles]]**\nclear, single/MOAB, control, support", "x": 720, "y": 330, "width": 480, "height": 70, "color": "6"},
@@ -44,7 +44,8 @@
 		{"id": "g_maps_beginner", "type": "text", "text": "**Beginner**\n[[Alpine Run]] · [[Candy Falls]] · [[Carved]] · [[Cubism]] · [[End Of The Road]] · [[Four Circles]] · [[Frozen Over]] · [[Hedge]] · [[In The Loop]] · [[Logs]] · [[Lotus Island]] · [[Middle of the Road]] · [[Monkey Meadow]] · [[One Two Tree]] · [[Park Path]] · [[Resort]] · [[Scrapyard]] · [[Skates]] · [[Skull Tweak]] · [[Spa Pits]] · [[The Cabin]] · [[Three Mines 'Round]] · [[Tinkerton]] · [[Town Center]] · [[Tree Stump]] · [[Winter Park]]", "x": 720, "y": 732, "width": 480, "height": 232, "color": "2"},
 		{"id": "g_maps_intermediate", "type": "text", "text": "**Intermediate**\n[[Adora's Temple]] · [[Ancient Portal]] · [[Balance]] · [[Bazaar]] · [[Bloonarius Prime]] · [[Chutes]] · [[Covered Garden]] · [[Cracked]] · [[Downstream]] · [[Encrypted]] · [[Firing Range]] · [[Haunted]] · [[KartsNDarts]] · [[Lost Crevasse]] · [[Luminous Cove]] · [[Moon Landing]] · [[Polyphemus]] · [[Quarry]] · [[Quiet Street]] · [[Rake]] · [[Spice Islands]] · [[Spring Spring]] · [[Streambed]] · [[Sulfur Springs]] · [[Water Park]]", "x": 720, "y": 980, "width": 480, "height": 232, "color": "2"},
 		{"id": "g_maps_advanced", "type": "text", "text": "**Advanced**\n[[Another Brick]] · [[Ascent]] · [[Cargo]] · [[Castle Revenge]] · [[Cornfield]] · [[Dark Path]] · [[Enchanted Glade]] · [[Erosion]] · [[Geared]] · [[High Finance]] · [[Last Resort]] · [[Mesa]] · [[Midnight Mansion]] · [[Mushroom Grotto]] · [[Off The Coast]] · [[Party Parade]] · [[Pat's Pond]] · [[Peninsula]] · [[Ship Capture]] · [[Spillway]] · [[Sunken Columns]] · [[Sunset Gulch]] · [[Underground]] · [[X Factor]]", "x": 720, "y": 1228, "width": 480, "height": 232, "color": "2"},
-		{"id": "g_maps_expert", "type": "text", "text": "**Expert**\n[[Bloody Puddles]] · [[Dark Castle]] · [[Dark Dungeons]] · [[Flooded Valley]] · [[Glacial Trail]] · [[Infernal]] · [[Muddy Puddles]] · [[Ouch|#Ouch]] · [[Quad]] · [[Ravine]] · [[Sanctuary]] · [[Tricky Tracks]] · [[Workshop]]", "x": 720, "y": 1476, "width": 480, "height": 154, "color": "2"}
+		{"id": "g_maps_expert", "type": "text", "text": "**Expert**\n[[Bloody Puddles]] · [[Dark Castle]] · [[Dark Dungeons]] · [[Flooded Valley]] · [[Glacial Trail]] · [[Infernal]] · [[Muddy Puddles]] · [[Ouch|#Ouch]] · [[Quad]] · [[Ravine]] · [[Sanctuary]] · [[Tricky Tracks]] · [[Workshop]]", "x": 720, "y": 1476, "width": 480, "height": 154, "color": "2"},
+		{"id": "g_tips_8", "type": "text", "text": "**[[Pick a CHIMPS start that fits the map]]**\nstarts for $650, hero start, rounds 6–40", "x": -1160, "y": -744, "width": 480, "height": 70, "color": "5"}
 	],
 	"edges":[
 		{"id": "e_hub_g_towers", "fromNode": "hub", "fromSide": "left", "toNode": "g_towers", "toSide": "right"},

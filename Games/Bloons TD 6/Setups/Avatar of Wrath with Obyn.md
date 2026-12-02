@@ -130,9 +130,9 @@ From the game data, Hard prices, CHIMPS cash (Intermediate map for hero XP). Edi
 | [[Druid (BTD6)\|Druid]] 0-0-4 Poplust | $4,055 | $16,920 | after round 41 |
 | [[Druid (BTD6)\|Druid]] 0-0-4 Poplust | $4,055 | $20,975 | after round 44 |
 | [[Alchemist]] 4-0-0 Stronger Stimulant | $5,835 | $26,810 | after round 47 |
-| [[Druid (BTD6)\|Druid]] 0-1-5 Avatar of Wrath + Thorn Swarm | $52,925 | $79,735 | after round 75 |
-| [[Ice Monkey]] 4-0-0 Embrittlement | $5,075 | $84,810 | after round 78 |
-| [[Spike Factory]] 1-0-5 Perma-Spike + Bigger Stacks | $40,230 | $125,040 | after round 87 |
+| [[Druid (BTD6)\|Druid]] 0-1-5 Avatar of Wrath + Thorn Swarm (upgrade from 0-0-4) | $48,870 | $75,680 | after round 74 |
+| [[Ice Monkey]] 4-0-0 Embrittlement | $5,075 | $80,755 | after round 76 |
+| [[Spike Factory]] 1-0-5 Perma-Spike + Bigger Stacks | $40,230 | $120,985 | after round 85 |
 
 **Hero level** L5 after round 18 · L10 after round 53 · L15 after round 77 · L20 after round 94
 %% col-break:50,b:blue-soft,sb:1,bc:blue %%

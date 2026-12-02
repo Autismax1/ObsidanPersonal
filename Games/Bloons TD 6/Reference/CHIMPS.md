@@ -9,7 +9,7 @@ tags:
 > [!summary] The mode
 > *The true test of a BTD master. No Continues, Hearts lost, Income, Monkey Knowledge, Powers or Selling.* (game text)
 > Hard prices, rounds 6–100, $650 to start, one life. Cash only from pops and the end-of-round bonus: no Banana Farms, no selling, no Monkey Knowledge, powers or hero boosters (rules per Blooncyclopedia; the game text above names them).
-> Plan for 2–3 tier 5s plus a hero and cheap supports: everything you can earn by round 100 is shown below.
+> Plan for 2–3 tier 5s plus a hero and cheap supports: everything you can earn by round 100 is shown below. Early game: [[Pick a CHIMPS start that fits the map]].
 
 %% col-start %%
 %% col-break:50,b:green-soft,sb:1,bc:green %%

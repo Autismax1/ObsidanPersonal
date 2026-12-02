@@ -118,7 +118,8 @@ def build(G):
          f'> *{LOC.get("et_clicksdescription", "")}* (game text)',
          f'> Hard prices, rounds {CHIMPS_FIRST_ROUND}–100, ${CHIMPS_START_CASH:,} to start, one life. Cash only from pops and the end-of-round bonus: '
          'no Banana Farms, no selling, no Monkey Knowledge, powers or hero boosters (rules per Blooncyclopedia; the game text above names them).',
-         '> Plan for 2–3 tier 5s plus a hero and cheap supports: everything you can earn by round 100 is shown below.', '',
+         '> Plan for 2–3 tier 5s plus a hero and cheap supports: everything you can earn by round 100 is shown below. '
+         'Early game: [[Pick a CHIMPS start that fits the map]].', '',
          '%% col-start %%', '%% col-break:50,b:green-soft,sb:1,bc:green %%', '## Cash by round', '',
          f'All cash earned so far if you pop everything, including the ${CHIMPS_START_CASH} start. Pop cash falls after rounds 50, 60 and 85 ([[Rounds]]).', '',
          '| After round | Cash so far |', '|---|---|']
@@ -279,6 +280,7 @@ def build(G):
                 '| Piece | Hard | Total | Affordable |', '|---|---|---|---|']
         cum = 0
         hero_lv = {}
+        placed = []
         for kind, tid, s in pieces:
             if kind == 'hero':
                 c = hard(TOWERS[tid]['cost'])
@@ -288,6 +290,13 @@ def build(G):
             else:
                 c = state_cost(tid, s)
                 label = f'{link(tid)} {code(s)} {state_name(tid, s)}'
+                # a higher state of a tower already in the build is its upgrade: pay only the difference
+                prev = next((q for q in reversed(placed) if q[0] == tid and q[1] != s and all(x <= y for x, y in zip(q[1], s))), None)
+                if prev:
+                    placed.remove(prev)
+                    c -= state_cost(tid, prev[1])
+                    label += f' (upgrade from {code(prev[1])})'
+                placed.append((tid, s))
             cum += c
             out.append(f'| {label} | {money(c)} | {money(cum)} | {after(cum)} |')
         if hero_lv:
