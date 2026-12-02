@@ -5,3 +5,6 @@ _fit/
 
 # Python cache from the Brotato weapon generator
 __pycache__/
+
+# Uni PDFs pulled from Proton Drive via _Utilities/pull-pdfs.sh, never committed
+Studium/Semester/*/attachments/**/*.pdf
