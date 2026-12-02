@@ -7,6 +7,7 @@ difficulty_rank: 1
 theme: "City"
 water: true
 water_area: 0
+ground: "Land"
 tracks: 1
 track_length: 1251
 los_blockers: 4

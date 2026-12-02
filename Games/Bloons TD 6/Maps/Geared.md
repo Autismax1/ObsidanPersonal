@@ -6,11 +6,12 @@ difficulty: "Advanced"
 difficulty_rank: 3
 theme: "City"
 water: false
-water_pct: 0
-land_pct: 29
+water_area: 0
+ground: "Land"
 tracks: 1
-track_length: 442
+track_length: 552
 los_blockers: 0
+los_blocker_area: 0
 removables: 0
 removables_cost: 0
 mechanics: 1
@@ -24,8 +25,8 @@ mechanics: 1
 %% col-break:60 %%
 > [!summary] At a glance
 > **Difficulty** Advanced · **Theme** City
-> **Tracks** 1 · **Length** 442 units (a red bloon needs 18s)
-> **Water** no · **Land** 29%
+> **Tracks** 1 · **Length** 552 units (a red bloon needs 22s)
+> **Water** no
 > **Line-of-sight blockers** none
 > **Removables** none
 > **Special mechanics** 1 (below)
@@ -37,7 +38,7 @@ mechanics: 1
 %% col-break:50,b:blue-soft,sb:1,bc:blue %%
 ## Track
 
-- **1** entrance(s) at the start; route lengths: 442 units, off-screen part included
+- **1** entrance(s) at the start; route lengths: 552 units, off-screen part included
 
 ## Removable objects
 

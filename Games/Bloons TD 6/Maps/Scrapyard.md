@@ -7,6 +7,7 @@ difficulty_rank: 1
 theme: "Dirt"
 water: false
 water_area: 0
+ground: "Land"
 tracks: 1
 track_length: 1825
 los_blockers: 12

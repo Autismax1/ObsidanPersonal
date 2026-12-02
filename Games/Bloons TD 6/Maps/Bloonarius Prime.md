@@ -6,11 +6,12 @@ difficulty: "Intermediate"
 difficulty_rank: 2
 theme: "Dark grass"
 water: true
-water_pct: 15
-land_pct: 0
+water_area: 10975
+ground: "Land"
 tracks: 1
-track_length: 1686
+track_length: 904
 los_blockers: 4
+los_blocker_area: 26493
 removables: 0
 removables_cost: 0
 mechanics: 3
@@ -24,9 +25,9 @@ mechanics: 3
 %% col-break:60 %%
 > [!summary] At a glance
 > **Difficulty** Intermediate · **Theme** Dark grass
-> **Tracks** 1 · **Length** 1,686 units (a red bloon needs 67s)
-> **Water** yes, 15% of the map · **Land** 0%
-> **Line-of-sight blockers** 4 (11% of the map)
+> **Tracks** 1 · **Length** 904 units (a red bloon needs 36s)
+> **Water** yes, 10,975 units² (≈ 105×105 square)
+> **Line-of-sight blockers** 4, 26,493 units²
 > **Removables** none
 > **Special mechanics** 3 (below)
 %% col-break:40 %%
@@ -37,7 +38,7 @@ mechanics: 3
 %% col-break:50,b:blue-soft,sb:1,bc:blue %%
 ## Track
 
-- **1** entrance(s) at the start; route lengths: 1,686 units, off-screen part included
+- **1** entrance(s) at the start; route lengths: 904 units, off-screen part included
 - Bosses use a separate route
 - 3 track section(s) only open during the game
 

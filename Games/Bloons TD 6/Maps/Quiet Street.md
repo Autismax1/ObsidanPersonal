@@ -6,11 +6,12 @@ difficulty: "Intermediate"
 difficulty_rank: 2
 theme: "Snow"
 water: true
-water_pct: 0
-land_pct: 0
+water_area: 0
+ground: "Land"
 tracks: 2
-track_length: 544
+track_length: 882
 los_blockers: 8
+los_blocker_area: 24673
 removables: 7
 removables_cost: 2250
 mechanics: 3
@@ -24,9 +25,9 @@ mechanics: 3
 %% col-break:60 %%
 > [!summary] At a glance
 > **Difficulty** Intermediate · **Theme** Snow
-> **Tracks** 2 · **Length** 544 units (a red bloon needs 22s)
-> **Water** yes, 0% of the map · **Land** 0%
-> **Line-of-sight blockers** 8 (11% of the map)
+> **Tracks** 2 · **Length** 882 units (a red bloon needs 35s)
+> **Water** yes, but only under obstacles or removables, or added later in the game
+> **Line-of-sight blockers** 8, 24,673 units²
 > **Removables** 7, $2,250 to clear all
 > **Special mechanics** 3 (below)
 %% col-break:40 %%
@@ -37,7 +38,7 @@ mechanics: 3
 %% col-break:50,b:blue-soft,sb:1,bc:blue %%
 ## Track
 
-- **2** entrance(s) at the start; route lengths: 544, 544 units, off-screen part included
+- **2** entrance(s) at the start; route lengths: 882, 882 units, off-screen part included
 - Bosses use a separate route
 - MOAB-class bloons use a separate route
 
@@ -45,12 +46,8 @@ mechanics: 3
 
 | Object | Count | Cost each | Note |
 |---|---|---|---|
-| Car E | 1 | $250 |  |
-| Car D | 1 | $250 |  |
+| Car | 5 | $250 |  |
 | Ice Top | 1 | $500 |  |
-| Car C | 1 | $250 |  |
-| Car A | 1 | $250 |  |
-| Car B | 1 | $250 |  |
 | Ice Bottom | 1 | $500 |  |
 
 Base prices as stored in the map; not checked whether difficulty changes them.

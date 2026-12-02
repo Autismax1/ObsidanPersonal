@@ -6,11 +6,12 @@ difficulty: "Expert"
 difficulty_rank: 4
 theme: "Dark grass"
 water: true
-water_pct: 18
-land_pct: 0
+water_area: 16767
+ground: "Land"
 tracks: 4
-track_length: 541
+track_length: 537
 los_blockers: 6
+los_blocker_area: 53852
 removables: 4
 removables_cost: 4000
 mechanics: 3
@@ -24,9 +25,9 @@ mechanics: 3
 %% col-break:60 %%
 > [!summary] At a glance
 > **Difficulty** Expert · **Theme** Dark grass
-> **Tracks** 4 · **Length** 486–541 units (a red bloon needs 19s–22s)
-> **Water** yes, 18% of the map · **Land** 0%
-> **Line-of-sight blockers** 6 (29% of the map)
+> **Tracks** 4 · **Length** 503–537 units (a red bloon needs 20s–21s)
+> **Water** yes, 16,767 units² (≈ 129×129 square)
+> **Line-of-sight blockers** 6, 53,852 units²
 > **Removables** 4, $4,000 to clear all
 > **Special mechanics** 3 (below)
 %% col-break:40 %%
@@ -37,7 +38,7 @@ mechanics: 3
 %% col-break:50,b:blue-soft,sb:1,bc:blue %%
 ## Track
 
-- **4** entrance(s) at the start; route lengths: 486, 492, 539, 541 units, off-screen part included
+- **4** entrance(s) at the start; route lengths: 503, 503, 535, 537 units, off-screen part included
 - Bosses use a separate route
 
 ## Removable objects

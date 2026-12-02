@@ -6,11 +6,12 @@ difficulty: "Advanced"
 difficulty_rank: 3
 theme: "Water"
 water: true
-water_pct: 24
-land_pct: 0
+water_area: 16267
+ground: "Land"
 tracks: 2
-track_length: 680
+track_length: 811
 los_blockers: 6
+los_blocker_area: 61006
 removables: 4
 removables_cost: 2000
 mechanics: 1
@@ -24,9 +25,9 @@ mechanics: 1
 %% col-break:60 %%
 > [!summary] At a glance
 > **Difficulty** Advanced · **Theme** Water
-> **Tracks** 2 · **Length** 669–680 units (a red bloon needs 27s–27s)
-> **Water** yes, 24% of the map · **Land** 0%
-> **Line-of-sight blockers** 6 (32% of the map)
+> **Tracks** 2 · **Length** 779–811 units (a red bloon needs 31s–32s)
+> **Water** yes, 16,267 units² (≈ 128×128 square)
+> **Line-of-sight blockers** 6, 61,006 units²
 > **Removables** 4, $2,000 to clear all
 > **Special mechanics** 1 (below)
 %% col-break:40 %%
@@ -37,7 +38,7 @@ mechanics: 1
 %% col-break:50,b:blue-soft,sb:1,bc:blue %%
 ## Track
 
-- **2** entrance(s) at the start; route lengths: 669, 680 units, off-screen part included
+- **2** entrance(s) at the start; route lengths: 779, 811 units, off-screen part included
 - Bosses use a separate route
 
 ## Removable objects

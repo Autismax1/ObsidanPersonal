@@ -6,11 +6,12 @@ difficulty: "Beginner"
 difficulty_rank: 1
 theme: "Grass"
 water: true
-water_pct: 0
-land_pct: 0
+water_area: 0
+ground: "Land"
 tracks: 1
 track_length: 1949
 los_blockers: 12
+los_blocker_area: 3814
 removables: 0
 removables_cost: 0
 mechanics: 0
@@ -25,8 +26,8 @@ mechanics: 0
 > [!summary] At a glance
 > **Difficulty** Beginner · **Theme** Grass
 > **Tracks** 1 · **Length** 1,949 units (a red bloon needs 78s)
-> **Water** yes, 0% of the map · **Land** 0%
-> **Line-of-sight blockers** 12 (3% of the map)
+> **Water** yes, but only under obstacles or removables, or added later in the game
+> **Line-of-sight blockers** 12, 3,814 units²
 > **Removables** none
 > **Special mechanics** none
 %% col-break:40 %%

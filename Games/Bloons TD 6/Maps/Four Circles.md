@@ -6,11 +6,12 @@ difficulty: "Beginner"
 difficulty_rank: 1
 theme: "City"
 water: true
-water_pct: 3
-land_pct: 0
+water_area: 2352
+ground: "Land"
 tracks: 1
 track_length: 1338
 los_blockers: 1
+los_blocker_area: 635
 removables: 0
 removables_cost: 0
 mechanics: 0
@@ -25,8 +26,8 @@ mechanics: 0
 > [!summary] At a glance
 > **Difficulty** Beginner · **Theme** City
 > **Tracks** 1 · **Length** 1,338 units (a red bloon needs 54s)
-> **Water** yes, 3% of the map · **Land** 0%
-> **Line-of-sight blockers** 1 (1% of the map)
+> **Water** yes, 2,352 units² (≈ 48×48 square)
+> **Line-of-sight blockers** 1, 635 units²
 > **Removables** none
 > **Special mechanics** none
 %% col-break:40 %%

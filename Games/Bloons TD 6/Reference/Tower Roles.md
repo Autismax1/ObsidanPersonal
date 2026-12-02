@@ -35,15 +35,15 @@ tags:
 | [[Ice Monkey]] **5-2-0** | Super Brittle + Deep Freeze · bloons take more damage, hits MOAB-class | $35,855 | after round 50 | 5 · 45 · 1.17s | all | Camo, Lead |
 | [[Ice Monkey]] **4-2-0** | Embrittlement + Deep Freeze · often enough | $5,615 | after round 26 | 1 · 45 · 1.8s | all | Camo, Lead |
 | [[Glue Gunner]] **5-0-0** | The Bloon Solver | $32,645 | after round 49 | 15 · 3 · 0.25s | Lead, Black, White, Purple | — |
-| [[Glue Gunner]] **0-5-0** | Glue Storm | $25,300 | after round 46 | — · — · 0.34s | — | Lead |
+| [[Glue Gunner]] **0-5-0** | Glue Storm | $25,300 | after round 46 | no attack | — | Lead |
 | [[Glue Gunner]] **0-0-5** | Super Glue | $35,105 | after round 50 | 1 · 6 · 1s | Lead, Black, White, Purple | — |
 
 ## Support
 
 | Tower | Upgrades | Hard | CHIMPS | Damage · pierce · cooldown | Pops | Helps |
 |---|---|---|---|---|---|---|
-| [[Monkey Village]] **2-2-0** | Jungle Drums + Radar Scanner · top path 3 or 4 with Primary towers | $5,775 | after round 26 | — · — · —s | — | Camo |
-| [[Monkey Village]] **4-2-0** | Primary Mentoring + Radar Scanner | $9,340 | after round 34 | — · — · —s | — | Camo |
-| [[Monkey Village]] **2-3-0** | Monkey Intelligence Bureau + Jungle Drums | $13,875 | after round 38 | — · — · —s | — | Black, Camo, Lead, Purple, White |
-| [[Monkey Village]] **2-4-0** | Call to Arms + Jungle Drums | $35,475 | after round 50 | — · — · —s | — | Black, Camo, Lead, Purple, White |
+| [[Monkey Village]] **2-2-0** | Jungle Drums + Radar Scanner · top path 3 or 4 with Primary towers | $5,775 | after round 26 | no attack | — | Camo |
+| [[Monkey Village]] **4-2-0** | Primary Mentoring + Radar Scanner | $9,340 | after round 34 | no attack | — | Camo |
+| [[Monkey Village]] **2-3-0** | Monkey Intelligence Bureau + Jungle Drums | $13,875 | after round 38 | no attack | — | Black, Camo, Lead, Purple, White |
+| [[Monkey Village]] **2-4-0** | Call to Arms + Jungle Drums | $35,475 | after round 50 | no attack | — | Black, Camo, Lead, Purple, White |
 | [[Alchemist]] **4-2-0** | Stronger Stimulant + Perishing Potions | $6,620 | after round 28 | 1 · 20 · 2s | Lead, Black, White, Purple | Lead |

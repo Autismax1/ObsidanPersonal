@@ -6,11 +6,12 @@ difficulty: "Beginner"
 difficulty_rank: 1
 theme: "Snow"
 water: true
-water_pct: 6
-land_pct: 7
+water_area: 8143
+ground: "Land"
 tracks: 1
 track_length: 1503
 los_blockers: 2
+los_blocker_area: 19196
 removables: 0
 removables_cost: 0
 mechanics: 1
@@ -25,8 +26,8 @@ mechanics: 1
 > [!summary] At a glance
 > **Difficulty** Beginner · **Theme** Snow
 > **Tracks** 1 · **Length** 1,503 units (a red bloon needs 60s)
-> **Water** yes, 6% of the map · **Land** 7%
-> **Line-of-sight blockers** 2 (21% of the map)
+> **Water** yes, 8,143 units² (≈ 90×90 square)
+> **Line-of-sight blockers** 2, 19,196 units²
 > **Removables** none
 > **Special mechanics** 1 (below)
 %% col-break:40 %%

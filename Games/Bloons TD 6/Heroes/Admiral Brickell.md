@@ -40,8 +40,8 @@ Own damage only, cheapest upgrade states that do it (crosspaths included). Help 
 
 **Helps other towers**
 - Lead, Black, White, Purple: ability: towers pop every bloon type for 8s (only water-only towers (Subs, Buccaneers)) (level 5)
-- Camo: ability: towers see camo for 8s (only towers on water) (level 8 (stronger at level 14))
 - Lead, Black, White, Purple: ability: towers pop every bloon type for 8s (only towers on water) (level 8 (stronger at level 14))
+- Camo: ability: towers see camo for 8s (only towers on water) (level 8 (stronger at level 14))
 - Camo: removes camo from bloons it hits (permanently) (level 15)
 
 ## Stats by level

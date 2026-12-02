@@ -6,11 +6,12 @@ difficulty: "Advanced"
 difficulty_rank: 3
 theme: "Mountain/cave"
 water: false
-water_pct: 0
-land_pct: 17
+water_area: 0
+ground: "Land"
 tracks: 2
 track_length: 606
 los_blockers: 17
+los_blocker_area: 58907
 removables: 3
 removables_cost: 1500
 mechanics: 1
@@ -25,8 +26,8 @@ mechanics: 1
 > [!summary] At a glance
 > **Difficulty** Advanced · **Theme** Mountain/cave
 > **Tracks** 2 · **Length** 534–606 units (a red bloon needs 21s–24s)
-> **Water** no · **Land** 17%
-> **Line-of-sight blockers** 17 (53% of the map)
+> **Water** no
+> **Line-of-sight blockers** 17, 58,907 units²
 > **Removables** 3, $1,500 to clear all
 > **Special mechanics** 1 (below)
 %% col-break:40 %%
@@ -45,7 +46,7 @@ mechanics: 1
 | Object | Count | Cost each | Note |
 |---|---|---|---|
 | Rock | 2 | $500 |  |
-| Remove that rock! | 1 | $500 |  |
+| Right Rock | 1 | $500 |  |
 
 Base prices as stored in the map; not checked whether difficulty changes them.
 %% col-break:50,b:red-soft,sb:1,bc:red %%

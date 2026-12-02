@@ -34,7 +34,17 @@
 		{"id": "g_tips_4", "type": "text", "text": "**[[Embrittlement lets sharp towers pop camo leads]]**\nIce 4-0-0 strips Lead and camo", "x": -1160, "y": -996, "width": 480, "height": 70, "color": "5"},
 		{"id": "g_tips_5", "type": "text", "text": "**[[Cheap towers that pop camo DDTs]]**\nLead + Black + camo in one attack", "x": -1160, "y": -912, "width": 480, "height": 70, "color": "5"},
 		{"id": "g_tips_6", "type": "text", "text": "**[[Buy Geraldo's action figure as early as possible]]**\n$650 → ~$84k by round 80", "x": -1160, "y": -828, "width": 480, "height": 70, "color": "5"},
-		{"id": "g_tips_7", "type": "text", "text": "**[[Discounts and free upgrades don't raise sell value]]**\nyou sell what you paid", "x": -1160, "y": -744, "width": 480, "height": 70, "color": "5"}
+		{"id": "g_tips_7", "type": "text", "text": "**[[Discounts and free upgrades don't raise sell value]]**\nyou sell what you paid", "x": -1160, "y": -744, "width": 480, "height": 70, "color": "5"},
+		{"id": "g_strat", "type": "group", "x": 700, "y": 200, "width": 520, "height": 330, "color": "6", "label": "Strategy"},
+		{"id": "g_strat_0", "type": "text", "text": "**[[CHIMPS]]**\ncash by round, hero levels, hardest rounds", "x": 720, "y": 246, "width": 480, "height": 70, "color": "6"},
+		{"id": "g_strat_1", "type": "text", "text": "**[[Tower Roles]]**\nclear, single/MOAB, control, support", "x": 720, "y": 330, "width": 480, "height": 70, "color": "6"},
+		{"id": "g_strat_2", "type": "text", "text": "**[[BTD6 Setups|Setups]]**\nfull setups with cost timeline and coverage check", "x": 720, "y": 414, "width": 480, "height": 70, "color": "6"},
+		{"id": "g_maps", "type": "group", "x": 700, "y": 580, "width": 520, "height": 1070, "color": "2", "label": "Maps"},
+		{"id": "g_maps_0", "type": "text", "text": "**[[BTD6 Maps|Maps]]**\nall 88: difficulty, water, tracks, length, blockers, removables, mechanics, picture", "x": 720, "y": 626, "width": 480, "height": 90, "color": "2"},
+		{"id": "g_maps_beginner", "type": "text", "text": "**Beginner**\n[[Alpine Run]] · [[Candy Falls]] · [[Carved]] · [[Cubism]] · [[End Of The Road]] · [[Four Circles]] · [[Frozen Over]] · [[Hedge]] · [[In The Loop]] · [[Logs]] · [[Lotus Island]] · [[Middle of the Road]] · [[Monkey Meadow]] · [[One Two Tree]] · [[Park Path]] · [[Resort]] · [[Scrapyard]] · [[Skates]] · [[Skull Tweak]] · [[Spa Pits]] · [[The Cabin]] · [[Three Mines 'Round]] · [[Tinkerton]] · [[Town Center]] · [[Tree Stump]] · [[Winter Park]]", "x": 720, "y": 732, "width": 480, "height": 232, "color": "2"},
+		{"id": "g_maps_intermediate", "type": "text", "text": "**Intermediate**\n[[Adora's Temple]] · [[Ancient Portal]] · [[Balance]] · [[Bazaar]] · [[Bloonarius Prime]] · [[Chutes]] · [[Covered Garden]] · [[Cracked]] · [[Downstream]] · [[Encrypted]] · [[Firing Range]] · [[Haunted]] · [[KartsNDarts]] · [[Lost Crevasse]] · [[Luminous Cove]] · [[Moon Landing]] · [[Polyphemus]] · [[Quarry]] · [[Quiet Street]] · [[Rake]] · [[Spice Islands]] · [[Spring Spring]] · [[Streambed]] · [[Sulfur Springs]] · [[Water Park]]", "x": 720, "y": 980, "width": 480, "height": 232, "color": "2"},
+		{"id": "g_maps_advanced", "type": "text", "text": "**Advanced**\n[[Another Brick]] · [[Ascent]] · [[Cargo]] · [[Castle Revenge]] · [[Cornfield]] · [[Dark Path]] · [[Enchanted Glade]] · [[Erosion]] · [[Geared]] · [[High Finance]] · [[Last Resort]] · [[Mesa]] · [[Midnight Mansion]] · [[Mushroom Grotto]] · [[Off The Coast]] · [[Party Parade]] · [[Pat's Pond]] · [[Peninsula]] · [[Ship Capture]] · [[Spillway]] · [[Sunken Columns]] · [[Sunset Gulch]] · [[Underground]] · [[X Factor]]", "x": 720, "y": 1228, "width": 480, "height": 232, "color": "2"},
+		{"id": "g_maps_expert", "type": "text", "text": "**Expert**\n[[Bloody Puddles]] · [[Dark Castle]] · [[Dark Dungeons]] · [[Flooded Valley]] · [[Glacial Trail]] · [[Infernal]] · [[Muddy Puddles]] · [[Ouch|#Ouch]] · [[Quad]] · [[Ravine]] · [[Sanctuary]] · [[Tricky Tracks]] · [[Workshop]]", "x": 720, "y": 1476, "width": 480, "height": 154, "color": "2"}
 	],
 	"edges":[
 		{"id": "e_hub_g_towers", "fromNode": "hub", "fromSide": "left", "toNode": "g_towers", "toSide": "right"},
@@ -42,6 +52,8 @@
 		{"id": "e_hub_g_bosses", "fromNode": "hub", "fromSide": "right", "toNode": "g_bosses", "toSide": "left"},
 		{"id": "e_hub_g_bloons", "fromNode": "hub", "fromSide": "bottom", "toNode": "g_bloons", "toSide": "top"},
 		{"id": "e_hub_g_ref", "fromNode": "hub", "fromSide": "top", "toNode": "g_ref", "toSide": "bottom"},
-		{"id": "e_g_ref_g_tips", "fromNode": "g_ref", "fromSide": "left", "toNode": "g_tips", "toSide": "right"}
+		{"id": "e_g_ref_g_tips", "fromNode": "g_ref", "fromSide": "left", "toNode": "g_tips", "toSide": "right"},
+		{"id": "e_hub_g_strat", "fromNode": "hub", "fromSide": "right", "toNode": "g_strat", "toSide": "left"},
+		{"id": "e_hub_g_maps", "fromNode": "hub", "fromSide": "right", "toNode": "g_maps", "toSide": "left"}
 	]
 }

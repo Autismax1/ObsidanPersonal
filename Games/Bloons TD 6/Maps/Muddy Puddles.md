@@ -6,11 +6,12 @@ difficulty: "Expert"
 difficulty_rank: 4
 theme: "Dirt"
 water: true
-water_pct: 6
-land_pct: 0
+water_area: 4398
+ground: "Land"
 tracks: 4
 track_length: 656
 los_blockers: 0
+los_blocker_area: 0
 removables: 0
 removables_cost: 0
 mechanics: 2
@@ -25,7 +26,7 @@ mechanics: 2
 > [!summary] At a glance
 > **Difficulty** Expert · **Theme** Dirt
 > **Tracks** 4 · **Length** 651–656 units (a red bloon needs 26s–26s)
-> **Water** yes, 6% of the map · **Land** 0%
+> **Water** yes, 4,398 units² (≈ 66×66 square)
 > **Line-of-sight blockers** none
 > **Removables** none
 > **Special mechanics** 2 (below)

@@ -34,6 +34,22 @@ Stats read from the game's own data file (version 57.4): every tower, upgrade, h
 %% col-end %%
 
 %% col-start %%
+%% col-break:100,b:orange-soft,sb:1,bc:orange %%
+## Maps
+- [[BTD6 Maps|Maps]]: all 88, sortable table (difficulty, water, tracks, length, line-of-sight blockers, removables, mechanics) plus one note each with the map picture
+- **Beginner**: [[Alpine Run]] · [[Candy Falls]] · [[Carved]] · [[Cubism]] · [[End Of The Road]] · [[Four Circles]] · [[Frozen Over]] · [[Hedge]] · [[In The Loop]] · [[Logs]] · [[Lotus Island]] · [[Middle of the Road]] · [[Monkey Meadow]] · [[One Two Tree]] · [[Park Path]] · [[Resort]] · [[Scrapyard]] · [[Skates]] · [[Skull Tweak]] · [[Spa Pits]] · [[The Cabin]] · [[Three Mines 'Round]] · [[Tinkerton]] · [[Town Center]] · [[Tree Stump]] · [[Winter Park]]
+- **Intermediate**: [[Adora's Temple]] · [[Ancient Portal]] · [[Balance]] · [[Bazaar]] · [[Bloonarius Prime]] · [[Chutes]] · [[Covered Garden]] · [[Cracked]] · [[Downstream]] · [[Encrypted]] · [[Firing Range]] · [[Haunted]] · [[KartsNDarts]] · [[Lost Crevasse]] · [[Luminous Cove]] · [[Moon Landing]] · [[Polyphemus]] · [[Quarry]] · [[Quiet Street]] · [[Rake]] · [[Spice Islands]] · [[Spring Spring]] · [[Streambed]] · [[Sulfur Springs]] · [[Water Park]]
+- **Advanced**: [[Another Brick]] · [[Ascent]] · [[Cargo]] · [[Castle Revenge]] · [[Cornfield]] · [[Dark Path]] · [[Enchanted Glade]] · [[Erosion]] · [[Geared]] · [[High Finance]] · [[Last Resort]] · [[Mesa]] · [[Midnight Mansion]] · [[Mushroom Grotto]] · [[Off The Coast]] · [[Party Parade]] · [[Pat's Pond]] · [[Peninsula]] · [[Ship Capture]] · [[Spillway]] · [[Sunken Columns]] · [[Sunset Gulch]] · [[Underground]] · [[X Factor]]
+- **Expert**: [[Bloody Puddles]] · [[Dark Castle]] · [[Dark Dungeons]] · [[Flooded Valley]] · [[Glacial Trail]] · [[Infernal]] · [[Muddy Puddles]] · [[Ouch|#Ouch]] · [[Quad]] · [[Ravine]] · [[Sanctuary]] · [[Tricky Tracks]] · [[Workshop]]
+%% col-end %%
+
+%% col-start %%
+%% col-break:50,b:purple-soft,sb:1,bc:purple %%
+## Strategy
+- [[CHIMPS]]: the mode, cash by round, hero levels, the hardest rounds, tier 5 prices on Hard
+- [[Tower Roles]]: towers for clearing, single target/MOAB, control and support, with price and what they pop or help with
+- [[BTD6 Setups|Setups]]: full setups with a generated cost timeline and coverage check, e.g. [[Wizard, boat and ice with Sauda]]
+- Towers show the setups and tips they appear in under **In setups and tips**
 %% col-break:50,b:accent-soft,sb:1,bc:accent %%
 ## Tips
 - [[BTD6 Tips|Tips]]: strategy tips, one note each, with a sortable table

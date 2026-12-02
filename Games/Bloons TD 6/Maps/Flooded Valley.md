@@ -6,11 +6,12 @@ difficulty: "Expert"
 difficulty_rank: 4
 theme: "Water"
 water: true
-water_pct: 40
-land_pct: 20
+water_area: 
+ground: "Water"
 tracks: 2
 track_length: 396
 los_blockers: 3
+los_blocker_area: 30138
 removables: 0
 removables_cost: 0
 mechanics: 2
@@ -25,8 +26,8 @@ mechanics: 2
 > [!summary] At a glance
 > **Difficulty** Expert · **Theme** Water
 > **Tracks** 2 · **Length** 396 units (a red bloon needs 16s)
-> **Water** yes, 40% of the map · **Land** 20%
-> **Line-of-sight blockers** 3 (20% of the map)
+> **Water** yes, the default ground is water (23,754 units² of land areas)
+> **Line-of-sight blockers** 3, 30,138 units²
 > **Removables** none
 > **Special mechanics** 2 (below)
 %% col-break:40 %%

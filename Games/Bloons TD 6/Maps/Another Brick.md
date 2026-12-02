@@ -6,11 +6,12 @@ difficulty: "Advanced"
 difficulty_rank: 3
 theme: "City"
 water: true
-water_pct: 4
-land_pct: 0
+water_area: 2919
+ground: "Land"
 tracks: 1
 track_length: 652
 los_blockers: 1
+los_blocker_area: 9456
 removables: 2
 removables_cost: 2000
 mechanics: 0
@@ -25,8 +26,8 @@ mechanics: 0
 > [!summary] At a glance
 > **Difficulty** Advanced · **Theme** City
 > **Tracks** 1 · **Length** 652 units (a red bloon needs 26s)
-> **Water** yes, 4% of the map · **Land** 0%
-> **Line-of-sight blockers** 1 (11% of the map)
+> **Water** yes, 2,919 units² (≈ 54×54 square)
+> **Line-of-sight blockers** 1, 9,456 units²
 > **Removables** 2, $2,000 to clear all
 > **Special mechanics** none
 %% col-break:40 %%
@@ -43,8 +44,8 @@ mechanics: 0
 
 | Object | Count | Cost each | Note |
 |---|---|---|---|
-| BricksMed | 1 | $1,000 |  |
-| BricksLarge | 1 | $1,000 |  |
+| Bricks Med | 1 | $1,000 |  |
+| Bricks Large | 1 | $1,000 |  |
 
 Base prices as stored in the map; not checked whether difficulty changes them.
 %% col-break:50,b:red-soft,sb:1,bc:red %%

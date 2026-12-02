@@ -7,6 +7,7 @@ difficulty_rank: 1
 theme: "Dark grass"
 water: true
 water_area: 5748
+ground: "Land"
 tracks: 1
 track_length: 1081
 los_blockers: 6

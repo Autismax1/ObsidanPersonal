@@ -6,11 +6,12 @@ difficulty: "Advanced"
 difficulty_rank: 3
 theme: "Snow"
 water: true
-water_pct: 0
-land_pct: 0
+water_area: 0
+ground: "Land"
 tracks: 4
-track_length: 459
+track_length: 1135
 los_blockers: 6
+los_blocker_area: 9995
 removables: 1
 removables_cost: 1000
 mechanics: 4
@@ -24,9 +25,9 @@ mechanics: 4
 %% col-break:60 %%
 > [!summary] At a glance
 > **Difficulty** Advanced · **Theme** Snow
-> **Tracks** 4 · **Length** 424–459 units (a red bloon needs 17s–18s)
-> **Water** yes, 0% of the map · **Land** 0%
-> **Line-of-sight blockers** 6 (10% of the map)
+> **Tracks** 4 · **Length** 424–1,135 units (a red bloon needs 17s–45s)
+> **Water** yes, but only under obstacles or removables, or added later in the game
+> **Line-of-sight blockers** 6, 9,995 units²
 > **Removables** 1, $1,000 to clear all
 > **Special mechanics** 4 (below)
 %% col-break:40 %%
@@ -37,7 +38,7 @@ mechanics: 4
 %% col-break:50,b:blue-soft,sb:1,bc:blue %%
 ## Track
 
-- **4** entrance(s) at the start; route lengths: 424, 459, 459, 459 units, off-screen part included
+- **4** entrance(s) at the start; route lengths: 424, 565, 748, 1,135 units, off-screen part included
 - Bosses use a separate route
 
 ## Removable objects

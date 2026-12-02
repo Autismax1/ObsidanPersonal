@@ -6,11 +6,12 @@ difficulty: "Advanced"
 difficulty_rank: 3
 theme: "City"
 water: true
-water_pct: 4
-land_pct: 0
+water_area: 2778
+ground: "Land"
 tracks: 4
-track_length: 641
+track_length: 968
 los_blockers: 14
+los_blocker_area: 64893
 removables: 4
 removables_cost: 8000
 mechanics: 1
@@ -24,9 +25,9 @@ mechanics: 1
 %% col-break:60 %%
 > [!summary] At a glance
 > **Difficulty** Advanced · **Theme** City
-> **Tracks** 4 · **Length** 625–641 units (a red bloon needs 25s–26s)
-> **Water** yes, 4% of the map · **Land** 0%
-> **Line-of-sight blockers** 14 (32% of the map)
+> **Tracks** 4 · **Length** 952–968 units (a red bloon needs 38s–39s)
+> **Water** yes, 2,778 units² (≈ 53×53 square)
+> **Line-of-sight blockers** 14, 64,893 units²
 > **Removables** 4, $8,000 to clear all
 > **Special mechanics** 1 (below)
 %% col-break:40 %%
@@ -37,14 +38,14 @@ mechanics: 1
 %% col-break:50,b:blue-soft,sb:1,bc:blue %%
 ## Track
 
-- **4** entrance(s) at the start; route lengths: 625, 628, 629, 641 units, off-screen part included
+- **4** entrance(s) at the start; route lengths: 952, 953, 957, 968 units, off-screen part included
 - Bosses use a separate route
 
 ## Removable objects
 
 | Object | Count | Cost each | Note |
 |---|---|---|---|
-| WallPiece | 4 | $2,000 |  |
+| Wall Piece | 4 | $2,000 |  |
 
 Base prices as stored in the map; not checked whether difficulty changes them.
 %% col-break:50,b:red-soft,sb:1,bc:red %%

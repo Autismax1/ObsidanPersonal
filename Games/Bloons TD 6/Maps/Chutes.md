@@ -6,11 +6,12 @@ difficulty: "Intermediate"
 difficulty_rank: 2
 theme: "Grass"
 water: true
-water_pct: 4
-land_pct: 0
+water_area: 2513
+ground: "Land"
 tracks: 2
 track_length: 656
 los_blockers: 2
+los_blocker_area: 2601
 removables: 2
 removables_cost: 700
 mechanics: 1
@@ -25,8 +26,8 @@ mechanics: 1
 > [!summary] At a glance
 > **Difficulty** Intermediate · **Theme** Grass
 > **Tracks** 2 · **Length** 654–656 units (a red bloon needs 26s–26s)
-> **Water** yes, 4% of the map · **Land** 0%
-> **Line-of-sight blockers** 2 (4% of the map)
+> **Water** yes, 2,513 units² (≈ 50×50 square)
+> **Line-of-sight blockers** 2, 2,601 units²
 > **Removables** 2, $700 to clear all
 > **Special mechanics** 1 (below)
 %% col-break:40 %%

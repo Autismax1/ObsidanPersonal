@@ -6,11 +6,12 @@ difficulty: "Beginner"
 difficulty_rank: 1
 theme: "Water"
 water: true
-water_pct: 0
-land_pct: 37
+water_area: 
+ground: "Water"
 tracks: 1
 track_length: 1095
 los_blockers: 7
+los_blocker_area: 3201
 removables: 0
 removables_cost: 0
 mechanics: 2
@@ -25,8 +26,8 @@ mechanics: 2
 > [!summary] At a glance
 > **Difficulty** Beginner · **Theme** Water
 > **Tracks** 1 · **Length** 1,095 units (a red bloon needs 44s)
-> **Water** yes, 0% of the map · **Land** 37%
-> **Line-of-sight blockers** 7 (5% of the map)
+> **Water** yes, the default ground is water (25,650 units² of land areas)
+> **Line-of-sight blockers** 7, 3,201 units²
 > **Removables** none
 > **Special mechanics** 2 (below)
 %% col-break:40 %%

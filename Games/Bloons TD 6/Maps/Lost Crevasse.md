@@ -6,11 +6,12 @@ difficulty: "Intermediate"
 difficulty_rank: 2
 theme: "Snow"
 water: true
-water_pct: 5
-land_pct: 36
+water_area: 3304
+ground: "Land"
 tracks: 2
 track_length: 616
 los_blockers: 7
+los_blocker_area: 45269
 removables: 0
 removables_cost: 0
 mechanics: 2
@@ -25,8 +26,8 @@ mechanics: 2
 > [!summary] At a glance
 > **Difficulty** Intermediate · **Theme** Snow
 > **Tracks** 2 · **Length** 574–616 units (a red bloon needs 23s–25s)
-> **Water** yes, 5% of the map · **Land** 36%
-> **Line-of-sight blockers** 7 (31% of the map)
+> **Water** yes, 3,304 units² (≈ 57×57 square)
+> **Line-of-sight blockers** 7, 45,269 units²
 > **Removables** none
 > **Special mechanics** 2 (below)
 %% col-break:40 %%

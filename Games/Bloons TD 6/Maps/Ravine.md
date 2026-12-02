@@ -6,11 +6,12 @@ difficulty: "Expert"
 difficulty_rank: 4
 theme: "Dark grass"
 water: true
-water_pct: 4
-land_pct: 31
+water_area: 4011
+ground: "Land"
 tracks: 2
 track_length: 503
 los_blockers: 20
+los_blocker_area: 25144
 removables: 0
 removables_cost: 0
 mechanics: 4
@@ -25,8 +26,8 @@ mechanics: 4
 > [!summary] At a glance
 > **Difficulty** Expert · **Theme** Dark grass
 > **Tracks** 2 · **Length** 334–503 units (a red bloon needs 13s–20s)
-> **Water** yes, 4% of the map · **Land** 31%
-> **Line-of-sight blockers** 20 (19% of the map)
+> **Water** yes, 4,011 units² (≈ 63×63 square)
+> **Line-of-sight blockers** 20, 25,144 units²
 > **Removables** none
 > **Special mechanics** 4 (below)
 %% col-break:40 %%

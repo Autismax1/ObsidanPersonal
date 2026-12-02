@@ -6,11 +6,12 @@ difficulty: "Advanced"
 difficulty_rank: 3
 theme: "City"
 water: true
-water_pct: 0
-land_pct: 11
+water_area: 245
+ground: "Land"
 tracks: 4
 track_length: 773
 los_blockers: 7
+los_blocker_area: 119095
 removables: 0
 removables_cost: 0
 mechanics: 6
@@ -25,8 +26,8 @@ mechanics: 6
 > [!summary] At a glance
 > **Difficulty** Advanced · **Theme** City
 > **Tracks** 4 · **Length** 667–773 units (a red bloon needs 27s–31s)
-> **Water** yes, 0% of the map · **Land** 11%
-> **Line-of-sight blockers** 7 (69% of the map)
+> **Water** yes, 245 units² (≈ 16×16 square)
+> **Line-of-sight blockers** 7, 119,095 units²
 > **Removables** none
 > **Special mechanics** 6 (below)
 %% col-break:40 %%

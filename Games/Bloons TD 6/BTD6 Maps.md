@@ -7,7 +7,7 @@ tags:
 [[Bloons TD 6]] › Maps
 
 > [!summary] 88 maps
-> **Length** in game units, longest route at the start, off-screen part included; a red bloon moves 25 units/s. **Water** and **land** are shares of the visible map where towers can stand. **LOS** = line-of-sight blockers. Sort in the table below.
+> **Length** in game units, longest route, off-screen part included; a red bloon moves 25 units/s. **Water** = area where water towers can stand, in game units² (a tower range of 40 covers about 5,000); empty where the whole ground is water (**Ground** = Water). **LOS** = line-of-sight blockers. Sort in the table below.
 
 ![[BTD6 Maps.base]]
 
@@ -95,7 +95,7 @@ tags:
 - [[X Factor]]
 %% col-break:25,b:red-soft,sb:1,bc:red %%
 ## Expert
-- [[Ouch]]
+- [[Ouch|#Ouch]]
 - [[Bloody Puddles]]
 - [[Dark Castle]]
 - [[Dark Dungeons]]

@@ -7,6 +7,7 @@ difficulty_rank: 1
 theme: "Dirt"
 water: true
 water_area: 901
+ground: "Land"
 tracks: 1
 track_length: 1335
 los_blockers: 8
@@ -43,12 +44,12 @@ mechanics: 1
 
 | Object | Count | Cost each | Note |
 |---|---|---|---|
-| Mine bananite? | 1 | $100,000 | takes 20 rounds, pays $160,000 |
-| Mine bananite? | 1 | $50,000 | takes 10 rounds, pays $72,000 |
-| Mine bananite? | 1 | $10,000 | takes 10 rounds, pays $15,000 |
-| Mine Bananite? | 1 | $3,000 | takes 10 rounds, pays $4,600 |
-| Mine bananite? | 1 | $25,000 | takes 10 rounds, pays $37,000 |
-| Mine bananite? | 1 | $435 | takes 10 rounds, pays $870 |
+| Ore | 1 | $100,000 | takes 20 rounds, pays $160,000 |
+| Ore | 1 | $50,000 | takes 10 rounds, pays $72,000 |
+| Ore | 1 | $10,000 | takes 10 rounds, pays $15,000 |
+| Ore | 1 | $3,000 | takes 10 rounds, pays $4,600 |
+| Ore | 1 | $25,000 | takes 10 rounds, pays $37,000 |
+| Ore | 1 | $435 | takes 10 rounds, pays $870 |
 
 Base prices as stored in the map; not checked whether difficulty changes them.
 %% col-break:50,b:red-soft,sb:1,bc:red %%

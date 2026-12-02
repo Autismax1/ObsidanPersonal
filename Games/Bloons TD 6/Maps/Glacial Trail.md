@@ -6,11 +6,12 @@ difficulty: "Expert"
 difficulty_rank: 4
 theme: "Snow"
 water: true
-water_pct: 7
-land_pct: 16
+water_area: 14819
+ground: "Land"
 tracks: 1
 track_length: 646
 los_blockers: 16
+los_blocker_area: 45569
 removables: 0
 removables_cost: 0
 mechanics: 2
@@ -25,8 +26,8 @@ mechanics: 2
 > [!summary] At a glance
 > **Difficulty** Expert · **Theme** Snow
 > **Tracks** 1 · **Length** 646 units (a red bloon needs 26s)
-> **Water** yes, 7% of the map · **Land** 16%
-> **Line-of-sight blockers** 16 (47% of the map)
+> **Water** yes, 14,819 units² (≈ 122×122 square)
+> **Line-of-sight blockers** 16, 45,569 units²
 > **Removables** none
 > **Special mechanics** 2 (below)
 %% col-break:40 %%

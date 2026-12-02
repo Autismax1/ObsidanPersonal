@@ -7,6 +7,7 @@ difficulty_rank: 1
 theme: "Snow"
 water: true
 water_area: 0
+ground: "Land"
 tracks: 1
 track_length: 1330
 los_blockers: 27

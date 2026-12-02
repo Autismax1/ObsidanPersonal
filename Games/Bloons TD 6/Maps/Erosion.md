@@ -6,14 +6,15 @@ difficulty: "Advanced"
 difficulty_rank: 3
 theme: "Water"
 water: true
-water_pct: 0
-land_pct: 70
+water_area: 
+ground: "Water"
 tracks: 6
 track_length: 531
 los_blockers: 0
+los_blocker_area: 0
 removables: 0
 removables_cost: 0
-mechanics: 2
+mechanics: 3
 ---
 
 # Erosion
@@ -25,10 +26,10 @@ mechanics: 2
 > [!summary] At a glance
 > **Difficulty** Advanced · **Theme** Water
 > **Tracks** 6 · **Length** 321–531 units (a red bloon needs 13s–21s)
-> **Water** yes, 0% of the map · **Land** 70%
+> **Water** yes, the default ground is water (72,912 units² of land areas)
 > **Line-of-sight blockers** none
 > **Removables** none
-> **Special mechanics** 2 (below)
+> **Special mechanics** 3 (below)
 %% col-break:40 %%
 ![[BTD6 Erosion.png|320]]
 %% col-end %%
@@ -48,6 +49,7 @@ None.
 
 - Bloons switch between 6 routes every 18 rounds.
 - Bosses take their own route.
+- Placement areas change after rounds 18, 36, 54, 72, 90.
 
 Read from the map's scripted events in the scene data; what triggers each one is only shown where the data says it plainly.
 %% col-end %%

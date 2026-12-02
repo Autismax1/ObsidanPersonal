@@ -6,11 +6,12 @@ difficulty: "Intermediate"
 difficulty_rank: 2
 theme: "Dirt"
 water: true
-water_pct: 1
-land_pct: 0
+water_area: 936
+ground: "Land"
 tracks: 2
 track_length: 1243
 los_blockers: 2
+los_blocker_area: 50048
 removables: 1
 removables_cost: 1000
 mechanics: 0
@@ -25,8 +26,8 @@ mechanics: 0
 > [!summary] At a glance
 > **Difficulty** Intermediate · **Theme** Dirt
 > **Tracks** 2 · **Length** 1,238–1,243 units (a red bloon needs 50s–50s)
-> **Water** yes, 1% of the map · **Land** 0%
-> **Line-of-sight blockers** 2 (20% of the map)
+> **Water** yes, 936 units² (≈ 31×31 square)
+> **Line-of-sight blockers** 2, 50,048 units²
 > **Removables** 1, $1,000 to clear all
 > **Special mechanics** none
 %% col-break:40 %%
@@ -43,7 +44,7 @@ mechanics: 0
 
 | Object | Count | Cost each | Note |
 |---|---|---|---|
-| WatchTower | 1 | $1,000 |  |
+| Watch Tower | 1 | $1,000 |  |
 
 Base prices as stored in the map; not checked whether difficulty changes them.
 %% col-break:50,b:red-soft,sb:1,bc:red %%

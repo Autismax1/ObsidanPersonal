@@ -7,6 +7,7 @@ difficulty_rank: 1
 theme: "Grass"
 water: true
 water_area: 8911
+ground: "Land"
 tracks: 1
 track_length: 1571
 los_blockers: 5
@@ -42,11 +43,7 @@ mechanics: 4
 
 ## Removable objects
 
-| Object | Count | Cost each | Note |
-|---|---|---|---|
-| Cave Door CEaster Egg Popup | 1 | $0 | appears later |
-
-Base prices as stored in the map; not checked whether difficulty changes them.
+None.
 %% col-break:50,b:red-soft,sb:1,bc:red %%
 ## Special mechanics
 

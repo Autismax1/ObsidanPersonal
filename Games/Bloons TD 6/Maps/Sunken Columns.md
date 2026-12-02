@@ -6,11 +6,12 @@ difficulty: "Advanced"
 difficulty_rank: 3
 theme: "Mountain/cave"
 water: true
-water_pct: 6
-land_pct: 39
+water_area: 4121
+ground: "Land"
 tracks: 2
 track_length: 657
 los_blockers: 7
+los_blocker_area: 73927
 removables: 2
 removables_cost: 2000
 mechanics: 1
@@ -25,8 +26,8 @@ mechanics: 1
 > [!summary] At a glance
 > **Difficulty** Advanced · **Theme** Mountain/cave
 > **Tracks** 2 · **Length** 641–657 units (a red bloon needs 26s–26s)
-> **Water** yes, 6% of the map · **Land** 39%
-> **Line-of-sight blockers** 7 (57% of the map)
+> **Water** yes, 4,121 units² (≈ 64×64 square)
+> **Line-of-sight blockers** 7, 73,927 units²
 > **Removables** 2, $2,000 to clear all
 > **Special mechanics** 1 (below)
 %% col-break:40 %%

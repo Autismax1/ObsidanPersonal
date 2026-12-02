@@ -6,7 +6,8 @@ difficulty: "Beginner"
 difficulty_rank: 1
 theme: "Dirt"
 water: true
-water_area: 1
+water_area: 0
+ground: "Land"
 tracks: 1
 track_length: 1341
 los_blockers: 9
@@ -25,7 +26,7 @@ mechanics: 0
 > [!summary] At a glance
 > **Difficulty** Beginner · **Theme** Dirt
 > **Tracks** 1 · **Length** 1,341 units (a red bloon needs 54s)
-> **Water** yes, 1 units² (≈ 1×1 square)
+> **Water** yes, but only under obstacles or removables, or added later in the game
 > **Line-of-sight blockers** 9, 10,261 units²
 > **Removables** none
 > **Special mechanics** none

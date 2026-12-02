@@ -6,11 +6,12 @@ difficulty: "Expert"
 difficulty_rank: 4
 theme: "City"
 water: false
-water_pct: 0
-land_pct: 1
+water_area: 0
+ground: "Land"
 tracks: 1
 track_length: 988
 los_blockers: 17
+los_blocker_area: 23339
 removables: 0
 removables_cost: 0
 mechanics: 5
@@ -25,8 +26,8 @@ mechanics: 5
 > [!summary] At a glance
 > **Difficulty** Expert · **Theme** City
 > **Tracks** 1 · **Length** 442–988 units (a red bloon needs 18s–40s)
-> **Water** no · **Land** 1%
-> **Line-of-sight blockers** 17 (22% of the map)
+> **Water** no
+> **Line-of-sight blockers** 17, 23,339 units²
 > **Removables** none
 > **Special mechanics** 5 (below)
 %% col-break:40 %%

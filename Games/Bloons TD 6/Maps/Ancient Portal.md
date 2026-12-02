@@ -6,11 +6,12 @@ difficulty: "Intermediate"
 difficulty_rank: 2
 theme: "Dark grass"
 water: true
-water_pct: 4
-land_pct: 1
+water_area: 2422
+ground: "Land"
 tracks: 1
 track_length: 714
 los_blockers: 14
+los_blocker_area: 35292
 removables: 0
 removables_cost: 0
 mechanics: 5
@@ -25,8 +26,8 @@ mechanics: 5
 > [!summary] At a glance
 > **Difficulty** Intermediate · **Theme** Dark grass
 > **Tracks** 1 · **Length** 588–714 units (a red bloon needs 24s–29s)
-> **Water** yes, 4% of the map · **Land** 1%
-> **Line-of-sight blockers** 14 (24% of the map)
+> **Water** yes, 2,422 units² (≈ 49×49 square)
+> **Line-of-sight blockers** 14, 35,292 units²
 > **Removables** none
 > **Special mechanics** 5 (below)
 %% col-break:40 %%

@@ -6,11 +6,12 @@ difficulty: "Advanced"
 difficulty_rank: 3
 theme: "Dark grass"
 water: false
-water_pct: 0
-land_pct: 8
+water_area: 0
+ground: "Land"
 tracks: 2
 track_length: 806
 los_blockers: 6
+los_blocker_area: 56289
 removables: 5
 removables_cost: 1400
 mechanics: 3
@@ -25,8 +26,8 @@ mechanics: 3
 > [!summary] At a glance
 > **Difficulty** Advanced · **Theme** Dark grass
 > **Tracks** 2 · **Length** 805–806 units (a red bloon needs 32s–32s)
-> **Water** no · **Land** 8%
-> **Line-of-sight blockers** 6 (27% of the map)
+> **Water** no
+> **Line-of-sight blockers** 6, 56,289 units²
 > **Removables** 5, $1,400 to clear all
 > **Special mechanics** 3 (below)
 %% col-break:40 %%
@@ -44,11 +45,8 @@ mechanics: 3
 
 | Object | Count | Cost each | Note |
 |---|---|---|---|
-| Mushroom_TR | 1 | $250 |  |
-| Mushroom_BR | 1 | $250 |  |
-| Mushroom_BL | 1 | $250 |  |
-| Mushroom_TL | 1 | $250 |  |
-| Area Trigger Mushroom_Main | 1 | $400 |  |
+| Mushroom | 4 | $250 |  |
+| Area Trigger Mushroom Main | 1 | $400 |  |
 
 Base prices as stored in the map; not checked whether difficulty changes them.
 %% col-break:50,b:red-soft,sb:1,bc:red %%

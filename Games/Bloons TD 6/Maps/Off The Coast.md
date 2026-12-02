@@ -6,11 +6,12 @@ difficulty: "Advanced"
 difficulty_rank: 3
 theme: "Water"
 water: true
-water_pct: 32
-land_pct: 0
+water_area: 36296
+ground: "Land"
 tracks: 1
 track_length: 901
 los_blockers: 2
+los_blocker_area: 18199
 removables: 0
 removables_cost: 0
 mechanics: 0
@@ -25,8 +26,8 @@ mechanics: 0
 > [!summary] At a glance
 > **Difficulty** Advanced · **Theme** Water
 > **Tracks** 1 · **Length** 901 units (a red bloon needs 36s)
-> **Water** yes, 32% of the map · **Land** 0%
-> **Line-of-sight blockers** 2 (17% of the map)
+> **Water** yes, 36,296 units² (≈ 191×191 square)
+> **Line-of-sight blockers** 2, 18,199 units²
 > **Removables** none
 > **Special mechanics** none
 %% col-break:40 %%

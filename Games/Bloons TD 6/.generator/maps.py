@@ -31,7 +31,14 @@ def fmt(n):
 
 
 def camel(s):
-    return re.sub(r'(?<=[a-z])(?=[A-Z])', ' ', s)
+    return re.sub(r'(?<=[a-z])(?=[A-Z])|(?<=[A-Z])(?=[A-Z][a-z])', ' ', s)
+
+
+def object_name(menu, go):
+    """Removable's menu name, else its object name without Removable/Unplaceable and position suffixes (TL, 3, B)."""
+    n = camel(re.sub(r'(?i)remov(e)?able|unplaceable|[_-]', ' ', menu or go))
+    n = re.sub(r'(\s*\(\d+\)|\s*\d+|\s+[A-Z]{1,2})+$', '', n.strip())
+    return re.sub(r'\s+', ' ', n).strip() or 'Object'
 
 
 # ---------- geometry ----------
@@ -104,6 +111,12 @@ def bezier(pts, n=20):
     return out + [pts[-1]]
 
 
+# self-checks for the helpers above
+assert object_name('', 'Mushroom_TR') == 'Mushroom' and object_name('', 'UnplaceableTrees7') == 'Trees' and object_name('', 'RemovableOre3') == 'Ore' and object_name('Palm Trees', 'x') == 'Palm Trees'
+assert abs(plen(bezier([(0, 0), (1, 0), (2, 0), (3, 0)])) - 3) < 1e-9 and abs(plen(catmull([(0, 0), (1, 0), (2, 0)])) - 2) < 1e-9
+assert inside([(0, 0), (2, 0), (2, 2), (0, 2)], 1, 1) and not inside([(0, 0), (2, 0), (2, 2), (0, 2)], 3, 1)
+
+
 # ---------- one map scene ----------
 def read_scene(mid):
     path = glob.glob(os.path.join(AA, f'map_{mid.lower().replace("#", "-")}_scenes_all_*.bundle'))
@@ -171,6 +184,8 @@ def analyse(mid):
     r['ground'] = next((c[3]['type'] for c in cls['BaseArea'] if c[5]), LAND)
     r['land'] = area(lambda q: q[0] == LAND, lambda q: q[0] in (TRACK, UNPLACEABLE, WATER))
     r['water'] = area(lambda q: q[0] == WATER, lambda q: q[0] in (TRACK, UNPLACEABLE))
+    r['land'] = r['land'] if r['land'] >= 50 else 0  # slivers between overlapping areas
+    r['water'] = r['water'] if r['water'] >= 50 else 0
     r['water_hidden'] = r['water'] == 0 and any(c[3]['type'] == WATER for c in cls['Area'])  # under obstacles or only later
     r['blocker_area'] = area(lambda q: q[1], lambda q: False)
     r['blockers'] = sum(1 for c in cls['Area'] if c[5] and c[3]['isBlocker'] and not c[3]['isDisabled'])
@@ -240,8 +255,9 @@ def analyse(mid):
     rem = collections.OrderedDict()
     for k in ('Removeable', 'RoundRemoveable', 'CustomMushroomGrottoRemoveable'):
         for c, go, _, t, tr, act in cls[k]:
-            name = t['menuName'] or t['menuDescription'] or camel(re.sub(r'(?i)remov(e)?able|\(\d+\)|\d+$', '', go)).strip(' -_') or go
-            name = re.sub(r'\s+\d+$', '', name)
+            if not t['removealCost']:  # easter-egg popups, not real removables
+                continue
+            name = object_name(t['menuName'], go)
             extra = ''
             if k == 'RoundRemoveable':
                 extra = f'takes {t["durationRounds"]} rounds, pays ${fmt(t["cashReward"])}'
@@ -427,7 +443,7 @@ def note(mp):
               f'> **Difficulty** {d} · **Theme** {THEME[mp["theme"]]}',
               f'> **Tracks** {a["tracks"]} · **Length** {length} units (a red bloon needs {fmt(lens[0] / RED_SPEED) if lens else "?"}s'
               + (f'–{fmt(lens[-1] / RED_SPEED)}s' if lens and lens[0] != lens[-1] else '') + ')',
-              f'> **Water** ' + ('no' if not mp['water'] else f'yes, the ground is water except {fmt(a["land"])} units² of land' if a['ground'] == WATER else 'yes, but only under obstacles or removables, or added later in the game' if not a['water'] else f'yes, {fmt(a["water"])} units² (≈ {fmt(math.sqrt(a["water"]))}×{fmt(math.sqrt(a["water"]))} square)'),
+              f'> **Water** ' + ('no' if not mp['water'] else 'yes, the default ground is water' + (f' ({fmt(a["land"])} units² of land areas)' if a['land'] else '') if a['ground'] == WATER else 'yes, but only under obstacles or removables, or added later in the game' if not a['water'] else f'yes, {fmt(a["water"])} units² (≈ {fmt(math.sqrt(a["water"]))}×{fmt(math.sqrt(a["water"]))} square)'),
               f'> **Line-of-sight blockers** {a["blockers"] or "none"}' + (f', {fmt(a["blocker_area"])} units²' if a['blockers'] else ''),
               f'> **Removables** ' + (f'{sum(x["n"] for x in rems)}, ${fmt(sum(x["n"] * x["cost"] for x in rems))} to clear all' if rems else 'none'),
               f'> **Special mechanics** ' + (f'{len(a["mechanics"])} (below)' if a['mechanics'] else 'none'),
@@ -467,7 +483,7 @@ def index(maps, skipped):
     colors = ['green', 'blue', 'orange', 'red']
     for i, d in enumerate(DIFF):
         L += [f'%% col-break:25,b:{colors[i]}-soft,sb:1,bc:{colors[i]} %%', f'## {d}']
-        L += [f'- [[{mp["file"]}]]' for mp in maps if mp['difficulty'] == i]
+        L += [f'- [[{mp["file"]}|{mp["name"]}]]' if mp['alias'] else f'- [[{mp["file"]}]]' for mp in maps if mp['difficulty'] == i]
     L += ['%% col-end %%', '']
     if skipped:
         L += ['Not in the regular map list (browser-only or editor maps): ' + ', '.join(skipped) + '.', '']

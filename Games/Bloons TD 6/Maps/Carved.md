@@ -6,11 +6,12 @@ difficulty: "Beginner"
 difficulty_rank: 1
 theme: "Dark grass"
 water: true
-water_pct: 3
-land_pct: 0
+water_area: 2402
+ground: "Land"
 tracks: 1
 track_length: 1312
 los_blockers: 0
+los_blocker_area: 0
 removables: 0
 removables_cost: 0
 mechanics: 0
@@ -25,7 +26,7 @@ mechanics: 0
 > [!summary] At a glance
 > **Difficulty** Beginner · **Theme** Dark grass
 > **Tracks** 1 · **Length** 1,312 units (a red bloon needs 52s)
-> **Water** yes, 3% of the map · **Land** 0%
+> **Water** yes, 2,402 units² (≈ 49×49 square)
 > **Line-of-sight blockers** none
 > **Removables** none
 > **Special mechanics** none

@@ -6,11 +6,12 @@ difficulty: "Expert"
 difficulty_rank: 4
 theme: "Dark grass"
 water: true
-water_pct: 1
-land_pct: 0
+water_area: 873
+ground: "Land"
 tracks: 3
-track_length: 421
+track_length: 413
 los_blockers: 5
+los_blocker_area: 82506
 removables: 0
 removables_cost: 0
 mechanics: 8
@@ -24,9 +25,9 @@ mechanics: 8
 %% col-break:60 %%
 > [!summary] At a glance
 > **Difficulty** Expert · **Theme** Dark grass
-> **Tracks** 3 · **Length** 336–421 units (a red bloon needs 13s–17s)
-> **Water** yes, 1% of the map · **Land** 0%
-> **Line-of-sight blockers** 5 (71% of the map)
+> **Tracks** 3 · **Length** 336–413 units (a red bloon needs 13s–17s)
+> **Water** yes, 873 units² (≈ 30×30 square)
+> **Line-of-sight blockers** 5, 82,506 units²
 > **Removables** none
 > **Special mechanics** 8 (below)
 %% col-break:40 %%
@@ -37,7 +38,7 @@ mechanics: 8
 %% col-break:50,b:blue-soft,sb:1,bc:blue %%
 ## Track
 
-- **3** entrance(s) at the start; route lengths: 336, 381, 421 units, off-screen part included
+- **3** entrance(s) at the start; route lengths: 336, 376, 413 units, off-screen part included
 - MOAB-class bloons use a separate route
 
 ## Removable objects

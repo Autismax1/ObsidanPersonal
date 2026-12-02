@@ -6,11 +6,12 @@ difficulty: "Intermediate"
 difficulty_rank: 2
 theme: "Mountain/cave"
 water: true
-water_pct: 0
-land_pct: 0
+water_area: 791
+ground: "Land"
 tracks: 1
 track_length: 1063
 los_blockers: 3
+los_blocker_area: 101671
 removables: 0
 removables_cost: 0
 mechanics: 0
@@ -25,8 +26,8 @@ mechanics: 0
 > [!summary] At a glance
 > **Difficulty** Intermediate · **Theme** Mountain/cave
 > **Tracks** 1 · **Length** 1,063 units (a red bloon needs 43s)
-> **Water** yes, 0% of the map · **Land** 0%
-> **Line-of-sight blockers** 3 (72% of the map)
+> **Water** yes, 791 units² (≈ 28×28 square)
+> **Line-of-sight blockers** 3, 101,671 units²
 > **Removables** none
 > **Special mechanics** none
 %% col-break:40 %%

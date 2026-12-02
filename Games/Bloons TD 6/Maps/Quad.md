@@ -6,11 +6,12 @@ difficulty: "Expert"
 difficulty_rank: 4
 theme: "City"
 water: true
-water_pct: 4
-land_pct: 0
+water_area: 2914
+ground: "Land"
 tracks: 4
-track_length: 614
+track_length: 712
 los_blockers: 4
+los_blocker_area: 13876
 removables: 4
 removables_cost: 6000
 mechanics: 2
@@ -24,9 +25,9 @@ mechanics: 2
 %% col-break:60 %%
 > [!summary] At a glance
 > **Difficulty** Expert · **Theme** City
-> **Tracks** 4 · **Length** 474–614 units (a red bloon needs 19s–25s)
-> **Water** yes, 4% of the map · **Land** 0%
-> **Line-of-sight blockers** 4 (11% of the map)
+> **Tracks** 4 · **Length** 675–712 units (a red bloon needs 27s–28s)
+> **Water** yes, 2,914 units² (≈ 54×54 square)
+> **Line-of-sight blockers** 4, 13,876 units²
 > **Removables** 4, $6,000 to clear all
 > **Special mechanics** 2 (below)
 %% col-break:40 %%
@@ -37,7 +38,7 @@ mechanics: 2
 %% col-break:50,b:blue-soft,sb:1,bc:blue %%
 ## Track
 
-- **4** entrance(s) at the start; route lengths: 474, 482, 580, 614 units, off-screen part included
+- **4** entrance(s) at the start; route lengths: 675, 690, 702, 712 units, off-screen part included
 - Bosses use a separate route
 
 ## Removable objects

@@ -6,11 +6,12 @@ difficulty: "Advanced"
 difficulty_rank: 3
 theme: "Dirt"
 water: false
-water_pct: 0
-land_pct: 0
+water_area: 0
+ground: "Land"
 tracks: 1
-track_length: 394
+track_length: 697
 los_blockers: 10
+los_blocker_area: 22706
 removables: 0
 removables_cost: 0
 mechanics: 2
@@ -24,9 +25,9 @@ mechanics: 2
 %% col-break:60 %%
 > [!summary] At a glance
 > **Difficulty** Advanced · **Theme** Dirt
-> **Tracks** 1 · **Length** 394 units (a red bloon needs 16s)
-> **Water** no · **Land** 0%
-> **Line-of-sight blockers** 10 (3% of the map)
+> **Tracks** 1 · **Length** 697 units (a red bloon needs 28s)
+> **Water** no
+> **Line-of-sight blockers** 10, 22,706 units²
 > **Removables** none
 > **Special mechanics** 2 (below)
 %% col-break:40 %%
@@ -37,7 +38,7 @@ mechanics: 2
 %% col-break:50,b:blue-soft,sb:1,bc:blue %%
 ## Track
 
-- **1** entrance(s) at the start; route lengths: 394 units, off-screen part included
+- **1** entrance(s) at the start; route lengths: 697 units, off-screen part included
 - Bosses use a separate route
 - MOAB-class bloons use a separate route
 

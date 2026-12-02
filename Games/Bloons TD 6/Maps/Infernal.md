@@ -6,11 +6,12 @@ difficulty: "Expert"
 difficulty_rank: 4
 theme: "Mountain/cave"
 water: true
-water_pct: 2
-land_pct: 8
+water_area: 1537
+ground: "Land"
 tracks: 2
-track_length: 0
+track_length: 656
 los_blockers: 0
+los_blocker_area: 0
 removables: 0
 removables_cost: 0
 mechanics: 1
@@ -24,8 +25,8 @@ mechanics: 1
 %% col-break:60 %%
 > [!summary] At a glance
 > **Difficulty** Expert · **Theme** Mountain/cave
-> **Tracks** 2 · **Length** 0 units (a red bloon needs 0s)
-> **Water** yes, 2% of the map · **Land** 8%
+> **Tracks** 2 · **Length** 656 units (a red bloon needs 26s)
+> **Water** yes, 1,537 units² (≈ 39×39 square)
 > **Line-of-sight blockers** none
 > **Removables** none
 > **Special mechanics** 1 (below)
@@ -37,7 +38,7 @@ mechanics: 1
 %% col-break:50,b:blue-soft,sb:1,bc:blue %%
 ## Track
 
-- **2** entrance(s) at the start; route lengths: 0, 0 units, off-screen part included
+- **2** entrance(s) at the start; route lengths: 656, 656 units, off-screen part included
 
 ## Removable objects
 

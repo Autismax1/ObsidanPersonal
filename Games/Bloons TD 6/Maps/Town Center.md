@@ -7,6 +7,7 @@ difficulty_rank: 1
 theme: "Grass"
 water: true
 water_area: 27534
+ground: "Land"
 tracks: 1
 track_length: 1033
 los_blockers: 7

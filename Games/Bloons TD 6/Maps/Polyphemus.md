@@ -6,14 +6,15 @@ difficulty: "Intermediate"
 difficulty_rank: 2
 theme: "Water"
 water: true
-water_pct: 0
-land_pct: 28
+water_area: 
+ground: "Water"
 tracks: 2
-track_length: 505
+track_length: 1003
 los_blockers: 17
+los_blocker_area: 6269
 removables: 8
 removables_cost: 4000
-mechanics: 4
+mechanics: 5
 ---
 
 # Polyphemus
@@ -24,11 +25,11 @@ mechanics: 4
 %% col-break:60 %%
 > [!summary] At a glance
 > **Difficulty** Intermediate · **Theme** Water
-> **Tracks** 2 · **Length** 505 units (a red bloon needs 20s)
-> **Water** yes, 0% of the map · **Land** 28%
-> **Line-of-sight blockers** 17 (7% of the map)
+> **Tracks** 2 · **Length** 1,003 units (a red bloon needs 40s)
+> **Water** yes, the default ground is water (19,276 units² of land areas)
+> **Line-of-sight blockers** 17, 6,269 units²
 > **Removables** 8, $4,000 to clear all
-> **Special mechanics** 4 (below)
+> **Special mechanics** 5 (below)
 %% col-break:40 %%
 ![[BTD6 Polyphemus.png|320]]
 %% col-end %%
@@ -37,17 +38,15 @@ mechanics: 4
 %% col-break:50,b:blue-soft,sb:1,bc:blue %%
 ## Track
 
-- **2** entrance(s) at the start; route lengths: 505, 505 units, off-screen part included
+- **2** entrance(s) at the start; route lengths: 1,003, 1,003 units, off-screen part included
 - Bosses use a separate route
 
 ## Removable objects
 
 | Object | Count | Cost each | Note |
 |---|---|---|---|
-| Unplaceable Trees6 | 1 | $500 |  |
-| Unplaceable Trees | 6 | $500 |  |
-| Unplaceable Trees7 | 1 | $500 |  |
-| Unplaceable Trees5 | 1 | $1,000 | appears later |
+| Trees | 8 | $500 |  |
+| Trees | 1 | $1,000 | appears later |
 | Eye Closed Cover | | $0, +$500 every 10 rounds from round 16, comes back after use | |
 
 Base prices as stored in the map; not checked whether difficulty changes them.
@@ -57,6 +56,7 @@ Base prices as stored in the map; not checked whether difficulty changes them.
 - Bosses take their own route.
 - Buff zones (all towers): attack cooldown ×0.85, camo detection, price −15%.
 - Towers in one area are switched off at times.
+- Placement areas change after rounds 6.
 - Removing some objects changes the map (new placement areas or track).
 
 Read from the map's scripted events in the scene data; what triggers each one is only shown where the data says it plainly.
