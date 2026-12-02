@@ -20,11 +20,11 @@ status: offen
 - [ ] 
 
 ## 📎 Material
-Folien & Übungen in `Studium/Semester03/SE/Folien/`, GoodNotes-Mitschriften in `Studium/Semester03/SE/GoodNotes/`.
+Vorlesung und GoodNotes-Mitschriften aus Proton Drive landen in `attachments/` neben dieser Notiz (`_Utilities/pull-pdfs.sh`).
 ```base
 filters:
   and:
-    - file.inFolder("Studium/Semester03/SE")
+    - file.inFolder(this.file.folder)
     - file.ext == "pdf"
 properties:
   file.name:
