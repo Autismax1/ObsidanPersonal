@@ -2,7 +2,11 @@
 tags:
   - btd6/setup
 mode: CHIMPS
+version: "57.4"
+source: own experience
 map_difficulty: Intermediate
+map_rule: "difficulty_rank <= 2 and water_area >= 2000"
+maps_add: []
 maps: []
 hero: "[[HERO]]"
 towers:
@@ -10,7 +14,6 @@ towers:
 build:
   - "HERO"
   - "TOWER 5-2-0"
-source: own experience
 added: "{{date:YYYY-MM-DD}}"
 ---
 # {{title}}

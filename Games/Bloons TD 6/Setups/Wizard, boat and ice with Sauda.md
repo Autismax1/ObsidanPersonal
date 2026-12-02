@@ -2,8 +2,41 @@
 tags:
   - btd6/setup
 mode: CHIMPS
+version: "57.4"
+source: own experience
 map_difficulty: Intermediate
-maps: []
+map_rule: "difficulty_rank <= 2 and water_area >= 2000"
+maps:
+  - "[[Adora's Temple]]"
+  - "[[Ancient Portal]]"
+  - "[[Bazaar]]"
+  - "[[Bloonarius Prime]]"
+  - "[[Candy Falls]]"
+  - "[[Carved]]"
+  - "[[Chutes]]"
+  - "[[Covered Garden]]"
+  - "[[Cubism]]"
+  - "[[Downstream]]"
+  - "[[End Of The Road]]"
+  - "[[Four Circles]]"
+  - "[[Frozen Over]]"
+  - "[[Haunted]]"
+  - "[[Lost Crevasse]]"
+  - "[[Lotus Island]]"
+  - "[[Luminous Cove]]"
+  - "[[Park Path]]"
+  - "[[Polyphemus]]"
+  - "[[Quarry]]"
+  - "[[Rake]]"
+  - "[[Skates]]"
+  - "[[Skull Tweak]]"
+  - "[[Spa Pits]]"
+  - "[[Spice Islands]]"
+  - "[[Spring Spring]]"
+  - "[[Streambed]]"
+  - "[[The Cabin]]"
+  - "[[Town Center]]"
+  - "[[Water Park]]"
 hero: "[[Sauda]]"
 towers:
   - "[[Wizard Monkey]]"
@@ -18,7 +51,6 @@ build:
   - "Alchemist 4-2-0"
   - "Monkey Village 2-4-0"
   - "Ice Monkey 5-2-0"
-source: own experience
 added: 2026-12-02
 ---
 # Wizard, boat and ice with Sauda
@@ -47,6 +79,8 @@ added: 2026-12-02
 ## Check (generated)
 
 From the game data, Hard prices, CHIMPS cash (Intermediate map for hero XP). Edit the `build:` list in the properties; this section is rewritten on the next run.
+
+**Maps** (30, from `map_rule`: `difficulty_rank <= 2 and water_area >= 2000`): [[Adora's Temple]] · [[Ancient Portal]] · [[Bazaar]] · [[Bloonarius Prime]] · [[Candy Falls]] · [[Carved]] · [[Chutes]] · [[Covered Garden]] · [[Cubism]] · [[Downstream]] · [[End Of The Road]] · [[Four Circles]] · [[Frozen Over]] · [[Haunted]] · [[Lost Crevasse]] · [[Lotus Island]] · [[Luminous Cove]] · [[Park Path]] · [[Polyphemus]] · [[Quarry]] · [[Rake]] · [[Skates]] · [[Skull Tweak]] · [[Spa Pits]] · [[Spice Islands]] · [[Spring Spring]] · [[Streambed]] · [[The Cabin]] · [[Town Center]] · [[Water Park]]
 
 %% col-start %%
 %% col-break:50,b:green-soft,sb:1,bc:green %%

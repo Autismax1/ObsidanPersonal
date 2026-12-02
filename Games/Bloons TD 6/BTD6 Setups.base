@@ -4,6 +4,10 @@ filters:
 properties:
   note.mode:
     displayName: Mode
+  note.version:
+    displayName: Version
+  note.maps:
+    displayName: Maps
   note.map_difficulty:
     displayName: Map difficulty
   note.hero:
@@ -18,6 +22,7 @@ views:
     order:
       - file.name
       - mode
+      - version
       - map_difficulty
       - hero
       - towers
@@ -25,3 +30,5 @@ views:
     sort:
       - property: map_difficulty
         direction: ASC
+    columnSize:
+      note.towers: 613

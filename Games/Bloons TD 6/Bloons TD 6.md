@@ -49,7 +49,7 @@ Stats read from the game's own data file (version 57.4): every tower, upgrade, h
 - [[CHIMPS]]: the mode, cash by round, hero levels, the hardest rounds, tier 5 prices on Hard
 - [[Tower Roles]]: towers for clearing, single target/MOAB, control and support, with price and what they pop or help with
 - [[BTD6 Setups|Setups]]: full setups with a generated cost timeline and coverage check, e.g. [[Wizard, boat and ice with Sauda]]
-- Towers show the setups and tips they appear in under **In setups and tips**
+- Towers show the setups and tips they appear in under **In setups and tips**; map notes list theirs under **Setups for this map**
 %% col-break:50,b:accent-soft,sb:1,bc:accent %%
 ## Tips
 - [[BTD6 Tips|Tips]]: strategy tips, one note each, with a sortable table

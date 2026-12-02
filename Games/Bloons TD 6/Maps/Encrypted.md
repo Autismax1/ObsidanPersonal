@@ -61,3 +61,12 @@ Base prices as stored in the map; not checked whether difficulty changes them.
 
 Read from the map's scripted events in the scene data; what triggers each one is only shown where the data says it plainly.
 %% col-end %%
+
+## Setups for this map
+
+```dataview
+TABLE WITHOUT ID file.link AS "Setup", mode AS "Mode", version AS "Version", hero AS "Hero", towers AS "Towers"
+FROM "Games/Bloons TD 6/Setups"
+WHERE contains(maps, this.file.link)
+SORT version DESC
+```

@@ -11,7 +11,7 @@ These rules apply to every change in `Games/Bloons TD 6/`.
 - Hand-written: `Bloons TD 6.md`, `About Bloons TD6.md`, `Reference/Reading Stat Blocks.md`, `Bloons TD 6 Map.canvas` (its tower, hero, bloon and boss lists come from `.generator/index.json`, its map lists from `Maps/`; update them when the game adds one). Tips or strategy notes would also be hand-written; link the tower instead of repeating its stats.
 
 ## Setups
-- Folder `Setups/`, template `_Templates/Games – BTD6 Setup.md`, index `BTD6 Setups.md`. Frontmatter: `mode`, `map_difficulty`, `maps`, `hero` (link), `towers` (links, so tower notes list the setup), `build` (`Tower name a-b-c` or hero name, in finishing order), `source`, `added`.
+- Folder `Setups/`, template `_Templates/Games – BTD6 Setup.md`, index `BTD6 Setups.md`. Frontmatter: `mode`, `map_difficulty`, `maps`, `hero` (link), `towers` (links, so tower notes list the setup), `build` (`Tower name a-b-c` or hero name, in finishing order), `version` (game version it was written for), `source` (own experience / community with link / data analysis / own idea), `map_rule` (Python expression over map properties; the generator writes the matching maps into `maps`), `maps_add`, `added`.
 - Write only outside the generated Check section; the generator rewrites that part from `build`.
 - Tower roles are judgement: change them in `.generator/roles.json`, not in the generated note.
 

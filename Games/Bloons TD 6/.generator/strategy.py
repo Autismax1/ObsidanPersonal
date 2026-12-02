@@ -203,13 +203,40 @@ def build(G):
         L.append('')
     write('Reference/Tower Roles.md', '\n'.join(L))
 
+    # ================================================================ maps (from the map notes' properties)
+    MAPS = {}
+    mdir = os.path.join(OUT, 'Maps')
+    for fn in sorted(os.listdir(mdir)) if os.path.isdir(mdir) else []:
+        if fn.endswith('.md'):
+            head = open(os.path.join(mdir, fn), encoding='utf-8').read().split('---')[1]
+            props = {}
+            for k, v in re.findall(r'^(\w+): "?([^"\n]*)"?$', head, re.M):
+                try:
+                    props[k] = float(v)
+                except ValueError:
+                    props[k] = {'true': True, 'false': False}.get(v, v)
+            if props.get('ground') == 'Water' and props.get('water_area') in ('', None):
+                props['water_area'] = 1e9  # the whole map is water; the map note leaves the area blank
+            MAPS[fn[:-3]] = props
+
+    def maps_for(rule):
+        """Map names whose properties satisfy a setup's `map_rule` (a Python expression over map properties)."""
+        out = []
+        for m, props in MAPS.items():
+            try:
+                if eval(rule, {'__builtins__': {}}, dict(props)):
+                    out.append(m)
+            except Exception as e:
+                raise SystemExit(f'bad map_rule {rule!r}: {e}')
+        return out
+
     # ================================================================ setup checks
     sdir = os.path.join(OUT, 'Setups')
     for fn in sorted(os.listdir(sdir)) if os.path.isdir(sdir) else []:
         if not fn.endswith('.md'):
             continue
         path = os.path.join(sdir, fn)
-        text = open(path, encoding='utf-8').read()
+        text = orig = open(path, encoding='utf-8').read()
         if '%% generated:start %%' not in text:
             continue
         fmt_m = re.match(r'---\n(.*?)\n---', text, re.S)
@@ -217,6 +244,12 @@ def build(G):
         block = re.split(r'\n(?=\w)', front.split('build:', 1)[1], 1)[0] if 'build:' in front else ''
         build_lines = re.findall(r'^\s+-\s+"?([^"\n]+?)"?\s*$', block, re.M)
         mapdiff = (re.search(r'^map_difficulty:\s*"?(\w+)', front, re.M) or [None, 'Intermediate'])[1]
+        rule = re.search(r'^map_rule:\s*"(.*)"\s*$', front, re.M)
+        add = re.findall(r'\[\[([^\]|]+)', front.split('maps_add:', 1)[1].split('\n', 1)[0]) if 'maps_add:' in front else []
+        setup_maps = sorted(set(maps_for(rule.group(1)) if rule else []) | set(add))
+        if rule:  # write the matching maps into `maps` so map notes list this setup
+            block = 'maps:\n' + ''.join(f'  - "[[{m}]]"\n' for m in setup_maps) if setup_maps else 'maps: []\n'
+            text = re.sub(r'^maps:(?: \[\])?\n(?:  - .*\n)*', block, text, count=1, flags=re.M)
         mult = dict(MAP_XP).get(mapdiff, 1.1)
         pieces, problems = [], []
         for bl in build_lines:
@@ -236,6 +269,12 @@ def build(G):
                f'From the game data, Hard prices, CHIMPS cash ({mapdiff} map for hero XP). Edit the `build:` list in the properties; this section is rewritten on the next run.', '']
         if problems:
             out += ['> [!warning] Not recognised: ' + ', '.join(problems), '']
+        water_towers = [p for p in pieces if p[0] == 'tower' and p[1] in ('MonkeySub', 'MonkeyBuccaneer')]  # water-only towers
+        if rule:
+            dry = [m for m in setup_maps if not MAPS[m].get('water')]
+            out += [f'**Maps** ({len(setup_maps)}, from `map_rule`: `{rule.group(1)}`): ' + ' · '.join(f'[[{m}]]' for m in setup_maps), '']
+            if water_towers and dry:
+                out += ['> [!warning] Water towers in the build, but no water on: ' + ', '.join(f'[[{m}]]' for m in dry), '']
         out += ['%% col-start %%', '%% col-break:50,b:green-soft,sb:1,bc:green %%', '**Cost and timing** (in build order)', '',
                 '| Piece | Hard | Total | Affordable |', '|---|---|---|---|']
         cum = 0
@@ -276,6 +315,6 @@ def build(G):
         out += ['', 'For DDTs, help counts when it removes what the own attacks lack (e.g. camo removal plus a tower that pops Lead and Black).',
                 '%% col-end %%', '%% generated:end %%']
         new = re.sub(r'%% generated:start %%.*?%% generated:end %%', lambda _: '\n'.join(out), text, flags=re.S)
-        if new != text:
+        if new != orig:
             open(path, 'w', encoding='utf-8').write(new)
         G['WRITTEN'].add(os.path.normpath(path))

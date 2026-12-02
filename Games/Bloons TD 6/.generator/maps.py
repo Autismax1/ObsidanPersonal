@@ -472,6 +472,14 @@ def note(mp):
     else:
         L.append('None in the map data.')
     L += ['%% col-end %%', '']
+    # setups that list this map in their `maps` property (Dataview, updates itself)
+    L += ['## Setups for this map', '',
+          '```dataview',
+          'TABLE WITHOUT ID file.link AS "Setup", mode AS "Mode", version AS "Version", hero AS "Hero", towers AS "Towers"',
+          'FROM "Games/Bloons TD 6/Setups"',
+          'WHERE contains(maps, this.file.link)',
+          'SORT version DESC',
+          '```', '']
     return '\n'.join(L)
 
 
