@@ -71,7 +71,7 @@ Was hier passiert, Stück für Stück:
 ### Nach dem Spiel
 Das Gerüst übernimmt den Rest: Es lässt je nach Grund die äußeren oder inneren LEDs dreimal blinken und zeigt dann mit `showScore(level)` das Level als Balken an. Bei Level 1 leuchtet eine LED, danach kommt alle zwei Level eine dazu.
 
-> [!info]- Wie `bar()` den Balken baut (aufklappen)
+> [!info]- Wie `bar()` den Balken baut
 > ```c
 > uint16_t bar(uint8_t n) { return ((int16_t)0x8000 >> (15 - n)) ^ 0xFFFF; }
 > ```
