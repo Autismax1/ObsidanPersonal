@@ -7,4 +7,4 @@ _fit/
 __pycache__/
 
 # Uni PDFs pulled from Proton Drive via _Utilities/pull-pdfs.sh, never committed
-Studium/Semester/*/attachments/**/*.pdf
+Studium/Semester/*/*/attachments/**/*.pdf
