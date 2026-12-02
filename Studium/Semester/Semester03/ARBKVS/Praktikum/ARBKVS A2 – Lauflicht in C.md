@@ -8,75 +8,112 @@ abgabe: 2026-11-15
 
 [[Praktikum ARBKVS]] · Aufgabe: [[Studium/Semester/Semester03/ARBKVS/attachments/Praktikum/Aufgaben.pdf#page=7|Aufgaben S. 7–10]] · Code: `~/Code/fh-aachen/ARBKS/projects/arbk/` (`ledBar.c`, `button.c`, `task2.c`)
 
-**Ziel:** Dasselbe Lauflicht wie in [[ARBKVS A1 – Lauflicht in Assembler|A1]], jetzt in C im vorgegebenen Codegerüst. Es startet erst nach einem Tastendruck und wird bei jedem Richtungswechsel um 10 % schneller.
+## Worum geht's?
+Wieder ein Lauflicht wie in [[ARBKVS A1 – Lauflicht in Assembler|A1]], diesmal in C. Zwei Dinge kommen dazu:
+- Es startet erst, wenn ich den Taster drücke.
+- Bei jedem Umdrehen wird es 10 % schneller. Irgendwann ist es so schnell, dass alle LEDs angehen und es vorbei ist.
 
-## Bitmasken: einzelne Bits ändern
-Die Vorlesung schreibt ganze Register: `DDRD = (1 << 6);` setzt zwar PD6 als Ausgang, aber **alle anderen Pins auf Eingang** ([[Studium/Semester/Semester03/ARBKVS/attachments/Vorlesung/01_MaschinenspracheUndAssembler.pdf#page=46|Folie 46]], [[Studium/Semester/Semester03/ARBKVS/attachments/Vorlesung/01_MaschinenspracheUndAssembler.pdf#page=47|Folie 47]]). Das reicht nur, wenn ein Port einem Programmteil allein gehört. Sonst braucht man Lesen, Ändern, Schreiben ([[Studium/Semester/Semester03/ARBKVS/attachments/Praktikum/Aufgaben.pdf#page=7|Aufgaben S. 7]]):
+Es gibt ein Codegerüst von der FH. Ich muss drei Stellen ausfüllen: die LEDs ansteuern (`ledBar.c`), den Taster einrichten (`button.c`) und das Lauflicht selbst (`task2.c`).
 
-| Ziel | Code | Wirkung |
-| ---- | ---- | ------- |
-| Bit 3 setzen | `PORTD \|= (1 << 3);` | ODER mit `0b00001000` |
-| Bit 3 löschen | `PORTD &= ~(1 << 3);` | UND mit `0b11110111` |
-| Bit 3 lesen | `gbi(PINC, 3)` aus `util.h` | `(PINC >> 3) & 1` |
+## Vorwissen: einzelne Bits ändern, ohne den Rest kaputtzumachen
+In der Vorlesung wird oft ein ganzes Register auf einmal geschrieben, zum Beispiel `DDRD = (1 << 6);` ([[Studium/Semester/Semester03/ARBKVS/attachments/Vorlesung/01_MaschinenspracheUndAssembler.pdf#page=46|Folie 46]]). Das setzt Pin 6 auf Ausgang, aber gleichzeitig **alle anderen Pins auf Eingang**. Die Folie warnt selbst davor.
 
-## ledBar_init
+> [!example]- Folie 46: Ganzes Register schreiben (DDRD)
+> ![[Studium/Semester/Semester03/ARBKVS/attachments/Vorlesung/01_MaschinenspracheUndAssembler.pdf#page=46]]
+
+> [!example]- Folie 47: Ganzes Register schreiben (PORTD)
+> ![[Studium/Semester/Semester03/ARBKVS/attachments/Vorlesung/01_MaschinenspracheUndAssembler.pdf#page=47]]
+
+Das ist ein Problem, sobald sich zwei Programmteile einen Port teilen. Und genau das passiert hier: Auf PORTB hängen zwei LEDs *und* die 7-Segment-Anzeige ([[Praktikum ARBKVS#Pinbelegung]]).
+
+Die Lösung sind zwei Schreibweisen, die nur ein Bit anfassen ([[Studium/Semester/Semester03/ARBKVS/attachments/Praktikum/Aufgaben.pdf#page=7|Aufgaben S. 7–8]]):
+
 ```c
-DDRD = 0xFF;                          // PORTD gehoert komplett dem Bargraph
-DDRB |= (1 << PB0) | (1 << PB1);      // auf PORTB nur PB0/PB1, Rest ist 7-Segment
+PORTD |=  (1 << 3);   // Bit 3 auf 1, Rest bleibt
+PORTD &= ~(1 << 3);   // Bit 3 auf 0, Rest bleibt
 ```
-PORTD darf komplett überschrieben werden. PORTB nicht, weil dort auch die 7-Segment-Anzeige hängt ([[Praktikum ARBKVS#Pinbelegung]]). Würde man hier `DDRB = 0x03` schreiben, wäre die Anzeige in [[ARBKVS A3 – Lauflicht-Spiel|A3]] kaputt.
 
-## ledBar_set
+So kann man es lesen:
+- `(1 << 3)` ist `0b00001000`: eine 1 genau an der Stelle, die ich ändern will. Das nennt man **Bitmaske**.
+- `|=` (ODER) macht diese Stelle zu 1. Überall sonst steht in der Maske 0, und „x ODER 0“ bleibt x.
+- `~` dreht die Maske um: `0b11110111`. Mit `&=` (UND) wird dann genau diese Stelle 0. Überall sonst steht 1, und „x UND 1“ bleibt x.
+
+Zum Lesen gibt es `gbi(PINC, 5)` aus `util.h`. Das gibt einfach 0 oder 1 zurück.
+
+## Die LEDs einrichten: `ledBar_init`
 ```c
-PORTD = leds;                          // Bits 0-7 -> D0-D7 (der Rest wird abgeschnitten)
-PORTB &= ~((1 << 0) | (1 << 1));       // PB0/PB1 loeschen
-PORTB |= (leds >> 8) & 0b11;           // Bits 8/9 -> PB0/PB1
+DDRD = 0xFF;                       // PORTD gehoert ganz den LEDs, darf ich komplett setzen
+DDRB |= (1 << PB0) | (1 << PB1);   // auf PORTB nur meine zwei Pins anfassen
 ```
-Erst löschen, dann setzen: Nur mit `|=` könnte eine LED nie wieder ausgehen. Dasselbe Prinzip wie die Aufteilung `r25:r24` in A1, nur in C.
+Hätte ich `DDRB = 0x03` geschrieben, wären die Pins der 7-Segment-Anzeige auf Eingang gestellt worden. In A2 merkt man davon nichts, in [[ARBKVS A3 – Lauflicht-Spiel|A3]] bliebe die Anzeige dann dunkel.
 
-> [!warning] Diese drei Zeilen sind nicht atomar
-> Ab A3 schreibt auch ein Interrupt auf PORTB. Was dabei schiefgehen kann: [[ARBKVS A3 – Lauflicht-Spiel#Fallstrick: PORTB gehört zwei Programmteilen]].
+## Die LEDs setzen: `ledBar_set`
+Ich bekomme eine 10-Bit-Zahl und muss sie auf die beiden Ports verteilen. Das ist dieselbe Aufteilung wie `r25:r24` in A1:
 
-## button_init: Taster mit Pull-Up
 ```c
-DDRC &= ~(1 << 5);   // PC5 = Eingang
-PORTC |= (1 << 5);   // bei einem Eingang schaltet PORTx den internen Pull-Up ein
-_delay_ms(5);        // Kondensator am Taster laedt sich ueber den Pull-Up auf
+PORTD = leds;                       // die unteren 8 Bit -> D0 bis D7
+PORTB &= ~((1 << 0) | (1 << 1));    // PB0 und PB1 erst auf 0 ...
+PORTB |= (leds >> 8) & 0b11;        // ... dann Bit 8 und 9 drauf -> D8, D9
 ```
-Der Taster zieht PC5 bei Druck auf GND (**active low**). Ohne Pull-Up wäre der Pegel im losgelassenen Zustand undefiniert. In Assembler zeigt das [[Studium/Semester/Semester03/ARBKVS/attachments/Vorlesung/01_MaschinenspracheUndAssembler.pdf#page=72|Folie 72]], in C [[Studium/Semester/Semester03/ARBKVS/attachments/Vorlesung/02_InterruptsEinAusgabe.pdf#page=4|02, Folie 4]].
+Warum erst löschen? Mit `|=` kann ich nur Einsen hinzufügen. Eine LED, die vorher an war, ginge nie wieder aus.
 
-Gedrückt heißt also: `gbi(PINC, PINC5) == 0`.
+> [!warning] Hier versteckt sich ein Problem für A3
+> Diese Zeilen lesen PORTB, ändern es und schreiben es zurück. Das sind mehrere Schritte. Sobald in A3 ein Interrupt dazwischenfunken kann, wird das heikel: [[ARBKVS A3 – Lauflicht-Spiel#Kleiner Fehler: zwei Programmteile auf einem Port]].
 
-## Warten auf den Taster: Polling
-`button_waitForPressRelease(timeout_ms)` (vorgegeben) fragt PC5 jede Millisekunde ab, bis gedrückt wurde oder der Timeout abläuft, und wartet dann aufs Loslassen. Das ist **Polling** ([[Studium/Semester/Semester03/ARBKVS/attachments/Vorlesung/02_InterruptsEinAusgabe.pdf#page=4|02, Folie 4–5]]): Die CPU tut in dieser Zeit nichts anderes.
+## Den Taster einrichten: `button_init`
+Der Taster verbindet Pin C5 mit Masse, wenn man ihn drückt. Gedrückt ist also **0**, losgelassen … ja, was eigentlich? Ohne weitere Hilfe hängt der Pin dann einfach in der Luft, und man liest Zufallswerte.
 
+Dafür gibt es den eingebauten **Pull-Up-Widerstand**. Er zieht den Pin sanft auf 1, solange niemand drückt. Eingeschaltet wird er, indem man bei einem *Eingang* eine 1 ins PORT-Register schreibt ([[Studium/Semester/Semester03/ARBKVS/attachments/Vorlesung/01_MaschinenspracheUndAssembler.pdf#page=72|Folie 72]], in C: [[Studium/Semester/Semester03/ARBKVS/attachments/Vorlesung/02_InterruptsEinAusgabe.pdf#page=4|02, Folie 4]]):
+
+```c
+DDRC  &= ~(1 << 5);   // C5 ist Eingang
+PORTC |=  (1 << 5);   // Pull-Up an
+_delay_ms(5);         // kurz warten, der Kondensator am Taster muss sich erst aufladen
+```
+
+Ab jetzt gilt: `gbi(PINC, PINC5) == 0` heißt „gedrückt“.
+
+> [!example]- Folie 72: Taster mit internem Pull-Up
+> ![[Studium/Semester/Semester03/ARBKVS/attachments/Vorlesung/01_MaschinenspracheUndAssembler.pdf#page=72]]
+
+## Auf den Taster warten
+Die Funktion `button_waitForPressRelease(timeout_ms)` kommt aus dem Gerüst. Sie schaut jede Millisekunde nach, ob der Taster gedrückt ist. Wenn ja, wartet sie noch aufs Loslassen und gibt `true` zurück. Wenn die Zeit abläuft, gibt sie `false` zurück.
+
+Dieses ständige Nachschauen nennt man **Polling** ([[Studium/Semester/Semester03/ARBKVS/attachments/Vorlesung/02_InterruptsEinAusgabe.pdf#page=4|02, Folie 4–5]]). Der Prozessor macht in der Zeit nichts anderes.
+
+Für den Start will ich einfach so lange warten, bis jemand drückt:
 ```c
 while (!button_waitForPressRelease(1000))
-    ;   // so lange erneut warten, bis einmal gedrueckt und losgelassen wurde
+    ;   // nichts passiert? nochmal eine Sekunde warten
 ```
 
-## task2_barAnimation: der Ablauf
-Startzustand: `ledBar = 1` (D0), `direction = DIR_LEFT`, `delay_ms = 200`.
+## Das Lauflicht: `task2_barAnimation`
+Ich starte mit drei Variablen:
+- `ledBar = 1`: D0 leuchtet.
+- `direction = DIR_LEFT`: Von D0 aus geht es nach links.
+- `delay_ms = 200`: So lange bleibt jede LED an.
 
-1. Auf Tastendruck warten (siehe oben).
-2. `ledBar_set(ledBar)`.
-3. Warten: `for (i = 0; i < delay_ms; i++) _delay_ms(1);`
-   `_delay_ms` braucht eine **Konstante**, weil die Wartezeit schon beim Kompilieren in Takte umgerechnet wird. Eine Variable geht nicht, daher die Schleife aus 1-ms-Stücken. Im Prinzip ist das die Zählschleife aus [[ARBKVS A1 – Lauflicht in Assembler#5. Delay 200 ms und die Laufzeitformel|A1]], nur vom Compiler gebaut.
-4. Am Rand umdrehen: `ledBar == 1` und `DIR_RIGHT` → links, `ledBar == (1 << 9)` und `DIR_LEFT` → rechts.
-5. Beim Umdrehen schneller werden: `delay_ms *= 0.9`.
-6. Eine LED weiter: `ledBar <<= 1` (links) oder `>>= 1` (rechts).
-7. Ist `delay_ms < 2`: alle LEDs an (`0x3FF`), Funktion verlassen. `task2()` ruft sie in einer Endlosschleife erneut auf, also wartet sie wieder auf den Taster.
+Dann läuft immer wieder dieselbe Runde:
 
-**Wie lange läuft es?** `delay_ms` ist ein `uint16_t`. Das Ergebnis von `delay_ms * 0.9` wird beim Zurückschreiben **abgeschnitten, nicht gerundet**:
+1. **Anzeigen:** `ledBar_set(ledBar);`
+2. **Warten:** `for (i = 0; i < delay_ms; i++) _delay_ms(1);`
+   Warum so umständlich? `_delay_ms` rechnet die Wartezeit schon beim Kompilieren in Takte um und nimmt deshalb nur feste Zahlen. `_delay_ms(delay_ms)` geht nicht. Also warte ich `delay_ms`-mal je 1 ms. Im Grunde ist `_delay_ms` dieselbe Zählschleife wie in A1, nur dass der Compiler sie für mich baut.
+3. **Am Rand?** Ist D0 an und es ging nach rechts, oder D9 an und es ging nach links, dann drehe ich um …
+4. **… und werde schneller:** `delay_ms *= 0.9;`
+5. **Einen Schritt weiter:** `ledBar <<= 1` nach links, `ledBar >>= 1` nach rechts.
+6. **Zu schnell?** Wenn `delay_ms` unter 2 ist, schalte ich alle LEDs an (`0x3FF`) und höre auf. Danach wartet das Programm wieder auf den Taster.
+
+### Wie lange dauert ein Durchgang?
+`delay_ms` ist eine Ganzzahl. Beim Malnehmen mit 0,9 wird der Rest nicht gerundet, sondern **abgeschnitten**. Die Wartezeiten sind also:
 
 200 → 180 → 162 → 145 → 130 → 117 → 105 → 94 → 84 → 75 → 67 → 60 → 54 → 48 → 43 → 38 → 34 → 30 → 27 → 24 → 21 → 18 → 16 → 14 → 12 → 10 → 9 → 8 → 7 → 6 → 5 → 4 → 3 → 2 → 1
 
-Nach **34 Richtungswechseln** ist der Wert unter 2, und alle LEDs gehen an. Das Abschneiden wird in A4 wichtig, wenn Kommazahlen gerundet angezeigt werden sollen ([[Studium/Semester/Semester03/ARBKVS/attachments/Praktikum/Aufgaben.pdf#page=14|Aufgaben S. 14]]).
+Nach **34-mal Umdrehen** ist Schluss. Das Abschneiden kommt in A4 wieder: Dort soll eine Kommazahl auf der Anzeige richtig gerundet werden ([[Studium/Semester/Semester03/ARBKVS/attachments/Praktikum/Aufgaben.pdf#page=14|Aufgaben S. 14]]).
 
-## Assembler vs. C
+## A1 und A2 nebeneinander
 | | A1 (Assembler) | A2 (C) |
 | - | -------------- | ------ |
-| 10-Bit-Muster | `r25:r24`, Schieben über Carry | `uint16_t`, `<<` / `>>` |
-| Richtung | in welcher Schleife man gerade ist | Variable `direction_t` |
-| Warten | Takte selbst gezählt | `_delay_ms(1)` in einer Schleife |
-| Einzelne Port-Bits | `ori` vor `out` | `\|=` und `&= ~` |
+| Wo steht das Muster? | in `r25:r24` | in einem `uint16_t` |
+| Wie wird geschoben? | über das Carry-Flag | mit `<<` und `>>` |
+| Woher weiß ich die Richtung? | aus der Schleife, in der ich bin | aus der Variable `direction` |
+| Wie wird gewartet? | Takte selbst gezählt | `_delay_ms(1)` in einer Schleife |

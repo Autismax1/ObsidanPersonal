@@ -55,9 +55,9 @@ Quelle: [[Studium/Semester/Semester03/ARBKVS/attachments/Praktikum/Aufgaben.pdf#
 | C | PC5 | Taster SW1 (active low) |
 | ADC | ADC7 | Poti |
 
-PORTB teilen sich LED-Bargraph und 7-Segment-Anzeige. Darum dürfen Bargraph-Funktionen dort nur PB0 und PB1 anfassen (siehe [[ARBKVS A2 – Lauflicht in C#ledBar_set]] und [[ARBKVS A3 – Lauflicht-Spiel#Fallstrick: PORTB gehört zwei Programmteilen]]).
+PORTB teilen sich LED-Bargraph und 7-Segment-Anzeige. Darum dürfen Bargraph-Funktionen dort nur PB0 und PB1 anfassen (siehe [[ARBKVS A2 – Lauflicht in C#Vorwissen: einzelne Bits ändern, ohne den Rest kaputtzumachen|A2: einzelne Bits ändern]] und [[ARBKVS A3 – Lauflicht-Spiel#Kleiner Fehler: zwei Programmteile auf einem Port|A3: zwei Programmteile auf einem Port]]).
 
 ## Rote Fäden durch alle Aufgaben
 - **Register DDRx / PORTx / PINx** steuern jeden Pin: [[Studium/Semester/Semester03/ARBKVS/attachments/Vorlesung/01_MaschinenspracheUndAssembler.pdf#page=44|Folie 44]]. A1 setzt sie in Assembler, A2 in C mit Bitmasken.
-- **Warten**: A1 zählt Takte selbst ([[ARBKVS A1 – Lauflicht in Assembler#5. Delay 200 ms und die Laufzeitformel|Delay-Formel]]), A2 ruft `_delay_ms(1)` in einer Schleife auf, A3 wartet per Polling auf den Taster.
-- **Polling vs. Interrupt**: Der Taster wird abgefragt (Polling), die 7-Segment-Anzeige läuft per Timer-Interrupt im Hintergrund ([[ARBKVS A3 – Lauflicht-Spiel#7-Segment-Anzeige per Timer-Interrupt]]).
+- **Warten**: A1 zählt Takte selbst ([[ARBKVS A1 – Lauflicht in Assembler#Schritt 6: 200 ms warten|Delay-Formel]]), A2 ruft `_delay_ms(1)` in einer Schleife auf, A3 wartet per Polling auf den Taster.
+- **Polling vs. Interrupt**: Der Taster wird abgefragt (Polling), die 7-Segment-Anzeige läuft per Timer-Interrupt im Hintergrund ([[ARBKVS A3 – Lauflicht-Spiel#Teil 2: Das Level anzeigen|A3: Level anzeigen]]).
