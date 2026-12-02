@@ -515,3 +515,18 @@ What a crosspath adds compared with the same tier without it; x-2 includes x-1 (
 > - Cash: bonus Multiplier 0.25
 
 %% col-end %%
+
+
+## In setups and tips
+
+```dataview
+TABLE WITHOUT ID file.link AS "Setup", mode AS "Mode", map_difficulty AS "Maps", hero AS "Hero"
+FROM "Games/Bloons TD 6/Setups"
+WHERE contains(towers, this.file.link) OR hero = this.file.link
+```
+
+```dataview
+LIST
+FROM "Games/Bloons TD 6/Tips"
+WHERE contains(file.outlinks, this.file.link)
+```

@@ -804,3 +804,17 @@ Needs a 5xx, x5x and xx5 of this tower on the map. Degree 1–100 comes from wha
 >           - **Tower (SentryParagonBlue)** tower SentryParagonBlue
 > - **Ability (Paragon Overclock)** cooldown 60s
 >   - **Overclock** rate Modifier 0.6 · village Range Modifier 1.15 · mutator Save Id OverclockParagon · max Stacks 1 · tier Based Duration Multiplier 1, 1, 1, 1, 1, 1 · paragon Duration Multiplier 0.25 · is Paragon Mode yes · paragon Zone Range 30 · paragon Zone Lifespan Frames 1800
+
+## In setups and tips
+
+```dataview
+TABLE WITHOUT ID file.link AS "Setup", mode AS "Mode", map_difficulty AS "Maps", hero AS "Hero"
+FROM "Games/Bloons TD 6/Setups"
+WHERE contains(towers, this.file.link) OR hero = this.file.link
+```
+
+```dataview
+LIST
+FROM "Games/Bloons TD 6/Tips"
+WHERE contains(file.outlinks, this.file.link)
+```

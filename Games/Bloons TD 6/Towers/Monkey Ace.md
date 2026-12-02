@@ -1318,3 +1318,17 @@ Needs a 5xx, x5x and xx5 of this tower on the map. Degree 1–100 comes from wha
 >           - **Lifetime** lasts 0.05s
 >           - **Slow** layers ∞ · lasts 8s
 >   - **PathMovement** speed 40 · rotation 360 · bank Rotation 50 · bank Rotation Mul 0.45 · catch Up Speed 1.2 · take Off Time 1 · take Off Exponent 2.5 · take Off Anim Time 1.75 · take Off Scale 0.7 · take Off Scale Exponent 2.5 · take Off Pitch 45 · take Off Pitch Exponent 1
+
+## In setups and tips
+
+```dataview
+TABLE WITHOUT ID file.link AS "Setup", mode AS "Mode", map_difficulty AS "Maps", hero AS "Hero"
+FROM "Games/Bloons TD 6/Setups"
+WHERE contains(towers, this.file.link) OR hero = this.file.link
+```
+
+```dataview
+LIST
+FROM "Games/Bloons TD 6/Tips"
+WHERE contains(file.outlinks, this.file.link)
+```

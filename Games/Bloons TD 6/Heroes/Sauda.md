@@ -1028,3 +1028,17 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >       - **SaudaAfflictionDamageModifier** lv7 Tags Stun · lv7 Tags List Stun · lv7 Non Moab Bonus 100 · lv7 Moab Bonus 200 · lv11 Exclude Tags Stun, SaudaBleed · lv11 Exclude Tags List Stun, SaudaBleed · lv11 Non Moab Bonus 100 · lv11 Moab Bonus 200 · lv19 Bloon Tags Grow, Fortified, Camo · lv19 Bloon Tags List Grow, Fortified, Camo · lv19 Non Moab Bonus 2 · lv19 Moab Bonus 10
 
 %% col-end %%
+
+## In setups and tips
+
+```dataview
+TABLE WITHOUT ID file.link AS "Setup", mode AS "Mode", map_difficulty AS "Maps", hero AS "Hero"
+FROM "Games/Bloons TD 6/Setups"
+WHERE contains(towers, this.file.link) OR hero = this.file.link
+```
+
+```dataview
+LIST
+FROM "Games/Bloons TD 6/Tips"
+WHERE contains(file.outlinks, this.file.link)
+```

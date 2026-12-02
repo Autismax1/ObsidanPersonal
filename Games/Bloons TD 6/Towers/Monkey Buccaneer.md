@@ -1492,3 +1492,17 @@ Needs a 5xx, x5x and xx5 of this tower on the map. Degree 1–100 comes from wha
 >           - **LinearTravel** force Collision On Snap yes · speed 2000 · lasts ∞s
 >       - **TargetGrapplable** hooks 1 · zomg Hooks Required 1 · bad Hooks Required 1
 >         - **FilterOutTag** tag Boss
+
+## In setups and tips
+
+```dataview
+TABLE WITHOUT ID file.link AS "Setup", mode AS "Mode", map_difficulty AS "Maps", hero AS "Hero"
+FROM "Games/Bloons TD 6/Setups"
+WHERE contains(towers, this.file.link) OR hero = this.file.link
+```
+
+```dataview
+LIST
+FROM "Games/Bloons TD 6/Tips"
+WHERE contains(file.outlinks, this.file.link)
+```

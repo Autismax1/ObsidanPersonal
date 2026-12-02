@@ -1,0 +1,61 @@
+---
+tags:
+  - btd6/map
+  - btd6/map/advanced
+difficulty: "Advanced"
+difficulty_rank: 3
+theme: "City"
+water: true
+water_pct: 2
+land_pct: 0
+tracks: 2
+track_length: 1152
+los_blockers: 28
+removables: 15
+removables_cost: 12550
+mechanics: 2
+---
+
+# High Finance
+
+[[Bloons TD 6]] › [[BTD6 Maps|Maps]] · **Advanced** · game data v57.4
+
+%% col-start %%
+%% col-break:60 %%
+> [!summary] At a glance
+> **Difficulty** Advanced · **Theme** City
+> **Tracks** 2 · **Length** 830–1,152 units (a red bloon needs 33s–46s)
+> **Water** yes, 2% of the map · **Land** 0%
+> **Line-of-sight blockers** 28 (42% of the map)
+> **Removables** 15, $12,550 to clear all
+> **Special mechanics** 2 (below)
+%% col-break:40 %%
+![[BTD6 High Finance.png|320]]
+%% col-end %%
+
+%% col-start %%
+%% col-break:50,b:blue-soft,sb:1,bc:blue %%
+## Track
+
+- **2** entrance(s) at the start; route lengths: 830, 1,152 units, off-screen part included
+- Bosses use a separate route
+
+## Removable objects
+
+| Object | Count | Cost each | Note |
+|---|---|---|---|
+| Building | 4 | $1,500 |  |
+| Building | 2 | $750 |  |
+| Building | 3 | $350 |  |
+| Building | 4 | $500 |  |
+| Building | 2 | $1,000 |  |
+
+Base prices as stored in the map; not checked whether difficulty changes them.
+%% col-break:50,b:red-soft,sb:1,bc:red %%
+## Special mechanics
+
+- Bloons switch between 2 routes every round.
+- Bosses take their own route.
+
+Read from the map's scripted events in the scene data; what triggers each one is only shown where the data says it plainly.
+%% col-end %%

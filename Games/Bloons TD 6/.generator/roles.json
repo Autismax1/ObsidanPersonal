@@ -1,0 +1,28 @@
+{
+  "Clear crowds": [
+    {"tower": "BoomerangMonkey", "state": "5-0-2"},
+    {"tower": "TackShooter", "state": "2-0-5"},
+    {"tower": "Mermonkey", "state": "5-0-2"},
+    {"tower": "MonkeyBuccaneer", "state": "5-2-0"}
+  ],
+  "Single target, MOAB-class and BAD damage": [
+    {"tower": "WizardMonkey", "state": "5-2-0"},
+    {"tower": "NinjaMonkey", "state": "2-0-5"},
+    {"tower": "TackShooter", "state": "2-0-5", "note": "placed at a corner"},
+    {"tower": "MonkeyBuccaneer", "state": "2-5-0"}
+  ],
+  "Control: slow, stun, freeze": [
+    {"tower": "IceMonkey", "state": "5-2-0", "note": "bloons take more damage, hits MOAB-class"},
+    {"tower": "IceMonkey", "state": "4-2-0", "note": "often enough"},
+    {"tower": "GlueGunner", "state": "5-0-0"},
+    {"tower": "GlueGunner", "state": "0-5-0"},
+    {"tower": "GlueGunner", "state": "0-0-5"}
+  ],
+  "Support": [
+    {"tower": "MonkeyVillage", "state": "2-2-0", "note": "top path 3 or 4 with Primary towers"},
+    {"tower": "MonkeyVillage", "state": "4-2-0"},
+    {"tower": "MonkeyVillage", "state": "2-3-0"},
+    {"tower": "MonkeyVillage", "state": "2-4-0"},
+    {"tower": "Alchemist", "state": "4-2-0"}
+  ]
+}

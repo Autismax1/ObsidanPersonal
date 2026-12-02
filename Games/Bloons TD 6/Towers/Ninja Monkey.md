@@ -839,3 +839,17 @@ Needs a 5xx, x5x and xx5 of this tower on the map. Degree 1–100 comes from wha
 >   - **FilterInBaseTowerId** base Ids NinjaMonkey
 > - **Range buff** is Global yes · additive 10
 >   - **FilterInBaseTowerId** base Ids NinjaMonkey
+
+## In setups and tips
+
+```dataview
+TABLE WITHOUT ID file.link AS "Setup", mode AS "Mode", map_difficulty AS "Maps", hero AS "Hero"
+FROM "Games/Bloons TD 6/Setups"
+WHERE contains(towers, this.file.link) OR hero = this.file.link
+```
+
+```dataview
+LIST
+FROM "Games/Bloons TD 6/Tips"
+WHERE contains(file.outlinks, this.file.link)
+```

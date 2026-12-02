@@ -269,6 +269,14 @@ def help_line(h, props=None):
     return f'- [[{h["file"]}]] {h["where"]}: {h["text"]}' + (f' (covers {", ".join(shown)})' if props is None or len(props) > 1 else '')
 
 
+def linked_section(note_dir):
+    """Dataview lists of setups and tips that link this note (updates itself in Obsidian)."""
+    return ['', '## In setups and tips', '',
+            '```dataview', 'TABLE WITHOUT ID file.link AS "Setup", mode AS "Mode", map_difficulty AS "Maps", hero AS "Hero"',
+            'FROM "Games/Bloons TD 6/Setups"', 'WHERE contains(towers, this.file.link) OR hero = this.file.link', '```', '',
+            '```dataview', 'LIST', 'FROM "Games/Bloons TD 6/Tips"', 'WHERE contains(file.outlinks, this.file.link)', '```']
+
+
 def pop_section(kind, ident):
     """Table of Lead/Black/White/Purple/Camo for a tower or hero note."""
     L = ['## What it can pop', '',
@@ -543,6 +551,7 @@ def tower_note(tid):
               f'{PD["maxPowerFromMoneySpent"]:,} power)', ''] + (paragon_table(para, para_up['cost']) if para_up else []) + ['',
               '> [!abstract]- Full stats (degree 1)'] + quote(stat_block(para))
     fname = FILE_NAME.get(disp, disp)
+    L += linked_section('Towers')
     write(f'Towers/{safe(fname)}.md', '\n'.join(add_picture(L, fname)))
     row = dict(front, file=fname, id=tid, image=image_name(fname))
     return row
@@ -595,6 +604,7 @@ def hero_note(hid):
             body += [f'> [!abstract]- Full stats level {i}'] + quote(full_lines(fl))
             L += [f'> [!info]- Level {i} · {totals[i - 1]:,} XP'] + quote(body) + ['']
     L += ['%% col-end %%']
+    L += linked_section('Heroes')
     write(f'Heroes/{safe(disp)}.md', '\n'.join(add_picture(L, disp)))
     xs = [x for _, x in levels]
     return dict(front, file=disp, id=hid, image=image_name(disp), xp_lv2=xs[1], xp_lv10=sum(xs[:10]), xp_lv20=sum(xs))
@@ -1052,6 +1062,8 @@ if __name__ == '__main__':
     paragons_note(trows)
     rounds_note('DefaultRoundSet', 'Rounds', 'Reference/Rounds.md',
                 'From the game\'s `DefaultRoundSet`: the rounds of normal games.')
+    import strategy  # CHIMPS, tower roles, setup checks
+    strategy.build(globals())
     rounds_note('AlternateRoundSet', 'Alternate Bloons Rounds', 'Reference/Alternate Bloons Rounds.md',
                 'From the game\'s `AlternateRoundSet`: the Alternate Bloons Rounds mode, with harder and differently mixed rounds.')
     # overwrite in place (deleting whole folders confuses Obsidian's file watcher); only drop notes no longer generated

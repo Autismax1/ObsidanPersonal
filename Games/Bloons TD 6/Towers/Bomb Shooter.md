@@ -868,3 +868,17 @@ Needs a 5xx, x5x and xx5 of this tower on the map. Degree 1–100 comes from wha
 >               - **Bonus damage (Moabs)** +9500 damage vs Moabs
 >               - **PushBack** push Amount 20 · multiplier MOAB 1 · multiplier BFB 1 · multiplier DDT 1 · multiplier ZOMG 1 · only If Damaged yes
 >   - **AbilityReduceCooldownOnLivesLost** reduction Seconds 10 · delay Seconds 1
+
+## In setups and tips
+
+```dataview
+TABLE WITHOUT ID file.link AS "Setup", mode AS "Mode", map_difficulty AS "Maps", hero AS "Hero"
+FROM "Games/Bloons TD 6/Setups"
+WHERE contains(towers, this.file.link) OR hero = this.file.link
+```
+
+```dataview
+LIST
+FROM "Games/Bloons TD 6/Tips"
+WHERE contains(file.outlinks, this.file.link)
+```

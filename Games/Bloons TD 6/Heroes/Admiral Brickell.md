@@ -40,8 +40,8 @@ Own damage only, cheapest upgrade states that do it (crosspaths included). Help 
 
 **Helps other towers**
 - Lead, Black, White, Purple: ability: towers pop every bloon type for 8s (only water-only towers (Subs, Buccaneers)) (level 5)
-- Lead, Black, White, Purple: ability: towers pop every bloon type for 8s (only towers on water) (level 8 (stronger at level 14))
 - Camo: ability: towers see camo for 8s (only towers on water) (level 8 (stronger at level 14))
+- Lead, Black, White, Purple: ability: towers pop every bloon type for 8s (only towers on water) (level 8 (stronger at level 14))
 - Camo: removes camo from bloons it hits (permanently) (level 15)
 
 ## Stats by level
@@ -1259,3 +1259,17 @@ Main attack only; open a level card below for everything. XP is the total from l
 > >   - **BrickellFreezeMinesAbilityBuff** multiplier 0.2 · projectile Speed Multiplier 2 · lasts 15s
 
 %% col-end %%
+
+## In setups and tips
+
+```dataview
+TABLE WITHOUT ID file.link AS "Setup", mode AS "Mode", map_difficulty AS "Maps", hero AS "Hero"
+FROM "Games/Bloons TD 6/Setups"
+WHERE contains(towers, this.file.link) OR hero = this.file.link
+```
+
+```dataview
+LIST
+FROM "Games/Bloons TD 6/Tips"
+WHERE contains(file.outlinks, this.file.link)
+```

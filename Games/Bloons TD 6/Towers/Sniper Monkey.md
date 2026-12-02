@@ -790,3 +790,17 @@ Needs a 5xx, x5x and xx5 of this tower on the map. Degree 1–100 comes from wha
 >   - **TargetSniperParagonTargeting** target Tower Base Id SniperMonkey · target Tower Attack Name SniperParagonAttack · is Target Tower Paragon yes
 > - **Ability (Retaliation)** activate On Lives Lost yes · cooldown 10s
 >   - **Attack speed boost** multiplier 0.25 · lasts 7s
+
+## In setups and tips
+
+```dataview
+TABLE WITHOUT ID file.link AS "Setup", mode AS "Mode", map_difficulty AS "Maps", hero AS "Hero"
+FROM "Games/Bloons TD 6/Setups"
+WHERE contains(towers, this.file.link) OR hero = this.file.link
+```
+
+```dataview
+LIST
+FROM "Games/Bloons TD 6/Tips"
+WHERE contains(file.outlinks, this.file.link)
+```

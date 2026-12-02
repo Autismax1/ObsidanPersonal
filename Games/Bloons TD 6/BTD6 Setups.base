@@ -1,0 +1,27 @@
+filters:
+  and:
+    - file.inFolder("Games/Bloons TD 6/Setups")
+properties:
+  note.mode:
+    displayName: Mode
+  note.map_difficulty:
+    displayName: Map difficulty
+  note.hero:
+    displayName: Hero
+  note.towers:
+    displayName: Towers
+  note.source:
+    displayName: Source
+views:
+  - type: table
+    name: All setups
+    order:
+      - file.name
+      - mode
+      - map_difficulty
+      - hero
+      - towers
+      - source
+    sort:
+      - property: map_difficulty
+        direction: ASC

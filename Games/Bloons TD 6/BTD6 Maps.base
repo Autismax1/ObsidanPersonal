@@ -1,0 +1,45 @@
+filters:
+  and:
+    - file.inFolder("Games/Bloons TD 6/Maps")
+properties:
+  note.difficulty:
+    displayName: Difficulty
+  note.difficulty_rank:
+    displayName: "#"
+  note.water:
+    displayName: Water
+  note.water_pct:
+    displayName: Water %
+  note.land_pct:
+    displayName: Land %
+  note.tracks:
+    displayName: Tracks
+  note.track_length:
+    displayName: Length
+  note.los_blockers:
+    displayName: LOS blockers
+  note.removables:
+    displayName: Removables
+  note.removables_cost:
+    displayName: Removables $
+  note.mechanics:
+    displayName: Mechanics
+views:
+  - type: table
+    name: All
+    order:
+      - file.name
+      - difficulty
+      - water_pct
+      - land_pct
+      - tracks
+      - track_length
+      - los_blockers
+      - removables
+      - removables_cost
+      - mechanics
+    sort:
+      - property: difficulty_rank
+        direction: ASC
+      - property: file.name
+        direction: ASC
