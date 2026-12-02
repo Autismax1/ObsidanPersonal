@@ -42,6 +42,9 @@ views:
       - file.mtime
 ```
 
+## 🔧 Praktikum
+[[Praktikum ARBKVS]]: Lösungen zu A1–A3 mit Verweisen auf die Folien.
+
 ## Runs
 ```base
 filters:
