@@ -22,7 +22,7 @@ status: offen
 ## 📎 Material
 Eigenes Audio-Setup zum Ausprobieren: [[DSV Audio-Labor]]
 
-Vorlesung und GoodNotes-Mitschriften aus Proton Drive landen in `attachments/` neben dieser Notiz (`_Utilities/pull-pdfs.sh`).
+Vorlesung und GoodNotes-Mitschriften aus Proton Drive landen in `attachments/` neben dieser Notiz (`_Utilities/pull-pdfs.sh`), auf iPhone/iPad per [[02 PDFs holen]].
 ```base
 filters:
   and:
