@@ -4,7 +4,7 @@ tags:
 bereich: "[[Studium]]"
 kuerzel: ARBKVS
 cp: 8
-pruefung: 2027-01-05
+pruefung:
 status: offen
 ---
 # Architektur von Rechnersystemen und Betriebssystemkonzepte und verteilte Systeme (ARBKVS)
