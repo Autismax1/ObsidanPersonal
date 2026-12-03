@@ -146,6 +146,9 @@ Gerät bei Bedarf mit `Device="..."` an `audioDeviceReader` übergeben.
 - [ ] Roh-Test bestanden (Maono und Yeti X)
 - [ ] Live-Schleife läuft, Tiefpass hörbar
 
+## Idee: DSV-Modus per Stream-Deck-Taste
+Eine Taste auf dem Stream Deck startet das ganze Labor auf einmal: prüft, ob Low Cut und Clipguard am Wave XLR aus sind, schaltet die Mic-Effekte weg, öffnet und startet die nötigen Programme (MATLAB, Audacity, Friture, …) und bringt alles in den Zustand, in dem man direkt loslegen kann.
+
 ## Offene Fragen
 - Enthält die Uni-Lizenz die Audio Toolbox?
 - Wie genau wird der Monitor-Mix am Wave XLR umgestellt?
