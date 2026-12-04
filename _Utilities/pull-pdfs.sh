@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Pull lecture + GoodNotes PDFs from Proton Drive into the vault (gitignored, run per device).
 # Setup once: install rclone, then `rclone config` -> new remote named "proton", type "protondrive".
-# Result: Studium/Semester/SemesterXX/<Modul>/attachments/{Vorlesung,GoodNotes}/...pdf
+# Result: Studium/Semester/SemesterXX/<Modul>/attachments/{Vorlesung,GoodNotes,Praktikum}/...pdf
 set -u
 REMOTE="${REMOTE:-proton}"
 VAULT="$(cd "$(dirname "$0")/.." && pwd)"
@@ -16,6 +16,7 @@ for n in 01 02 03 04 05; do
     rclone copy "$REMOTE:$sem/$mod" "$VAULT/$sem/$mod/attachments" \
       --include "/Vorlesung/**.pdf" \
       --include "/GoodNotes/**.pdf" \
+      --include "/Praktikum/**.pdf" \
       --progress || echo "   error, skipped"
   done
 done

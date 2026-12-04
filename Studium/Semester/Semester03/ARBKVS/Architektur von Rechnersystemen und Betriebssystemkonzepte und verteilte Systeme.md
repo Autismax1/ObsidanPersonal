@@ -4,7 +4,7 @@ tags:
 bereich: "[[Studium]]"
 kuerzel: ARBKVS
 cp: 8
-pruefung: 2027-01-05
+pruefung:
 status: offen
 ---
 # Architektur von Rechnersystemen und Betriebssystemkonzepte und verteilte Systeme (ARBKVS)
@@ -41,6 +41,9 @@ views:
       - file.folder
       - file.mtime
 ```
+
+## 🔧 Praktikum
+[[Praktikum ARBKVS]]: Lösungen zu A1–A3 mit Verweisen auf die Folien.
 
 ## Runs
 ```base

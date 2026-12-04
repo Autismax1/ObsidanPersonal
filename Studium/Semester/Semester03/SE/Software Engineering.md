@@ -4,7 +4,7 @@ tags:
 bereich: "[[Studium]]"
 kuerzel: SE
 cp: 5
-pruefung: 2027-02-10
+pruefung:
 status: offen
 ---
 # Software Engineering (SE)

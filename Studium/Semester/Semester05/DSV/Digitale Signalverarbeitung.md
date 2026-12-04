@@ -4,7 +4,7 @@ tags:
 bereich: "[[Studium]]"
 kuerzel: DSV
 cp: 6
-pruefung: 2027-01-02
+pruefung:
 status: offen
 ---
 # Digitale Signalverarbeitung (DSV)
@@ -20,6 +20,8 @@ status: offen
 - [ ] 
 
 ## 📎 Material
+Eigenes Audio-Setup zum Ausprobieren: [[DSV Audio-Labor]]
+
 Vorlesung und GoodNotes-Mitschriften aus Proton Drive landen in `attachments/` neben dieser Notiz (`_Utilities/pull-pdfs.sh`).
 ```base
 filters:
