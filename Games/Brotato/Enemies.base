@@ -1,0 +1,84 @@
+filters:
+  and:
+    - file.inFolder("Games/Brotato/Enemies")
+properties:
+  note.zone:
+    displayName: Zone
+  note.type:
+    displayName: Type
+  note.first_wave:
+    displayName: First wave
+  note.first_wave_any_danger:
+    displayName: First wave any danger
+  note.hp:
+    displayName: HP
+  note.hp_per_wave:
+    displayName: HP per wave
+  note.damage:
+    displayName: Damage
+  note.damage_per_wave:
+    displayName: Damage per wave
+  note.projectile_damage:
+    displayName: Projectile damage
+  note.projectile_damage_per_wave:
+    displayName: Projectile damage per wave
+  note.speed:
+    displayName: Speed
+  note.speed_random:
+    displayName: Speed random
+  note.armor:
+    displayName: Armor
+  note.armor_per_wave:
+    displayName: Armor per wave
+  note.knockback_resist:
+    displayName: Knockback resist
+  note.materials:
+    displayName: Materials
+  note.can_be_cursed:
+    displayName: Can be cursed
+  note.can_evolve:
+    displayName: Can evolve
+  note.only_evolved:
+    displayName: Only evolved
+  note.hp_wave_20:
+    displayName: HP wave 20
+  note.hp_wave_20_cursed:
+    displayName: HP wave 20 cursed (strength 50)
+  note.hp_wave_20_meca:
+    displayName: HP wave 20 meca (strength 50)
+  note.hp_wave_20_mutant:
+    displayName: HP wave 20 mutant (strength 50)
+  note.damage_wave_20:
+    displayName: Damage wave 20
+views:
+  - type: table
+    name: All
+    order:
+      - file.name
+      - zone
+      - type
+      - first_wave
+      - first_wave_any_danger
+      - hp
+      - hp_per_wave
+      - damage
+      - damage_per_wave
+      - projectile_damage
+      - projectile_damage_per_wave
+      - speed
+      - speed_random
+      - armor
+      - armor_per_wave
+      - knockback_resist
+      - materials
+      - can_be_cursed
+      - can_evolve
+      - only_evolved
+      - hp_wave_20
+      - hp_wave_20_cursed
+      - hp_wave_20_meca
+      - hp_wave_20_mutant
+      - damage_wave_20
+    sort:
+      - property: note.hp_wave_20
+        direction: DESC

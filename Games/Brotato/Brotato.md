@@ -73,5 +73,6 @@ Hidden values and rules read from the game's own scripts. Start at **[[Run Cheat
 %% col-break:50,b:secondary,sb:1,bc:gray %%
 ## Other
 - [[Danger Levels]]
+- [[Enemies]]: every enemy's stats · [[Enemy Variants]]: normal vs cursed vs meca vs mutant
 - [[About Brotato]]
 %% col-end %%

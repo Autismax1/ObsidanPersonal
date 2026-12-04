@@ -6,11 +6,11 @@ tags:
 ---
 # Evolved Enemies
 
-[[Brotato]] › [[Evolution]] › Evolved Enemies · other variant: [[Cursed Enemies]]
+[[Brotato]] › [[Evolution]] › Evolved Enemies · other variant: [[Cursed Enemies]] · compared: [[Enemy Variants]] · per enemy: [[Enemies]]
 
 > [!summary] At a glance
 > - Chance per normal enemy: `50%·(1 − 1/(1 + |evo|/50))`. About `8%` at ±10, `17%` at ±25, `25%` at ±50, never above `50%`.
-> - Bosses are always evolved past `±30` team evolution, otherwise the normal chance. Elites get `4×` the chance (max 100%) to be swapped for a meca or mutant elite.
+> - Bosses are always evolved past `±30` team evolution, otherwise the normal chance. Jungle elites get `4×` the chance (max 100%) to be swapped for a meca or mutant elite; Crash Zone and Abyss elites roll the normal chance ([[Enemy Variants#Evolved elites and bosses]]).
 > - Meca enemies drop **meca parts** (`2.5%`), mutant enemies drop **mutation fruit** (`4%`).
 
 ^glance
@@ -31,6 +31,8 @@ chance = 50% × (1 − 1/(1 + w/50))
 
 ## Bosses and elites
 - Enemies spawned by an evolved enemy share its side. Loot aliens never evolve.
+- An evolved elite or boss skips the early-wave HP and damage cut, so it's much tankier than the multiplier suggests ([[Enemy Variants#Evolved elites and bosses]]).
+- A **cursed** enemy that also evolves keeps the curse stats only, but still gets the meca / mutant drops and on-kill effects ([[Enemy Variants#Cursed and evolved at once]]).
 
 ## Stats
 Strength = the average |evolution| of that side's players.

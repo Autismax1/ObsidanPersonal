@@ -6,7 +6,7 @@ tags:
 ---
 # Cursed Enemies
 
-[[Brotato]] › [[Curse]] › Cursed Enemies · other variants: [[Evolved Enemies]]
+[[Brotato]] › [[Curse]] › Cursed Enemies · other variants: [[Evolved Enemies]] · compared: [[Enemy Variants]] · per enemy: [[Enemies]]
 
 > [!summary] At a glance
 > - Chance per spawn: `50%·(1 − 1/(1 + curse/50))`. Bosses, elites and loot aliens never.
@@ -31,3 +31,5 @@ The script's defaults are higher (+200% / +50% / +75%), but the game's scene fil
 
 - Items with "gold on cursed kill" or "bonus damage against cursed enemies" trigger here.
 - In endless, curse also adds to the normal endless scaling of all enemies.
+- A cursed enemy can also be meca or mutant: it keeps only the curse stats, but gets both `+33%` material bonuses and the meca / mutant drops ([[Enemy Variants#Cursed and evolved at once]]).
+- Some regular enemies can never be cursed (see [[Enemies]]).
