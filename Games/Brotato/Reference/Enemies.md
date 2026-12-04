@@ -4,8 +4,8 @@ tags:
   - brotato/enemy
 zone: Crash Zone
 enemy_type: Regular
-wave: 20
-strength: 300
+wave: 5
+strength: 10
 sort_by: HP
 ---
 # Enemies
