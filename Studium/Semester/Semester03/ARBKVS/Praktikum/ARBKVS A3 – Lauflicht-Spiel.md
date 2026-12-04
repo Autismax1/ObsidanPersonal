@@ -23,7 +23,7 @@ Die Aufgabe hat also zwei Teile: das Spiel selbst, und die Anzeige, die nebenher
 ## Teil 1: Das Spiel
 
 ### Wo ist das Licht gerade?
-Das Gerüst gibt mir zwei Masken:
+Das Gerüst gibt  zwei Masken:
 
 ```c
 #define LED_BAR_OUTER  0b1100000011   // D0, D1, D8, D9 -> hier darf ich druecken
