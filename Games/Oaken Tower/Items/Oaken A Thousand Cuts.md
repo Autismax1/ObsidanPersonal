@@ -7,7 +7,7 @@ rarity: Forged
 price: 40
 types:
   - Sword
-pack: Base
+pools:
 ranged: false
 damage: 35
 cooldown: 1.4
@@ -27,7 +27,7 @@ object: obj_aThousandCuts
 **Shop**
 **Price** `40` gold · **Rarity** Forged ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Sword · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** none (not sold in the shop) · melee
 **Base stats** **Damage** `35` · **Cooldown** `1.4 s` · **Crit** `50`
 %% col-end %%
 

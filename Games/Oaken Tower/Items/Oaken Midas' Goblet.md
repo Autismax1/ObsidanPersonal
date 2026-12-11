@@ -7,7 +7,8 @@ rarity: Rare
 price: 20
 types:
   - Artifact
-pack: Base
+pools:
+  - Base
 ranged: false
 damage:
 cooldown: 2.3
@@ -26,7 +27,7 @@ object: obj_goblet
 **Shop**
 **Price** `20` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Artifact · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Cooldown** `2.3 s`
 %% col-end %%
 

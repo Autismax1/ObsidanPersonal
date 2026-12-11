@@ -7,7 +7,8 @@ rarity: Epic
 price: 40
 types:
   - Artifact
-pack: Base
+pools:
+  - Duos
 ranged: false
 damage:
 cooldown: 7
@@ -26,7 +27,7 @@ object: obj_shardPouch
 **Shop**
 **Price** `40` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Artifact · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Duos only (typeless Duos pool) · melee
 **Base stats** **Cooldown** `7 s`
 %% col-end %%
 

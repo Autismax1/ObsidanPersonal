@@ -8,7 +8,8 @@ price: 30
 types:
   - Mace
   - Moon
-pack: Moon
+pools:
+  - Moon
 ranged: false
 damage: 10
 cooldown: 2.8
@@ -28,7 +29,7 @@ object: obj_moonstone
 **Shop**
 **Price** `30` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Mace, Moon · counts for [[Oaken Family Weighting]]
-**Pack** Moon · melee
+**Shop pool** Moon pack · melee
 **Base stats** **Damage** `10` · **Multicast** `4` · **Cooldown** `2.8 s`
 %% col-end %%
 

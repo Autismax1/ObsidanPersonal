@@ -8,7 +8,8 @@ price: 20
 types:
   - Spell
   - Storm
-pack: Storm
+pools:
+  - Storm
 ranged: false
 damage:
 cooldown: 3.3
@@ -28,7 +29,7 @@ object: obj_lightningToGo
 **Shop**
 **Price** `20` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell, Storm · counts for [[Oaken Family Weighting]]
-**Pack** Storm · melee
+**Shop pool** Storm pack · melee
 **Base stats** **Cooldown** `3.3 s` · **Shock** `2`
 %% col-end %%
 

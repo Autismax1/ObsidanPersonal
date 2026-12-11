@@ -8,7 +8,8 @@ price: 45
 types:
   - Amulet
   - Dark
-pack: Dark
+pools:
+  - Dark
 ranged: false
 damage:
 cooldown: 9
@@ -27,7 +28,7 @@ object: obj_cursedNecklace
 **Shop**
 **Price** `45` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Amulet, Dark · counts for [[Oaken Family Weighting]]
-**Pack** Dark · melee
+**Shop pool** Dark pack · melee
 **Base stats** **Cooldown** `9 s`
 %% col-end %%
 

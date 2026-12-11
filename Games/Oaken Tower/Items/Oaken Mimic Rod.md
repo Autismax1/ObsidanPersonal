@@ -7,7 +7,7 @@ rarity: Special
 price: 40
 types:
   - Magic
-pack: Base
+pools:
 ranged: false
 damage:
 cooldown: 11
@@ -26,7 +26,7 @@ object: obj_mimicRod
 **Shop**
 **Price** `40` gold · **Rarity** Special ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Magic · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** none (not sold in the shop) · melee
 **Base stats** **Cooldown** `11 s`
 %% col-end %%
 

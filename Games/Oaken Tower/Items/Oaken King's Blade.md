@@ -7,7 +7,8 @@ rarity: Common
 price: 25
 types:
   - Sword
-pack: Base
+pools:
+  - Duos
 ranged: false
 damage: 20
 cooldown: 3.1
@@ -26,7 +27,7 @@ object: obj_kingsBlade
 **Shop**
 **Price** `25` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Sword · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Duos only (typeless Duos pool) · melee
 **Base stats** **Damage** `20` · **Cooldown** `3.1 s`
 %% col-end %%
 

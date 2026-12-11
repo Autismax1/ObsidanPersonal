@@ -8,7 +8,8 @@ price: 25
 types:
   - Spear
   - Frosty
-pack: Frosty
+pools:
+  - Frosty
 ranged: false
 damage: 20
 cooldown: 2.4
@@ -27,7 +28,7 @@ object: obj_iceSpear
 **Shop**
 **Price** `25` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spear, Frosty · counts for [[Oaken Family Weighting]]
-**Pack** Frosty · melee
+**Shop pool** Frosty pack · melee
 **Base stats** **Damage** `20` · **Cooldown** `2.4 s`
 %% col-end %%
 

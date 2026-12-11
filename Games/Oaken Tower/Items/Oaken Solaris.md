@@ -8,7 +8,8 @@ price: 40
 types:
   - Axe
   - Holy
-pack: Holy
+pools:
+  - Holy
 ranged: false
 damage: 15
 cooldown: 2.9
@@ -29,7 +30,7 @@ object: obj_solaris
 **Shop**
 **Price** `40` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Axe, Holy · counts for [[Oaken Family Weighting]]
-**Pack** Holy · melee
+**Shop pool** Holy pack · melee
 **Base stats** **Damage** `15` · **Heal** `10` · **Multicast** `2` · **Cooldown** `2.9 s`
 %% col-end %%
 

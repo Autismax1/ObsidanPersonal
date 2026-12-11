@@ -8,7 +8,7 @@ price: 40
 types:
   - Sword
   - Dragon
-pack: Dragon
+pools:
 ranged: false
 damage: 50
 cooldown: 1.8
@@ -32,7 +32,7 @@ object: obj_harbinger
 **Shop**
 **Price** `40` gold · **Rarity** Forged ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Sword, Dragon · counts for [[Oaken Family Weighting]]
-**Pack** Dragon · melee
+**Shop pool** none (not sold in the shop) · melee
 **Base stats** **Damage** `50` · **Cooldown** `1.8 s` · **Bleed** `3` · **Multicast** `1` · **Burn** `10` · **Poison** `7` · **Heal** `25`
 %% col-end %%
 

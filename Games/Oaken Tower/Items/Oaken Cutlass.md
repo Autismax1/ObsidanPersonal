@@ -7,7 +7,8 @@ rarity: Legendary
 price: 45
 types:
   - Sword
-pack: Base
+pools:
+  - Base
 ranged: false
 damage: 40
 cooldown: 2.7
@@ -26,7 +27,7 @@ object: obj_twinfangs
 **Shop**
 **Price** `45` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Sword · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Damage** `40` · **Cooldown** `2.7 s`
 %% col-end %%
 

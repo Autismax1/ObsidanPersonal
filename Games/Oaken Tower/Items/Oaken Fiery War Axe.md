@@ -8,7 +8,8 @@ price: 55
 types:
   - Axe
   - Flame
-pack: Flame
+pools:
+  - Flame
 ranged: false
 damage: 20
 cooldown: 2.9
@@ -28,7 +29,7 @@ object: obj_flamyWarAxe
 **Shop**
 **Price** `55` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Axe, Flame · counts for [[Oaken Family Weighting]]
-**Pack** Flame · melee
+**Shop pool** Flame pack · melee
 **Base stats** **Damage** `20` · **Burn** `12` · **Cooldown** `2.9 s`
 %% col-end %%
 

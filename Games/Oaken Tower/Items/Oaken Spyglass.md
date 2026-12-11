@@ -7,7 +7,8 @@ rarity: Common
 price: 30
 types:
   - Artifact
-pack: Base
+pools:
+  - Base
 ranged: false
 damage:
 cooldown: 7
@@ -26,7 +27,7 @@ object: obj_spyglass
 **Shop**
 **Price** `30` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Artifact · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Cooldown** `7 s`
 %% col-end %%
 

@@ -8,7 +8,8 @@ price: 50
 types:
   - Mace
   - Holy
-pack: Holy
+pools:
+  - Holy
 ranged: false
 damage: 25
 cooldown: 4.2
@@ -27,7 +28,7 @@ object: obj_redemption
 **Shop**
 **Price** `50` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Mace, Holy · counts for [[Oaken Family Weighting]]
-**Pack** Holy · melee
+**Shop pool** Holy pack · melee
 **Base stats** **Damage** `25` · **Cooldown** `4.2 s`
 %% col-end %%
 

@@ -7,7 +7,8 @@ rarity: Epic
 price: 45
 types:
   - Amulet
-pack: Base
+pools:
+  - Base
 ranged: false
 damage:
 cooldown: 7
@@ -26,7 +27,7 @@ object: obj_nightquill
 **Shop**
 **Price** `45` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Amulet · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Cooldown** `7 s`
 %% col-end %%
 

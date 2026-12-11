@@ -8,7 +8,8 @@ price: 50
 types:
   - Artifact
   - Fairy
-pack: Fairy
+pools:
+  - Fairy
 ranged: false
 damage:
 cooldown: 10
@@ -28,7 +29,7 @@ object: obj_frogIdol
 **Shop**
 **Price** `50` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Artifact, Fairy · counts for [[Oaken Family Weighting]]
-**Pack** Fairy · melee
+**Shop pool** Fairy pack · melee
 **Base stats** **Cooldown** `10 s` · **Charges** `1`
 %% col-end %%
 

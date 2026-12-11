@@ -8,7 +8,8 @@ price: 30
 types:
   - Spell
   - Elven
-pack: Elven
+pools:
+  - Elven
 ranged: false
 damage:
 cooldown: 5.5
@@ -27,7 +28,7 @@ object: obj_howToGrow
 **Shop**
 **Price** `30` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell, Elven · counts for [[Oaken Family Weighting]]
-**Pack** Elven · melee
+**Shop pool** Elven pack · melee
 **Base stats** **Cooldown** `5.5 s`
 %% col-end %%
 

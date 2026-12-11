@@ -8,7 +8,8 @@ price: 30
 types:
   - Artifact
   - Flame
-pack: Flame
+pools:
+  - Flame
 ranged: false
 damage:
 cooldown: 4
@@ -27,7 +28,7 @@ object: obj_crystalFlare
 **Shop**
 **Price** `30` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Artifact, Flame · counts for [[Oaken Family Weighting]]
-**Pack** Flame · melee
+**Shop pool** Flame pack · melee
 **Base stats** **Cooldown** `4 s`
 %% col-end %%
 

@@ -7,7 +7,8 @@ rarity: Epic
 price: 55
 types:
   - Magic
-pack: Base
+pools:
+  - Base
 ranged: false
 damage: 2
 cooldown: 4
@@ -27,7 +28,7 @@ object: obj_naturesCall
 **Shop**
 **Price** `55` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Magic · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Damage** `2` · **Cooldown** `4 s` · **Charges** `1`
 %% col-end %%
 

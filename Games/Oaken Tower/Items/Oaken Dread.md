@@ -8,7 +8,8 @@ price: 20
 types:
   - Spell
   - Vampire
-pack: Vampire
+pools:
+  - Vampire
 ranged: true
 damage: 10
 cooldown: 2.9
@@ -27,7 +28,7 @@ object: obj_dread
 **Shop**
 **Price** `20` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell, Vampire · counts for [[Oaken Family Weighting]]
-**Pack** Vampire · ranged
+**Shop pool** Vampire pack · ranged
 **Base stats** **Damage** `10` · **Cooldown** `2.9 s`
 %% col-end %%
 

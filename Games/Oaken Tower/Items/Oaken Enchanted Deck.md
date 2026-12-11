@@ -7,7 +7,7 @@ rarity: Special
 price: 45
 types:
   - Magic
-pack: Base
+pools:
 ranged: false
 damage:
 cooldown: 4
@@ -27,7 +27,7 @@ object: obj_enchantedDeck
 **Shop**
 **Price** `45` gold · **Rarity** Special ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Magic · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** none (not sold in the shop) · melee
 **Base stats** **Cooldown** `4 s` · **Charges** `6`
 %% col-end %%
 

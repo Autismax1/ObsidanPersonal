@@ -8,7 +8,8 @@ price: 50
 types:
   - Dagger
   - Vampire
-pack: Vampire
+pools:
+  - Vampire
 ranged: false
 damage: 60
 cooldown: 2.8
@@ -28,7 +29,7 @@ object: obj_handOfBlood
 **Shop**
 **Price** `50` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Dagger, Vampire · counts for [[Oaken Family Weighting]]
-**Pack** Vampire · melee
+**Shop pool** Vampire pack · melee
 **Base stats** **Damage** `60` · **Cooldown** `2.8 s` · **Lifesteal** `1`
 %% col-end %%
 

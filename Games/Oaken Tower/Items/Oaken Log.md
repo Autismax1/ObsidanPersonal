@@ -7,7 +7,7 @@ rarity: Rare
 price: 
 types:
   - Mace
-pack: Base
+pools:
 ranged: false
 damage:
 cooldown: 500
@@ -26,7 +26,7 @@ object: obj_log
 **Shop**
 **Price** not sold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Mace · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** none (not sold in the shop) · melee
 **Base stats** **Cooldown** `500 s`
 %% col-end %%
 

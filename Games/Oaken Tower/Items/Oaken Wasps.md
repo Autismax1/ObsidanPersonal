@@ -8,7 +8,8 @@ price: 55
 types:
   - Spell
   - Fairy
-pack: Fairy
+pools:
+  - Fairy
 ranged: true
 damage: 60
 cooldown: 2.9
@@ -28,7 +29,7 @@ object: obj_wasps
 **Shop**
 **Price** `55` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell, Fairy · counts for [[Oaken Family Weighting]]
-**Pack** Fairy · ranged
+**Shop pool** Fairy pack · ranged
 **Base stats** **Damage** `60` · **Cooldown** `2.9 s` · **Crit** `20`
 %% col-end %%
 

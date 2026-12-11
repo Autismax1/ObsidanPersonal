@@ -7,7 +7,8 @@ rarity: Common
 price: 30
 types:
   - Dagger
-pack: Base
+pools:
+  - Duos
 ranged: false
 damage: 6
 cooldown: 2.7
@@ -26,7 +27,7 @@ object: obj_glassKnife
 **Shop**
 **Price** `30` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Dagger · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Duos only (typeless Duos pool) · melee
 **Base stats** **Damage** `6` · **Cooldown** `2.7 s`
 %% col-end %%
 

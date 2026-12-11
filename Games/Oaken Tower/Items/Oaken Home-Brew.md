@@ -7,7 +7,7 @@ rarity: Special
 price: 30
 types:
   - Potion
-pack: Base
+pools:
 ranged: true
 damage:
 cooldown: 5
@@ -26,7 +26,7 @@ object: obj_homeBrew
 **Shop**
 **Price** `30` gold · **Rarity** Special ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Potion · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · ranged
+**Shop pool** none (not sold in the shop) · ranged
 **Base stats** **Cooldown** `5 s`
 %% col-end %%
 

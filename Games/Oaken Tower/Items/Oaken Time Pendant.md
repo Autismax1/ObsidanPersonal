@@ -7,7 +7,8 @@ rarity: Epic
 price: 30
 types:
   - Amulet
-pack: Base
+pools:
+  - Base
 ranged: false
 damage:
 cooldown: 2
@@ -26,7 +27,7 @@ object: obj_timePendant
 **Shop**
 **Price** `30` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Amulet · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Cooldown** `2 s`
 %% col-end %%
 

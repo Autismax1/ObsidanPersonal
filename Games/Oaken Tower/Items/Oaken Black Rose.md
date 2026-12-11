@@ -8,7 +8,7 @@ price: 40
 types:
   - Sword
   - Dark
-pack: Dark
+pools:
 ranged: false
 damage: 150
 cooldown: 2.7
@@ -27,7 +27,7 @@ object: obj_darkRose
 **Shop**
 **Price** `40` gold · **Rarity** Forged ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Sword, Dark · counts for [[Oaken Family Weighting]]
-**Pack** Dark · melee
+**Shop pool** none (not sold in the shop) · melee
 **Base stats** **Damage** `150` · **Cooldown** `2.7 s`
 %% col-end %%
 

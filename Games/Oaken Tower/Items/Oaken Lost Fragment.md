@@ -7,7 +7,8 @@ rarity: Legendary
 price: 60
 types:
   - Artifact
-pack: Base
+pools:
+  - Base
 ranged: false
 damage:
 cooldown: 4
@@ -26,7 +27,7 @@ object: obj_lostFragment
 **Shop**
 **Price** `60` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Artifact · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Cooldown** `4 s`
 %% col-end %%
 

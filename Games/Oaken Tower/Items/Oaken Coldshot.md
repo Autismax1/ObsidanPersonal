@@ -8,7 +8,8 @@ price: 30
 types:
   - Bow
   - Frosty
-pack: Frosty
+pools:
+  - Frosty
 ranged: true
 damage: 8
 cooldown: 3
@@ -28,7 +29,7 @@ object: obj_coldshot
 **Shop**
 **Price** `30` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Bow, Frosty · counts for [[Oaken Family Weighting]]
-**Pack** Frosty · ranged
+**Shop pool** Frosty pack · ranged
 **Base stats** **Damage** `8` · **Cooldown** `3 s` · **Crit** `50`
 %% col-end %%
 

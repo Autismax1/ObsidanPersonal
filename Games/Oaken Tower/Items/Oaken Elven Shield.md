@@ -8,7 +8,8 @@ price: 30
 types:
   - Shield
   - Elven
-pack: Elven
+pools:
+  - Elven
 ranged: false
 damage:
 cooldown: 3.4
@@ -29,7 +30,7 @@ object: obj_elvenShield
 **Shop**
 **Price** `30` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Shield, Elven · counts for [[Oaken Family Weighting]]
-**Pack** Elven · melee
+**Shop pool** Elven pack · melee
 **Base stats** **Cooldown** `3.4 s` · **Shield** `15` · **Poison** `2`
 %% col-end %%
 

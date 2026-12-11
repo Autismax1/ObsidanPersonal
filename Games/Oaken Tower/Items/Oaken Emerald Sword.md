@@ -8,7 +8,8 @@ price: 45
 types:
   - Sword
   - Crystal
-pack: Crystal
+pools:
+  - Crystal
 ranged: false
 damage: 40
 cooldown: 2.3
@@ -28,7 +29,7 @@ object: obj_emeraldSword
 **Shop**
 **Price** `45` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Sword, Crystal · counts for [[Oaken Family Weighting]]
-**Pack** Crystal · melee
+**Shop pool** Crystal pack · melee
 **Base stats** **Damage** `40` · **Cooldown** `2.3 s` · **Bleed** `4`
 %% col-end %%
 

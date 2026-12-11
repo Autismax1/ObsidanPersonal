@@ -8,7 +8,8 @@ price: 35
 types:
   - Orb
   - Dragon
-pack: Dragon
+pools:
+  - Dragon
 ranged: false
 damage:
 cooldown: 3.9
@@ -29,7 +30,7 @@ object: obj_lifeEssence
 **Shop**
 **Price** `35` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Orb, Dragon · counts for [[Oaken Family Weighting]]
-**Pack** Dragon · melee
+**Shop pool** Dragon pack · melee
 **Base stats** **Heal** `50` · **Cooldown** `3.9 s` · **Crit** `25`
 %% col-end %%
 

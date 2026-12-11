@@ -7,7 +7,8 @@ rarity: Rare
 price: 30
 types:
   - Shield
-pack: Base
+pools:
+  - Base
 ranged: false
 damage:
 cooldown: 2.4
@@ -27,7 +28,7 @@ object: obj_nugget
 **Shop**
 **Price** `30` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Shield · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Cooldown** `2.4 s` · **Shield** `20`
 %% col-end %%
 

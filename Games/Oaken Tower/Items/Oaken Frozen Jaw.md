@@ -9,7 +9,9 @@ types:
   - Amulet
   - Frosty
   - Dragon
-pack: Frosty
+pools:
+  - Frosty
+  - Dragon
 ranged: false
 damage:
 cooldown: 7
@@ -28,7 +30,7 @@ object: obj_sapphire
 **Shop**
 **Price** `45` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Amulet, Frosty, Dragon · counts for [[Oaken Family Weighting]]
-**Pack** Frosty · melee
+**Shop pool** Frosty pack, Dragon pack · melee
 **Base stats** **Cooldown** `7 s`
 %% col-end %%
 

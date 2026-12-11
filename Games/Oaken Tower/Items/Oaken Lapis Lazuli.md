@@ -8,7 +8,8 @@ price: 45
 types:
   - Amulet
   - Moon
-pack: Moon
+pools:
+  - Moon
 ranged: false
 damage:
 cooldown: 6.6
@@ -28,7 +29,7 @@ object: obj_moonstonePendant
 **Shop**
 **Price** `45` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Amulet, Moon · counts for [[Oaken Family Weighting]]
-**Pack** Moon · melee
+**Shop pool** Moon pack · melee
 **Base stats** **Cooldown** `6.6 s` · **Multicast** `1`
 %% col-end %%
 

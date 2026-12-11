@@ -7,7 +7,7 @@ rarity: Special
 price: 20
 types:
   - Warfare
-pack: Base
+pools:
 ranged: false
 damage: 40
 cooldown: 3
@@ -26,7 +26,7 @@ object: obj_pan
 **Shop**
 **Price** `20` gold · **Rarity** Special ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Warfare · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** none (not sold in the shop) · melee
 **Base stats** **Damage** `40` · **Cooldown** `3 s`
 %% col-end %%
 

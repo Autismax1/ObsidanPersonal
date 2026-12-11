@@ -9,7 +9,9 @@ types:
   - Spell
   - Moon
   - Frosty
-pack: Moon
+pools:
+  - Frosty
+  - Moon
 ranged: true
 damage: 40
 cooldown: 6
@@ -30,7 +32,7 @@ object: obj_wintersEmbrace
 **Shop**
 **Price** `50` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell, Moon, Frosty · counts for [[Oaken Family Weighting]]
-**Pack** Moon · ranged
+**Shop pool** Frosty pack, Moon pack · ranged
 **Base stats** **Cooldown** `6 s` · **Damage** `40` · **Crit** `20` · **Multicast** `2`
 %% col-end %%
 

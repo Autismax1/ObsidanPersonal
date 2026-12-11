@@ -7,7 +7,7 @@ rarity: Special
 price: 10
 types:
   - Card
-pack: Base
+pools:
 ranged: true
 damage: 5
 cooldown: 1.6
@@ -27,7 +27,7 @@ object: obj_twoOfDiamonds
 **Shop**
 **Price** `10` gold · **Rarity** Special ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Card · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · ranged
+**Shop pool** none (not sold in the shop) · ranged
 **Base stats** **Damage** `5` · **Shield** `30` · **Cooldown** `1.6 s`
 %% col-end %%
 

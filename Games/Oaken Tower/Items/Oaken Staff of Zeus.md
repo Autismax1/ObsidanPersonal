@@ -9,7 +9,9 @@ types:
   - Magic
   - Storm
   - Flame
-pack: Storm
+pools:
+  - Flame
+  - Storm
 ranged: false
 damage:
 cooldown: 5
@@ -30,7 +32,7 @@ object: obj_staffOfZeus
 **Shop**
 **Price** `35` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Magic, Storm, Flame · counts for [[Oaken Family Weighting]]
-**Pack** Storm · melee
+**Shop pool** Flame pack, Storm pack · melee
 **Base stats** **Burn** `3` · **Shock** `1` · **Cooldown** `5 s`
 %% col-end %%
 

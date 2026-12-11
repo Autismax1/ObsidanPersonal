@@ -7,7 +7,8 @@ rarity: Epic
 price: 30
 types:
   - Bow
-pack: Base
+pools:
+  - Duos
 ranged: true
 damage: 12
 cooldown: 4.2
@@ -27,7 +28,7 @@ object: obj_kingsBow
 **Shop**
 **Price** `30` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Bow · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · ranged
+**Shop pool** Duos only (typeless Duos pool) · ranged
 **Base stats** **Damage** `12` · **Cooldown** `4.2 s` · **Multicast** `5`
 %% col-end %%
 

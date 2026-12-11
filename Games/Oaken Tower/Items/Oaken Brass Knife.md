@@ -7,7 +7,8 @@ rarity: Rare
 price: 35
 types:
   - Dagger
-pack: Base
+pools:
+  - Base
 ranged: false
 damage: 12
 cooldown: 3.8
@@ -26,7 +27,7 @@ object: obj_brassKnife
 **Shop**
 **Price** `35` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Dagger · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Damage** `12` · **Cooldown** `3.8 s`
 %% col-end %%
 

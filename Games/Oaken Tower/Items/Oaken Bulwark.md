@@ -7,7 +7,8 @@ rarity: Rare
 price: 30
 types:
   - Shield
-pack: Base
+pools:
+  - Base
 ranged: false
 damage:
 cooldown: 3.5
@@ -27,7 +28,7 @@ object: obj_bulwark
 **Shop**
 **Price** `30` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Shield · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Cooldown** `3.5 s` · **Shield** `20`
 %% col-end %%
 

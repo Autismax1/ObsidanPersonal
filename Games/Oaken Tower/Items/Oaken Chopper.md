@@ -7,7 +7,8 @@ rarity: Common
 price: 25
 types:
   - Axe
-pack: Base
+pools:
+  - Base
 ranged: false
 damage: 15
 cooldown: 3.4
@@ -26,7 +27,7 @@ object: obj_chopper
 **Shop**
 **Price** `25` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Axe · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Damage** `15` · **Cooldown** `3.4 s`
 %% col-end %%
 

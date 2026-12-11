@@ -7,7 +7,7 @@ rarity: Special
 price: 40
 types:
   - Spell
-pack: Base
+pools:
 ranged: false
 damage:
 cooldown: 1.6
@@ -26,7 +26,7 @@ object: obj_toxins
 **Shop**
 **Price** `40` gold · **Rarity** Special ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** none (not sold in the shop) · melee
 **Base stats** **Cooldown** `1.6 s`
 %% col-end %%
 

@@ -8,7 +8,8 @@ price: 45
 types:
   - Shield
   - Flame
-pack: Flame
+pools:
+  - Flame
 ranged: false
 damage:
 cooldown: 3.6
@@ -29,7 +30,7 @@ object: obj_blazingBull
 **Shop**
 **Price** `45` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Shield, Flame · counts for [[Oaken Family Weighting]]
-**Pack** Flame · melee
+**Shop pool** Flame pack · melee
 **Base stats** **Cooldown** `3.6 s` · **Shield** `20` · **Burn** `4`
 %% col-end %%
 

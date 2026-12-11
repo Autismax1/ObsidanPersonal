@@ -9,7 +9,9 @@ types:
   - Spell
   - Fairy
   - Holy
-pack: Fairy
+pools:
+  - Holy
+  - Fairy
 ranged: false
 damage:
 cooldown: 4
@@ -29,7 +31,7 @@ object: obj_fairytale
 **Shop**
 **Price** `25` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell, Fairy, Holy · counts for [[Oaken Family Weighting]]
-**Pack** Fairy · melee
+**Shop pool** Holy pack, Fairy pack · melee
 **Base stats** **Cooldown** `4 s` · **Heal** `7`
 %% col-end %%
 

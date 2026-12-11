@@ -8,7 +8,8 @@ price: 35
 types:
   - Artifact
   - Vampire
-pack: Vampire
+pools:
+  - Vampire
 ranged: false
 damage:
 cooldown: 3
@@ -28,7 +29,7 @@ object: obj_redRose
 **Shop**
 **Price** `35` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Artifact, Vampire · counts for [[Oaken Family Weighting]]
-**Pack** Vampire · melee
+**Shop pool** Vampire pack · melee
 **Base stats** **Cooldown** `3 s` · **Bleed** `2`
 %% col-end %%
 

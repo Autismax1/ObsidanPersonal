@@ -8,7 +8,8 @@ price: 35
 types:
   - Spell
   - Witch
-pack: Witch
+pools:
+  - Witch
 ranged: false
 damage:
 cooldown: 5.2
@@ -28,7 +29,7 @@ object: obj_brewToday
 **Shop**
 **Price** `35` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell, Witch · counts for [[Oaken Family Weighting]]
-**Pack** Witch · melee
+**Shop pool** Witch pack · melee
 **Base stats** **Cooldown** `5.2 s` · **Charges** `3`
 %% col-end %%
 

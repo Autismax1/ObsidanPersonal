@@ -106,6 +106,11 @@ def save_img(si, fname, scale=2):
 # ---------- read item / potion Create events ----------
 RAR = ['common', 'rare', 'epic', 'legendary', 'special', 'cursed', 'forged']
 PACKS = ['Arcane', 'Crystal', 'Dark', 'Elven', 'Flame', 'Frosty', 'Holy', 'Moon', 'Storm', 'Witch', 'Dragon', 'Goblin', 'Fairy', 'Vampire']
+POOLS = json.load(open(os.path.join(HERE, 'pools.json')))   # from pools.py (needs Ghidra pseudocode of init_itemPools)
+def pools_of(obj):
+    inp = lambda k: any(obj in v for v in POOLS[k].values())
+    ps = [k for k in PACKS if inp(k)] + (['Base'] if inp('Typeless') else [])
+    return ps or (['Duos'] if inp('TypelessDuos') else [])
 STATS = ['damage', 'cooldown', 'multicast', 'crit', 'charges', 'shield', 'heal', 'burn', 'poison', 'bleed', 'shock', 'lifesteal']
 def tname(si):
     n = sprites[si]['name'][len('spr_type'):]
@@ -160,11 +165,11 @@ for r in sorted(items, key=lambda r: r['name']):
     seen.add(fname); r['note'] = fname
     img = save_img(r['sprite'], 'Oaken Item %s.png' % fname[6:]); r['img'] = img
     rar = (r.get('rarity') or 'special').capitalize()
-    pack = [t for t in r['types'] if t in PACKS]
+    pls = pools_of(r['obj']); r['pools'] = pls
     st = {k: v for k, v in r['stats'].items() if v}
     fm = ['---', 'tags:', '  - oaken/item', '  - oaken/item/' + rar.lower(), 'name: "%s"' % r['name'].replace('"', "'"),
           'rarity: ' + rar, 'price: ' + (fmt(r['price']) if 'price' in r else ''), 'types:'] + ['  - ' + x for x in r['types']] + \
-         ['pack: ' + (pack[0] if pack else 'Base'), 'ranged: ' + ('true' if r.get('ranged') else 'false')] + \
+         ['pools:'] + ['  - ' + x for x in pls] + ['ranged: ' + ('true' if r.get('ranged') else 'false')] + \
          ['%s: %s' % (k, fmt(st.get(k, ''))) if k in st else '%s:' % k for k in ('damage', 'cooldown')] + \
          ['%s: %s' % (k, fmt(v)) for k, v in st.items() if k not in ('damage', 'cooldown')] + \
          ['image: "[[%s]]"' % img, 'object: ' + r['obj'], '---', '']
@@ -176,7 +181,8 @@ for r in sorted(items, key=lambda r: r['name']):
             '**Shop**', '**Price** %s · **Rarity** %s ([[Oaken Shop Rolls#Rarity per level|odds per level]])' % (
                 ('`%s` gold' % fmt(r['price'])) if 'price' in r else 'not sold', rar),
             '**Types** %s · counts for [[Oaken Family Weighting]]' % (', '.join(r['types']) or '–'),
-            '**Pack** %s · %s' % (pack[0] if pack else 'Base (typeless pool)', 'ranged' if r.get('ranged') else 'melee'),
+            '**Shop pool** %s · %s' % ({(): 'none (not sold in the shop)', ('Duos',): 'Duos only (typeless Duos pool)'}.get(tuple(pls)) or
+                ', '.join('Base (typeless)' if x == 'Base' else x + ' pack' for x in pls), 'ranged' if r.get('ranged') else 'melee'),
             '**Base stats** ' + statline, '%% col-end %%', '',
             '## By star', 'Stats and price double with every star ([[Oaken Stars and Merging]]); bonuses from vials and buffs come on top.', '']
     cols = (['price'] if 'price' in r else []) + [k for k in SCALE if k in st]
@@ -201,18 +207,28 @@ for rar in RAR:
         gal.append('| ![[%s\\|48]] | [[%s\\|%s]] | %s | %s | %s | %s |' % (r['img'], r['note'], r['name'], fmt(r['price']) if 'price' in r else '–',
                    ', '.join(r['types']), fmt(r['stats'].get('damage') or '–'), fmt(r['stats'].get('cooldown') or '–')))
     gal.append('')
-pk = Counter(t for r in items for t in r['types'] if t in PACKS)
+pk = Counter(x for r in items for x in r['pools'])
+note_of = {r['obj']: r for r in items}
+def cell(objs_):
+    return '<br>'.join('[[%s\\|%s]]' % (note_of[o]['note'], note_of[o]['name']) if o in note_of else re.sub(r'(?<=[a-z])(?=[A-Z])', ' ', o[4:]).title() + ' (Duos, no note)' for o in objs_) or '–'
+pooltab = ['## Shop pools', 'Every item the rarity roll can give, per pool. The base pool is always in; a pack pool only when the pack is in play ([[Oaken Shop Rolls#Pools]]). Duos uses a bigger base pool.', '',
+           '| Pool | Common | Rare | Epic | Legendary |', '|---|---|---|---|---|']
+for k in ['Typeless'] + PACKS + ['TypelessDuos']:
+    lab = {'Typeless': 'Base', 'TypelessDuos': 'Base (Duos)'}.get(k, k)
+    v = POOLS[k] if k != 'TypelessDuos' else {r: [o for o in POOLS[k][r] if o not in POOLS['Typeless'][r]] for r in POOLS[k]}
+    pooltab.append('| **%s**%s | %s |' % (lab, ' (extra items only)' if k == 'TypelessDuos' else '', ' | '.join(cell(v[r]) for r in ['common', 'rare', 'epic', 'legendary'])))
+pooltab += ['', 'Items in two pack pools: ' + ', '.join('[[%s\\|%s]] (%s)' % (r['note'], r['name'], ' + '.join(r['pools'])) for r in sorted(items, key=lambda r: r['name']) if len([x for x in r['pools'] if x in PACKS]) > 1) + '.', '']
 idx = ['---', 'tags:', '  - oaken/index', '---', '# Oaken Items', '',
        '[[Oaken Tower]] › Items · also: [[Oaken Potions]], [[Oaken Perks]], [[Oaken Shop Rolls]]', '',
        '> [!summary] %d items, one note each' % len(items),
        '> Each note has the picture, price, rarity, types, base stats, and stats, price and effect for every star (0★–3★).',
        '> ' + ' · '.join('%s: `%d`' % (k.capitalize(), cnt[k]) for k in RAR if cnt[k]) + ' · sortable: [[Oaken Items.base]]', '',
-       '%% col-start %%', '%% col-break:50,b:blue-soft,sb:1,bc:blue %%', '**Items per pack** (an item can belong to more than one)',
-       ' · '.join('%s `%d`' % (k, pk[k]) for k in PACKS if pk[k]), '**Base set** (no pack type): `%d`' % sum(1 for r in items if not any(t in PACKS for t in r['types'])),
+       '%% col-start %%', '%% col-break:50,b:blue-soft,sb:1,bc:blue %%', '**Items per shop pool** (from `init_itemPools`; an item can be in two packs)',
+       ' · '.join('%s `%d`' % (k, pk[k]) for k in PACKS if pk[k]), '**Base pool**: `%d` · **Duos only**: `%d` · **never in the shop**: `%d`' % (pk['Base'], pk['Duos'], sum(1 for r in items if not r['pools'])),
        '%% col-break:50,b:secondary,sb:1,bc:gray %%',
        '**Stars:** every note lists stats, price and effect for 0★ to 3★; stats and price double per star, see [[Oaken Stars and Merging]].',
        '**Not in the shop:** Special, Cursed and Forged items come from encounters, lucky rolls and events, not from the rarity roll.',
-       '%% col-end %%', '', '![[Oaken Items.base]]', ''] + gal
+       '%% col-end %%', '', '![[Oaken Items.base]]', ''] + pooltab + gal
 open(os.path.join(OUT, 'Oaken Items.md'), 'w').write('\n'.join(idx))
 open(os.path.join(OUT, 'Oaken Items.base'), 'w').write('''filters:
   and:
@@ -226,8 +242,8 @@ properties:
     displayName: Price
   note.types:
     displayName: Types
-  note.pack:
-    displayName: Pack
+  note.pools:
+    displayName: Shop pool
   note.damage:
     displayName: Damage
   note.cooldown:
@@ -240,7 +256,7 @@ views:
       - rarity
       - price
       - types
-      - pack
+      - pools
       - damage
       - cooldown
     sort:

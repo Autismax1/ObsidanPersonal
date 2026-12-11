@@ -7,7 +7,7 @@ rarity: Special
 price: 55
 types:
   - Artifact
-pack: Base
+pools:
 ranged: false
 damage:
 cooldown: 7
@@ -26,7 +26,7 @@ object: obj_treasureChest
 **Shop**
 **Price** `55` gold · **Rarity** Special ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Artifact · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** none (not sold in the shop) · melee
 **Base stats** **Cooldown** `7 s`
 %% col-end %%
 

@@ -7,7 +7,8 @@ rarity: Common
 price: 15
 types:
   - Sword
-pack: Base
+pools:
+  - Base
 ranged: false
 damage:
 cooldown: 2.6
@@ -27,7 +28,7 @@ object: obj_noviceBlade
 **Shop**
 **Price** `15` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Sword · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Cooldown** `2.6 s` · **Crit** `30`
 %% col-end %%
 

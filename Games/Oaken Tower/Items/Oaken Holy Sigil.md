@@ -8,7 +8,8 @@ price: 40
 types:
   - Artifact
   - Holy
-pack: Holy
+pools:
+  - Holy
 ranged: false
 damage:
 cooldown: 3.8
@@ -27,7 +28,7 @@ object: obj_holySigil
 **Shop**
 **Price** `40` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Artifact, Holy · counts for [[Oaken Family Weighting]]
-**Pack** Holy · melee
+**Shop pool** Holy pack · melee
 **Base stats** **Cooldown** `3.8 s`
 %% col-end %%
 

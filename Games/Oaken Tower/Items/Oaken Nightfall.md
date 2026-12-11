@@ -8,7 +8,8 @@ price: 45
 types:
   - Spear
   - Dark
-pack: Dark
+pools:
+  - Dark
 ranged: false
 damage: 60
 cooldown: 4.1
@@ -27,7 +28,7 @@ object: obj_nightfall
 **Shop**
 **Price** `45` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spear, Dark · counts for [[Oaken Family Weighting]]
-**Pack** Dark · melee
+**Shop pool** Dark pack · melee
 **Base stats** **Damage** `60` · **Cooldown** `4.1 s`
 %% col-end %%
 

@@ -8,7 +8,8 @@ price: 45
 types:
   - Spell
   - Wind
-pack: Base
+pools:
+  - Base
 ranged: true
 damage: 30
 cooldown: 1.5
@@ -28,7 +29,7 @@ object: obj_airBlast
 **Shop**
 **Price** `45` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell, Wind · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · ranged
+**Shop pool** Base (typeless) · ranged
 **Base stats** **Damage** `30` · **Cooldown** `1.5 s` · **Multicast** `1`
 %% col-end %%
 

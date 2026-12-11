@@ -8,7 +8,7 @@ price: 25
 types:
   - Amulet
   - Elven
-pack: Elven
+pools:
 ranged: false
 damage:
 cooldown: 2.2
@@ -27,7 +27,7 @@ object: obj_jade
 **Shop**
 **Price** `25` gold · **Rarity** Special ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Amulet, Elven · counts for [[Oaken Family Weighting]]
-**Pack** Elven · melee
+**Shop pool** none (not sold in the shop) · melee
 **Base stats** **Cooldown** `2.2 s`
 %% col-end %%
 

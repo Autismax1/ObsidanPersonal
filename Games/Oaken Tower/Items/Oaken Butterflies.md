@@ -8,7 +8,8 @@ price: 25
 types:
   - Spell
   - Fairy
-pack: Fairy
+pools:
+  - Fairy
 ranged: true
 damage: 12
 cooldown: 1.8
@@ -27,7 +28,7 @@ object: obj_butterflies
 **Shop**
 **Price** `25` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell, Fairy · counts for [[Oaken Family Weighting]]
-**Pack** Fairy · ranged
+**Shop pool** Fairy pack · ranged
 **Base stats** **Damage** `12` · **Cooldown** `1.8 s`
 %% col-end %%
 

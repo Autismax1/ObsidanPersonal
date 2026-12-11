@@ -8,7 +8,8 @@ price: 50
 types:
   - Magic
   - Witch
-pack: Witch
+pools:
+  - Witch
 ranged: true
 damage: 20
 cooldown: 4
@@ -27,7 +28,7 @@ object: obj_wand
 **Shop**
 **Price** `50` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Magic, Witch · counts for [[Oaken Family Weighting]]
-**Pack** Witch · ranged
+**Shop pool** Witch pack · ranged
 **Base stats** **Damage** `20` · **Cooldown** `4 s`
 %% col-end %%
 

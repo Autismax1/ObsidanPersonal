@@ -8,7 +8,8 @@ price: 15
 types:
   - Spear
   - Elven
-pack: Elven
+pools:
+  - Elven
 ranged: false
 damage:
 cooldown: 2.3
@@ -27,7 +28,7 @@ object: obj_refinedSpear
 **Shop**
 **Price** `15` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spear, Elven · counts for [[Oaken Family Weighting]]
-**Pack** Elven · melee
+**Shop pool** Elven pack · melee
 **Base stats** **Cooldown** `2.3 s`
 %% col-end %%
 

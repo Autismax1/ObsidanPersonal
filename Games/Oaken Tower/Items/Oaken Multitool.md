@@ -8,7 +8,8 @@ price: 45
 types:
   - Warfare
   - Goblin
-pack: Goblin
+pools:
+  - Goblin
 ranged: false
 damage: 10
 cooldown: 2
@@ -27,7 +28,7 @@ object: obj_multitool
 **Shop**
 **Price** `45` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Warfare, Goblin · counts for [[Oaken Family Weighting]]
-**Pack** Goblin · melee
+**Shop pool** Goblin pack · melee
 **Base stats** **Damage** `10` · **Cooldown** `2 s`
 %% col-end %%
 

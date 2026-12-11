@@ -8,7 +8,8 @@ price: 35
 types:
   - Spell
   - Moon
-pack: Moon
+pools:
+  - Moon
 ranged: true
 damage: 18
 cooldown: 3.3
@@ -27,7 +28,7 @@ object: obj_lunarCodex
 **Shop**
 **Price** `35` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell, Moon · counts for [[Oaken Family Weighting]]
-**Pack** Moon · ranged
+**Shop pool** Moon pack · ranged
 **Base stats** **Damage** `18` · **Cooldown** `3.3 s`
 %% col-end %%
 

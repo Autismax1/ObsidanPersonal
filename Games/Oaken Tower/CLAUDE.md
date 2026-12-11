@@ -13,6 +13,7 @@ Tools on this machine: Ghidra 12.2 and Temurin JDK 25.0.5.1 in `~/tools`, projec
 2. Names: `mklabels.py <exe> labels.txt` writes the label file (`F` = YYC functions and builtins, `L` = variable slots `{char* name, int id}` with id `-1` until runtime, and `rv_*` string constants). Apply with `ApplyLabels.java` (`-process oakenTower.exe -noanalysis -postScript ApplyLabels.java labels.txt`). `yyctab.py` is the older name-only table.
 3. `dec.sh <function>` decompiles through REA (`rea.sh` sets JDK, Ghidra and `REA_GHIDRA_PROJECT_PATH`). Then `rvmap.py` (once), `annot.py` (string and number constants) and `sugar.py` (`.s.c` without refcount noise, `.d.c` also with `RV_ADD` / `RV_MUL` / `RV_ASSIGN` / `RV_CMP` and `self.x`). Other helpers seen: `FUN_140071410` subtract, `FUN_140fea7d0` `max()`.
 4. `objt.py <data.win>` lists object indices; `encdays.py` reads the encounter schedule (needs `objects.txt` from `objt.py` in the work dir).
+4b. `pools.py <data.win>` reads the shop pools from the decompiled `gml_Script_init_itemPools` and writes `.generator/pools.json`, which `items.py` needs.
 5. Without Ghidra: `items.py <game dir> <this folder>` reads Create events with `objdump` (variables from the slot table, strings from runtime RValue constants, numbers and asset refs from immediates) and decodes sprites from `data.win` with `qoi.c` (built by gcc on first run). Small integer constants and object ids passed as plain ints are not seen by this reader; use Ghidra for control flow.
 
 ## Generated vs hand-written

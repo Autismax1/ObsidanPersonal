@@ -8,7 +8,8 @@ price: 35
 types:
   - Spell
   - Arcane
-pack: Arcane
+pools:
+  - Arcane
 ranged: true
 damage:
 cooldown: 2.9
@@ -27,7 +28,7 @@ object: obj_arcaneSecrets
 **Shop**
 **Price** `35` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell, Arcane · counts for [[Oaken Family Weighting]]
-**Pack** Arcane · ranged
+**Shop pool** Arcane pack · ranged
 **Base stats** **Cooldown** `2.9 s`
 %% col-end %%
 

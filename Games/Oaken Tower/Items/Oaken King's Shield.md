@@ -7,7 +7,8 @@ rarity: Common
 price: 30
 types:
   - Shield
-pack: Base
+pools:
+  - Duos
 ranged: false
 damage:
 cooldown: 3.2
@@ -26,7 +27,7 @@ object: obj_kingsShield
 **Shop**
 **Price** `30` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Shield · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Duos only (typeless Duos pool) · melee
 **Base stats** **Cooldown** `3.2 s`
 %% col-end %%
 

@@ -7,7 +7,8 @@ rarity: Common
 price: 25
 types:
   - Axe
-pack: Base
+pools:
+  - Base
 ranged: false
 damage: 10
 cooldown: 3
@@ -27,7 +28,7 @@ object: obj_divineAxe
 **Shop**
 **Price** `25` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Axe · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Damage** `10` · **Heal** `15` · **Cooldown** `3 s`
 %% col-end %%
 

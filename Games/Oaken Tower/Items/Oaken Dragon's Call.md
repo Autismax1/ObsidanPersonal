@@ -8,7 +8,8 @@ price: 50
 types:
   - Bow
   - Dragon
-pack: Dragon
+pools:
+  - Dragon
 ranged: true
 damage: 70
 cooldown: 5.2
@@ -29,7 +30,7 @@ object: obj_dragonsEdge
 **Shop**
 **Price** `50` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Bow, Dragon · counts for [[Oaken Family Weighting]]
-**Pack** Dragon · ranged
+**Shop pool** Dragon pack · ranged
 **Base stats** **Damage** `70` · **Crit** `30` · **Cooldown** `5.2 s` · **Charges** `3`
 %% col-end %%
 

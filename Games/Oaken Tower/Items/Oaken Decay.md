@@ -8,7 +8,8 @@ price: 40
 types:
   - Spell
   - Dark
-pack: Dark
+pools:
+  - Dark
 ranged: true
 damage:
 cooldown: 2
@@ -27,7 +28,7 @@ object: obj_decay
 **Shop**
 **Price** `40` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell, Dark · counts for [[Oaken Family Weighting]]
-**Pack** Dark · ranged
+**Shop pool** Dark pack · ranged
 **Base stats** **Cooldown** `2 s`
 %% col-end %%
 

@@ -8,7 +8,8 @@ price: 60
 types:
   - Magic
   - Moon
-pack: Moon
+pools:
+  - Moon
 ranged: true
 damage: 20
 cooldown: 4.2
@@ -28,7 +29,7 @@ object: obj_moonveil
 **Shop**
 **Price** `60` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Magic, Moon · counts for [[Oaken Family Weighting]]
-**Pack** Moon · ranged
+**Shop pool** Moon pack · ranged
 **Base stats** **Multicast** `2` · **Damage** `20` · **Cooldown** `4.2 s`
 %% col-end %%
 

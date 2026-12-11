@@ -7,7 +7,8 @@ rarity: Legendary
 price: 50
 types:
   - Relic
-pack: Base
+pools:
+  - Base
 ranged: false
 damage:
 cooldown: 5.5
@@ -26,7 +27,7 @@ object: obj_trigem
 **Shop**
 **Price** `50` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Relic · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Cooldown** `5.5 s`
 %% col-end %%
 

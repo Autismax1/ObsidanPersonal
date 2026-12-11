@@ -7,7 +7,8 @@ rarity: Rare
 price: 35
 types:
   - Spell
-pack: Base
+pools:
+  - Base
 ranged: true
 damage: 15
 cooldown: 2.9
@@ -27,7 +28,7 @@ object: obj_daggerManual
 **Shop**
 **Price** `35` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · ranged
+**Shop pool** Base (typeless) · ranged
 **Base stats** **Damage** `15` · **Crit** `30` · **Cooldown** `2.9 s`
 %% col-end %%
 

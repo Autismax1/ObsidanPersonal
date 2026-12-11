@@ -8,7 +8,8 @@ price: 50
 types:
   - Warfare
   - Goblin
-pack: Goblin
+pools:
+  - Goblin
 ranged: true
 damage: 250
 cooldown: 3
@@ -28,7 +29,7 @@ object: obj_canon
 **Shop**
 **Price** `50` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Warfare, Goblin · counts for [[Oaken Family Weighting]]
-**Pack** Goblin · ranged
+**Shop pool** Goblin pack · ranged
 **Base stats** **Damage** `250` · **Cooldown** `3 s` · **Charges** `1`
 %% col-end %%
 

@@ -9,7 +9,9 @@ types:
   - Spell
   - Frosty
   - Crystal
-pack: Frosty
+pools:
+  - Crystal
+  - Frosty
 ranged: true
 damage: 8
 cooldown: 2.4
@@ -29,7 +31,7 @@ object: obj_snowflakes
 **Shop**
 **Price** `25` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell, Frosty, Crystal · counts for [[Oaken Family Weighting]]
-**Pack** Frosty · ranged
+**Shop pool** Crystal pack, Frosty pack · ranged
 **Base stats** **Damage** `8` · **Cooldown** `2.4 s` · **Bleed** `1`
 %% col-end %%
 

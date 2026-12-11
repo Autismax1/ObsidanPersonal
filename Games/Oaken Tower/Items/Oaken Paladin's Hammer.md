@@ -8,7 +8,8 @@ price: 25
 types:
   - Mace
   - Holy
-pack: Holy
+pools:
+  - Holy
 ranged: false
 damage: 12
 cooldown: 2.6
@@ -28,7 +29,7 @@ object: obj_paladinsHammer
 **Shop**
 **Price** `25` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Mace, Holy · counts for [[Oaken Family Weighting]]
-**Pack** Holy · melee
+**Shop pool** Holy pack · melee
 **Base stats** **Damage** `12` · **Cooldown** `2.6 s` · **Heal** `20`
 %% col-end %%
 

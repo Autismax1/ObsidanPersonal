@@ -8,7 +8,8 @@ price: 60
 types:
   - Spell
   - Flame
-pack: Flame
+pools:
+  - Flame
 ranged: true
 damage: 2000
 cooldown: 18
@@ -27,7 +28,7 @@ object: obj_doomGuide
 **Shop**
 **Price** `60` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell, Flame · counts for [[Oaken Family Weighting]]
-**Pack** Flame · ranged
+**Shop pool** Flame pack · ranged
 **Base stats** **Damage** `2000` · **Cooldown** `18 s`
 %% col-end %%
 

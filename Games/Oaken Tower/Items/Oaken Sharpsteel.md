@@ -7,7 +7,8 @@ rarity: Common
 price: 25
 types:
   - Dagger
-pack: Base
+pools:
+  - Base
 ranged: false
 damage:
 cooldown: 3.2
@@ -27,7 +28,7 @@ object: obj_darksteel
 **Shop**
 **Price** `25` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Dagger · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Cooldown** `3.2 s` · **Crit** `30`
 %% col-end %%
 

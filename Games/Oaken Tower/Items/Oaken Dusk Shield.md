@@ -8,7 +8,8 @@ price: 30
 types:
   - Shield
   - Dark
-pack: Dark
+pools:
+  - Dark
 ranged: false
 damage:
 cooldown: 2.6
@@ -27,7 +28,7 @@ object: obj_duskShield
 **Shop**
 **Price** `30` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Shield, Dark · counts for [[Oaken Family Weighting]]
-**Pack** Dark · melee
+**Shop pool** Dark pack · melee
 **Base stats** **Cooldown** `2.6 s`
 %% col-end %%
 

@@ -8,7 +8,8 @@ price: 35
 types:
   - Spell
   - Vampire
-pack: Vampire
+pools:
+  - Vampire
 ranged: false
 damage: 15
 cooldown: 3.8
@@ -28,7 +29,7 @@ object: obj_bloodPact
 **Shop**
 **Price** `35` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell, Vampire · counts for [[Oaken Family Weighting]]
-**Pack** Vampire · melee
+**Shop pool** Vampire pack · melee
 **Base stats** **Damage** `15` · **Cooldown** `3.8 s` · **Lifesteal** `1`
 %% col-end %%
 

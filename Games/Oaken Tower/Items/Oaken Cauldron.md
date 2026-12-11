@@ -8,7 +8,8 @@ price: 50
 types:
   - Artifact
   - Witch
-pack: Witch
+pools:
+  - Witch
 ranged: false
 damage:
 cooldown: 3.5
@@ -28,7 +29,7 @@ object: obj_cauldron
 **Shop**
 **Price** `50` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Artifact, Witch · counts for [[Oaken Family Weighting]]
-**Pack** Witch · melee
+**Shop pool** Witch pack · melee
 **Base stats** **Cooldown** `3.5 s` · **Poison** `5`
 %% col-end %%
 

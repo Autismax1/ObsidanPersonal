@@ -8,7 +8,8 @@ price: 30
 types:
   - Dagger
   - Dragon
-pack: Dragon
+pools:
+  - Dragon
 ranged: false
 damage: 5
 cooldown: 3
@@ -27,7 +28,7 @@ object: obj_talon
 **Shop**
 **Price** `30` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Dagger, Dragon · counts for [[Oaken Family Weighting]]
-**Pack** Dragon · melee
+**Shop pool** Dragon pack · melee
 **Base stats** **Damage** `5` · **Cooldown** `3 s`
 %% col-end %%
 

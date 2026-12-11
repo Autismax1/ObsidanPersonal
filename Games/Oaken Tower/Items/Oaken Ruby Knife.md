@@ -8,7 +8,8 @@ price: 30
 types:
   - Dagger
   - Crystal
-pack: Crystal
+pools:
+  - Crystal
 ranged: false
 damage: 5
 cooldown: 3.3
@@ -28,7 +29,7 @@ object: obj_rubyKnife
 **Shop**
 **Price** `30` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Dagger, Crystal · counts for [[Oaken Family Weighting]]
-**Pack** Crystal · melee
+**Shop pool** Crystal pack · melee
 **Base stats** **Damage** `5` · **Cooldown** `3.3 s` · **Bleed** `2`
 %% col-end %%
 

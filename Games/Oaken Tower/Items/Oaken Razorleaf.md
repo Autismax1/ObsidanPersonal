@@ -8,7 +8,8 @@ price: 55
 types:
   - Spell
   - Elven
-pack: Elven
+pools:
+  - Elven
 ranged: true
 damage: 40
 cooldown: 10
@@ -28,7 +29,7 @@ object: obj_razorleaf
 **Shop**
 **Price** `55` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell, Elven · counts for [[Oaken Family Weighting]]
-**Pack** Elven · ranged
+**Shop pool** Elven pack · ranged
 **Base stats** **Damage** `40` · **Multicast** `9` · **Cooldown** `10 s`
 %% col-end %%
 

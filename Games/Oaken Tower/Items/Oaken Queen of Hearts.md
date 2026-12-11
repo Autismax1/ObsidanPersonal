@@ -7,7 +7,7 @@ rarity: Special
 price: 10
 types:
   - Card
-pack: Base
+pools:
 ranged: true
 damage: 2
 cooldown: 2.2
@@ -27,7 +27,7 @@ object: obj_queenOfHearts
 **Shop**
 **Price** `10` gold · **Rarity** Special ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Card · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · ranged
+**Shop pool** none (not sold in the shop) · ranged
 **Base stats** **Damage** `2` · **Heal** `30` · **Cooldown** `2.2 s`
 %% col-end %%
 

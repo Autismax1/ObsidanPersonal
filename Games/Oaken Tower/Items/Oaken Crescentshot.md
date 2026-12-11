@@ -8,7 +8,8 @@ price: 25
 types:
   - Bow
   - Moon
-pack: Moon
+pools:
+  - Moon
 ranged: true
 damage: 8
 cooldown: 3.4
@@ -28,7 +29,7 @@ object: obj_crescentshot
 **Shop**
 **Price** `25` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Bow, Moon · counts for [[Oaken Family Weighting]]
-**Pack** Moon · ranged
+**Shop pool** Moon pack · ranged
 **Base stats** **Damage** `8` · **Cooldown** `3.4 s` · **Multicast** `3`
 %% col-end %%
 

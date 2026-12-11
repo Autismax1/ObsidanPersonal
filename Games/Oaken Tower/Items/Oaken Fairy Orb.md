@@ -8,7 +8,8 @@ price: 35
 types:
   - Orb
   - Fairy
-pack: Fairy
+pools:
+  - Fairy
 ranged: false
 damage:
 cooldown: 11
@@ -28,7 +29,7 @@ object: obj_fairyOrb
 **Shop**
 **Price** `35` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Orb, Fairy · counts for [[Oaken Family Weighting]]
-**Pack** Fairy · melee
+**Shop pool** Fairy pack · melee
 **Base stats** **Cooldown** `11 s` · **Charges** `3`
 %% col-end %%
 

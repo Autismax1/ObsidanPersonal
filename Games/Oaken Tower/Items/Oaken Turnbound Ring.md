@@ -7,7 +7,8 @@ rarity: Epic
 price: 30
 types:
   - Ring
-pack: Base
+pools:
+  - Base
 ranged: true
 damage: 20
 cooldown: 3.4
@@ -27,7 +28,7 @@ object: obj_turnboundRing
 **Shop**
 **Price** `30` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Ring · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · ranged
+**Shop pool** Base (typeless) · ranged
 **Base stats** **Damage** `20` · **Cooldown** `3.4 s` · **Multicast** `1`
 %% col-end %%
 

@@ -7,7 +7,8 @@ rarity: Legendary
 price: 40
 types:
   - Shield
-pack: Base
+pools:
+  - Base
 ranged: false
 damage:
 cooldown: 2.8
@@ -27,7 +28,7 @@ object: obj_warriorShield
 **Shop**
 **Price** `40` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Shield · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Cooldown** `2.8 s` · **Shield** `120`
 %% col-end %%
 

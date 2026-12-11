@@ -8,7 +8,8 @@ price: 40
 types:
   - Mace
   - Holy
-pack: Holy
+pools:
+  - Holy
 ranged: false
 damage: 15
 cooldown: 2.9
@@ -27,7 +28,7 @@ object: obj_healersOath
 **Shop**
 **Price** `40` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Mace, Holy · counts for [[Oaken Family Weighting]]
-**Pack** Holy · melee
+**Shop pool** Holy pack · melee
 **Base stats** **Damage** `15` · **Cooldown** `2.9 s`
 %% col-end %%
 

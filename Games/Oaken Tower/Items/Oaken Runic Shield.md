@@ -8,7 +8,8 @@ price: 45
 types:
   - Shield
   - Arcane
-pack: Arcane
+pools:
+  - Arcane
 ranged: false
 damage:
 cooldown: 3.3
@@ -31,7 +32,7 @@ object: obj_runicShield
 **Shop**
 **Price** `45` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Shield, Arcane · counts for [[Oaken Family Weighting]]
-**Pack** Arcane · melee
+**Shop pool** Arcane pack · melee
 **Base stats** **Cooldown** `3.3 s` · **Shield** `20` · **Burn** `3` · **Poison** `2` · **Multicast** `1`
 %% col-end %%
 

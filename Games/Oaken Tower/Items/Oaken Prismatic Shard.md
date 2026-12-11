@@ -7,7 +7,8 @@ rarity: Legendary
 price: 55
 types:
   - Shard
-pack: Base
+pools:
+  - Duos
 ranged: false
 damage:
 cooldown: 11
@@ -27,7 +28,7 @@ object: obj_prismaticShard
 **Shop**
 **Price** `55` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Shard · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Duos only (typeless Duos pool) · melee
 **Base stats** **Cooldown** `11 s` · **Charges** `6`
 %% col-end %%
 

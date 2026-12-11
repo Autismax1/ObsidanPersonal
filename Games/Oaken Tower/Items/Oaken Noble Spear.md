@@ -7,7 +7,8 @@ rarity: Rare
 price: 25
 types:
   - Spear
-pack: Base
+pools:
+  - Base
 ranged: false
 damage: 50
 cooldown: 3.7
@@ -26,7 +27,7 @@ object: obj_nobleSpear
 **Shop**
 **Price** `25` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spear · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Damage** `50` · **Cooldown** `3.7 s`
 %% col-end %%
 

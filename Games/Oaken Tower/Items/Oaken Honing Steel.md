@@ -8,7 +8,8 @@ price: 25
 types:
   - Mace
   - Goblin
-pack: Goblin
+pools:
+  - Goblin
 ranged: false
 damage: 5
 cooldown: 3
@@ -27,7 +28,7 @@ object: obj_honingSteel
 **Shop**
 **Price** `25` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Mace, Goblin · counts for [[Oaken Family Weighting]]
-**Pack** Goblin · melee
+**Shop pool** Goblin pack · melee
 **Base stats** **Damage** `5` · **Cooldown** `3 s`
 %% col-end %%
 

@@ -8,7 +8,8 @@ price: 40
 types:
   - Shield
   - Storm
-pack: Storm
+pools:
+  - Storm
 ranged: false
 damage:
 cooldown: 2.7
@@ -28,7 +29,7 @@ object: obj_stormguard
 **Shop**
 **Price** `40` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Shield, Storm · counts for [[Oaken Family Weighting]]
-**Pack** Storm · melee
+**Shop pool** Storm pack · melee
 **Base stats** **Cooldown** `2.7 s` · **Shield** `35`
 %% col-end %%
 

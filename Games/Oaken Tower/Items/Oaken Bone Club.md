@@ -7,7 +7,8 @@ rarity: Common
 price: 15
 types:
   - Mace
-pack: Base
+pools:
+  - Base
 ranged: false
 damage: 25
 cooldown: 3.2
@@ -26,7 +27,7 @@ object: obj_boneClub
 **Shop**
 **Price** `15` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Mace · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Damage** `25` · **Cooldown** `3.2 s`
 %% col-end %%
 

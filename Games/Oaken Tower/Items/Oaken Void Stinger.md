@@ -8,7 +8,8 @@ price: 45
 types:
   - Sword
   - Arcane
-pack: Arcane
+pools:
+  - Arcane
 ranged: false
 damage:
 cooldown: 2.5
@@ -28,7 +29,7 @@ object: obj_voidStinger
 **Shop**
 **Price** `45` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Sword, Arcane · counts for [[Oaken Family Weighting]]
-**Pack** Arcane · melee
+**Shop pool** Arcane pack · melee
 **Base stats** **Cooldown** `2.5 s` · **Burn** `2`
 %% col-end %%
 

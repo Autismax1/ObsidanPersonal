@@ -8,7 +8,8 @@ price: 30
 types:
   - Bow
   - Dragon
-pack: Dragon
+pools:
+  - Dragon
 ranged: true
 damage: 10
 cooldown: 3.8
@@ -28,7 +29,7 @@ object: obj_marrow
 **Shop**
 **Price** `30` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Bow, Dragon · counts for [[Oaken Family Weighting]]
-**Pack** Dragon · ranged
+**Shop pool** Dragon pack · ranged
 **Base stats** **Damage** `10` · **Crit** `25` · **Cooldown** `3.8 s`
 %% col-end %%
 

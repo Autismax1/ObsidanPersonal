@@ -8,7 +8,8 @@ price: 25
 types:
   - Spell
   - Holy
-pack: Holy
+pools:
+  - Holy
 ranged: false
 damage:
 cooldown: 3
@@ -28,7 +29,7 @@ object: obj_healingWord
 **Shop**
 **Price** `25` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell, Holy · counts for [[Oaken Family Weighting]]
-**Pack** Holy · melee
+**Shop pool** Holy pack · melee
 **Base stats** **Cooldown** `3 s` · **Heal** `10`
 %% col-end %%
 

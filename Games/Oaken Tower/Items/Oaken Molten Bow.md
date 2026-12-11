@@ -8,7 +8,8 @@ price: 35
 types:
   - Bow
   - Flame
-pack: Flame
+pools:
+  - Flame
 ranged: true
 damage: 5
 cooldown: 4
@@ -29,7 +30,7 @@ object: obj_moltenBow
 **Shop**
 **Price** `35` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Bow, Flame · counts for [[Oaken Family Weighting]]
-**Pack** Flame · ranged
+**Shop pool** Flame pack · ranged
 **Base stats** **Damage** `5` · **Cooldown** `4 s` · **Burn** `3` · **Multicast** `1`
 %% col-end %%
 

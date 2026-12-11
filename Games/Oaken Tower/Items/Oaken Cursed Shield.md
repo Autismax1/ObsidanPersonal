@@ -8,7 +8,7 @@ price: 45
 types:
   - Shield
   - Dark
-pack: Dark
+pools:
 ranged: false
 damage:
 cooldown: 3.5
@@ -28,7 +28,7 @@ object: obj_cursedShield
 **Shop**
 **Price** `45` gold · **Rarity** Cursed ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Shield, Dark · counts for [[Oaken Family Weighting]]
-**Pack** Dark · melee
+**Shop pool** none (not sold in the shop) · melee
 **Base stats** **Cooldown** `3.5 s` · **Shield** `40`
 %% col-end %%
 

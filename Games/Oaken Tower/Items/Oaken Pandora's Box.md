@@ -7,7 +7,7 @@ rarity: Special
 price: 45
 types:
   - Artifact
-pack: Base
+pools:
 ranged: false
 damage:
 cooldown: 18
@@ -29,7 +29,7 @@ object: obj_pandorasBox
 **Shop**
 **Price** `45` gold · **Rarity** Special ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Artifact · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** none (not sold in the shop) · melee
 **Base stats** **Cooldown** `18 s` · **Burn** `30` · **Bleed** `20` · **Charges** `1`
 %% col-end %%
 

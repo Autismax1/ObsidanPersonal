@@ -8,7 +8,7 @@ price: 40
 types:
   - Sword
   - Moon
-pack: Moon
+pools:
 ranged: false
 damage: 180
 cooldown: 3.2
@@ -27,7 +27,7 @@ object: obj_astralis
 **Shop**
 **Price** `40` gold · **Rarity** Forged ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Sword, Moon · counts for [[Oaken Family Weighting]]
-**Pack** Moon · melee
+**Shop pool** none (not sold in the shop) · melee
 **Base stats** **Damage** `180` · **Cooldown** `3.2 s`
 %% col-end %%
 

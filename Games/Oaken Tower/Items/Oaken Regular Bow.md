@@ -7,7 +7,8 @@ rarity: Common
 price: 15
 types:
   - Bow
-pack: Base
+pools:
+  - Base
 ranged: true
 damage: 8
 cooldown: 3
@@ -27,7 +28,7 @@ object: obj_regularBow
 **Shop**
 **Price** `15` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Bow · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · ranged
+**Shop pool** Base (typeless) · ranged
 **Base stats** **Damage** `8` · **Cooldown** `3 s` · **Multicast** `1`
 %% col-end %%
 

@@ -8,7 +8,8 @@ price: 45
 types:
   - Ring
   - Elven
-pack: Elven
+pools:
+  - Elven
 ranged: false
 damage:
 cooldown: 4.8
@@ -28,7 +29,7 @@ object: obj_venomRing
 **Shop**
 **Price** `45` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Ring, Elven · counts for [[Oaken Family Weighting]]
-**Pack** Elven · melee
+**Shop pool** Elven pack · melee
 **Base stats** **Cooldown** `4.8 s` · **Poison** `25`
 %% col-end %%
 

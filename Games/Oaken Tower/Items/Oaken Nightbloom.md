@@ -8,7 +8,8 @@ price: 20
 types:
   - Shield
   - Witch
-pack: Witch
+pools:
+  - Witch
 ranged: false
 damage:
 cooldown: 3.1
@@ -27,7 +28,7 @@ object: obj_nightbloom
 **Shop**
 **Price** `20` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Shield, Witch · counts for [[Oaken Family Weighting]]
-**Pack** Witch · melee
+**Shop pool** Witch pack · melee
 **Base stats** **Cooldown** `3.1 s`
 %% col-end %%
 

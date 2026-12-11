@@ -8,7 +8,8 @@ price: 20
 types:
   - Spell
   - Flame
-pack: Flame
+pools:
+  - Flame
 ranged: false
 damage:
 cooldown: 3.7
@@ -28,7 +29,7 @@ object: obj_wildfire
 **Shop**
 **Price** `20` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell, Flame · counts for [[Oaken Family Weighting]]
-**Pack** Flame · melee
+**Shop pool** Flame pack · melee
 **Base stats** **Cooldown** `3.7 s` · **Burn** `4`
 %% col-end %%
 

@@ -8,7 +8,8 @@ price: 50
 types:
   - Shield
   - Holy
-pack: Holy
+pools:
+  - Holy
 ranged: false
 damage:
 cooldown: 2.8
@@ -29,7 +30,7 @@ object: obj_protector
 **Shop**
 **Price** `50` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Shield, Holy · counts for [[Oaken Family Weighting]]
-**Pack** Holy · melee
+**Shop pool** Holy pack · melee
 **Base stats** **Cooldown** `2.8 s` · **Shield** `30` · **Heal** `20`
 %% col-end %%
 

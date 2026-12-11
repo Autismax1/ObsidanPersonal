@@ -8,7 +8,7 @@ price: 45
 types:
   - Orb
   - Dark
-pack: Dark
+pools:
 ranged: false
 damage:
 cooldown: 8
@@ -27,7 +27,7 @@ object: obj_darkOrb
 **Shop**
 **Price** `45` gold · **Rarity** Cursed ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Orb, Dark · counts for [[Oaken Family Weighting]]
-**Pack** Dark · melee
+**Shop pool** none (not sold in the shop) · melee
 **Base stats** **Cooldown** `8 s`
 %% col-end %%
 

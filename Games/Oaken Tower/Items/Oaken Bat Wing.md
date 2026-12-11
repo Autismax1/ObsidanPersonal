@@ -8,7 +8,8 @@ price: 50
 types:
   - Bow
   - Dark
-pack: Dark
+pools:
+  - Dark
 ranged: true
 damage:
 cooldown: 5.2
@@ -27,7 +28,7 @@ object: obj_batWing
 **Shop**
 **Price** `50` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Bow, Dark · counts for [[Oaken Family Weighting]]
-**Pack** Dark · ranged
+**Shop pool** Dark pack · ranged
 **Base stats** **Cooldown** `5.2 s`
 %% col-end %%
 

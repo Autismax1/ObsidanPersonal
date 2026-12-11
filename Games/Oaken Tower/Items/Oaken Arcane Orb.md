@@ -8,7 +8,8 @@ price: 45
 types:
   - Orb
   - Arcane
-pack: Arcane
+pools:
+  - Arcane
 ranged: false
 damage:
 cooldown: 5.2
@@ -27,7 +28,7 @@ object: obj_arcaneOrb
 **Shop**
 **Price** `45` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Orb, Arcane · counts for [[Oaken Family Weighting]]
-**Pack** Arcane · melee
+**Shop pool** Arcane pack · melee
 **Base stats** **Cooldown** `5.2 s`
 %% col-end %%
 

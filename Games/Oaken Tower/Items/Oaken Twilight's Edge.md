@@ -8,7 +8,8 @@ price: 25
 types:
   - Sword
   - Dark
-pack: Dark
+pools:
+  - Dark
 ranged: false
 damage: 45
 cooldown: 4.9
@@ -27,7 +28,7 @@ object: obj_twillightEdge
 **Shop**
 **Price** `25` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Sword, Dark · counts for [[Oaken Family Weighting]]
-**Pack** Dark · melee
+**Shop pool** Dark pack · melee
 **Base stats** **Damage** `45` · **Cooldown** `4.9 s`
 %% col-end %%
 

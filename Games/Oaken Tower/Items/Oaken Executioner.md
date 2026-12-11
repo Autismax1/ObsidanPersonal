@@ -8,7 +8,8 @@ price: 40
 types:
   - Axe
   - Dark
-pack: Dark
+pools:
+  - Dark
 ranged: false
 damage: 50
 cooldown: 2.8
@@ -27,7 +28,7 @@ object: obj_executioner
 **Shop**
 **Price** `40` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Axe, Dark · counts for [[Oaken Family Weighting]]
-**Pack** Dark · melee
+**Shop pool** Dark pack · melee
 **Base stats** **Damage** `50` · **Cooldown** `2.8 s`
 %% col-end %%
 

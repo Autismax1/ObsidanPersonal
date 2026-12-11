@@ -8,7 +8,8 @@ price: 50
 types:
   - Dagger
   - Crystal
-pack: Crystal
+pools:
+  - Crystal
 ranged: false
 damage: 25
 cooldown: 2
@@ -27,7 +28,7 @@ object: obj_shardfang
 **Shop**
 **Price** `50` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Dagger, Crystal · counts for [[Oaken Family Weighting]]
-**Pack** Crystal · melee
+**Shop pool** Crystal pack · melee
 **Base stats** **Damage** `25` · **Cooldown** `2 s`
 %% col-end %%
 

@@ -7,7 +7,7 @@ rarity: Special
 price: 10
 types:
   - Card
-pack: Base
+pools:
 ranged: true
 damage: 45
 cooldown: 2.1
@@ -26,7 +26,7 @@ object: obj_sixOfClubs
 **Shop**
 **Price** `10` gold · **Rarity** Special ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Card · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · ranged
+**Shop pool** none (not sold in the shop) · ranged
 **Base stats** **Damage** `45` · **Cooldown** `2.1 s`
 %% col-end %%
 

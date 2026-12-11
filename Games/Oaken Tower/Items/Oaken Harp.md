@@ -8,7 +8,8 @@ price: 25
 types:
   - Artifact
   - Fairy
-pack: Fairy
+pools:
+  - Fairy
 ranged: true
 damage: 8
 cooldown: 2.8
@@ -28,7 +29,7 @@ object: obj_harp
 **Shop**
 **Price** `25` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Artifact, Fairy · counts for [[Oaken Family Weighting]]
-**Pack** Fairy · ranged
+**Shop pool** Fairy pack · ranged
 **Base stats** **Damage** `8` · **Cooldown** `2.8 s` · **Multicast** `2`
 %% col-end %%
 

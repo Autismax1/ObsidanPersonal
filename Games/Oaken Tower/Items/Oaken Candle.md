@@ -8,7 +8,8 @@ price: 40
 types:
   - Artifact
   - Witch
-pack: Witch
+pools:
+  - Witch
 ranged: false
 damage:
 cooldown: 3.1
@@ -28,7 +29,7 @@ object: obj_candle
 **Shop**
 **Price** `40` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Artifact, Witch · counts for [[Oaken Family Weighting]]
-**Pack** Witch · melee
+**Shop pool** Witch pack · melee
 **Base stats** **Cooldown** `3.1 s` · **Burn** `1`
 %% col-end %%
 

@@ -8,7 +8,8 @@ price: 20
 types:
   - Axe
   - Frosty
-pack: Frosty
+pools:
+  - Frosty
 ranged: false
 damage: 25
 cooldown: 3.6
@@ -28,7 +29,7 @@ object: obj_icyAxe
 **Shop**
 **Price** `20` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Axe, Frosty · counts for [[Oaken Family Weighting]]
-**Pack** Frosty · melee
+**Shop pool** Frosty pack · melee
 **Base stats** **Damage** `25` · **Crit** `50` · **Cooldown** `3.6 s`
 %% col-end %%
 

@@ -8,7 +8,8 @@ price: 30
 types:
   - Dagger
   - Dark
-pack: Dark
+pools:
+  - Dark
 ranged: false
 damage: 20
 cooldown: 2.8
@@ -27,7 +28,7 @@ object: obj_eclipse
 **Shop**
 **Price** `30` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Dagger, Dark · counts for [[Oaken Family Weighting]]
-**Pack** Dark · melee
+**Shop pool** Dark pack · melee
 **Base stats** **Damage** `20` · **Cooldown** `2.8 s`
 %% col-end %%
 

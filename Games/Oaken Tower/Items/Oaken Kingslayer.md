@@ -8,7 +8,8 @@ price: 55
 types:
   - Sword
   - Dragon
-pack: Dragon
+pools:
+  - Dragon
 ranged: false
 damage: 100
 cooldown: 3.4
@@ -28,7 +29,7 @@ object: obj_dragonSlayer
 **Shop**
 **Price** `55` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Sword, Dragon · counts for [[Oaken Family Weighting]]
-**Pack** Dragon · melee
+**Shop pool** Dragon pack · melee
 **Base stats** **Damage** `100` · **Crit** `15` · **Cooldown** `3.4 s`
 %% col-end %%
 

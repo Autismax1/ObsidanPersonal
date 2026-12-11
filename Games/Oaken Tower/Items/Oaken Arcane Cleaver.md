@@ -8,7 +8,8 @@ price: 30
 types:
   - Axe
   - Arcane
-pack: Arcane
+pools:
+  - Arcane
 ranged: false
 damage: 10
 cooldown: 3.7
@@ -30,7 +31,7 @@ object: obj_arcaneCleaver
 **Shop**
 **Price** `30` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Axe, Arcane · counts for [[Oaken Family Weighting]]
-**Pack** Arcane · melee
+**Shop pool** Arcane pack · melee
 **Base stats** **Damage** `10` · **Cooldown** `3.7 s` · **Poison** `2` · **Burn** `4` · **Bleed** `1`
 %% col-end %%
 

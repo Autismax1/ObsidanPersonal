@@ -8,7 +8,8 @@ price: 30
 types:
   - Spear
   - Storm
-pack: Storm
+pools:
+  - Storm
 ranged: false
 damage: 15
 cooldown: 3.8
@@ -28,7 +29,7 @@ object: obj_stormpike
 **Shop**
 **Price** `30` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spear, Storm · counts for [[Oaken Family Weighting]]
-**Pack** Storm · melee
+**Shop pool** Storm pack · melee
 **Base stats** **Damage** `15` · **Cooldown** `3.8 s` · **Shock** `1`
 %% col-end %%
 

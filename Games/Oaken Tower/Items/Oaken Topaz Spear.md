@@ -8,7 +8,8 @@ price: 40
 types:
   - Spear
   - Crystal
-pack: Crystal
+pools:
+  - Crystal
 ranged: false
 damage: 15
 cooldown: 4.6
@@ -28,7 +29,7 @@ object: obj_topazSpear
 **Shop**
 **Price** `40` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spear, Crystal · counts for [[Oaken Family Weighting]]
-**Pack** Crystal · melee
+**Shop pool** Crystal pack · melee
 **Base stats** **Damage** `15` · **Cooldown** `4.6 s` · **Bleed** `8`
 %% col-end %%
 

@@ -9,7 +9,9 @@ types:
   - Dagger
   - Crystal
   - Fairy
-pack: Crystal
+pools:
+  - Crystal
+  - Fairy
 ranged: false
 damage: 11
 cooldown: 2.8
@@ -29,7 +31,7 @@ object: obj_opalKnife
 **Shop**
 **Price** `25` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Dagger, Crystal, Fairy · counts for [[Oaken Family Weighting]]
-**Pack** Crystal · melee
+**Shop pool** Crystal pack, Fairy pack · melee
 **Base stats** **Damage** `11` · **Cooldown** `2.8 s` · **Multicast** `1`
 %% col-end %%
 

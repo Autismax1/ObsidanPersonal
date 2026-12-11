@@ -8,7 +8,7 @@ price: 45
 types:
   - Magic
   - Frosty
-pack: Frosty
+pools:
 ranged: false
 damage:
 cooldown: 3.2
@@ -28,7 +28,7 @@ object: obj_icicle
 **Shop**
 **Price** `45` gold · **Rarity** Special ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Magic, Frosty · counts for [[Oaken Family Weighting]]
-**Pack** Frosty · melee
+**Shop pool** none (not sold in the shop) · melee
 **Base stats** **Cooldown** `3.2 s` · **Charges** `4`
 %% col-end %%
 

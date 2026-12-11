@@ -8,7 +8,8 @@ price: 35
 types:
   - Bow
   - Crystal
-pack: Crystal
+pools:
+  - Crystal
 ranged: true
 damage: 8
 cooldown: 3.9
@@ -28,7 +29,7 @@ object: obj_arcaneBow
 **Shop**
 **Price** `35` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Bow, Crystal · counts for [[Oaken Family Weighting]]
-**Pack** Crystal · ranged
+**Shop pool** Crystal pack · ranged
 **Base stats** **Damage** `8` · **Cooldown** `3.9 s` · **Bleed** `1`
 %% col-end %%
 

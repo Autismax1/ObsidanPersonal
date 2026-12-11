@@ -7,7 +7,8 @@ rarity: Rare
 price: 30
 types:
   - Bow
-pack: Base
+pools:
+  - Base
 ranged: true
 damage: 10
 cooldown: 3.5
@@ -27,7 +28,7 @@ object: obj_warbow
 **Shop**
 **Price** `30` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Bow · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · ranged
+**Shop pool** Base (typeless) · ranged
 **Base stats** **Damage** `10` · **Cooldown** `3.5 s` · **Multicast** `2`
 %% col-end %%
 

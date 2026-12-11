@@ -8,7 +8,8 @@ price: 40
 types:
   - Bow
   - Elven
-pack: Elven
+pools:
+  - Elven
 ranged: true
 damage: 30
 cooldown: 3
@@ -28,7 +29,7 @@ object: obj_refinedBow
 **Shop**
 **Price** `40` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Bow, Elven · counts for [[Oaken Family Weighting]]
-**Pack** Elven · ranged
+**Shop pool** Elven pack · ranged
 **Base stats** **Crit** `20` · **Damage** `30` · **Cooldown** `3 s`
 %% col-end %%
 

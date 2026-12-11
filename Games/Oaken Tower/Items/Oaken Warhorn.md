@@ -7,7 +7,8 @@ rarity: Legendary
 price: 55
 types:
   - Artifact
-pack: Base
+pools:
+  - Base
 ranged: false
 damage:
 cooldown: 10
@@ -26,7 +27,7 @@ object: obj_warhorn
 **Shop**
 **Price** `55` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Artifact · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Cooldown** `10 s`
 %% col-end %%
 

@@ -7,7 +7,8 @@ rarity: Epic
 price: 30
 types:
   - Ring
-pack: Base
+pools:
+  - Duos
 ranged: false
 damage:
 cooldown: 2.9
@@ -26,7 +27,7 @@ object: obj_silverRing
 **Shop**
 **Price** `30` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Ring · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Duos only (typeless Duos pool) · melee
 **Base stats** **Cooldown** `2.9 s`
 %% col-end %%
 

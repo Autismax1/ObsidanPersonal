@@ -7,7 +7,8 @@ rarity: Legendary
 price: 55
 types:
   - Mace
-pack: Base
+pools:
+  - Base
 ranged: false
 damage: 35
 cooldown: 3.5
@@ -27,7 +28,7 @@ object: obj_astralHammer
 **Shop**
 **Price** `55` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Mace · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Damage** `35` · **Multicast** `4` · **Cooldown** `3.5 s`
 %% col-end %%
 

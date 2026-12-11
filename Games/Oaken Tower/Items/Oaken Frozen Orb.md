@@ -8,7 +8,8 @@ price: 50
 types:
   - Orb
   - Frosty
-pack: Frosty
+pools:
+  - Frosty
 ranged: false
 damage:
 cooldown: 5.2
@@ -27,7 +28,7 @@ object: obj_frozenOrb
 **Shop**
 **Price** `50` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Orb, Frosty · counts for [[Oaken Family Weighting]]
-**Pack** Frosty · melee
+**Shop pool** Frosty pack · melee
 **Base stats** **Cooldown** `5.2 s`
 %% col-end %%
 

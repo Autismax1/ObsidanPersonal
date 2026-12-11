@@ -9,7 +9,7 @@ types:
   - Artifact
   - Dark
   - Crystal
-pack: Dark
+pools:
 ranged: false
 damage: 2
 cooldown: 2.6
@@ -28,7 +28,7 @@ object: obj_cursedTiara
 **Shop**
 **Price** `45` gold · **Rarity** Cursed ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Artifact, Dark, Crystal · counts for [[Oaken Family Weighting]]
-**Pack** Dark · melee
+**Shop pool** none (not sold in the shop) · melee
 **Base stats** **Damage** `2` · **Cooldown** `2.6 s`
 %% col-end %%
 

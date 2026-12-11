@@ -8,7 +8,7 @@ price:
 types:
   - Potion
   - Witch
-pack: Witch
+pools:
 ranged: true
 damage: 15
 cooldown: 3.5
@@ -27,7 +27,7 @@ object: obj_molotov
 **Shop**
 **Price** not sold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Potion, Witch · counts for [[Oaken Family Weighting]]
-**Pack** Witch · ranged
+**Shop pool** none (not sold in the shop) · ranged
 **Base stats** **Damage** `15` · **Cooldown** `3.5 s`
 %% col-end %%
 

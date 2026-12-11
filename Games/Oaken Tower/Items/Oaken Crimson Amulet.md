@@ -8,7 +8,8 @@ price: 45
 types:
   - Amulet
   - Vampire
-pack: Vampire
+pools:
+  - Vampire
 ranged: true
 damage: 55
 cooldown: 6
@@ -28,7 +29,7 @@ object: obj_crimsonAmulet
 **Shop**
 **Price** `45` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Amulet, Vampire · counts for [[Oaken Family Weighting]]
-**Pack** Vampire · ranged
+**Shop pool** Vampire pack · ranged
 **Base stats** **Damage** `55` · **Lifesteal** `1` · **Cooldown** `6 s`
 %% col-end %%
 

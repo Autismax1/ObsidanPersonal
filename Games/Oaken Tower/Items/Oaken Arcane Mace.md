@@ -8,7 +8,8 @@ price: 25
 types:
   - Mace
   - Arcane
-pack: Arcane
+pools:
+  - Arcane
 ranged: false
 damage: 10
 cooldown: 3.2
@@ -29,7 +30,7 @@ object: obj_arcaneMace
 **Shop**
 **Price** `25` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Mace, Arcane · counts for [[Oaken Family Weighting]]
-**Pack** Arcane · melee
+**Shop pool** Arcane pack · melee
 **Base stats** **Damage** `10` · **Cooldown** `3.2 s` · **Shock** `1` · **Burn** `3`
 %% col-end %%
 

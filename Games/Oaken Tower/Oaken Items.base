@@ -10,8 +10,8 @@ properties:
     displayName: Price
   note.types:
     displayName: Types
-  note.pack:
-    displayName: Pack
+  note.pools:
+    displayName: Shop pool
   note.damage:
     displayName: Damage
   note.cooldown:
@@ -24,7 +24,7 @@ views:
       - rarity
       - price
       - types
-      - pack
+      - pools
       - damage
       - cooldown
     sort:

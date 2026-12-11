@@ -8,7 +8,8 @@ price: 15
 types:
   - Dagger
   - Storm
-pack: Storm
+pools:
+  - Storm
 ranged: false
 damage: 10
 cooldown: 2.3
@@ -27,7 +28,7 @@ object: obj_outdoorKnife
 **Shop**
 **Price** `15` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Dagger, Storm · counts for [[Oaken Family Weighting]]
-**Pack** Storm · melee
+**Shop pool** Storm pack · melee
 **Base stats** **Damage** `10` · **Cooldown** `2.3 s`
 %% col-end %%
 

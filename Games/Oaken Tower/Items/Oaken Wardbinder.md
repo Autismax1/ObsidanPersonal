@@ -7,7 +7,8 @@ rarity: Epic
 price: 45
 types:
   - Artifact
-pack: Base
+pools:
+  - Base
 ranged: false
 damage:
 cooldown: 5.6
@@ -26,7 +27,7 @@ object: obj_wardbinder
 **Shop**
 **Price** `45` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Artifact · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Cooldown** `5.6 s`
 %% col-end %%
 

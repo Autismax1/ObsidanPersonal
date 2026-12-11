@@ -8,7 +8,8 @@ price: 50
 types:
   - Axe
   - Arcane
-pack: Arcane
+pools:
+  - Arcane
 ranged: false
 damage: 25
 cooldown: 2.8
@@ -28,7 +29,7 @@ object: obj_soulsplitter
 **Shop**
 **Price** `50` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Axe, Arcane · counts for [[Oaken Family Weighting]]
-**Pack** Arcane · melee
+**Shop pool** Arcane pack · melee
 **Base stats** **Damage** `25` · **Cooldown** `2.8 s` · **Multicast** `3`
 %% col-end %%
 

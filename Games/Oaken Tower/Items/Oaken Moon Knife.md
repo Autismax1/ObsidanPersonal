@@ -8,7 +8,8 @@ price: 30
 types:
   - Dagger
   - Moon
-pack: Moon
+pools:
+  - Moon
 ranged: false
 damage: 15
 cooldown: 2.4
@@ -27,7 +28,7 @@ object: obj_moonKnife
 **Shop**
 **Price** `30` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Dagger, Moon · counts for [[Oaken Family Weighting]]
-**Pack** Moon · melee
+**Shop pool** Moon pack · melee
 **Base stats** **Damage** `15` · **Cooldown** `2.4 s`
 %% col-end %%
 

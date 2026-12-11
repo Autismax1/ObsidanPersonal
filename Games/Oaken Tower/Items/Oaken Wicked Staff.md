@@ -8,7 +8,8 @@ price: 30
 types:
   - Magic
   - Witch
-pack: Witch
+pools:
+  - Witch
 ranged: true
 damage: 15
 cooldown: 3.5
@@ -27,7 +28,7 @@ object: obj_wickedStaff
 **Shop**
 **Price** `30` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Magic, Witch · counts for [[Oaken Family Weighting]]
-**Pack** Witch · ranged
+**Shop pool** Witch pack · ranged
 **Base stats** **Damage** `15` · **Cooldown** `3.5 s`
 %% col-end %%
 

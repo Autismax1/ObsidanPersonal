@@ -8,7 +8,7 @@ price: 40
 types:
   - Sword
   - Flame
-pack: Flame
+pools:
 ranged: false
 damage:
 cooldown: 3.5
@@ -28,7 +28,7 @@ object: obj_moltenCore
 **Shop**
 **Price** `40` gold · **Rarity** Forged ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Sword, Flame · counts for [[Oaken Family Weighting]]
-**Pack** Flame · melee
+**Shop pool** none (not sold in the shop) · melee
 **Base stats** **Cooldown** `3.5 s` · **Burn** `20`
 %% col-end %%
 

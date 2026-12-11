@@ -7,7 +7,8 @@ rarity: Epic
 price: 40
 types:
   - Bow
-pack: Base
+pools:
+  - Base
 ranged: true
 damage: 10
 cooldown: 3.8
@@ -28,7 +29,7 @@ object: obj_venomstrike
 **Shop**
 **Price** `40` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Bow · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · ranged
+**Shop pool** Base (typeless) · ranged
 **Base stats** **Damage** `10` · **Cooldown** `3.8 s` · **Poison** `4` · **Multicast** `3`
 %% col-end %%
 

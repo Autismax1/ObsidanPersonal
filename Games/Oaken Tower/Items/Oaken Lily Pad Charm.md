@@ -8,7 +8,8 @@ price: 35
 types:
   - Amulet
   - Fairy
-pack: Fairy
+pools:
+  - Fairy
 ranged: false
 damage:
 cooldown: 4
@@ -28,7 +29,7 @@ object: obj_lilyPadCharm
 **Shop**
 **Price** `35` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Amulet, Fairy · counts for [[Oaken Family Weighting]]
-**Pack** Fairy · melee
+**Shop pool** Fairy pack · melee
 **Base stats** **Heal** `30` · **Cooldown** `4 s`
 %% col-end %%
 

@@ -7,7 +7,7 @@ rarity: Special
 price: 10
 types:
   - Warfare
-pack: Base
+pools:
 ranged: true
 damage: 5
 cooldown: 2.8
@@ -27,7 +27,7 @@ object: obj_banana
 **Shop**
 **Price** `10` gold · **Rarity** Special ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Warfare · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · ranged
+**Shop pool** none (not sold in the shop) · ranged
 **Base stats** **Damage** `5` · **Heal** `70` · **Cooldown** `2.8 s`
 %% col-end %%
 

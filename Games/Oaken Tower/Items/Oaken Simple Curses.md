@@ -9,7 +9,9 @@ types:
   - Spell
   - Witch
   - Arcane
-pack: Witch
+pools:
+  - Arcane
+  - Witch
 ranged: true
 damage: 20
 cooldown: 5
@@ -28,7 +30,7 @@ object: obj_simpleCurses
 **Shop**
 **Price** `35` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell, Witch, Arcane · counts for [[Oaken Family Weighting]]
-**Pack** Witch · ranged
+**Shop pool** Arcane pack, Witch pack · ranged
 **Base stats** **Damage** `20` · **Cooldown** `5 s`
 %% col-end %%
 

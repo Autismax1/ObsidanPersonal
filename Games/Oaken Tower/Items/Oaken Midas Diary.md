@@ -7,7 +7,8 @@ rarity: Epic
 price: 35
 types:
   - Spell
-pack: Base
+pools:
+  - Base
 ranged: false
 damage:
 cooldown: 4
@@ -26,7 +27,7 @@ object: obj_midasDiary
 **Shop**
 **Price** `35` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Cooldown** `4 s`
 %% col-end %%
 

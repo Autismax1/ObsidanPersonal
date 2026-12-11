@@ -8,7 +8,8 @@ price: 20
 types:
   - Spear
   - Moon
-pack: Moon
+pools:
+  - Moon
 ranged: false
 damage: 10
 cooldown: 2.7
@@ -28,7 +29,7 @@ object: obj_silverLance
 **Shop**
 **Price** `20` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spear, Moon · counts for [[Oaken Family Weighting]]
-**Pack** Moon · melee
+**Shop pool** Moon pack · melee
 **Base stats** **Damage** `10` · **Cooldown** `2.7 s` · **Multicast** `1`
 %% col-end %%
 

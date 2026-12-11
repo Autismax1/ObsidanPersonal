@@ -8,7 +8,8 @@ price: 40
 types:
   - Spear
   - Storm
-pack: Storm
+pools:
+  - Storm
 ranged: true
 damage: 50
 cooldown: 3
@@ -27,7 +28,7 @@ object: obj_skybolt
 **Shop**
 **Price** `40` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spear, Storm · counts for [[Oaken Family Weighting]]
-**Pack** Storm · ranged
+**Shop pool** Storm pack · ranged
 **Base stats** **Damage** `50` · **Cooldown** `3 s`
 %% col-end %%
 

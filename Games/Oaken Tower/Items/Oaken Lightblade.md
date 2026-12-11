@@ -8,7 +8,8 @@ price: 30
 types:
   - Sword
   - Holy
-pack: Holy
+pools:
+  - Holy
 ranged: false
 damage: 10
 cooldown: 3.3
@@ -28,7 +29,7 @@ object: obj_lightblade
 **Shop**
 **Price** `30` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Sword, Holy · counts for [[Oaken Family Weighting]]
-**Pack** Holy · melee
+**Shop pool** Holy pack · melee
 **Base stats** **Damage** `10` · **Heal** `50` · **Cooldown** `3.3 s`
 %% col-end %%
 

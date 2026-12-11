@@ -8,7 +8,8 @@ price: 45
 types:
   - Bow
   - Storm
-pack: Storm
+pools:
+  - Storm
 ranged: true
 damage: 25
 cooldown: 2.9
@@ -28,7 +29,7 @@ object: obj_tempest
 **Shop**
 **Price** `45` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Bow, Storm · counts for [[Oaken Family Weighting]]
-**Pack** Storm · ranged
+**Shop pool** Storm pack · ranged
 **Base stats** **Damage** `25` · **Multicast** `3` · **Cooldown** `2.9 s`
 %% col-end %%
 

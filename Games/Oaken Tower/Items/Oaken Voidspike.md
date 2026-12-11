@@ -8,7 +8,8 @@ price: 25
 types:
   - Spear
   - Arcane
-pack: Arcane
+pools:
+  - Arcane
 ranged: false
 damage: 18
 cooldown: 2.7
@@ -27,7 +28,7 @@ object: obj_voidspike
 **Shop**
 **Price** `25` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spear, Arcane · counts for [[Oaken Family Weighting]]
-**Pack** Arcane · melee
+**Shop pool** Arcane pack · melee
 **Base stats** **Damage** `18` · **Cooldown** `2.7 s`
 %% col-end %%
 

@@ -7,7 +7,7 @@ rarity: Special
 price: 20
 types:
   - Shield
-pack: Base
+pools:
 ranged: false
 damage:
 cooldown: 2.5
@@ -26,7 +26,7 @@ object: obj_goobert
 **Shop**
 **Price** `20` gold · **Rarity** Special ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Shield · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** none (not sold in the shop) · melee
 **Base stats** **Cooldown** `2.5 s`
 %% col-end %%
 

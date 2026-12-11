@@ -8,7 +8,8 @@ price: 30
 types:
   - Mace
   - Storm
-pack: Storm
+pools:
+  - Storm
 ranged: false
 damage: 8
 cooldown: 2.8
@@ -28,7 +29,7 @@ object: obj_morningStar
 **Shop**
 **Price** `30` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Mace, Storm · counts for [[Oaken Family Weighting]]
-**Pack** Storm · melee
+**Shop pool** Storm pack · melee
 **Base stats** **Shock** `1` · **Damage** `8` · **Cooldown** `2.8 s`
 %% col-end %%
 

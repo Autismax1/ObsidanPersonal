@@ -8,7 +8,8 @@ price: 40
 types:
   - Shield
   - Vampire
-pack: Vampire
+pools:
+  - Vampire
 ranged: false
 damage:
 cooldown: 2.7
@@ -28,7 +29,7 @@ object: obj_vladosMirror
 **Shop**
 **Price** `40` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Shield, Vampire · counts for [[Oaken Family Weighting]]
-**Pack** Vampire · melee
+**Shop pool** Vampire pack · melee
 **Base stats** **Cooldown** `2.7 s` · **Shield** `25`
 %% col-end %%
 

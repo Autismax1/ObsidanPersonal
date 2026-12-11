@@ -1,0 +1,391 @@
+{
+ "Arcane": {
+  "common": [
+   "obj_arcaneMace",
+   "obj_voidspike"
+  ],
+  "rare": [
+   "obj_arcaneCleaver",
+   "obj_simpleCurses"
+  ],
+  "epic": [
+   "obj_arcaneSecrets",
+   "obj_runicShield",
+   "obj_arcaneOrb"
+  ],
+  "legendary": [
+   "obj_voidStinger",
+   "obj_soulsplitter"
+  ]
+ },
+ "Crystal": {
+  "common": [
+   "obj_snowflakes",
+   "obj_rubyKnife"
+  ],
+  "rare": [
+   "obj_opalKnife",
+   "obj_arcaneBow",
+   "obj_diamondAxe"
+  ],
+  "epic": [
+   "obj_topazSpear",
+   "obj_amber"
+  ],
+  "legendary": [
+   "obj_emeraldSword",
+   "obj_shardfang"
+  ]
+ },
+ "Dark": {
+  "common": [
+   "obj_twillightEdge"
+  ],
+  "rare": [
+   "obj_duskShield",
+   "obj_trident",
+   "obj_eclipse"
+  ],
+  "epic": [
+   "obj_executioner",
+   "obj_decay",
+   "obj_cursedNecklace"
+  ],
+  "legendary": [
+   "obj_batWing",
+   "obj_nightfall"
+  ]
+ },
+ "Elven": {
+  "common": [
+   "obj_elvenShield",
+   "obj_refinedSpear",
+   "obj_petalStaff"
+  ],
+  "rare": [
+   "obj_poisonDagger",
+   "obj_howToGrow"
+  ],
+  "epic": [
+   "obj_refinedBow",
+   "obj_elvishOrb"
+  ],
+  "legendary": [
+   "obj_venomRing",
+   "obj_razorleaf"
+  ]
+ },
+ "Flame": {
+  "common": [
+   "obj_wildfire",
+   "obj_crystalFlare"
+  ],
+  "rare": [
+   "obj_moltenBow",
+   "obj_staffOfZeus"
+  ],
+  "epic": [
+   "obj_fireMace",
+   "obj_blazingBull",
+   "obj_fireOrb"
+  ],
+  "legendary": [
+   "obj_flamyWarAxe",
+   "obj_doomGuide"
+  ]
+ },
+ "Frosty": {
+  "common": [
+   "obj_icyAxe",
+   "obj_snowflakes"
+  ],
+  "rare": [
+   "obj_iceSpear",
+   "obj_coldshot"
+  ],
+  "epic": [
+   "obj_glacier",
+   "obj_frozenOrb"
+  ],
+  "legendary": [
+   "obj_frostbound",
+   "obj_sapphire",
+   "obj_wintersEmbrace"
+  ]
+ },
+ "Holy": {
+  "common": [
+   "obj_paladinsHammer",
+   "obj_fairytale",
+   "obj_healingWord"
+  ],
+  "rare": [
+   "obj_lightblade",
+   "obj_healersOath"
+  ],
+  "epic": [
+   "obj_solaris",
+   "obj_holySigil"
+  ],
+  "legendary": [
+   "obj_redemption",
+   "obj_protector"
+  ]
+ },
+ "Moon": {
+  "common": [
+   "obj_moonKnife",
+   "obj_silverLance"
+  ],
+  "rare": [
+   "obj_crescentshot",
+   "obj_lunarCodex"
+  ],
+  "epic": [
+   "obj_moonstonePendant",
+   "obj_highBlade",
+   "obj_moonstone"
+  ],
+  "legendary": [
+   "obj_moonveil",
+   "obj_wintersEmbrace"
+  ]
+ },
+ "Typeless": {
+  "common": [
+   "obj_boneClub",
+   "obj_regularBow",
+   "obj_sturdyShield",
+   "obj_chopper",
+   "obj_noviceBlade",
+   "obj_spyglass",
+   "obj_darksteel",
+   "obj_divineAxe"
+  ],
+  "rare": [
+   "obj_spikeyMace",
+   "obj_brassKnife",
+   "obj_huntersTome",
+   "obj_swordTechniques",
+   "obj_modernArchery",
+   "obj_goblet",
+   "obj_maceStudy",
+   "obj_lifeguard",
+   "obj_nobleSpear",
+   "obj_hook",
+   "obj_daggerManual",
+   "obj_bulwark",
+   "obj_nugget",
+   "obj_warbow"
+  ],
+  "epic": [
+   "obj_woodchopping",
+   "obj_howToPoke",
+   "obj_midasDiary",
+   "obj_mythicRod",
+   "obj_timePendant",
+   "obj_dreamCatcher",
+   "obj_wardbinder",
+   "obj_naturesCall",
+   "obj_nightquill",
+   "obj_launcher",
+   "obj_venomstrike",
+   "obj_turnboundRing",
+   "obj_rechargeRod"
+  ],
+  "legendary": [
+   "obj_astralHammer",
+   "obj_warhorn",
+   "obj_lostFragment",
+   "obj_trigem",
+   "obj_cobaltSpear",
+   "obj_warriorShield",
+   "obj_anvil",
+   "obj_twinfangs",
+   "obj_airBlast",
+   "obj_bock"
+  ]
+ },
+ "Witch": {
+  "common": [
+   "obj_crook",
+   "obj_nightbloom"
+  ],
+  "rare": [
+   "obj_brewToday",
+   "obj_wickedStaff",
+   "obj_simpleCurses"
+  ],
+  "epic": [
+   "obj_candle",
+   "obj_potionBelt"
+  ],
+  "legendary": [
+   "obj_cauldron",
+   "obj_wand"
+  ]
+ },
+ "Storm": {
+  "common": [
+   "obj_lightningToGo",
+   "obj_outdoorKnife"
+  ],
+  "rare": [
+   "obj_morningStar",
+   "obj_diamondAxe",
+   "obj_staffOfZeus"
+  ],
+  "epic": [
+   "obj_stormguard",
+   "obj_stormpike"
+  ],
+  "legendary": [
+   "obj_tempest",
+   "obj_skybolt"
+  ]
+ },
+ "Dragon": {
+  "common": [
+   "obj_marrow",
+   "obj_draconicSpear"
+  ],
+  "rare": [
+   "obj_dragonbone",
+   "obj_talon"
+  ],
+  "epic": [
+   "obj_hoard",
+   "obj_lifeEssence"
+  ],
+  "legendary": [
+   "obj_dragonSlayer",
+   "obj_sapphire",
+   "obj_dragonsEdge"
+  ]
+ },
+ "Goblin": {
+  "common": [
+   "obj_honingSteel",
+   "obj_rustyCleaver"
+  ],
+  "rare": [
+   "obj_heavyBomb",
+   "obj_arsonBomb",
+   "obj_bioBomb"
+  ],
+  "epic": [
+   "obj_wrench",
+   "obj_bombWagon"
+  ],
+  "legendary": [
+   "obj_multitool",
+   "obj_canon"
+  ]
+ },
+ "Fairy": {
+  "common": [
+   "obj_butterflies",
+   "obj_fairytale"
+  ],
+  "rare": [
+   "obj_opalKnife",
+   "obj_harp"
+  ],
+  "epic": [
+   "obj_fairyOrb",
+   "obj_lilyPadCharm",
+   "obj_frogIdol"
+  ],
+  "legendary": [
+   "obj_wasps",
+   "obj_rainbowRod"
+  ]
+ },
+ "Vampire": {
+  "common": [
+   "obj_stake",
+   "obj_dread"
+  ],
+  "rare": [
+   "obj_bloodPact",
+   "obj_sanguineBlade"
+  ],
+  "epic": [
+   "obj_redRose",
+   "obj_vladosMirror",
+   "obj_coffin"
+  ],
+  "legendary": [
+   "obj_handOfBlood",
+   "obj_crimsonAmulet"
+  ]
+ },
+ "TypelessDuos": {
+  "common": [
+   "obj_boneClub",
+   "obj_regularBow",
+   "obj_sturdyShield",
+   "obj_chopper",
+   "obj_noviceBlade",
+   "obj_spyglass",
+   "obj_darksteel",
+   "obj_kingsShield",
+   "obj_kingsBlade",
+   "obj_glassKnife",
+   "obj_divineAxe"
+  ],
+  "rare": [
+   "obj_spikeyMace",
+   "obj_brassKnife",
+   "obj_huntersTome",
+   "obj_swordTechniques",
+   "obj_modernArchery",
+   "obj_goblet",
+   "obj_maceStudy",
+   "obj_lifeguard",
+   "obj_nobleSpear",
+   "obj_hook",
+   "obj_daggerManual",
+   "obj_bulwark",
+   "obj_nugget",
+   "obj_warbow",
+   "obj_blueShard",
+   "obj_greenShard",
+   "obj_purpleShard",
+   "obj_darkShard",
+   "obj_orangeShard"
+  ],
+  "epic": [
+   "obj_woodchopping",
+   "obj_howToPoke",
+   "obj_midasDiary",
+   "obj_mythicRod",
+   "obj_timePendant",
+   "obj_dreamCatcher",
+   "obj_wardbinder",
+   "obj_naturesCall",
+   "obj_nightquill",
+   "obj_launcher",
+   "obj_venomstrike",
+   "obj_turnboundRing",
+   "obj_silverRing",
+   "obj_shardPouch",
+   "obj_kingsBow",
+   "obj_rechargeRod"
+  ],
+  "legendary": [
+   "obj_astralHammer",
+   "obj_warhorn",
+   "obj_lostFragment",
+   "obj_trigem",
+   "obj_cobaltSpear",
+   "obj_warriorShield",
+   "obj_anvil",
+   "obj_twinfangs",
+   "obj_whetstone",
+   "obj_prismaticShard",
+   "obj_airBlast",
+   "obj_bock"
+  ]
+ }
+}

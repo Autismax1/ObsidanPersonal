@@ -8,7 +8,8 @@ price: 35
 types:
   - Artifact
   - Dragon
-pack: Dragon
+pools:
+  - Dragon
 ranged: false
 damage:
 cooldown: 5.1
@@ -28,7 +29,7 @@ object: obj_hoard
 **Shop**
 **Price** `35` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Artifact, Dragon · counts for [[Oaken Family Weighting]]
-**Pack** Dragon · melee
+**Shop pool** Dragon pack · melee
 **Base stats** **Cooldown** `5.1 s` · **Crit** `25`
 %% col-end %%
 

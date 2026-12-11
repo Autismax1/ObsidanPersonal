@@ -8,7 +8,8 @@ price: 30
 types:
   - Dagger
   - Elven
-pack: Elven
+pools:
+  - Elven
 ranged: false
 damage: 8
 cooldown: 3.2
@@ -28,7 +29,7 @@ object: obj_poisonDagger
 **Shop**
 **Price** `30` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Dagger, Elven · counts for [[Oaken Family Weighting]]
-**Pack** Elven · melee
+**Shop pool** Elven pack · melee
 **Base stats** **Damage** `8` · **Cooldown** `3.2 s` · **Poison** `3`
 %% col-end %%
 

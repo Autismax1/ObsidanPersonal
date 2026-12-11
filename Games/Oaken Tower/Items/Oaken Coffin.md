@@ -8,7 +8,8 @@ price: 45
 types:
   - Shield
   - Vampire
-pack: Vampire
+pools:
+  - Vampire
 ranged: false
 damage:
 cooldown: 6
@@ -29,7 +30,7 @@ object: obj_coffin
 **Shop**
 **Price** `45` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Shield, Vampire · counts for [[Oaken Family Weighting]]
-**Pack** Vampire · melee
+**Shop pool** Vampire pack · melee
 **Base stats** **Shield** `100` · **Cooldown** `6 s` · **Charges** `3`
 %% col-end %%
 

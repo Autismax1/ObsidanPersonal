@@ -8,7 +8,8 @@ price: 25
 types:
   - Spear
   - Dark
-pack: Dark
+pools:
+  - Dark
 ranged: false
 damage: 10
 cooldown: 2
@@ -27,7 +28,7 @@ object: obj_trident
 **Shop**
 **Price** `25` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spear, Dark · counts for [[Oaken Family Weighting]]
-**Pack** Dark · melee
+**Shop pool** Dark pack · melee
 **Base stats** **Damage** `10` · **Cooldown** `2 s`
 %% col-end %%
 

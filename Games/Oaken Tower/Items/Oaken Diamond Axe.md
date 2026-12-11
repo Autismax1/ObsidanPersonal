@@ -9,7 +9,9 @@ types:
   - Axe
   - Crystal
   - Storm
-pack: Crystal
+pools:
+  - Crystal
+  - Storm
 ranged: false
 damage: 10
 cooldown: 2.9
@@ -29,7 +31,7 @@ object: obj_diamondAxe
 **Shop**
 **Price** `30` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Axe, Crystal, Storm · counts for [[Oaken Family Weighting]]
-**Pack** Crystal · melee
+**Shop pool** Crystal pack, Storm pack · melee
 **Base stats** **Damage** `10` · **Bleed** `1` · **Cooldown** `2.9 s`
 %% col-end %%
 

@@ -7,7 +7,7 @@ rarity: Special
 price: 25
 types:
   - Artifact
-pack: Base
+pools:
 ranged: false
 damage:
 cooldown: 15
@@ -27,7 +27,7 @@ object: obj_luckyClover
 **Shop**
 **Price** `25` gold · **Rarity** Special ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Artifact · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** none (not sold in the shop) · melee
 **Base stats** **Cooldown** `15 s` · **Charges** `1`
 %% col-end %%
 

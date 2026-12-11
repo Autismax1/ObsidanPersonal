@@ -7,7 +7,8 @@ rarity: Legendary
 price: 50
 types:
   - Spear
-pack: Base
+pools:
+  - Base
 ranged: false
 damage: 40
 cooldown: 3.2
@@ -26,7 +27,7 @@ object: obj_cobaltSpear
 **Shop**
 **Price** `50` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spear · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Damage** `40` · **Cooldown** `3.2 s`
 %% col-end %%
 

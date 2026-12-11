@@ -8,7 +8,8 @@ price: 35
 types:
   - Amulet
   - Crystal
-pack: Crystal
+pools:
+  - Crystal
 ranged: false
 damage:
 cooldown: 3.7
@@ -28,7 +29,7 @@ object: obj_amber
 **Shop**
 **Price** `35` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Amulet, Crystal · counts for [[Oaken Family Weighting]]
-**Pack** Crystal · melee
+**Shop pool** Crystal pack · melee
 **Base stats** **Cooldown** `3.7 s` · **Bleed** `1`
 %% col-end %%
 

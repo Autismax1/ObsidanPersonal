@@ -8,7 +8,8 @@ price: 35
 types:
   - Mace
   - Goblin
-pack: Goblin
+pools:
+  - Goblin
 ranged: false
 damage: 10
 cooldown: 4.5
@@ -28,7 +29,7 @@ object: obj_wrench
 **Shop**
 **Price** `35` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Mace, Goblin · counts for [[Oaken Family Weighting]]
-**Pack** Goblin · melee
+**Shop pool** Goblin pack · melee
 **Base stats** **Damage** `10` · **Cooldown** `4.5 s` · **Charges** `5`
 %% col-end %%
 

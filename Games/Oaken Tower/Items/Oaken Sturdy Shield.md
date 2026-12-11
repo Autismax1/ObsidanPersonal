@@ -7,7 +7,8 @@ rarity: Common
 price: 15
 types:
   - Shield
-pack: Base
+pools:
+  - Base
 ranged: false
 damage:
 cooldown: 2.8
@@ -26,7 +27,7 @@ object: obj_sturdyShield
 **Shop**
 **Price** `15` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Shield · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Cooldown** `2.8 s`
 %% col-end %%
 

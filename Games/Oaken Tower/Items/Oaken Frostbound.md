@@ -8,7 +8,8 @@ price: 50
 types:
   - Spell
   - Frosty
-pack: Frosty
+pools:
+  - Frosty
 ranged: true
 damage: 30
 cooldown: 2.6
@@ -28,7 +29,7 @@ object: obj_frostbound
 **Shop**
 **Price** `50` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell, Frosty · counts for [[Oaken Family Weighting]]
-**Pack** Frosty · ranged
+**Shop pool** Frosty pack · ranged
 **Base stats** **Damage** `30` · **Cooldown** `2.6 s` · **Crit** `60`
 %% col-end %%
 

@@ -8,7 +8,8 @@ price: 55
 types:
   - Magic
   - Fairy
-pack: Fairy
+pools:
+  - Fairy
 ranged: true
 damage: 25
 cooldown: 3.5
@@ -28,7 +29,7 @@ object: obj_rainbowRod
 **Shop**
 **Price** `55` gold · **Rarity** Legendary ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Magic, Fairy · counts for [[Oaken Family Weighting]]
-**Pack** Fairy · ranged
+**Shop pool** Fairy pack · ranged
 **Base stats** **Cooldown** `3.5 s` · **Damage** `25` · **Multicast** `1`
 %% col-end %%
 

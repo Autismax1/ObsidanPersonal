@@ -7,7 +7,8 @@ rarity: Epic
 price: 35
 types:
   - Bow
-pack: Base
+pools:
+  - Base
 ranged: true
 damage: 30
 cooldown: 6.2
@@ -27,7 +28,7 @@ object: obj_launcher
 **Shop**
 **Price** `35` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Bow · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · ranged
+**Shop pool** Base (typeless) · ranged
 **Base stats** **Damage** `30` · **Cooldown** `6.2 s` · **Multicast** `1`
 %% col-end %%
 

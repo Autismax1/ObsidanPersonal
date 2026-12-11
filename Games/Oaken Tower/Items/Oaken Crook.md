@@ -8,7 +8,8 @@ price: 35
 types:
   - Magic
   - Witch
-pack: Witch
+pools:
+  - Witch
 ranged: false
 damage: 12
 cooldown: 3.6
@@ -28,7 +29,7 @@ object: obj_crook
 **Shop**
 **Price** `35` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Magic, Witch · counts for [[Oaken Family Weighting]]
-**Pack** Witch · melee
+**Shop pool** Witch pack · melee
 **Base stats** **Damage** `12` · **Crit** `25` · **Cooldown** `3.6 s`
 %% col-end %%
 

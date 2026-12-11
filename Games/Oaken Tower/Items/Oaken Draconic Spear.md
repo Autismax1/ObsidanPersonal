@@ -8,7 +8,8 @@ price: 20
 types:
   - Spear
   - Dragon
-pack: Dragon
+pools:
+  - Dragon
 ranged: false
 damage: 12
 cooldown: 2.7
@@ -28,7 +29,7 @@ object: obj_draconicSpear
 **Shop**
 **Price** `20` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spear, Dragon · counts for [[Oaken Family Weighting]]
-**Pack** Dragon · melee
+**Shop pool** Dragon pack · melee
 **Base stats** **Damage** `12` · **Cooldown** `2.7 s` · **Crit** `15`
 %% col-end %%
 

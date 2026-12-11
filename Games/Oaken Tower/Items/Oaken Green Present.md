@@ -7,7 +7,7 @@ rarity: Special
 price: 
 types:
   - Present
-pack: Base
+pools:
 ranged: false
 damage:
 cooldown: 5
@@ -26,7 +26,7 @@ object: obj_presentGreen
 **Shop**
 **Price** not sold · **Rarity** Special ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Present · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** none (not sold in the shop) · melee
 **Base stats** **Cooldown** `5 s`
 %% col-end %%
 

@@ -8,7 +8,8 @@ price: 35
 types:
   - Magic
   - Elven
-pack: Elven
+pools:
+  - Elven
 ranged: false
 damage:
 cooldown: 4.1
@@ -28,7 +29,7 @@ object: obj_petalStaff
 **Shop**
 **Price** `35` gold · **Rarity** Common ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Magic, Elven · counts for [[Oaken Family Weighting]]
-**Pack** Elven · melee
+**Shop pool** Elven pack · melee
 **Base stats** **Cooldown** `4.1 s` · **Poison** `2`
 %% col-end %%
 

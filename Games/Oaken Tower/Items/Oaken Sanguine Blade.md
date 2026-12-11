@@ -8,7 +8,8 @@ price: 30
 types:
   - Sword
   - Vampire
-pack: Vampire
+pools:
+  - Vampire
 ranged: false
 damage: 15
 cooldown: 3
@@ -28,7 +29,7 @@ object: obj_sanguineBlade
 **Shop**
 **Price** `30` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Sword, Vampire · counts for [[Oaken Family Weighting]]
-**Pack** Vampire · melee
+**Shop pool** Vampire pack · melee
 **Base stats** **Damage** `15` · **Cooldown** `3 s` · **Lifesteal** `1`
 %% col-end %%
 

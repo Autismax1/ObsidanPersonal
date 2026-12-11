@@ -8,7 +8,8 @@ price: 40
 types:
   - Mace
   - Flame
-pack: Flame
+pools:
+  - Flame
 ranged: false
 damage: 10
 cooldown: 2.5
@@ -28,7 +29,7 @@ object: obj_fireMace
 **Shop**
 **Price** `40` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Mace, Flame · counts for [[Oaken Family Weighting]]
-**Pack** Flame · melee
+**Shop pool** Flame pack · melee
 **Base stats** **Damage** `10` · **Burn** `8` · **Cooldown** `2.5 s`
 %% col-end %%
 

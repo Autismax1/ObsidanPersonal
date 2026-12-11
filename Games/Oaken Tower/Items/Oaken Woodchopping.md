@@ -7,7 +7,8 @@ rarity: Epic
 price: 40
 types:
   - Spell
-pack: Base
+pools:
+  - Base
 ranged: false
 damage:
 cooldown: 4.5
@@ -26,7 +27,7 @@ object: obj_woodchopping
 **Shop**
 **Price** `40` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Spell · counts for [[Oaken Family Weighting]]
-**Pack** Base (typeless pool) · melee
+**Shop pool** Base (typeless) · melee
 **Base stats** **Cooldown** `4.5 s`
 %% col-end %%
 

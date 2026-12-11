@@ -8,7 +8,8 @@ price: 25
 types:
   - Artifact
   - Witch
-pack: Witch
+pools:
+  - Witch
 ranged: false
 damage:
 cooldown: 7
@@ -27,7 +28,7 @@ object: obj_potionBelt
 **Shop**
 **Price** `25` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Artifact, Witch · counts for [[Oaken Family Weighting]]
-**Pack** Witch · melee
+**Shop pool** Witch pack · melee
 **Base stats** **Cooldown** `7 s`
 %% col-end %%
 

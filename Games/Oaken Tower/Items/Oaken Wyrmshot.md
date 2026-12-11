@@ -8,7 +8,7 @@ price: 30
 types:
   - Bow
   - Dragon
-pack: Dragon
+pools:
 ranged: true
 damage: 8
 cooldown: 3.4
@@ -29,7 +29,7 @@ object: obj_cinderBow
 **Shop**
 **Price** `30` gold · **Rarity** Rare ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Bow, Dragon · counts for [[Oaken Family Weighting]]
-**Pack** Dragon · ranged
+**Shop pool** none (not sold in the shop) · ranged
 **Base stats** **Damage** `8` · **Multicast** `2` · **Crit** `25` · **Cooldown** `3.4 s`
 %% col-end %%
 

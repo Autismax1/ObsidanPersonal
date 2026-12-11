@@ -8,7 +8,8 @@ price: 40
 types:
   - Sword
   - Moon
-pack: Moon
+pools:
+  - Moon
 ranged: false
 damage: 35
 cooldown: 5
@@ -28,7 +29,7 @@ object: obj_highBlade
 **Shop**
 **Price** `40` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Sword, Moon · counts for [[Oaken Family Weighting]]
-**Pack** Moon · melee
+**Shop pool** Moon pack · melee
 **Base stats** **Damage** `35` · **Cooldown** `5 s` · **Multicast** `1`
 %% col-end %%
 

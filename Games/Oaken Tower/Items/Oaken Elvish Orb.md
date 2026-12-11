@@ -8,7 +8,8 @@ price: 50
 types:
   - Orb
   - Elven
-pack: Elven
+pools:
+  - Elven
 ranged: false
 damage:
 cooldown: 13
@@ -27,7 +28,7 @@ object: obj_elvishOrb
 **Shop**
 **Price** `50` gold · **Rarity** Epic ([[Oaken Shop Rolls#Rarity per level|odds per level]])
 **Types** Orb, Elven · counts for [[Oaken Family Weighting]]
-**Pack** Elven · melee
+**Shop pool** Elven pack · melee
 **Base stats** **Cooldown** `13 s`
 %% col-end %%
 
