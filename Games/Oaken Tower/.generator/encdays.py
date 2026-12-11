@@ -1,6 +1,7 @@
 # Extract day-by-day encounter pools from obj_spawnEncounter_Alarm_1 pseudocode.
+import os; W=os.environ.get('OAKEN_WORK',os.path.expanduser('~/tools/oaken-work'))
 import re,sys
-objs={int(l.split()[0]):l.split()[1] for l in open('/tmp/claude-1000/s/434248791818/scratchpad/objects.txt')}
+objs={int(l.split()[0]):l.split()[1] for l in open(W+'/objects.txt')}
 t=open(sys.argv[1]).read()
 parts=re.split(r'"day"\*/\);',t)
 for p in parts[1:]:

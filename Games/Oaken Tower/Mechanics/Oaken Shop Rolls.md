@@ -41,6 +41,7 @@ tags:
 
 ## Pools
 - The pools hold the items of the base (typeless) set plus the **packs** in play this run (Arcane, Crystal, Dark, Elven, Flame, Frosty, Holy, Moon, Storm, Witch, Dragon, Goblin, Fairy, Vampire). They are rebuilt by `scr_refresh_enabled_items` when packs change.
+- Every item with its rarity and types: [[Oaken Items]].
 - Each item is in its rarity pool once, so without [[Oaken Family Weighting]] all items of a rarity are equally likely.
 - Shop size: `7` slots, `8` with the Stock perk ([[Oaken Perks and Odds]]).
 - Frozen items stay in their slot through rerolls. The code does not add frozen items to the weighting (only items you own count), so a Deep Freeze item is "likelier to appear" only because it stays.

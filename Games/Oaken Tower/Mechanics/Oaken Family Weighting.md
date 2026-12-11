@@ -18,7 +18,7 @@ tags:
 ## What counts as owned
 - Every owned item (`obj_itemParent` instance) adds to its own types:
   - plain item: `+1` per type it has
-  - item with the `triple` flag set (a starred item): `+3` per type
+  - item with 1★ or more (`triple ≥ 1`, see [[Oaken Stars and Merging]]): `+3` per type, also at 2★ and 3★
 - Types are the item's type icons (`typeArray`), both the pack types (Flame, Frosty, Holy …) and the item kinds (Sword, Bow, Potion …). The first entry of `typeArray` is skipped.
 - Items in the shop do not count, frozen ones neither.
 

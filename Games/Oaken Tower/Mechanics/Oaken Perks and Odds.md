@@ -4,7 +4,7 @@ tags:
 ---
 # Oaken Perks and Odds
 
-[[Oaken Tower]] › Run › Perks and Odds · related: [[Oaken Shop Rolls]], [[Oaken Family Weighting]]
+[[Oaken Tower]] › Run › Perks and Odds · related: [[Oaken Shop Rolls]], [[Oaken Family Weighting]] · all perks with pictures: [[Oaken Perks]]
 
 > [!summary] At a glance
 > - **No perk raises the drop chance of an item, a weapon or a rarity directly.** The rarity table only reads your level, and the weighting only reads the items you own.

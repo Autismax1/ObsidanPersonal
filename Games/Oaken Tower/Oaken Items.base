@@ -1,0 +1,41 @@
+filters:
+  and:
+    - file.inFolder("Games/Oaken Tower/Items")
+properties:
+  note.name:
+    displayName: Item
+  note.rarity:
+    displayName: Rarity
+  note.price:
+    displayName: Price
+  note.types:
+    displayName: Types
+  note.pack:
+    displayName: Pack
+  note.damage:
+    displayName: Damage
+  note.cooldown:
+    displayName: Cooldown
+views:
+  - type: table
+    name: All
+    order:
+      - file.name
+      - rarity
+      - price
+      - types
+      - pack
+      - damage
+      - cooldown
+    sort:
+      - property: price
+        direction: ASC
+  - type: cards
+    name: Pictures
+    order:
+      - file.name
+      - rarity
+      - price
+      - types
+    image: note.image
+    imageFit: contain

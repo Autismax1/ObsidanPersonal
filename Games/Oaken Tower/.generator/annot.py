@@ -1,6 +1,7 @@
 # Annotate DAT_ addresses in decompiled C with their double / string value (YYC RValue constants).
+import os; W=os.environ.get('OAKEN_WORK',os.path.expanduser('~/tools/oaken-work'))
 import re,struct,sys
-d=open('/tmp/claude-1000/s/434248791818/scratchpad/oakenTower.exe','rb').read()
+d=open(W+'/oakenTower.exe','rb').read()
 base=0x140000000; secs=[(0x1000,1024,23077376),(23085056,23078400,4801536),(27889664,27879936,1015296)]
 def off(v):
     for va,ro,rs in secs:
@@ -22,7 +23,7 @@ for p in sys.argv[1:]:
     open(p,'w').write(t)
 # second pass: runtime string constants and hex-encoded doubles
 import json
-rv={int(k,16):v for k,v in json.load(open('/tmp/claude-1000/s/434248791818/scratchpad/rvmap.json')).items()}
+rv={int(k,16):v for k,v in json.load(open(W+'/rvmap.json')).items()}
 def dbl(m):
     q=int(m.group(1),16); f=struct.unpack('<d',struct.pack('<Q',q))[0]
     return m.group(0)+('/*%g*/'%f if q>=0x3f00000000000000 and f==f and abs(f)<1e8 else '')

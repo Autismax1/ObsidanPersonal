@@ -22,9 +22,15 @@ How the game's randomness works, read from the game's own compiled code. Start w
 - [[Oaken Lucky Rerolls]]: luck, the three roll groups, early-day list
 %% col-break:33,b:green-soft,sb:1,bc:green %%
 ## Run
-- [[Oaken Encounters]]: day schedule and pools
+- [[Oaken Encounters]]: day schedule, pools and portraits
 - [[Oaken Perks and Odds]]: what each perk does to the odds
-%% col-break:33,b:secondary,sb:1,bc:gray %%
-## Other
-- [[About Oaken Tower]]: source, method, limits
+- [[Oaken Perks]]: all 32 perks with picture, effect and unlock
+%% col-break:33,b:yellow-soft,sb:1,bc:yellow %%
+## Items
+- [[Oaken Items]]: all 211 items, one note each, with picture, price, types, base stats and effect per level; sortable and as picture cards: [[Oaken Items.base]]
+- [[Oaken Potions]]: all 75 potions, vials, essences and candies by shop list
+- [[Oaken Stars and Merging]]: stars 0★–3★, stats double per star, merge rules, Triple Chest
 %% col-end %%
+
+> [!info] Other
+> [[About Oaken Tower]]: source, method, limits
