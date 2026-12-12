@@ -35,21 +35,36 @@ flowchart LR
     D --> K[Kiwi Ears Cadenza 2]
 ```
 
+## Ist-Stand auf diesem PC (12.12.2026)
+
+| Punkt | Stand | Zu tun |
+| --- | --- | --- |
+| Wave XLR | Treiber 6.16, Wave Link 3.5 läuft | Clipguard, Low Cut, Voice Focus **sind an** → ausschalten |
+| Wave XLR Format | Mic 24 bit / 48 kHz | – |
+| DX3 Pro+ | Windows-Treiber, kein ASIO, 32 bit / 48 kHz, Raumklang aus | – |
+| Yeti X | Nicht angeschlossen, nur bei Bedarf | Beim Anstecken Abschnitt 2 und 3 durchgehen |
+| G HUB | Nicht installiert | – |
+| Ducking (Kommunikation) | Windows-Standard (−80 %) | „Nichts unternehmen“ setzen |
+| Programme | Keins installiert (MATLAB, Audacity, Friture, Sonic Visualiser, REW) | Installieren |
+| Stream Deck | Elgato-Software 8.0 installiert | – |
+
 ## 1. Wave XLR: Hardware-Effekte aus (einmalig)
 - [ ] Wave Link installieren bzw. aktualisieren
-- [ ] Clipguard **aus**, Low Cut **aus**, Gain einstellen
+- [ ] Clipguard **aus**, Low Cut **aus**, Voice Focus **aus**, Gain einstellen
 - [ ] *Save Settings To Hardware* – gilt danach auch unter Linux
 - [ ] Optional: Firmware-Update für das Wave XLR
 
-**Wave Link umgehen:** Wave Link legt virtuelle Geräte an (Stream-/Monitor-Mix, Kanäle). Die Mic-Effekte (VSTs) in Wave Link wirken nur auf diese Mixe. Für DSV im Programm immer das **Hardware-Gerät** wählen, z. B. „Mikrofon (Elgato Wave XLR)“, nicht „Wave Link …“.
+**Wave Link umgehen:** Wave Link 3 legt viele virtuelle Geräte an („Elgato Virtual Audio“: Stream Mix, Personal Mix, Chat Mix, Wave Mic 2–4, Aux …). Die Mic-Effekte (VSTs) in Wave Link wirken nur auf diese Mixe. Für DSV im Programm immer das **Hardware-Gerät** wählen: „Mic In (2- Elgato Wave:XLR)“, nicht „… (Elgato Virtual Audio)“. Das „2-“ heißt, Windows hat das Gerät ein zweites Mal angelegt (z. B. anderer USB-Port) – der Name kann sich beim Umstecken ändern.
 
 ## 2. Yeti X: Blue VO!CE aus
-Die Effekte laufen in **Logitech G HUB**. Dort für den Yeti X Blue VO!CE ausschalten, oder G HUB gar nicht erst installieren.
+Die Effekte laufen in **Logitech G HUB**. Dort für den Yeti X Blue VO!CE ausschalten, oder G HUB gar nicht erst installieren (aktuell nicht installiert). Der Yeti X wird nur bei Bedarf angesteckt – dann Abschnitt 3 für ihn durchgehen.
 
 ## 3. Windows-Soundeinstellungen
 Für jedes benutzte Gerät (Wave XLR, Yeti X, DX3 Pro+): *Einstellungen → System → Sound → Gerät → Eigenschaften*.
 - [ ] **Audioverbesserungen aus** (sonst greift Windows selbst ins Signal ein)
-- [ ] Format: 24 bit, 48 000 Hz (Wave XLR auch 96 000 Hz möglich, kein 44 100 Hz)
+- [ ] Mikrofon: **Sprachklarheit (Voice Clarity) aus**, falls die Option angezeigt wird – das ist Windows' eigener Sprachfilter, getrennt von Voice Focus in Wave Link
+- [ ] Format: 48 000 Hz – Wave XLR 24 bit (auch 96 000 Hz möglich, kein 44 100 Hz), DX3 Pro+ 32 bit (für die Ausgabe gleichwertig)
+- [ ] Raumklang **aus** (DX3 Pro+: zeigt nur Raumklang, keinen Schalter für Audioverbesserungen)
 - [ ] „Anwendungen die exklusive Kontrolle erlauben“ **an** (für WASAPI exklusiv)
 - [ ] *Systemsteuerung → Sound → Kommunikation*: „Nichts unternehmen“ (sonst senkt Windows bei Discord andere Lautstärken)
 
@@ -83,8 +98,8 @@ getAudioDevices(audioDeviceReader(Driver="WASAPI"))
 ```matlab
 fs = 48000; N = 512;           % N = Blockgröße -> Latenz N/fs
 rx = audioDeviceReader(Driver="WASAPI", SampleRate=fs, SamplesPerFrame=N, NumChannels=1, ...
-                       Device="Mikrofon (Elgato Wave XLR)");
-tx = audioDeviceWriter(Driver="WASAPI", SampleRate=fs, Device="Kopfhörer (DX3 Pro+)");
+                       Device="Mic In (2- Elgato Wave:XLR)");
+tx = audioDeviceWriter(Driver="WASAPI", SampleRate=fs, Device="Lautsprecher (DX3 Pro+)");
 [b, a] = butter(4, 1000/(fs/2));
 z = [];
 verloren = 0;
@@ -108,9 +123,10 @@ Gerätenamen exakt so übernehmen, wie `getAudioDevices` sie anzeigt.
 - Kein kalibriertes Messmikrofon → Frequenzgänge nur relativ vergleichen.
 
 ## Checkliste
-- [ ] Hardware-Effekte am Wave XLR aus und gespeichert
+- [ ] Clipguard, Low Cut, Voice Focus am Wave XLR aus und gespeichert
 - [ ] Blue VO!CE aus (falls G HUB installiert)
-- [ ] Audioverbesserungen aus, Format 24 bit / 48 kHz
+- [ ] Audioverbesserungen und Sprachklarheit aus, 48 kHz (Wave XLR 24 bit, DX3 32 bit)
+- [ ] Ducking auf „Nichts unternehmen“
 - [ ] Programme installiert
 - [ ] MATLAB mit Toolboxen, Lizenz geprüft
 - [ ] Roh-Test bestanden (siehe [[DSV Audio-Labor#Test Ist das Signal roh?]])
