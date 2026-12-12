@@ -129,8 +129,64 @@ Gerätenamen exakt so übernehmen, wie `getAudioDevices` sie anzeigt.
 - [ ] Ducking auf „Nichts unternehmen“
 - [ ] Programme installiert
 - [ ] MATLAB mit Toolboxen, Lizenz geprüft
-- [ ] Roh-Test bestanden (siehe [[DSV Audio-Labor#Test Ist das Signal roh?]])
+- [ ] Roh-Test bestanden: `scripts/dsv_rohtest.py` ohne ❌ (oder von Hand, siehe [[DSV Audio-Labor#Test Ist das Signal roh?]])
 - [ ] Live-Schleife läuft mit WASAPI, keine verlorenen Samples
 
-## Stream Deck
-Unter Windows läuft StreamController nicht; die Elgato-Stream-Deck-Software mit dem Wave-Link-Plugin übernimmt das. Für das Labor reicht eine Taste, die die Programme startet. Ein eigenes DSV-Profil lohnt nur, wenn regelmäßig unter Windows gearbeitet wird.
+## Roh-Test als Skript
+`scripts/dsv_rohtest.py` (neben dieser Notiz) nimmt 13 s auf und prüft automatisch, was der Roh-Test aus [[DSV Audio-Labor#Test Ist das Signal roh?]] von Hand prüft. Läuft unter Windows und Linux.
+
+| Phase | Zeit | Was tun |
+| --- | --- | --- |
+| Stille | 0–4 s | Nicht sprechen |
+| Sprechen | 4–9 s | Normal sprechen |
+| Laut | 9–13 s | Laut sprechen oder nah am Mic klatschen, bis es übersteuert |
+
+| Prüfung | Woran erkannt |
+| --- | --- |
+| Noise Gate | Stille ist digital null statt Rauschen |
+| Rauschunterdrückung (Voice Focus, Sprachklarheit) | Stille unnatürlich leise im Vergleich zur Sprache |
+| Low Cut | Im Rauschen der Stille fällt 20–45 Hz deutlich unter 200–1000 Hz ab |
+| Clipguard | Laute Phase erreicht keine Vollaussteuerung |
+| Bittiefe | Nur 16-bit-Stufen kommen an |
+| Sprechpegel | Spitzen außerhalb von ca. −20 … −6 dBFS |
+
+Es sind Faustregeln: ⚠ heißt genauer ansehen (Spektrum in Audacity), ❌ heißt Effekt erkannt. Exit-Code 0/1/2 = roh / unklar / Effekt.
+
+**Einrichten (Windows):** Python ist noch nicht installiert.
+```powershell
+winget install Python.Python.3.13
+pip install numpy sounddevice
+```
+Unter CachyOS: `sudo pacman -S python-numpy` und `pip install --user sounddevice` (bzw. `paru -S python-sounddevice`).
+
+**Aufrufe:**
+```powershell
+python dsv_rohtest.py --list                 # Eingabegeräte
+python dsv_rohtest.py --device "Wave:XLR"    # Wave XLR (Windows)
+python dsv_rohtest.py --device "Yeti"        # Yeti X
+python dsv_rohtest.py --file aufnahme.wav    # vorhandene Aufnahme prüfen
+```
+Unter Linux ohne `--device`: nimmt das PipeWire-Standardmikrofon, also schon das rohe Wave XLR. Unter Windows wählt das Skript bei mehreren Treffern WASAPI und nie die virtuellen Wave-Link-Geräte. `dsv_rohtest.cmd` startet den Test für das Wave XLR in einem eigenen Fenster (für die Stream-Deck-Taste).
+
+## Stream Deck: Profil „DSV“
+Unter Windows läuft StreamController nicht; die Elgato-Stream-Deck-Software mit dem Wave-Link-Plugin übernimmt das. Ein eigenes DSV-Profil lohnt nur, wenn MATLAB unter Windows laufen muss – die Hardware-Schalter am Wave XLR müssen nur einmal gesetzt werden.
+
+| | 1 | 2 | 3 | 4 | 5 |
+| --- | --- | --- | --- | --- | --- |
+| **Prüfen** | DSV-Check | Roh-Test | Clipguard an/aus | Low Cut an/aus | Voice Focus an/aus |
+| **Programme** | MATLAB | Audacity | Friture | Sonic Visualiser | REW |
+| **Sicherheit/Navigation** | Mic-Pegelanzeige | DX3 auf sichere Lautstärke | DSV-Notiz öffnen | DSV-Modus beenden | ← Profil „Audio“ |
+
+| Taste | Aktion | Stand |
+| --- | --- | --- |
+| DSV-Check | *Öffnen* → Check-Skript (Geräte, 48 kHz, Audioverbesserungen, Ducking, Programme) | Skript fehlt noch |
+| Roh-Test | *Öffnen* → `scripts/dsv_rohtest.cmd` | ✅ |
+| Clipguard, Low Cut | Wave-Link-Plugin; das Plugin kennt beide Einstellungen, genaue Aktion in der Stream-Deck-App suchen | prüfen |
+| Voice Focus | Wave-Link-Plugin, Aktion für Effekte an/aus | prüfen |
+| Programme | *Öffnen* → jeweilige `.exe` | nach Installation |
+| Mic-Pegelanzeige | Wave-Link-Plugin, Pegelanzeige für den Mic-Kanal | ✅ |
+| DX3 sichere Lautstärke | Kleines Skript, das die Windows-Lautstärke senkt; ob der Elgato Volume Controller das kann, ist offen | offen |
+| DSV-Notiz öffnen | *Website* → `obsidian://open?vault=ObsidanPersonal&file=Studium/Semester/Semester05/DSV/DSV%20Audio-Labor%20Windows` | ✅ |
+| DSV-Modus beenden | Multi-Aktion: Programme schließen, Profil wechseln | optional |
+
+Optional: In den Profileinstellungen das Profil an MATLAB koppeln, dann wechselt das Stream Deck automatisch, sobald MATLAB im Vordergrund ist.

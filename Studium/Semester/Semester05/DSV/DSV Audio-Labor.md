@@ -56,6 +56,7 @@ Nein, löschen musst du nichts. Für DSV-Aufnahmen muss das Signal aber **roh** 
 **Yeti X:** Die Blue-VO!CE-Effekte laufen in Logitech G HUB, das es unter Linux nicht gibt. Unter Linux ist der Yeti X also schon roh.
 
 ### Test: Ist das Signal roh?
+Automatisch: `python scripts/dsv_rohtest.py` (Details und Einrichtung: [[DSV Audio-Labor Windows#Roh-Test als Skript]]). Von Hand:
 - [ ] 5 s aufnehmen mit Sprechpausen. In den Pausen muss leises **Rauschen** bleiben. Exakt Stille (flache Null-Linie) heißt: Noise Gate ist aktiv.
 - [ ] Spektrum ansehen (Audacity: *Analyse → Frequenzanalyse*). Unter 80–120 Hz darf es nicht abrupt abfallen, sonst ist der Low Cut noch an.
 - [ ] Laut sprechen: Pegel geht bis zum Clipping, ohne dass er automatisch zurückgeregelt wird. Dann ist Clipguard aus.
