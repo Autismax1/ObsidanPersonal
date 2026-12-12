@@ -27,9 +27,12 @@ How the game's randomness works, read from the game's own compiled code. Start w
 - [[Oaken Perks]]: all 32 perks with picture, effect and unlock
 %% col-break:33,b:yellow-soft,sb:1,bc:yellow %%
 ## Items
-- [[Oaken Items]]: all 211 items, one note each, with picture, price, types, base stats and effect per level; sortable and as picture cards: [[Oaken Items.base]]
+- [[Oaken Items]]: all 211 items, one note each, with picture, price, types, base stats, shop pool and stats per star; sortable and as picture cards: [[Oaken Items.base]]
 - [[Oaken Potions]]: all 75 potions, vials, essences and candies by shop list
 - [[Oaken Stars and Merging]]: stars 0★–3★, stats double per star, merge rules, Triple Chest
+
+## Tips
+- [[Oaken Tips]]: strategy tips, one note each, with a sortable table
 %% col-end %%
 
 > [!info] Other

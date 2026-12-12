@@ -1,0 +1,55 @@
+filters:
+  and:
+    - file.inFolder("Games/Oaken Tower/Tips")
+formulas:
+  impact_rank: if(impact == "core", 1, if(impact == "build", 2, 3))
+properties:
+  note.topic:
+    displayName: Topic
+  note.applies_to:
+    displayName: Applies to
+  note.verified:
+    displayName: Verified
+  note.impact:
+    displayName: Impact
+  note.added:
+    displayName: Added
+views:
+  - type: table
+    name: All tips
+    order:
+      - file.name
+      - topic
+      - impact
+      - applies_to
+      - verified
+      - added
+    sort:
+      - property: topic
+        direction: ASC
+  - type: table
+    name: By impact
+    order:
+      - file.name
+      - impact
+      - topic
+      - applies_to
+      - verified
+    sort:
+      - property: formula.impact_rank
+        direction: ASC
+      - property: topic
+        direction: ASC
+  - type: table
+    name: Not tested in a game
+    filters:
+      and:
+        - verified == "code"
+    order:
+      - file.name
+      - impact
+      - topic
+      - applies_to
+    sort:
+      - property: formula.impact_rank
+        direction: ASC

@@ -28,7 +28,7 @@ tags:
   - the whole encounter schedule (days 2, 3, 5, 7, 8, 10, 13, 17, perk 14 check) in `obj_spawnEncounter` Alarm 1
 - **Not read:** exact luck values of potions and items, the Goblet spawner ("Goblets are much more likely to appear" from King Midas).
 - **Ghidra on this machine** (11 Dec 2026): Ghidra 12.2 + Temurin JDK 25.0.5.1 in `~/tools`, project `~/tools/ghidra-projects/oaken.gpr` (light analysis, 155 s), names applied from `.generator/mklabels.py` (5 468 functions, 19 971 variable and constant labels). Pseudocode in `~/tools/oaken-work/decomp/`.
-- **Written by hand** from the decompiled code: the `Mechanics/` notes, [[Oaken Tower]], this note.
+- **Written by hand** from the decompiled code: the `Mechanics/` notes, the `Tips/` notes and [[Oaken Tips]], [[Oaken Tower]], this note.
 - **Generated** by `.generator/items.py` (change the generator, not the note): `Items/`, `Images/`, [[Oaken Items]], `Oaken Items.base`, [[Oaken Potions]], [[Oaken Perks]].
 
 ## Tags
